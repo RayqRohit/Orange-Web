@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowRightCircle, ZeroDriftLogo } from "./Icons";
+import { ZeroDriftLogo } from "./Icons";
 
 const PRESS_ITEMS = [
   {
@@ -41,39 +41,49 @@ const COMPLIANCE_BADGES = [
   "VPC Deployment",
 ];
 
-const FOOTER_COLS = [
+const FOOTER_BADGES = [
   {
-    code: "//01",
-    title: "Platform",
-    links: ["Overview", "Policy", "Guard", "Command"],
+    alt: "AICPA SOC 2",
+    src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b981d503d973ad660c01_AICPA.svg",
   },
   {
-    code: "//02",
-    title: "Models",
-    links: ["Anchor 3.0", "Benchmark Report"],
+    alt: "ISO 27001",
+    src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b953ef4f6618e73a9815_ISO.svg",
   },
   {
-    code: "//03",
-    title: "Solutions",
-    links: [
-      "Financial Services",
-      "Insurance",
-      "Healthcare",
-      "AI Platform & Vendors",
-      "Compliance",
-      "Security",
-    ],
+    alt: "GDPR",
+    src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b94bc9a204dd3a432bca_GDPR.svg",
   },
-  {
-    code: "//04",
-    title: "Developers",
-    links: ["Quickstart", "API Reference", "SDKs", "Integrations", "MCP"],
-  },
-  {
-    code: "//05",
-    title: "Company",
-    links: ["About", "Security", "Careers", "Resources", "Trust Center", "Press"],
-  },
+];
+
+const FOOTER_STRIP_BADGES = ["SOC 2 Type II", "ISO 27001", "GDPR", "HIPAA"];
+
+const FOOTER_PLATFORM = ["Overview", "Policy", "Guard", "Command"];
+const FOOTER_MODELS = ["Anchor 3.0", "Benchmark Report"];
+const FOOTER_SOL_INDUSTRY = [
+  "Financial Services",
+  "Insurance",
+  "Healthcare",
+  "AI Platform & Vendors",
+];
+const FOOTER_SOL_ROLE = [
+  "Compliance",
+  "AI Leadership",
+  "Security",
+  "Engineering",
+];
+const FOOTER_SOL_SURFACE = ["AI Agents"];
+const FOOTER_DEVELOPERS = ["Quickstart", "API Reference", "SDKs", "MCP"];
+const FOOTER_PRICING = ["Pricing"];
+const FOOTER_COMPANY = [
+  "About",
+  "Security",
+  "Careers",
+  "Resources",
+  "Glossary",
+  "Trust Center",
+  "Press",
+  "Contact",
 ];
 
 export default function DevXTrustFooter() {
@@ -326,133 +336,178 @@ export default function DevXTrustFooter() {
         </div>
       </section>
 
-      {/* Section 8: Trust & Compliance */}
+      {/* Section 8: Trust & Compliance (exact match to Image 2 & mirror CSS) */}
       <section
         id="trust"
-        className="w-full bg-white text-black border-b border-black/10"
+        className="relative w-full bg-[#222222] text-white overflow-x-clip py-24 md:py-32"
       >
-        <div className="max-w-[1440px] mx-auto px-4 md:px-7 py-20 md:py-24">
-          <div className="grid grid-cols-1 lg:grid-cols-[48%_52%] gap-10 items-center">
-            <div>
-              <span className="font-mono-zd text-[11px] uppercase tracking-[0.1em] text-[#ff7114] block mb-4">
-                // Security &amp; Trust
-              </span>
-              <h2 className="font-heading text-[40px] sm:text-[50px] leading-[1.04] tracking-[-0.02em] mb-4">
-                Built for regulated enterprises.
-              </h2>
-              <p className="text-[16px] leading-[1.55] text-black/65 mb-7 max-w-[460px]">
-                Security, privacy, and deployment controls for the world&apos;s
-                most regulated organizations. Per-tenant isolation with
-                customer-managed encryption keys. Deployable in your VPC.
-              </p>
-              <a
-                href="#contact"
-                className="group inline-flex items-center gap-3 h-11 px-5 rounded-[4px] bg-black text-white text-[13.5px] font-medium hover:bg-[#ff7114] hover:text-black transition-colors"
-              >
-                <span>Visit the Trust Center</span>
-                <ArrowRightCircle
-                  bgClass="bg-white/15 text-white group-hover:bg-black group-hover:text-white"
-                  sizeClass="w-5 h-5"
-                />
-              </a>
-            </div>
+        {/* Centered Heading + Subtitle */}
+        <div className="max-w-[760px] mx-auto px-6 text-center mb-16 md:mb-20">
+          <h2 className="font-heading text-[38px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal">
+            Built for regulated enterprises.
+          </h2>
+          <p className="text-[17px] sm:text-[19px] leading-[1.4] text-white/55 max-w-[440px] mx-auto mt-4">
+            Security, privacy, and deployment controls for the world&apos;s most
+            regulated organizations.
+          </p>
+        </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+        {/* Full-Width Tilted Compliance Strip (-2deg) */}
+        <div className="relative w-full flex justify-center overflow-hidden py-8 mb-12 md:mb-16">
+          <div className="w-[115vw] min-w-[1100px] -rotate-2 flex flex-col items-center">
+            {/* Top Double-Hairline Bar */}
+            <div className="w-full h-4 border-y border-white/[0.06]" />
+
+            {/* Middle Badge Row with Subtle Grid */}
+            <div
+              className="relative w-full py-6 px-6 flex items-center justify-center flex-wrap gap-x-6 gap-y-3"
+              style={{
+                backgroundImage:
+                  "linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px)",
+                backgroundSize: "24px 24px",
+                maskImage:
+                  "linear-gradient(to right, transparent 0%, black 22%, black 78%, transparent 100%)",
+                WebkitMaskImage:
+                  "linear-gradient(to right, transparent 0%, black 22%, black 78%, transparent 100%)",
+              }}
+            >
+              <span className="text-[#f3b23a] text-[12px] leading-none">•</span>
               {COMPLIANCE_BADGES.map((badge) => (
-                <div
-                  key={badge}
-                  className="h-24 rounded-[6px] border border-black/12 bg-[#fafaf8] flex flex-col items-center justify-center p-4 text-center"
-                >
-                  <span className="w-2 h-2 rounded-full bg-[#ff7114] mb-2.5" />
-                  <span className="font-label text-[13.5px] font-semibold tracking-[-0.01em] text-black">
+                <React.Fragment key={badge}>
+                  <span className="font-label text-[13px] font-normal tracking-[-0.015em] text-white whitespace-nowrap">
                     {badge}
                   </span>
-                </div>
+                  <span className="text-[#f3b23a] text-[12px] leading-none">
+                    •
+                  </span>
+                </React.Fragment>
               ))}
+            </div>
+
+            {/* Bottom Double-Hairline Bar */}
+            <div className="w-full h-4 border-y border-white/[0.06]" />
+          </div>
+        </div>
+
+        {/* Two Connected Dark Feature Cards + Hanging CTA Tab */}
+        <div className="max-w-[920px] mx-auto px-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 rounded-[12px] overflow-hidden border border-[#2b2b2b] bg-[#1a1a1a]">
+            <div className="p-8 md:p-9 flex items-start gap-2.5 border-b md:border-b-0 md:border-r border-[#2b2b2b]">
+              <span className="text-[#f3b23a] text-[18px] leading-[1.2] shrink-0">
+                •
+              </span>
+              <p className="text-[18px] sm:text-[19px] leading-[1.38] text-white/60">
+                Per-tenant isolation with customer-managed encryption keys.
+              </p>
+            </div>
+
+            <div className="p-8 md:p-9 flex items-start gap-2.5">
+              <span className="text-[#f3b23a] text-[18px] leading-[1.2] shrink-0">
+                •
+              </span>
+              <p className="text-[18px] sm:text-[19px] leading-[1.38] text-white/60">
+                Deployable in your VPC for the most security-conscious
+                companies.
+              </p>
+            </div>
+          </div>
+
+          {/* Hanging Center Tab with Visit the Trust Center CTA */}
+          <div className="flex justify-center">
+            <div className="w-full max-w-[30rem] py-8 px-6 border-x border-b border-[#2b2b2b] rounded-b-[12px] bg-[#222222] flex items-center justify-center">
+              <a
+                href="https://trust.zerodrift.ai/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center justify-center gap-3 h-[52px] px-7 rounded-[6px] bg-[#1f1f1f] hover:bg-[#2a2a2a] border border-white/[0.12] text-white text-[15px] font-semibold tracking-[-0.01em] transition-colors"
+              >
+                <span>Visit the Trust Center</span>
+                <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
+                  <svg
+                    viewBox="0 0 12 12"
+                    fill="none"
+                    className="w-3 h-3"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M9.875 5.86279L2.375 5.86279"
+                      stroke="currentColor"
+                      strokeWidth="1.35"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                    <path
+                      d="M6.8501 2.8505L9.8751 5.8625L6.8501 8.875"
+                      stroke="currentColor"
+                      strokeWidth="1.35"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </span>
+              </a>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Section 9: Final CTA + Footer */}
+      {/* Section 9: Footer (exact match to Images 2 & 3 + mirror HTML/CSS) */}
       <footer
         id="contact"
-        className="relative w-full bg-[#0a0a0a] text-white overflow-hidden"
+        className="w-full bg-[#1a1a1a] border-t border-white/[0.06] px-2 pt-3 pb-2 text-white"
       >
-        {/* Background Image + Orange Gradient */}
-        <div className="absolute inset-0 pointer-events-none select-none">
-          <img
-            src="/assets/footer-bg.jpg"
-            alt=""
-            className="w-full h-full object-cover opacity-50 mix-blend-screen"
-          />
-          <div
-            className="absolute inset-0"
-            style={{
-              background:
-                "linear-gradient(180deg, rgba(10,10,10,0.92) 0%, rgba(10,10,10,0.65) 55%, rgba(255,113,20,0.22) 100%)",
-            }}
-          />
-        </div>
-
-        <div className="relative z-10 max-w-[1440px] mx-auto px-4 md:px-7 pt-20 pb-12">
-          {/* CTA Strip */}
-          <div className="pb-16 mb-14 border-b border-white/15 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
-            <div>
-              <h2 className="font-heading text-[44px] sm:text-[60px] leading-[1.02] tracking-[-0.02em] mb-4">
-                Enforcement for the AI Era.
-              </h2>
-              <p className="text-[16px] text-white/65 max-w-[460px]">
-                See how ZeroDrift enforces regulations and custom company
-                policies on every AI message before it&apos;s sent.
-              </p>
-            </div>
-            <div className="flex flex-wrap gap-3">
-              <a
-                href="mailto:hello@zerodrift.ai"
-                className="group h-13 px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[14.5px] font-semibold inline-flex items-center gap-3 transition-colors"
-              >
-                <span>Get a Demo</span>
-                <ArrowRightCircle
-                  bgClass="bg-black text-white"
-                  sizeClass="w-5 h-5"
-                />
-              </a>
-              <a
-                href="#developers"
-                className="h-13 px-6 rounded-[4px] bg-black/60 border border-white/20 text-white text-[14.5px] font-medium inline-flex items-center hover:border-white/40 transition-colors"
-              >
-                Read API Docs
-              </a>
-            </div>
+        <div className="relative w-full rounded-[16px] overflow-hidden bg-[#1a1a1a]">
+          {/* Exact Footer Background Image (warm golden-amber glow bottom-left) */}
+          <div className="absolute inset-0 pointer-events-none select-none">
+            <img
+              src="/assets/footer-bg.jpg"
+              alt=""
+              className="w-full h-full object-cover object-left-bottom opacity-95"
+            />
           </div>
 
-          {/* Multi-Column Links */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-[1.4fr_repeat(5,1fr)] gap-10 pb-14 border-b border-white/12">
-            <div className="col-span-2 sm:col-span-3 lg:col-span-1">
-              <Link href="/" className="inline-flex mb-4">
-                <ZeroDriftLogo />
+          <div className="relative z-10 w-full px-6 sm:px-10 lg:px-12 pt-14 pb-8">
+            {/* Top Row: ZeroDrift Logo (left) | Tagline + 3 Cert Badges (right) */}
+            <div className="flex flex-wrap items-center justify-between gap-6 pb-20 lg:pb-24">
+              <Link href="/" className="inline-flex">
+                <ZeroDriftLogo className="!h-[28px]" />
               </Link>
-              <p className="text-[13px] text-white/55 leading-relaxed max-w-[220px]">
-                4 World Trade Center, 150 Greenwich Street, 29th Floor, New
-                York, NY 10007
-              </p>
+
+              <div className="flex flex-wrap items-center gap-5">
+                <span className="font-heading text-[18px] sm:text-[20px] leading-none text-[#f3b23a]">
+                  Enforcement for the AI Era.
+                </span>
+                <div className="flex items-center gap-3">
+                  {FOOTER_BADGES.map((badge) => (
+                    <img
+                      key={badge.alt}
+                      src={badge.src}
+                      alt={badge.alt}
+                      className="w-8 h-8 object-contain opacity-90"
+                    />
+                  ))}
+                </div>
+              </div>
             </div>
 
-            {FOOTER_COLS.map((col) => (
-              <div key={col.code}>
-                <div className="font-mono-zd text-[10px] text-[#ff7114] mb-1.5">
-                  {col.code}
+            {/* Footer Nav Grid (exact 2-row 4-column structure from Images 2 & 3) */}
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-14 pb-20 lg:pb-24">
+              {/* Row 1, Col 1: //01 Platform */}
+              <div>
+                <div className="flex items-start gap-2 mb-4">
+                  <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
+                    //01
+                  </span>
+                  <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
+                    Platform
+                  </h3>
                 </div>
-                <h3 className="text-[13.5px] font-semibold text-white mb-4">
-                  {col.title}
-                </h3>
-                <ul className="space-y-2.5">
-                  {col.links.map((label) => (
+                <ul className="space-y-1.5 pl-[31px]">
+                  {FOOTER_PLATFORM.map((label) => (
                     <li key={label}>
                       <a
-                        href="#contact"
-                        className="text-[13px] text-white/60 hover:text-white transition-colors"
+                        href="#platform"
+                        className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                       >
                         {label}
                       </a>
@@ -460,17 +515,241 @@ export default function DevXTrustFooter() {
                   ))}
                 </ul>
               </div>
-            ))}
+
+              {/* Row 1, Cols 2–4: //03 Solutions */}
+              <div className="col-span-2 lg:col-span-3">
+                <div className="flex items-start gap-2 mb-3">
+                  <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
+                    //03
+                  </span>
+                  <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
+                    Solutions
+                  </h3>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-x-8 gap-y-8 pl-[31px]">
+                  <div>
+                    <div className="font-mono-zd text-[8.5px] uppercase tracking-[0.08em] text-white/40 mb-2.5">
+                      By Industry
+                    </div>
+                    <ul className="space-y-1.5">
+                      {FOOTER_SOL_INDUSTRY.map((label) => (
+                        <li key={label}>
+                          <a
+                            href="#industries"
+                            className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
+                          >
+                            {label}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div>
+                    <div className="font-mono-zd text-[8.5px] uppercase tracking-[0.08em] text-white/40 mb-2.5">
+                      By Role
+                    </div>
+                    <ul className="space-y-1.5">
+                      {FOOTER_SOL_ROLE.map((label) => (
+                        <li key={label}>
+                          <a
+                            href="#industries"
+                            className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
+                          >
+                            {label}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div>
+                    <div className="font-mono-zd text-[8.5px] uppercase tracking-[0.08em] text-white/40 mb-2.5">
+                      By AI Surface
+                    </div>
+                    <ul className="space-y-1.5">
+                      {FOOTER_SOL_SURFACE.map((label) => (
+                        <li key={label}>
+                          <a
+                            href="#runtime"
+                            className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
+                          >
+                            {label}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              {/* Row 2, Col 1: //02 Models */}
+              <div>
+                <div className="flex items-start gap-2 mb-4">
+                  <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
+                    //02
+                  </span>
+                  <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
+                    Models
+                  </h3>
+                </div>
+                <ul className="space-y-1.5 pl-[31px]">
+                  {FOOTER_MODELS.map((label) => (
+                    <li key={label}>
+                      <a
+                        href="#anchor"
+                        className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
+                      >
+                        {label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* Row 2, Col 2: //04 Developers */}
+              <div>
+                <div className="flex items-start gap-2 mb-4">
+                  <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
+                    //04
+                  </span>
+                  <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
+                    Developers
+                  </h3>
+                </div>
+                <ul className="space-y-1.5 pl-[31px]">
+                  {FOOTER_DEVELOPERS.map((label) => (
+                    <li key={label}>
+                      <a
+                        href="#developers"
+                        className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
+                      >
+                        {label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* Row 2, Col 3: //05 Pricing */}
+              <div>
+                <div className="flex items-start gap-2 mb-4">
+                  <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
+                    //05
+                  </span>
+                  <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
+                    Pricing
+                  </h3>
+                </div>
+                <ul className="space-y-1.5 pl-[31px]">
+                  {FOOTER_PRICING.map((label) => (
+                    <li key={label}>
+                      <a
+                        href="#contact"
+                        className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
+                      >
+                        {label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* Row 2, Col 4: //06 Company */}
+              <div>
+                <div className="flex items-start gap-2 mb-4">
+                  <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
+                    //06
+                  </span>
+                  <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
+                    Company
+                  </h3>
+                </div>
+                <ul className="space-y-1.5 pl-[31px]">
+                  {FOOTER_COMPANY.map((label) => (
+                    <li key={label}>
+                      <a
+                        href="#contact"
+                        className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
+                      >
+                        {label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </div>
 
-          {/* Bottom Legal Row */}
-          <div className="pt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-[12px] text-white/50">
-            <div>© 2026 ZeroDrift, Inc. All rights reserved.</div>
-            <div className="flex flex-wrap gap-5">
-              <span>Privacy Statement</span>
-              <span>Cookie Notice</span>
-              <span>Data Processing Practices</span>
-              <span>Terms of Use</span>
+          {/* Horizontal Compliance Strip */}
+          <div className="relative z-10 w-full border-y border-white/[0.06]">
+            <div className="h-3 border-b border-white/[0.05]" />
+            <div
+              className="py-5 px-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-2"
+              style={{
+                backgroundImage:
+                  "linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px)",
+                backgroundSize: "24px 24px",
+                maskImage:
+                  "linear-gradient(to right, transparent 0%, black 22%, black 78%, transparent 100%)",
+                WebkitMaskImage:
+                  "linear-gradient(to right, transparent 0%, black 22%, black 78%, transparent 100%)",
+              }}
+            >
+              <span className="text-[#f3b23a] text-[12px] leading-none">•</span>
+              {FOOTER_STRIP_BADGES.map((badge) => (
+                <React.Fragment key={badge}>
+                  <span className="font-label text-[12px] font-normal tracking-[-0.01em] text-white/90 whitespace-nowrap">
+                    {badge}
+                  </span>
+                  <span className="text-[#f3b23a] text-[12px] leading-none">
+                    •
+                  </span>
+                </React.Fragment>
+              ))}
+            </div>
+            <div className="h-3 border-t border-white/[0.05]" />
+          </div>
+
+          {/* Bottom Legal Links Row + Copyright/Address Row + Giant Outlined Wordmark */}
+          <div className="relative z-10 w-full px-6 sm:px-10 lg:px-12 pt-12 pb-6">
+            {/* Legal Links (4 equal columns) */}
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 pb-8 border-b border-white/[0.08] font-label text-[13.5px] text-white/75">
+              <a href="#contact" className="hover:text-white transition-colors">
+                Privacy Statement
+              </a>
+              <a href="#contact" className="hover:text-white transition-colors">
+                Cookie Notice
+              </a>
+              <a href="#contact" className="hover:text-white transition-colors">
+                Data Processing Practices
+              </a>
+              <a href="#contact" className="hover:text-white transition-colors">
+                Terms of Use
+              </a>
+            </div>
+
+            {/* Copyright & Address Row */}
+            <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 py-8 font-label text-[13px] text-white/70">
+              <div>© 2026 ZeroDrift, Inc.</div>
+              <div>All rights reserved.</div>
+              <div className="sm:col-span-2">
+                4 World Trade Center, 150 Greenwich Street, 29th Floor, New
+                York, NY 10007
+              </div>
+            </div>
+
+            {/* Giant Outlined ZERODRIFT Wordmark */}
+            <div className="relative pt-14 pb-4 flex items-end justify-between">
+              <img
+                src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19ca51e90e7b3973c3f688_zerodrifr-footer.svg"
+                alt="ZERODRIFT"
+                className="w-full h-auto opacity-85 brightness-125 select-none pointer-events-none"
+              />
+              <span className="absolute right-0 bottom-3 px-3.5 py-2 rounded-[4px] bg-[#1b1b1b]/90 border border-white/[0.08] font-mono-zd text-[8.5px] uppercase tracking-[0.1em] text-white/55">
+                Design by Tonik
+              </span>
             </div>
           </div>
         </div>
