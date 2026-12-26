@@ -526,6 +526,8 @@ export function FooterSection() {
                           ? "/platform/overview"
                           : label === "Policy"
                           ? "/platform/policy"
+                          : label === "Guard"
+                          ? "/platform/guard"
                           : "/#platform"
                       }
                       className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"

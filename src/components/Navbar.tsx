@@ -35,7 +35,7 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//02",
       label: "GUARD",
       desc: "Enforcement where AI communicates.",
-      href: "#platform",
+      href: "/platform/guard",
     },
     {
       code: "//03",
