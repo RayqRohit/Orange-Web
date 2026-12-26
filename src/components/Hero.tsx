@@ -10,6 +10,7 @@ const VIDEO_HLS_URL =
   "https://vz-9e21b0f0-4b9.b-cdn.net/a665b981-044e-402c-8e59-282c467e02d8/playlist.m3u8";
 
 interface HeroProps {
+  eyebrow?: string;
   titleLine1?: string;
   titleLine2?: string;
   description?: string;
@@ -17,9 +18,11 @@ interface HeroProps {
   videoUrl?: string;
   ctaHref?: string;
   hasBanner?: boolean;
+  wideTitle?: boolean;
 }
 
 export default function Hero({
+  eyebrow,
   titleLine1 = "The Enforcement",
   titleLine2 = "Runtime for AI.",
   description = "Every regulation, pre-loaded. Your policies, trained on top. Enforced on everything AI says. Before it's sent.",
@@ -27,6 +30,7 @@ export default function Hero({
   videoUrl = VIDEO_HLS_URL,
   ctaHref = "#contact",
   hasBanner = true,
+  wideTitle = false,
 }: HeroProps = {}) {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
@@ -73,8 +77,8 @@ export default function Hero({
             />
           </div>
 
-          {/* Architectural 5-Track CSS Grid (top empty row flexes with 1fr so horizontal band hugs tightly right above the video card) */}
-          <div className="relative z-10 flex-1 w-full grid grid-cols-1 lg:grid-cols-[34.5%_16px_1fr_16px_22.5%] lg:grid-rows-[1fr_16px_minmax(260px,295px)_16px_175px]">
+          {/* Architectural 5-Track CSS Grid (full viewport height, exact match to main page "/") */}
+          <div className="relative z-10 flex-1 w-full grid grid-cols-1 lg:grid-cols-[34.5%_16px_1fr_16px_22.5%] lg:grid-rows-[1fr_16px_minmax(325px,375px)_16px_185px]">
             {/* ===== ROW 1: Top Empty Row (behind navbar) ===== */}
             <div className="hidden lg:block border-r border-b border-white/[0.055]" />
             <div className="hidden lg:block border-b border-white/[0.055]" />
@@ -89,7 +93,7 @@ export default function Hero({
             <div className="lg:row-span-3 p-3 lg:p-3.5 border-t border-r border-white/[0.055] flex items-end">
               <div
                 data-hero-reveal
-                className="relative w-full h-full max-h-[460px] rounded-[6px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] group cursor-pointer"
+                className="relative w-full h-full max-h-[585px] rounded-[6px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] group cursor-pointer"
                 onClick={() => setLightboxOpen(true)}
                 role="button"
                 tabIndex={0}
@@ -101,7 +105,9 @@ export default function Hero({
                 <img
                   src={videoCover}
                   alt={`${titleLine1} ${titleLine2}`}
-                  className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
+                  className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03] ${
+                    wideTitle ? "object-center" : "object-top"
+                  }`}
                 />
 
                 {/* Center Frosted Glass "Click to play" Pill */}
@@ -117,11 +123,27 @@ export default function Hero({
             {/* Gutter between Col 1 and Col 3 (Rows 3–5, clean empty vertical track!) */}
             <div className="hidden lg:block lg:row-span-3 border-t border-white/[0.055]" />
 
-            {/* ===== ROW 3, COL 3: Headline ===== */}
-            <div className="py-10 lg:py-12 px-6 lg:px-6 border-x border-t border-b border-white/[0.055] flex items-center">
+            {/* ===== ROW 3: Headline (spans cols 3–5 when wideTitle, else col 3 + CTA in col 5) ===== */}
+            <div
+              className={`py-10 lg:py-12 px-6 lg:px-6 border-x border-t border-b border-white/[0.055] flex flex-col justify-center ${
+                wideTitle ? "lg:col-span-3" : ""
+              }`}
+            >
+              {eyebrow && (
+                <span
+                  data-hero-reveal
+                  className="font-label text-[11px] font-medium uppercase tracking-[0.06em] text-[#ff7114] block mb-3"
+                >
+                  {eyebrow}
+                </span>
+              )}
               <h1
                 data-hero-reveal
-                className="font-heading text-[48px] sm:text-[64px] xl:text-[78px] leading-[0.98] tracking-[-0.025em] text-white font-normal"
+                className={`font-heading leading-[0.98] tracking-[-0.025em] text-white font-normal ${
+                  wideTitle
+                    ? "text-[44px] sm:text-[58px] xl:text-[72px]"
+                    : "text-[48px] sm:text-[64px] xl:text-[78px]"
+                }`}
               >
                 {titleLine1}
                 <br />
@@ -129,23 +151,25 @@ export default function Hero({
               </h1>
             </div>
 
-            {/* Row 3, Gutter between Col 3 and Col 5 */}
-            <div className="hidden lg:block border-t border-b border-white/[0.055]" />
-
-            {/* ===== ROW 3, COL 5: Orange CTA Button ===== */}
-            <div className="py-8 lg:py-12 px-6 lg:pl-7 border-l border-t border-b border-white/[0.055] flex items-center lg:justify-start">
-              <a
-                data-hero-reveal
-                href={ctaHref}
-                className="group w-full sm:w-auto lg:w-[172px] h-[52px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[14.5px] font-semibold inline-flex items-center justify-between gap-3 transition-colors duration-200"
-              >
-                <span>Get a Demo</span>
-                <ArrowRightCircle
-                  bgClass="bg-black text-white"
-                  sizeClass="w-[22px] h-[22px]"
-                />
-              </a>
-            </div>
+            {/* Row 3, Gutter & CTA Button (only when not wideTitle) */}
+            {!wideTitle && (
+              <>
+                <div className="hidden lg:block border-t border-b border-white/[0.055]" />
+                <div className="py-8 lg:py-12 px-6 lg:pl-7 border-l border-t border-b border-white/[0.055] flex items-center lg:justify-start">
+                  <a
+                    data-hero-reveal
+                    href={ctaHref}
+                    className="group w-full sm:w-auto lg:w-[172px] h-[52px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[14.5px] font-semibold inline-flex items-center justify-between gap-3 transition-colors duration-200"
+                  >
+                    <span>Get a Demo</span>
+                    <ArrowRightCircle
+                      bgClass="bg-black text-white"
+                      sizeClass="w-[22px] h-[22px]"
+                    />
+                  </a>
+                </div>
+              </>
+            )}
 
             {/* ===== ROW 4: Clean 16px Horizontal Band across Cols 3–5 (NO vertical lines inside!) ===== */}
             <div className="hidden lg:block lg:col-span-3" />
@@ -154,7 +178,7 @@ export default function Hero({
             <div className="py-8 lg:py-10 px-6 lg:px-6 border-x border-t border-white/[0.055] flex items-center">
               <p
                 data-hero-reveal
-                className="text-[16.5px] sm:text-[18px] leading-[1.45] text-[#c2bbb3] max-w-[440px] font-normal"
+                className="text-[16.5px] sm:text-[18px] leading-[1.45] text-[#c2bbb3] max-w-[460px] font-normal"
               >
                 {description}
               </p>
@@ -163,8 +187,22 @@ export default function Hero({
             {/* Row 5, Gutter between Col 3 and Col 5 */}
             <div className="hidden lg:block border-t border-white/[0.055]" />
 
-            {/* ===== ROW 5, COL 5: Bottom-Right Empty Cell ===== */}
-            <div className="hidden lg:block border-l border-t border-white/[0.055]" />
+            {/* ===== ROW 5, COL 5: Bottom-Right Cell (holds CTA when wideTitle) ===== */}
+            <div className="border-l border-t border-white/[0.055] flex items-center px-6 lg:pl-7 py-6 lg:py-0">
+              {wideTitle && (
+                <a
+                  data-hero-reveal
+                  href={ctaHref}
+                  className="group w-full sm:w-auto lg:w-[196px] h-[60px] px-7 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[15.5px] font-semibold inline-flex items-center justify-between gap-3 transition-colors duration-200"
+                >
+                  <span>Get a Demo</span>
+                  <ArrowRightCircle
+                    bgClass="bg-black text-white"
+                    sizeClass="w-[26px] h-[26px]"
+                  />
+                </a>
+              )}
+            </div>
           </div>
         </div>
       </section>

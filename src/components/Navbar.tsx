@@ -41,7 +41,7 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//03",
       label: "Command",
       desc: "Live oversight and controls.",
-      href: "#platform",
+      href: "/platform/command",
     },
   ],
   Models: [

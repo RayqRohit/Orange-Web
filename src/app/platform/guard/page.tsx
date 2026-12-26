@@ -18,6 +18,7 @@ export default function GuardPage() {
 
       {/* ===== HERO SECTION (Exact same design & unified 5-track grid as main page "/") ===== */}
       <Hero
+        eyebrow="Guard"
         titleLine1="Enforcement for"
         titleLine2="AI agents."
         description="Route AI outputs through ZeroDrift before they reach users. Send each output to the enforcement API and act on the verdict. Clean responses go through. Violations are rewritten, blocked, or escalated."
@@ -25,6 +26,7 @@ export default function GuardPage() {
         videoUrl="https://vz-9e21b0f0-4b9.b-cdn.net/9d91ced7-1e4d-4d33-9111-4adf5fe19281/playlist.m3u8"
         ctaHref="/#contact"
         hasBanner={false}
+        wideTitle
       />
 
       {/* ===== UNIFIED STICKY TOC + CONTENT (//01 - //04) ===== */}
