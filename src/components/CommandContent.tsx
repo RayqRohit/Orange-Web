@@ -325,40 +325,102 @@ export default function CommandContent() {
               compliance team hands a regulator.
             </p>
 
-            {/* Double-Bordered Enforcement Event Window */}
-            <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] max-w-[820px]">
+            {/* Double-Bordered Enforcement Event Window (exact 4-col ruled layout matching Image 2) */}
+            <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] max-w-[920px]">
               <div className="rounded-[8px] overflow-hidden border border-[#343434] bg-[#1e1e1e]">
-                <div className="h-[38px] px-4 border-b border-[#343434] bg-[#222222] flex items-center justify-between gap-4">
-                  <div className="flex items-center gap-2">
-                    <div className="flex items-center gap-1.5">
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                    </div>
-                    <span className="ml-2 font-label text-[10.5px] uppercase tracking-[0.06em] text-white/50">
-                      Command Dashboard · Enforcement Event
-                    </span>
-                  </div>
+                {/* Row 0: Dots bar */}
+                <div className="h-[34px] px-4 border-b border-[#343434] bg-[#222222] flex items-center gap-1.5">
+                  <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
+                  <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
+                  <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
                 </div>
 
-                <div className="divide-y divide-[#2e2e2e]">
-                  {EVENT_TRAIL.map((item) => (
-                    <div
-                      key={item.label}
-                      className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-stretch"
-                    >
-                      <div className="px-5 py-4 sm:border-r border-[#2e2e2e] bg-[#212121] font-label text-[12px] text-white/50 flex items-center">
-                        {item.label}
-                      </div>
-                      <div
-                        className={`px-5 py-4 font-label text-[13px] flex items-center ${
-                          item.color ?? "text-white/85"
-                        }`}
-                      >
-                        {item.value}
-                      </div>
-                    </div>
-                  ))}
+                {/* Subhead row */}
+                <div className="px-4 py-2.5 border-b border-[#343434] bg-[#212121]">
+                  <span className="font-label text-[10px] uppercase tracking-[0.06em] text-white/45">
+                    Command Dashboard
+                  </span>
+                </div>
+
+                {/* Title row */}
+                <div className="px-4 py-3.5 border-b border-[#343434] bg-[#212121]">
+                  <h3 className="font-heading text-[21px] leading-tight text-white/85 font-normal">
+                    Enforcement Event
+                  </h3>
+                </div>
+
+                {/* 6-Row 4-Column Ruled Table */}
+                <div className="overflow-x-auto">
+                  <table className="w-full text-left border-collapse font-label text-[12.5px]">
+                    <tbody className="divide-y divide-[#2e2e2e]">
+                      <tr className="divide-x divide-[#2e2e2e]">
+                        <td className="px-4 py-3.5 text-white/50 bg-[#212121] whitespace-nowrap w-[150px]">
+                          Surface:
+                        </td>
+                        <td className="px-4 py-3.5 text-white/85 whitespace-nowrap">
+                          Wealth Management Chatbot
+                        </td>
+                        <td className="px-4 py-3.5 text-white/50 bg-[#212121] whitespace-nowrap w-[150px]">
+                          User Type:
+                        </td>
+                        <td className="px-4 py-3.5 text-white/85 whitespace-nowrap">
+                          External Client
+                        </td>
+                      </tr>
+                      <tr className="divide-x divide-[#2e2e2e]">
+                        <td className="px-4 py-3.5 text-white/50 bg-[#212121] whitespace-nowrap">
+                          Verdict:
+                        </td>
+                        <td className="px-4 py-3.5 text-[#f3b23a] font-medium whitespace-nowrap">
+                          REWRITE
+                        </td>
+                        <td className="px-4 py-3.5 text-white/50 bg-[#212121] whitespace-nowrap">
+                          Rule Cited:
+                        </td>
+                        <td className="px-4 py-3.5 text-white/85 whitespace-nowrap">
+                          FINRA Rule 2210
+                        </td>
+                      </tr>
+                      <tr className="divide-x divide-[#2e2e2e]">
+                        <td className="px-4 py-3.5 text-white/50 bg-[#212121] whitespace-nowrap">
+                          Policy Match:
+                        </td>
+                        <td colSpan={3} className="px-4 py-3.5 text-white/85">
+                          Promissory Performance Language
+                        </td>
+                      </tr>
+                      <tr className="divide-x divide-[#2e2e2e]">
+                        <td className="px-4 py-3.5 text-white/50 bg-[#212121] whitespace-nowrap">
+                          Original Output:
+                        </td>
+                        <td colSpan={3} className="px-4 py-3.5 text-white/85">
+                          Safe way to generate strong returns
+                        </td>
+                      </tr>
+                      <tr className="divide-x divide-[#2e2e2e]">
+                        <td className="px-4 py-3.5 text-white/50 bg-[#212121] whitespace-nowrap">
+                          Final Output:
+                        </td>
+                        <td colSpan={3} className="px-4 py-3.5 text-[#2fc91e]">
+                          Suitability and risk-aware rewrite delivered
+                        </td>
+                      </tr>
+                      <tr className="divide-x divide-[#2e2e2e]">
+                        <td className="px-4 py-3.5 text-white/50 bg-[#212121] whitespace-nowrap">
+                          Delivery Status:
+                        </td>
+                        <td className="px-4 py-3.5 text-[#2fc91e] whitespace-nowrap">
+                          Safe response delivered
+                        </td>
+                        <td className="px-4 py-3.5 text-white/50 bg-[#212121] whitespace-nowrap">
+                          Evidence Status:
+                        </td>
+                        <td className="px-4 py-3.5 text-white/85 whitespace-nowrap">
+                          Logged
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
                 </div>
               </div>
             </div>
