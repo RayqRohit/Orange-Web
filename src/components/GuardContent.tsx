@@ -1,7 +1,161 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { ZeroDriftMark } from "./Icons";
+
+const GLITCH_CHARS = "!?/\\|][}{><";
+
+function GlitchTypingSpan({ children }: { children: React.ReactNode }) {
+  const ref = useRef<HTMLSpanElement | null>(null);
+
+  useEffect(() => {
+    const root = ref.current;
+    if (!root) return;
+
+    const chars: Array<{ el: HTMLSpanElement; original: string }> = [];
+    const existing = Array.from(root.querySelectorAll<HTMLSpanElement>(".ac-char"));
+
+    if (existing.length > 0) {
+      existing.forEach((s) => {
+        chars.push({ el: s, original: s.dataset.orig ?? s.textContent ?? "" });
+      });
+    } else {
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+      const textNodes: Text[] = [];
+      let n: Node | null;
+      while ((n = walker.nextNode())) {
+        if (n.nodeValue && n.nodeValue.length > 0) textNodes.push(n as Text);
+      }
+      textNodes.forEach((textNode) => {
+        const frag = document.createDocumentFragment();
+        const text = textNode.nodeValue ?? "";
+        for (let i = 0; i < text.length; i++) {
+          const s = document.createElement("span");
+          s.className = "ac-char";
+          s.textContent = text[i];
+          s.dataset.orig = text[i];
+          frag.appendChild(s);
+          chars.push({ el: s, original: text[i] });
+        }
+        textNode.parentNode?.replaceChild(frag, textNode);
+      });
+    }
+
+    if (!chars.length) return;
+
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) {
+      chars.forEach((c) => c.el.classList.add("is-shown"));
+      return;
+    }
+
+    const caret = document.createElement("span");
+    caret.className = "ac-caret";
+
+    let idx = 0;
+    let rafId = 0;
+    let holdTimer = 0;
+    let glitchTimer = 0;
+    let glitchLoop = 0;
+    let running = false;
+
+    const clearTimers = () => {
+      window.cancelAnimationFrame(rafId);
+      window.clearTimeout(holdTimer);
+      window.clearTimeout(glitchTimer);
+      window.clearInterval(glitchLoop);
+    };
+
+    const reset = () => {
+      clearTimers();
+      idx = 0;
+      for (let i = 0; i < chars.length; i++) {
+        chars[i].el.classList.remove("is-shown", "is-glitch");
+        chars[i].el.textContent = chars[i].original;
+      }
+      if (caret.parentNode) caret.parentNode.removeChild(caret);
+    };
+
+    const runGlitch = () => {
+      if (!running) return;
+      if (caret.parentNode) caret.parentNode.removeChild(caret);
+      const swaps = Math.max(3, Math.floor(chars.length * 0.06));
+      glitchLoop = window.setInterval(() => {
+        if (!running) return;
+        for (let i = 0; i < swaps; i++) {
+          const ch = chars[(Math.random() * chars.length) | 0];
+          ch.el.textContent =
+            GLITCH_CHARS[(Math.random() * GLITCH_CHARS.length) | 0];
+          ch.el.classList.add("is-glitch");
+        }
+        for (let j = 0; j < swaps; j++) {
+          const ch2 = chars[(Math.random() * chars.length) | 0];
+          ch2.el.textContent = ch2.original;
+        }
+      }, 60);
+      glitchTimer = window.setTimeout(() => {
+        window.clearInterval(glitchLoop);
+        if (!running) return;
+        reset();
+        startTyping();
+      }, 900);
+    };
+
+    const tick = () => {
+      if (!running) return;
+      const ch = chars[idx];
+      if (ch) {
+        ch.el.classList.add("is-shown");
+        ch.el.parentNode?.insertBefore(caret, ch.el.nextSibling);
+        idx++;
+      }
+      if (idx < chars.length) {
+        rafId = window.requestAnimationFrame(tick);
+      } else {
+        if (chars.length) chars[chars.length - 1].el.classList.add("is-shown");
+        holdTimer = window.setTimeout(runGlitch, 1400);
+      }
+    };
+
+    const startTyping = () => {
+      running = true;
+      if (idx === 0 && chars[0]) {
+        chars[0].el.parentNode?.insertBefore(caret, chars[0].el);
+      }
+      window.cancelAnimationFrame(rafId);
+      rafId = window.requestAnimationFrame(tick);
+    };
+
+    const stop = () => {
+      running = false;
+      clearTimers();
+    };
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const entry = entries[0];
+        if (!entry) return;
+        if (entry.isIntersecting) {
+          reset();
+          startTyping();
+        } else {
+          stop();
+        }
+      },
+      { threshold: 0.1 }
+    );
+
+    observer.observe(root);
+
+    return () => {
+      stop();
+      observer.disconnect();
+    };
+  }, []);
+
+  return <span ref={ref}>{children}</span>;
+}
 
 const TOC_ITEMS = [
   { id: "runtime-enforcement-flow", code: "//01", label: "Runtime Enforcement Flow" },
@@ -134,6 +288,32 @@ export default function GuardContent() {
   const [activeIdx, setActiveIdx] = useState(0);
   const [progresses, setProgresses] = useState<number[]>([0, 0, 0, 0]);
   const [copiedCurl, setCopiedCurl] = useState(false);
+  const [copiedJson, setCopiedJson] = useState(false);
+
+  const jsonSnippet = `{
+  "job_id":"a1b2c3",
+  "status":"completed",
+  "result": {
+    "overall_status":"needs_changes",
+    "violations": [{
+      "rule_id":"guarantee_of_returns",
+      "severity":"send_with_caution",
+      "confidence":"high",
+      "quote":"Our fund guarantees 18% returns with no downside risk.",
+      "fix": { "action":"replace", "suggested_text":"Returns are not guaranteed and involve risk." }
+    }]
+  }
+}`;
+
+  const handleCopyJson = async () => {
+    try {
+      await navigator.clipboard.writeText(jsonSnippet);
+      setCopiedJson(true);
+      setTimeout(() => setCopiedJson(false), 1800);
+    } catch {
+      // ignore clipboard errors
+    }
+  };
 
   const curlSnippet = `curl -X POST https://api.zerodrift.ai/api/v3/content/validate \\
   -H "x-api-key: YOUR_API_KEY" \\
@@ -339,26 +519,24 @@ export default function GuardContent() {
               restricted claims, sensitive data, and approved agent behavior.
             </p>
 
-            {/* 3x2 Double-Bordered Connected Cards */}
+            {/* Double-Bordered 6-Row Ruled Controls Table (exact match to Image 2) */}
             <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-0 rounded-[8px] overflow-hidden border border-white/[0.07] bg-[#212121]">
-                {ENFORCE_CONTROLS.map((card, idx) => (
+              <div className="rounded-[8px] overflow-hidden border border-white/[0.07] bg-[#212121] divide-y divide-white/[0.07]">
+                {ENFORCE_CONTROLS.map((card) => (
                   <div
                     key={card.code}
-                    className={`p-6 sm:p-7 flex flex-col justify-between ${
-                      idx < 3 ? "border-b border-white/[0.07]" : ""
-                    } ${idx % 3 !== 2 ? "md:border-r border-white/[0.07]" : ""} ${
-                      idx >= 3 && idx < 5 ? "border-b md:border-b-0 border-white/[0.07]" : ""
-                    }`}
+                    className="grid grid-cols-1 md:grid-cols-[280px_1fr] items-stretch"
                   >
-                    <div>
-                      <span className="font-label text-[10.5px] font-medium text-[#f3b23a] block mb-4">
+                    <div className="px-6 py-5 md:py-6 md:border-r border-white/[0.07] flex items-start gap-2.5 bg-[#222222]">
+                      <span className="font-label text-[10.5px] font-medium text-[#f3b23a] shrink-0 pt-[3px]">
                         {card.code}
                       </span>
-                      <h3 className="font-heading text-[22px] leading-[1.2] text-white font-normal mb-2">
+                      <h3 className="font-heading text-[21px] leading-[1.15] text-white/85 font-normal">
                         {card.title}
                       </h3>
-                      <p className="font-label text-[14px] leading-[1.55] text-white/60">
+                    </div>
+                    <div className="px-6 py-5 md:py-6 flex items-center">
+                      <p className="font-label text-[14.5px] leading-[1.5] text-white/60">
                         {card.desc}
                       </p>
                     </div>
@@ -379,82 +557,127 @@ export default function GuardContent() {
               with the rule cited, a suggested fix, and a job ID.
             </p>
 
-            {/* Request cURL Window */}
-            <div className="space-y-4 mb-10">
-              <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
-                <div className="rounded-[8px] overflow-hidden border border-white/[0.07] bg-[#161616]">
-                  <div className="h-[38px] px-4 border-b border-white/[0.07] bg-[#1c1c1c] flex items-center justify-between">
+            {/* Staggered Overlapping cURL + JSON Windows with Curved Dashed Amber Connectors (exact match to reference) */}
+            <div className="relative max-w-[980px] mb-12 pt-2">
+              {/* Top-left cURL Window */}
+              <div className="relative z-20 w-full md:w-[500px] p-[8px] rounded-[12px] border border-white/[0.06] bg-[#262626]">
+                <div className="rounded-[8px] overflow-hidden border border-[#343434] bg-[#222222]">
+                  <div className="h-[34px] px-3.5 border-b border-[#343434] bg-[#242424] flex items-center justify-between">
                     <div className="flex items-center gap-1.5">
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-                      <span className="ml-2 font-label text-[10px] uppercase tracking-[0.06em] text-white/45">
-                        Request · cURL
-                      </span>
+                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
                     </div>
                     <button
                       type="button"
                       onClick={handleCopy}
-                      className="font-label text-[10px] uppercase tracking-[0.06em] text-white/55 hover:text-[#f3b23a] transition-colors cursor-pointer"
+                      className="font-label text-[9.5px] uppercase tracking-[0.06em] text-white/40 hover:text-[#f3b23a] transition-colors cursor-pointer"
                     >
                       {copiedCurl ? "Copied" : "Copy"}
                     </button>
                   </div>
-                  <pre className="p-5 overflow-x-auto font-label text-[12.5px] leading-[1.65] text-white/85">
+                  <pre className="p-4 sm:p-5 font-label text-[11px] leading-[1.65] text-white/80 whitespace-pre-wrap break-words">
                     <code>
-                      <span className="text-[#f3b23a]">curl</span> -X POST{" "}
-                      <span className="text-[#2fc91e]">
-                        https://api.zerodrift.ai/api/v3/content/validate
-                      </span>{" "}
-                      \{"\n"}
-                      {"  "}-H <span className="text-white/70">&quot;x-api-key: YOUR_API_KEY&quot;</span> \{"\n"}
-                      {"  "}-H <span className="text-white/70">&quot;Content-Type: application/json&quot;</span> \{"\n"}
-                      {"  "}-d{" "}
-                      <span className="text-white/70">
-                        &apos;&#123; &quot;content&quot;: &quot;Our fund guarantees 18% returns with no downside risk.&quot;, &quot;model_engine&quot;: &quot;anchor_3_0&quot;, &quot;mode&quot;: &quot;sync&quot;, &quot;validation_scope&quot;: &#123; &quot;rulepacks&quot;: [&quot;zd-us-securities&quot;] &#125; &#125;&apos;
-                      </span>
+                      <span className="text-[#f3b23a]">curl</span> -X POST https://api.zerodrift.ai/api/v3/content/validate \{"\n"}
+                      -H &quot;x-api-key: YOUR_API_KEY&quot; \{"\n"}
+                      -H &quot;Content-Type: application/json&quot; \{"\n"}
+                      -d &apos;&#123; &quot;content&quot;: &quot;Our fund guarantees 18% returns with no downside risk.&quot;, &quot;model_engine&quot;: &quot;anchor_3_0&quot;, &quot;mode&quot;: &quot;sync&quot;, &quot;validation_scope&quot;: &#123; &quot;rulepacks&quot;: [&quot;zd-us-securities&quot;] &#125; &#125;&apos;{"\n"}
+                      <GlitchTypingSpan>
+                        <span className="text-white/45"># verdict: pass, fix, block, or escalate</span>
+                      </GlitchTypingSpan>
                     </code>
                   </pre>
                 </div>
               </div>
 
-              {/* Response JSON Window */}
-              <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
-                <div className="rounded-[8px] overflow-hidden border border-white/[0.07] bg-[#161616]">
-                  <div className="h-[38px] px-4 border-b border-white/[0.07] bg-[#1c1c1c] flex items-center justify-between">
+              {/* Curved Dashed Amber Connector: Top-Right (flush cURL right edge -> flush JSON top edge) */}
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 110 175"
+                fill="none"
+                className="hidden md:block pointer-events-none absolute left-[499px] top-[128px] w-[108px] h-[174px] z-20"
+              >
+                <path
+                  d="M0 10 H68 Q84 10 84 26 V164"
+                  stroke="#f3b23a"
+                  strokeWidth="1.25"
+                  strokeDasharray="6 5"
+                  opacity="0.75"
+                />
+                <path
+                  d="M80 159 L84 165 L88 159"
+                  stroke="#f3b23a"
+                  strokeWidth="1.25"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  opacity="0.75"
+                />
+              </svg>
+
+              {/* Curved Dashed Amber Connector: Bottom-Left (flush cURL bottom edge -> flush JSON left edge) */}
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 100 100"
+                fill="none"
+                className="hidden md:block pointer-events-none absolute left-[62px] top-[274px] w-[90px] h-[90px] z-20"
+              >
+                <path
+                  d="M10 0 V56 Q10 72 26 72 H92"
+                  stroke="#f3b23a"
+                  strokeWidth="1.25"
+                  strokeDasharray="6 5"
+                  opacity="0.75"
+                />
+                <path
+                  d="M87 68 L93 72 L87 76"
+                  stroke="#f3b23a"
+                  strokeWidth="1.25"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  opacity="0.75"
+                />
+              </svg>
+
+              {/* Bottom-Right Overlapping JSON Window */}
+              <div className="relative z-10 mt-6 md:mt-[12px] md:ml-[150px] p-[8px] rounded-[12px] border border-white/[0.06] bg-[#262626]">
+                <div className="relative rounded-[8px] overflow-hidden border border-[#343434] bg-[#222222]">
+                  <div className="h-[34px] px-3.5 border-b border-[#343434] bg-[#242424] flex items-center justify-between">
                     <div className="flex items-center gap-1.5">
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-                      <span className="ml-2 font-label text-[10px] uppercase tracking-[0.06em] text-white/45">
-                        Response · JSON
-                      </span>
+                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
                     </div>
-                    <span className="font-label text-[10px] text-white/40">
-                      # verdict: pass, fix, block, or escalate
-                    </span>
+                    <button
+                      type="button"
+                      onClick={handleCopyJson}
+                      className="font-label text-[9.5px] uppercase tracking-[0.06em] text-white/40 hover:text-[#f3b23a] transition-colors cursor-pointer"
+                    >
+                      {copiedJson ? "Copied" : "Copy"}
+                    </button>
                   </div>
-                  <pre className="p-5 overflow-x-auto font-label text-[12.5px] leading-[1.65] text-white/85">
+                  <pre className="p-5 sm:p-6 pb-10 font-label text-[11px] leading-[1.7] text-white/80 whitespace-pre-wrap break-words">
                     <code>
                       &#123;{"\n"}
-                      {"  "}<span className="text-[#f3b23a]">&quot;job_id&quot;</span>: &quot;a1b2c3&quot;,{"\n"}
-                      {"  "}<span className="text-[#f3b23a]">&quot;status&quot;</span>: <span className="text-[#2fc91e]">&quot;completed&quot;</span>,{"\n"}
+                      {"  "}<span className="text-[#f3b23a]">&quot;job_id&quot;</span>:&quot;a1b2c3&quot;,{"\n"}
+                      {"  "}<span className="text-[#f3b23a]">&quot;status&quot;</span>:&quot;completed&quot;,{"\n"}
                       {"  "}<span className="text-[#f3b23a]">&quot;result&quot;</span>: &#123;{"\n"}
-                      {"    "}<span className="text-[#f3b23a]">&quot;overall_status&quot;</span>: &quot;needs_changes&quot;,{"\n"}
+                      {"    "}<span className="text-[#f3b23a]">&quot;overall_status&quot;</span>:&quot;needs_changes&quot;,{"\n"}
                       {"    "}<span className="text-[#f3b23a]">&quot;violations&quot;</span>: [&#123;{"\n"}
-                      {"      "}<span className="text-[#f3b23a]">&quot;rule_id&quot;</span>: &quot;guarantee_of_returns&quot;,{"\n"}
-                      {"      "}<span className="text-[#f3b23a]">&quot;severity&quot;</span>: &quot;send_with_caution&quot;,{"\n"}
-                      {"      "}<span className="text-[#f3b23a]">&quot;confidence&quot;</span>: &quot;high&quot;,{"\n"}
-                      {"      "}<span className="text-[#f3b23a]">&quot;quote&quot;</span>: &quot;Our fund guarantees 18% returns with no downside risk.&quot;,{"\n"}
-                      {"      "}<span className="text-[#f3b23a]">&quot;fix&quot;</span>: &#123;{"\n"}
-                      {"        "}<span className="text-[#f3b23a]">&quot;action&quot;</span>: &quot;replace&quot;,{"\n"}
-                      {"        "}<span className="text-[#f3b23a]">&quot;suggested_text&quot;</span>: <span className="text-[#2fc91e]">&quot;Returns are not guaranteed and involve risk.&quot;</span>{"\n"}
-                      {"      "}&#125;{"\n"}
+                      {"      "}<span className="text-[#f3b23a]">&quot;rule_id&quot;</span>:&quot;guarantee_of_returns&quot;,{"\n"}
+                      {"      "}<span className="text-[#f3b23a]">&quot;severity&quot;</span>:&quot;send_with_caution&quot;,{"\n"}
+                      {"      "}<span className="text-[#f3b23a]">&quot;confidence&quot;</span>:&quot;high&quot;,{"\n"}
+                      {"      "}<span className="text-[#f3b23a]">&quot;quote&quot;</span>:&quot;Our fund guarantees 18% returns with no downside risk.&quot;,{"\n"}
+                      {"      "}<GlitchTypingSpan><span className="text-[#f3b23a]">&quot;fix&quot;</span>: &#123; <span className="text-[#f3b23a]">&quot;action&quot;</span>:&quot;replace&quot;, <span className="text-[#f3b23a]">&quot;suggested_text&quot;</span>:&quot;Returns are not guaranteed and involve risk.&quot; &#125;</GlitchTypingSpan>{"\n"}
                       {"    "}&#125;]{"\n"}
                       {"  "}&#125;{"\n"}
                       &#125;
                     </code>
                   </pre>
+
+                  {/* Tiny ZeroDrift mark bottom-right corner */}
+                  <span className="pointer-events-none absolute right-4 bottom-3.5 opacity-60">
+                    <ZeroDriftMark className="w-3.5 h-3.5 text-white" />
+                  </span>
                 </div>
               </div>
             </div>
@@ -478,30 +701,59 @@ export default function GuardContent() {
               required.
             </p>
 
-            {/* 4-Card Connected Provider Grid */}
+            {/* Double-Bordered macOS Window with 4 Centered Provider Cards on Subtle Grid (exact match to Image 2) */}
             <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-0 rounded-[8px] overflow-hidden border border-white/[0.07] bg-[#212121]">
-                {PROVIDERS.map((prov, idx) => (
+              <div className="rounded-[8px] overflow-hidden border border-[#343434] bg-[#1e1e1e]">
+                {/* Window Header Dots */}
+                <div className="h-[34px] px-4 border-b border-[#343434] bg-[#222222] flex items-center gap-1.5">
+                  <span className="w-[10px] h-[10px] rounded-full border border-white/[0.14]" />
+                  <span className="w-[10px] h-[10px] rounded-full border border-white/[0.14]" />
+                  <span className="w-[10px] h-[10px] rounded-full border border-white/[0.14]" />
+                </div>
+
+                {/* Grid Stage */}
+                <div
+                  className="relative py-14 sm:py-16 px-6 sm:px-10"
+                  style={{
+                    backgroundImage:
+                      "linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px)",
+                    backgroundSize: "20px 20px",
+                  }}
+                >
+                  {/* Soft radial vignette over grid */}
                   <div
-                    key={prov.title}
-                    className={`p-7 flex flex-col items-start gap-5 ${
-                      idx < 3
-                        ? "border-b lg:border-b-0 lg:border-r border-white/[0.07]"
-                        : ""
-                    } ${idx % 2 === 0 ? "sm:border-r border-white/[0.07]" : ""}`}
-                  >
-                    <span className="w-11 h-11 rounded-[6px] border border-white/[0.08] bg-[#1a1a1a] flex items-center justify-center">
-                      <img
-                        src={prov.icon}
-                        alt={prov.title}
-                        className="w-5 h-5 object-contain opacity-90"
-                      />
-                    </span>
-                    <h3 className="font-heading text-[20px] leading-tight text-white font-normal">
-                      {prov.title}
-                    </h3>
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0"
+                    style={{
+                      background:
+                        "radial-gradient(ellipse at center, transparent 40%, #1e1e1e 95%)",
+                    }}
+                  />
+
+                  <div className="relative z-10 max-w-[700px] mx-auto grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                    {PROVIDERS.map((prov) => (
+                      <div
+                        key={prov.title}
+                        className="p-[6px] rounded-[10px] border border-white/[0.06] bg-[#262626]/70 flex"
+                      >
+                        <div className="w-full rounded-[6px] border border-[#343434] bg-[#212121] flex flex-col overflow-hidden">
+                          <div className="h-[118px] flex items-center justify-center border-b border-[#343434]">
+                            <img
+                              src={prov.icon}
+                              alt={prov.title}
+                              className="w-10 h-10 object-contain opacity-90"
+                            />
+                          </div>
+                          <div className="px-3 py-4 min-h-[56px] flex items-center justify-center text-center bg-[#1f1f1f]">
+                            <span className="font-label text-[11px] leading-[1.35] uppercase tracking-[0.04em] text-white/75">
+                              {prov.title}
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+                    ))}
                   </div>
-                ))}
+                </div>
               </div>
             </div>
           </div>

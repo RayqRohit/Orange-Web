@@ -9,7 +9,25 @@ const HERO_THUMBNAIL =
 const VIDEO_HLS_URL =
   "https://vz-9e21b0f0-4b9.b-cdn.net/a665b981-044e-402c-8e59-282c467e02d8/playlist.m3u8";
 
-export default function Hero() {
+interface HeroProps {
+  titleLine1?: string;
+  titleLine2?: string;
+  description?: string;
+  videoCover?: string;
+  videoUrl?: string;
+  ctaHref?: string;
+  hasBanner?: boolean;
+}
+
+export default function Hero({
+  titleLine1 = "The Enforcement",
+  titleLine2 = "Runtime for AI.",
+  description = "Every regulation, pre-loaded. Your policies, trained on top. Enforced on everything AI says. Before it's sent.",
+  videoCover = HERO_THUMBNAIL,
+  videoUrl = VIDEO_HLS_URL,
+  ctaHref = "#contact",
+  hasBanner = true,
+}: HeroProps = {}) {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
 
@@ -40,7 +58,9 @@ export default function Hero() {
     <>
       <section
         ref={sectionRef}
-        className="relative w-full min-h-[100svh] bg-[#222222] text-white overflow-hidden flex flex-col px-2 pb-2 pt-[62px]"
+        className={`relative w-full min-h-[100svh] bg-[#222222] text-white overflow-hidden flex flex-col px-2 pb-2 ${
+          hasBanner ? "pt-[62px]" : "pt-2"
+        }`}
       >
         {/* Rounded Inner Hero Container (matches .hero_bg-wrap border-radius: 16px inside #222 frame) */}
         <div className="relative flex-1 w-full rounded-[16px] bg-[#141414] overflow-hidden flex flex-col">
@@ -79,8 +99,8 @@ export default function Hero() {
                 aria-label="Play ZeroDrift introduction video"
               >
                 <img
-                  src={HERO_THUMBNAIL}
-                  alt="ZeroDrift Introduction"
+                  src={videoCover}
+                  alt={`${titleLine1} ${titleLine2}`}
                   className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
                 />
 
@@ -103,9 +123,9 @@ export default function Hero() {
                 data-hero-reveal
                 className="font-heading text-[48px] sm:text-[64px] xl:text-[78px] leading-[0.98] tracking-[-0.025em] text-white font-normal"
               >
-                The Enforcement
+                {titleLine1}
                 <br />
-                Runtime for AI.
+                {titleLine2}
               </h1>
             </div>
 
@@ -116,7 +136,7 @@ export default function Hero() {
             <div className="py-8 lg:py-12 px-6 lg:pl-7 border-l border-t border-b border-white/[0.055] flex items-center lg:justify-start">
               <a
                 data-hero-reveal
-                href="#contact"
+                href={ctaHref}
                 className="group w-full sm:w-auto lg:w-[172px] h-[52px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[14.5px] font-semibold inline-flex items-center justify-between gap-3 transition-colors duration-200"
               >
                 <span>Get a Demo</span>
@@ -136,8 +156,7 @@ export default function Hero() {
                 data-hero-reveal
                 className="text-[16.5px] sm:text-[18px] leading-[1.45] text-[#c2bbb3] max-w-[440px] font-normal"
               >
-                Every regulation, pre-loaded. Your policies, trained on top.
-                Enforced on everything AI says. Before it&apos;s sent.
+                {description}
               </p>
             </div>
 
@@ -172,9 +191,9 @@ export default function Hero() {
               controls
               autoPlay
               playsInline
-              poster={HERO_THUMBNAIL}
+              poster={videoCover}
               className="w-full h-full object-cover"
-              src={VIDEO_HLS_URL}
+              src={videoUrl}
             >
               Your browser does not support direct HLS video playback.
             </video>
