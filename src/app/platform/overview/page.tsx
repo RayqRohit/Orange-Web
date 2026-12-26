@@ -228,8 +228,8 @@ export default function PlatformOverviewPage() {
       <OverviewContent />
 
       {/* ===== FINAL CTA (Exact Reference: Live Orange Gradient Video + Architectural Grid + Black Heading & CTA) ===== */}
-      <section className="w-full bg-[#222222] px-4 md:px-6 py-4">
-        <div className="relative w-full min-h-[540px] md:min-h-[680px] rounded-[16px] border border-[#2c2c2c] overflow-hidden bg-[#ff7114]">
+      <section className="relative w-full bg-[#222222] px-2 pt-4 pb-8">
+        <div className="relative w-full min-h-[540px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
           {/* Animated gradient video background */}
           <video
             muted

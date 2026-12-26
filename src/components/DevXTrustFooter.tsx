@@ -521,7 +521,13 @@ export function FooterSection() {
                 {FOOTER_PLATFORM.map((label) => (
                   <li key={label}>
                     <Link
-                      href={label === "Overview" ? "/platform/overview" : "/#platform"}
+                      href={
+                        label === "Overview"
+                          ? "/platform/overview"
+                          : label === "Policy"
+                          ? "/platform/policy"
+                          : "/#platform"
+                      }
                       className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                     >
                       {label}

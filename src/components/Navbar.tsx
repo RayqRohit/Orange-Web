@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import {
   ZeroDriftLogo,
   TechCrunchIcon,
@@ -28,7 +29,7 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//01",
       label: "Policy",
       desc: "Regulations and company rules.",
-      href: "#platform",
+      href: "/platform/policy",
     },
     {
       code: "//02",
@@ -189,6 +190,8 @@ const NAV_ITEMS = [
 ];
 
 export default function Navbar() {
+  const pathname = usePathname();
+  const showBanner = pathname === "/";
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -201,7 +204,8 @@ export default function Navbar() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
-      {/* Top TechCrunch Announcement Banner (matches .section_banner + .banner_container) */}
+      {/* Top TechCrunch Announcement Banner (homepage "/" only) */}
+      {showBanner && (
       <div
         className={`w-full px-2 bg-[#222222] transition-all duration-300 ${
           scrolled ? "h-0 overflow-hidden opacity-0" : "opacity-100"
@@ -244,6 +248,7 @@ export default function Navbar() {
           </a>
         </div>
       </div>
+      )}
 
       {/* Main Floating Navbar */}
       <div
