@@ -231,7 +231,11 @@ export default function InvestorsAndRuntime() {
       {/* Section 2: Investors & Team Pedigree (exact match to Image 2: dark #222, 40/60 split, 3x2 grid with corner dots) */}
       <section
         id="investors"
-        className="w-full bg-[#222222] text-white overflow-hidden"
+        className="w-full text-white overflow-hidden"
+        style={{
+          background:
+            "linear-gradient(180deg, #222222 0%, #222222 72%, #1f1f1f 88%, #1c1c1c 100%)",
+        }}
       >
         <div className="max-w-[1600px] mx-auto px-6 md:px-14 py-24 md:py-32">
           <div className="grid grid-cols-1 lg:grid-cols-[40%_60%] gap-12 lg:gap-10 items-center">
@@ -310,7 +314,7 @@ export default function InvestorsAndRuntime() {
         className="w-full text-white overflow-hidden"
         style={{
           background:
-            "linear-gradient(180deg, #222222 0%, #1d1d1d 140px, #191919 280px, #191919 100%)",
+            "linear-gradient(180deg, #1c1c1c 0%, #191919 25%, #161616 55%, #131313 80%, #101010 100%)",
         }}
       >
         {/* Uses the EXACT same max-w-[1600px] px-14 grid-cols-[40%_60%] gap-10 as Investors above so //01 aligns straight under the corner dot! */}

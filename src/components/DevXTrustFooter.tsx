@@ -2,28 +2,6 @@ import React from "react";
 import Link from "next/link";
 import { ArrowRightCircle, ZeroDriftLogo } from "./Icons";
 
-const CURL_SNIPPET = `curl -X POST https://api.zerodrift.ai/api/v3/content/validate \\
-  -H "x-api-key: YOUR_API_KEY" \\
-  -H "Content-Type: application/json" \\
-  -d '{
-    "body": "The fund has beaten the market every quarter.",
-    "rulepack": "financial_services_client_communications"
-  }'`;
-
-const JSON_RESPONSE = `{
-  "verdict": "rewrite",
-  "risk_level": "high",
-  "violations": [
-    {
-      "rule_cited": "FINRA Rule 2210",
-      "policy_match": "Promissory Performance Language",
-      "explanation": "The message implies guaranteed safety and performance."
-    }
-  ],
-  "suggested_fix": "The fund may be appropriate for certain investors depending on objectives, risk tolerance, and time horizon. Past performance does not guarantee future results.",
-  "evidence_id": "evd_9x2f81"
-}`;
-
 const COMPLIANCE_BADGES = [
   "SOC 2 Type II",
   "ISO 27001",
@@ -71,73 +49,155 @@ const FOOTER_COLS = [
 export default function DevXTrustFooter() {
   return (
     <>
-      {/* Section 7: Developer Experience */}
+      {/* Section 7: Developer Experience (exact match to Image 2: #222 canvas, centered heading, staggered overlapping double terminal windows + dashed connectors) */}
       <section
         id="developers"
-        className="w-full bg-[#0a0a0a] text-white border-b border-white/10"
+        className="w-full bg-[#222222] text-white py-24 md:py-32 px-4 md:px-7 overflow-hidden"
       >
-        <div className="max-w-[1440px] mx-auto px-4 md:px-7 py-20 md:py-28">
-          <div className="grid grid-cols-1 lg:grid-cols-[44%_56%] gap-10 items-end mb-14">
-            <div>
-              <span className="font-mono-zd text-[11px] uppercase tracking-[0.1em] text-[#ff7114] block mb-4">
-                // Developers
-              </span>
-              <h2 className="font-heading text-[40px] sm:text-[52px] leading-[1.04] tracking-[-0.02em]">
-                Add enforcement to your stack in minutes.
-              </h2>
-            </div>
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6">
-              <p className="text-[16px] leading-[1.55] text-white/65 max-w-[380px]">
-                One API. Send any AI output, get a verdict your application can
-                act on. Works with the AI setup you already have. Nothing to
-                rebuild.
-              </p>
-              <a
-                href="#contact"
-                className="group shrink-0 inline-flex items-center gap-3 h-11 px-5 rounded-[4px] bg-white text-black text-[13.5px] font-semibold hover:bg-[#ff7114] transition-colors"
+        <div className="max-w-[960px] mx-auto">
+          {/* Centered Heading + Subtitle */}
+          <div className="text-center mb-16 md:mb-20">
+            <h2 className="font-heading text-[40px] sm:text-[50px] md:text-[54px] leading-[1.04] tracking-[-0.02em] text-white font-normal">
+              Add enforcement to
+              <br />
+              your stack in minutes.
+            </h2>
+            <p className="text-[16px] sm:text-[17px] leading-[1.45] text-white/55 max-w-[400px] mx-auto mt-5">
+              One API. Send any AI output, get a verdict your application can
+              act on. Works with the AI setup you already have. Nothing to
+              rebuild.
+            </p>
+          </div>
+
+          {/* Staggered Overlapping Double Terminal Windows */}
+          <div className="relative max-w-[780px] mx-auto">
+            {/* Top-Left cURL Window + Right Dashed Curved Connector */}
+            <div className="relative flex items-start">
+              <div className="relative z-10 w-full max-w-[500px] p-[6px] rounded-[10px] border border-white/[0.08] bg-[#2a2a2a]/60">
+                <div className="rounded-[6px] border border-white/[0.1] bg-[#1b1b1b] overflow-hidden">
+                  <div className="h-[34px] px-4 border-b border-white/[0.07] flex items-center gap-1.5 bg-[#202020]">
+                    <span className="w-[8px] h-[8px] rounded-full border border-white/15" />
+                    <span className="w-[8px] h-[8px] rounded-full border border-white/15" />
+                    <span className="w-[8px] h-[8px] rounded-full border border-white/15" />
+                  </div>
+                  <pre className="p-5 pb-6 font-mono-zd text-[11px] leading-[1.7] text-white/70 whitespace-pre-wrap break-words">
+                    <code>
+                      <span className="text-[#f3b23a]">curl</span>{" "}
+                      <span className="text-white/85">-X POST https://api.zerodrift.ai/api/v3/content/validate \</span>
+                      {"\n"}
+                      <span className="text-white/55">-H </span>
+                      <span>&quot;x-api-key: YOUR_API_KEY&quot; \</span>
+                      {"\n"}
+                      <span className="text-white/55">-H </span>
+                      <span>&quot;Content-Type: application/json&quot; \</span>
+                      {"\n"}
+                      <span className="text-white/55">-d </span>
+                      <span>&apos;&#123; &quot;body&quot;: &quot;The fund has beaten the market every quarter.&quot;, &quot;rulepack&quot;: &quot;financial_services_client_communications&quot; &#125;&apos;</span>
+                      {"\n"}
+                      <span className="text-white/45"># verdict: pass, rewrite, block, or escalate</span>
+                    </code>
+                  </pre>
+                </div>
+              </div>
+
+              {/* Curved dashed amber connector (flush from right edge of cURL window down to top edge of JSON window, longer crisp 8px dashes) */}
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 96 196"
+                fill="none"
+                className="hidden md:block pointer-events-none absolute left-[499px] top-[110px] w-[96px] h-[196px] z-0 text-[#f3b23a]/65"
               >
-                <span>Talk to an Engineer</span>
-                <ArrowRightCircle
-                  bgClass="bg-black text-white"
-                  sizeClass="w-5 h-5"
+                <path
+                  d="M0 1 H75 Q95 1 95 21 V196"
+                  stroke="currentColor"
+                  strokeWidth="1.2"
+                  strokeDasharray="8 6"
                 />
-              </a>
+              </svg>
+            </div>
+
+            {/* Bottom-Right JSON Response Window (clean gap, zero overlap!) + Left Dashed Curved Connector */}
+            <div className="relative flex items-start mt-6 md:mt-6">
+              {/* Curved dashed amber connector (flush from bottom edge of cURL window to left edge of JSON window, longer crisp 8px dashes) */}
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 152 145"
+                fill="none"
+                className="hidden md:block pointer-events-none absolute left-[72px] -top-[25px] w-[152px] h-[145px] z-0 text-[#f3b23a]/65"
+              >
+                <path
+                  d="M1 0 V124 Q1 144 21 144 H152"
+                  stroke="currentColor"
+                  strokeWidth="1.2"
+                  strokeDasharray="8 6"
+                />
+              </svg>
+
+              <div className="relative z-10 w-full max-w-[560px] md:ml-auto p-[6px] rounded-[10px] border border-white/[0.08] bg-[#2a2a2a]/70">
+                <div className="rounded-[6px] border border-white/[0.1] bg-[#1b1b1b] overflow-hidden">
+                  <div className="h-[34px] px-4 border-b border-white/[0.07] flex items-center gap-1.5 bg-[#202020]">
+                    <span className="w-[8px] h-[8px] rounded-full border border-white/15" />
+                    <span className="w-[8px] h-[8px] rounded-full border border-white/15" />
+                    <span className="w-[8px] h-[8px] rounded-full border border-white/15" />
+                  </div>
+                  <pre className="p-5 font-mono-zd text-[11px] leading-[1.68] text-white/75 whitespace-pre-wrap break-words">
+                    <code>
+                      {"{\n"}
+                      {"  "}
+                      <span className="text-[#f3b23a]">&quot;verdict&quot;</span>: &quot;rewrite&quot;,{"\n"}
+                      {"  "}
+                      <span className="text-[#f3b23a]">&quot;risk_level&quot;</span>: &quot;high&quot;,{"\n"}
+                      {"  "}
+                      <span className="text-[#f3b23a]">&quot;violations&quot;</span>: [{"\n"}
+                      {"    {\n"}
+                      {"      "}
+                      <span className="text-[#f3b23a]">&quot;rule_cited&quot;</span>: &quot;FINRA Rule 2210&quot;,{"\n"}
+                      {"      "}
+                      <span className="text-[#f3b23a]">&quot;policy_match&quot;</span>: &quot;Promissory Performance Language&quot;,{"\n"}
+                      {"      "}
+                      <span className="text-[#f3b23a]">&quot;explanation&quot;</span>: &quot;The message implies guaranteed safety and performance.&quot;,{"\n"}
+                      {"    }\n"}
+                      {"  ],\n"}
+                      {"  "}
+                      <span className="text-[#f3b23a]">&quot;suggested_fix&quot;</span>: &quot;The fund may be appropriate for certain investors depending on objectives, risk tolerance, and time horizon. Past performance does not guarantee future results.&quot;,{"\n"}
+                      {"  "}
+                      <span className="text-[#f3b23a]">&quot;evidence_id&quot;</span>: &quot;evd_9x2f81&quot;,{"\n"}
+                      {"}"}
+                    </code>
+                  </pre>
+                </div>
+              </div>
             </div>
           </div>
 
-          {/* Code Panels */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 border border-white/12 rounded-[6px] overflow-hidden bg-[#101010]">
-            <div className="p-6 md:p-8 border-b lg:border-b-0 lg:border-r border-white/12">
-              <div className="flex items-center justify-between mb-4">
-                <span className="font-mono-zd text-[10.5px] uppercase tracking-[0.08em] text-white/45">
-                  Request · cURL
-                </span>
-                <span className="font-mono-zd text-[10px] px-2 py-0.5 rounded bg-white/5 text-[#ff7114] border border-white/10">
-                  POST
-                </span>
-              </div>
-              <pre className="font-mono-zd text-[11.5px] leading-[1.7] text-white/85 overflow-x-auto">
-                <code>{CURL_SNIPPET}</code>
-              </pre>
-            </div>
-
-            <div className="p-6 md:p-8 bg-[#0c0c0c]">
-              <div className="flex items-center justify-between mb-4">
-                <span className="font-mono-zd text-[10.5px] uppercase tracking-[0.08em] text-white/45">
-                  Response · Verdict
-                </span>
-                <span className="font-mono-zd text-[10px] px-2 py-0.5 rounded bg-[#f3b23a]/15 text-[#f3b23a] border border-[#f3b23a]/30">
-                  200 OK · rewrite
-                </span>
-              </div>
-              <pre className="font-mono-zd text-[11.5px] leading-[1.7] text-[#e8e8e8] overflow-x-auto">
-                <code>{JSON_RESPONSE}</code>
-              </pre>
-            </div>
+          {/* Centered CTA Button */}
+          <div className="mt-14 flex justify-center">
+            <a
+              href="#contact"
+              className="group inline-flex items-center gap-3 h-[50px] px-7 rounded-[6px] bg-[#1a1a1a] hover:bg-[#282828] border border-white/[0.12] text-white text-[14.5px] font-semibold transition-colors"
+            >
+              <span>Talk to an Engineer</span>
+              <span className="inline-flex items-center justify-center w-5 h-5 rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
+                <svg
+                  viewBox="0 0 12 12"
+                  fill="none"
+                  className="w-3 h-3"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M9.5 6H2.5M6.75 3.25L9.5 6L6.75 8.75"
+                    stroke="currentColor"
+                    strokeWidth="1.35"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </span>
+            </a>
           </div>
 
           {/* In the Press Quote */}
-          <div className="mt-14 pt-12 border-t border-white/12 grid grid-cols-1 lg:grid-cols-[24%_76%] gap-8 items-start">
+          <div className="mt-24 pt-12 border-t border-white/10 grid grid-cols-1 lg:grid-cols-[24%_76%] gap-8 items-start">
             <span className="font-mono-zd text-[11px] uppercase tracking-[0.1em] text-white/45">
               In the Press
             </span>

@@ -58,11 +58,16 @@ export default function PlatformTabs() {
   return (
     <section
       id="platform"
-      className="w-full bg-[#050505] text-white py-20 md:py-28 px-4 md:px-7"
+      className="w-full text-white py-24 md:py-36 px-6 sm:px-10 md:px-14"
+      style={{
+        background:
+          "linear-gradient(180deg, #101010 0%, #0c0c0c 28%, #070707 60%, #030303 82%, #000000 100%)",
+      }}
     >
-      <div className="max-w-[1160px] mx-auto">
-        {/* macOS-style Dark App Window Container (exact match to Image 2) */}
-        <div className="rounded-[10px] border border-white/[0.1] bg-[#161616] overflow-hidden shadow-2xl">
+      <div className="max-w-[1100px] mx-auto">
+        {/* macOS-style Dark App Window Container (with matching double-border outer frame) */}
+        <div className="p-[10px] rounded-[14px] border border-white/[0.07] bg-[#161616] shadow-2xl">
+        <div className="rounded-[8px] border border-white/[0.1] bg-[#161616] overflow-hidden">
           {/* Top Window Title Bar with 3 Hollow Dots */}
           <div className="h-[42px] px-4 bg-[#1a1a1a] border-b border-white/[0.08] flex items-center gap-2">
             <span className="w-[10px] h-[10px] rounded-full border border-white/15" />
@@ -82,8 +87,8 @@ export default function PlatformTabs() {
                     type="button"
                     onClick={() => setActiveId(tab.id)}
                     className={`min-w-[200px] lg:min-w-0 text-left px-5 py-5 border-r lg:border-r-0 border-b border-white/[0.08] transition-colors cursor-pointer ${isActive
-                        ? "bg-[#1a1a1a]"
-                        : "bg-[#090909] hover:bg-[#121212]"
+                      ? "bg-[#1a1a1a]"
+                      : "bg-[#090909] hover:bg-[#121212]"
                       }`}
                   >
                     <div className="flex items-start gap-2 mb-1">
@@ -409,6 +414,7 @@ export default function PlatformTabs() {
               </div>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </section>
