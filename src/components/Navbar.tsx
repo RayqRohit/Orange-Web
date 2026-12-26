@@ -87,7 +87,7 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//04",
       label: "AI Platforms & Vendors",
       desc: "Ship AI products with enforcement built in.",
-      href: "#industries",
+      href: "/solutions/ai-platforms-vendors",
     },
     {
       code: "//05",
