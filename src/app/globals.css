@@ -91,13 +91,31 @@
 html {
   scroll-behavior: smooth;
   background-color: #0a0a0a;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 body {
   font-family: "Interdisplay", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-  background-color: #ffffff;
-  color: #000000;
+  background-color: #0a0a0a;
+  color: #ffffff;
   overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+/* Hide default browser scrollbar & track completely across all elements */
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 .font-heading {

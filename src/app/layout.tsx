@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import ScrollIndicator from "@/components/ScrollIndicator";
 
 export const metadata: Metadata = {
   title: "ZeroDrift | The Enforcement Runtime for AI",
@@ -26,6 +27,7 @@ export default function RootLayout({
     <html lang="en">
       <body className="antialiased selection:bg-[#ff7114] selection:text-black">
         {children}
+        <ScrollIndicator />
       </body>
     </html>
   );
