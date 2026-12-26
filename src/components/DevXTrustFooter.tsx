@@ -622,12 +622,18 @@ export function FooterSection() {
               <ul className="space-y-1.5 pl-[31px]">
                 {FOOTER_MODELS.map((label) => (
                   <li key={label}>
-                    <a
-                      href="#anchor"
+                    <Link
+                      href={
+                        label === "Anchor 3.0"
+                          ? "/model/anchor"
+                          : label === "Benchmark Report"
+                          ? "/model/anchor-3-benchmark"
+                          : "/#anchor"
+                      }
                       className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                     >
                       {label}
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>

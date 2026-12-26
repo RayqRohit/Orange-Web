@@ -49,13 +49,13 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//00",
       label: "Anchor 3.0",
       desc: "The compliance enforcement model.",
-      href: "#anchor",
+      href: "/model/anchor",
     },
     {
       code: "//01",
       label: "Benchmark Report",
       desc: "The first compliance enforcement model.",
-      href: "#anchor",
+      href: "/model/anchor-3-benchmark",
     },
   ],
   Solutions: [
