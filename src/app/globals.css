@@ -198,3 +198,36 @@ body::-webkit-scrollbar,
     linear-gradient(to bottom, rgba(0, 0, 0, 0.06) 1px, transparent 1px);
   background-size: 48px 48px;
 }
+
+/* Illustrative Scenario live typing caret & character states (exact reference) */
+.ac-caret {
+  display: inline-block;
+  width: 0.6ch;
+  margin-left: 0.05em;
+  background: currentColor;
+  animation: ac-blink 1s steps(1) infinite;
+}
+
+.ac-caret::before {
+  content: "\00a0";
+}
+
+@keyframes ac-blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  50.01%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.ac-char {
+  opacity: 0;
+}
+
+.ac-char.is-shown,
+.ac-char.is-glitch {
+  opacity: 1;
+}

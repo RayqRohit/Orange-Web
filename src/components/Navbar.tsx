@@ -22,7 +22,7 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//00",
       label: "Overview",
       desc: "The Enforcement Runtime for AI.",
-      href: "#runtime",
+      href: "/platform/overview",
     },
     {
       code: "//01",
