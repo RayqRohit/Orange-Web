@@ -63,25 +63,25 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//00",
       label: "All Solutions",
       desc: "ZeroDrift validates, rewrites, and blocks AI-generated communication across the industries, agents, and workflows where compliance risk is highest.",
-      href: "#industries",
+      href: "/solutions",
     },
     {
       code: "//01",
       label: "Financial Services",
       desc: "Compliant AI team comms, on every rule.",
-      href: "#industries",
+      href: "/solutions/financial-services",
     },
     {
       code: "//02",
       label: "Insurance",
       desc: "Compliant AI policyholder & claims comms.",
-      href: "#industries",
+      href: "/solutions/insurance",
     },
     {
       code: "//03",
       label: "Healthcare",
       desc: "Compliant AI patient & payer comms.",
-      href: "#industries",
+      href: "/solutions/healthcare",
     },
     {
       code: "//04",
@@ -304,8 +304,8 @@ export default function Navbar() {
                         {item.label === "Solutions" ? (
                           <div className="bg-[#222222] border-t border-l border-[#2c2c2c] rounded-[4px] overflow-hidden shadow-2xl">
                             {/* //00 Full-width header */}
-                            <a
-                              href="#industries"
+                            <Link
+                              href="/solutions"
                               onClick={() => setOpenDropdown(null)}
                               className="flex flex-col gap-[2px] px-[16px] py-[16px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
                             >
@@ -320,7 +320,7 @@ export default function Navbar() {
                               <p className="font-label text-[12.5px] leading-[1.4] text-white/60 mt-1 pl-[31px] max-w-[440px]">
                                 {DROPDOWNS.Solutions[0].desc}
                               </p>
-                            </a>
+                            </Link>
 
                             {/* BY INDUSTRY */}
                             <div className="px-[16px] py-[7px] border-r border-b border-[#2c2c2c] font-label text-[10px] font-medium uppercase tracking-[0.06em] text-white/45 bg-[#1d1d1d]">
