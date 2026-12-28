@@ -1,0 +1,74 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import SignInCard from "@/components/SignInCard";
+import { ZeroDriftLogo } from "@/components/Icons";
+
+export const metadata: Metadata = {
+  title: "Sign In | ZeroDrift",
+  description:
+    "Sign in to the ZeroDrift Enforcement Runtime console to manage policies, monitor verdicts, and export audit evidence.",
+};
+
+export default function SignInPage() {
+  return (
+    <main className="min-h-screen w-full bg-[#222222] text-white p-[10px] flex flex-col">
+      <section
+        className="relative isolate flex-1 w-full rounded-[24px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] flex flex-col"
+        style={{
+          backgroundImage:
+            "radial-gradient(90% 130% at 0 0, #e5a862 0%, #a8672e 28%, #5a3720 52%, #2a211c 76%, #1a1a1a 100%)",
+        }}
+      >
+        {/* Background amber image */}
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
+          <img
+            src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a79a0d8ef73f18d36a78086_zerodrift-hero.webp"
+            alt=""
+            className="w-full h-full object-cover object-left-center opacity-100"
+          />
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                "linear-gradient(120deg, rgba(16,16,16,0.16) 0%, rgba(16,16,16,0.34) 55%, rgba(12,12,12,0.68) 100%)",
+            }}
+          />
+        </div>
+
+        {/* Minimal Top Header */}
+        <header className="relative z-10 w-full px-5 sm:px-8 pt-6 flex items-center justify-between gap-4">
+          <Link
+            href="/"
+            className="h-[52px] px-5 rounded-[8px] bg-black flex items-center justify-center hover:bg-[#0c0c0c] transition-colors"
+            aria-label="ZeroDrift Homepage"
+          >
+            <ZeroDriftLogo />
+          </Link>
+          <Link
+            href="/"
+            className="h-[42px] px-4 rounded-[6px] border border-white/15 bg-black/50 hover:bg-black/75 text-white/85 text-[13px] font-medium flex items-center gap-2 transition-colors"
+          >
+            <span>←</span>
+            <span>Back to site</span>
+          </Link>
+        </header>
+
+        {/* Centered Sign In Card */}
+        <div className="relative z-10 flex-1 flex items-center justify-center px-4 sm:px-6 py-12">
+          <SignInCard />
+        </div>
+
+        {/* Minimal Bottom Security Line */}
+        <footer className="relative z-10 w-full px-6 pb-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-label text-[10.5px] uppercase tracking-[0.08em] text-white/45">
+          <span>SOC 2 Type II</span>
+          <span className="text-white/20">•</span>
+          <span>ISO 27001</span>
+          <span className="text-white/20">•</span>
+          <span>GDPR</span>
+          <span className="text-white/20">•</span>
+          <span>HIPAA</span>
+        </footer>
+      </section>
+    </main>
+  );
+}

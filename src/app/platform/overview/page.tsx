@@ -39,7 +39,7 @@ export default function PlatformOverviewPage() {
       <Navbar />
 
       {/* ===== SECTION 1: HERO ===== */}
-      <section className="relative w-full bg-[#222222] px-2 pt-[62px] pb-2">
+      <section className="relative w-full bg-[#222222] px-2 pt-2 pb-2">
         <div className="relative w-full rounded-[16px] bg-[#141414] overflow-hidden">
           {/* Exact Inner-Page Hero Glow Image */}
           <div className="absolute inset-0 pointer-events-none select-none">

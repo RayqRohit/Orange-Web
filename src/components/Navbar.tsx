@@ -450,13 +450,13 @@ export default function Navbar() {
 
             <div className="flex items-center gap-1 pl-2 h-full">
               <a
-                href="#contact"
+                href="/demo"
                 className="h-full px-7 rounded-[6px] bg-white text-black text-[15px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-white/90 transition-colors"
               >
                 Get a Demo
               </a>
               <a
-                href="#contact"
+                href="/signin"
                 className="h-full px-7 rounded-[6px] bg-[#2a2a2a] text-white text-[15px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-[#343434] transition-colors"
               >
                 Sign in
