@@ -175,7 +175,7 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//05",
       label: "Contact",
       desc: "Talk to sales, support, or press.",
-      href: "#contact",
+      href: "/company/contact",
     },
   ],
 };
