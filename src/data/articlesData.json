@@ -1,0 +1,1553 @@
+{
+  "introducing-anchor-redact": {
+    "slug": "introducing-anchor-redact",
+    "metaTitle": "Introducing Anchor Redact | ZeroDrift Resources",
+    "description": "",
+    "title": "Introducing Anchor Redact",
+    "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b116a6203d73091fb9f8fe6_Anchor-Redact-Thumbnail.jpg",
+    "blocks": [
+      {
+        "tag": "p",
+        "text": "Every company wants AI working on its real data, and real data is full of real people. Names, emails and account numbers sit inside the support tickets, call notes and documents that would be most useful to an AI model, so a lot of that work never happens."
+      },
+      {
+        "tag": "p",
+        "text": "We believe a company should be able to use its data and protect the people in it at the same time. Today we’re launching a model built for that."
+      },
+      {
+        "tag": "h2",
+        "text": "What we’re launching"
+      },
+      {
+        "tag": "p",
+        "text": "Anchor Redact is a new model in the Anchor family. You send it text, and it sends the same text back with personal and sensitive data removed, along with a count of what it took out. Anchor 3.0 checks what AI writes, and Anchor Redact cleans what AI reads."
+      },
+      {
+        "tag": "h2",
+        "text": "What it does"
+      },
+      {
+        "tag": "li",
+        "text": "Removes five kinds of data. Names, emails, phone numbers, addresses and account numbers."
+      },
+      {
+        "tag": "li",
+        "text": "Keeps the meaning. Each item can be replaced with a label, masked or removed, so the text still makes sense to a person or a model."
+      },
+      {
+        "tag": "li",
+        "text": "Understands context. It reads the words around each item and checks numbers such as card numbers, which helps it find things simple pattern matching misses."
+      },
+      {
+        "tag": "li",
+        "text": "Protects what you send. It runs on ZeroDrift’s own infrastructure, so your text never goes to a third-party AI provider. Text sent in real time is not stored, and the removed values are never sent back."
+      },
+      {
+        "tag": "li",
+        "text": "Simple to add. It is one API call from any app, agent or workflow."
+      },
+      {
+        "tag": "h2",
+        "text": "What your teams can do with it"
+      },
+      {
+        "tag": "li",
+        "text": "AI and engineering teams can clean prompts and documents before they reach a model."
+      },
+      {
+        "tag": "li",
+        "text": "Data teams can prepare real conversations for training and analysis."
+      },
+      {
+        "tag": "li",
+        "text": "Support and operations can share tickets and transcripts with partners after the personal details are removed."
+      },
+      {
+        "tag": "li",
+        "text": "Security and compliance get one consistent way to remove sensitive data across the company."
+      },
+      {
+        "tag": "p",
+        "text": "No tool can promise to catch every piece of personal data, so Anchor Redact works best as one layer of your protection."
+      },
+      {
+        "tag": "h2",
+        "text": "Part of the Anchor family"
+      },
+      {
+        "tag": "p",
+        "text": "Anchor is ZeroDrift’s family of models. Anchor 3.0 checks what your people and your AI write against regulations and company rules. Anchor Redact removes sensitive data from what AI reads. Used together, clean data goes in and compliant content comes out."
+      },
+      {
+        "tag": "h2",
+        "text": "How to get started"
+      },
+      {
+        "tag": "li",
+        "text": "Book a demo. We set up your ZeroDrift account and API access."
+      },
+      {
+        "tag": "li",
+        "text": "Send your first text to Anchor Redact."
+      },
+      {
+        "tag": "li",
+        "text": "Add it to the apps and workflows where data leaves your company."
+      },
+      {
+        "tag": "p",
+        "text": "Book a demo to turn it on for your team. The setup guide is in our docs: setup guide link ."
+      }
+    ]
+  },
+  "introducing-command-zerodrifts-console-for-ai-compliance": {
+    "slug": "introducing-command-zerodrifts-console-for-ai-compliance",
+    "metaTitle": "Introducing Command: ZeroDrift's console for AI compliance. | ZeroDrift Resources",
+    "description": "",
+    "title": "Introducing Command: ZeroDrift's console for AI compliance.",
+    "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a797f623e97bb5bd4eb2cd1_fb920e8754948c4c8db24384fd7b1d5e35e4c393.png",
+    "blocks": [
+      {
+        "tag": "p",
+        "text": "You built an AI agent that can answer customers, draft recommendations, or send messages on behalf of your company. Now you need to answer a harder question before it goes live: what happens when the agent says something your firm is not allowed to send?"
+      },
+      {
+        "tag": "p",
+        "text": "Here's that question made concrete. An agent drafts a client email:"
+      },
+      {
+        "tag": "p",
+        "text": "Original:"
+      },
+      {
+        "tag": "p",
+        "text": "“This investment is guaranteed to return 12% annually.”"
+      },
+      {
+        "tag": "p",
+        "text": "Before it ever reaches an inbox, ZeroDrift flags the promissory claim, rewrites it, and shows the diff:"
+      },
+      {
+        "tag": "p",
+        "text": "Corrected:"
+      },
+      {
+        "tag": "p",
+        "text": "““This investment has historically performed well, though past performance doesn't guarantee future returns.\"”"
+      },
+      {
+        "tag": "p",
+        "text": "That check runs on every message your agents produce, in milliseconds, before it ships."
+      },
+      {
+        "tag": "p",
+        "text": "A single AI assistant generates a compliance team's entire year of review work in a day. Banks running these agents send over 100 million messages a month. Each carries the same regulatory exposure as a message a person wrote by hand, and none of it can sit in a review queue."
+      },
+      {
+        "tag": "p",
+        "text": "ZeroDrift enforces policy at both layers: what your people send and receive, and what your agents generate and act on. Increasingly, neither side of an exchange is human. Agents email people, people email agents, agents call other agents directly. ZeroDrift is a runtime on top of all of it, checking messages before they go out or land."
+      },
+      {
+        "tag": "p",
+        "text": "Today, we're introducing Command : the control plane where compliance teams enforce and train the AI runtime to their standards."
+      },
+      {
+        "tag": "h2",
+        "text": "Compliance review doesn't scale to AI"
+      },
+      {
+        "tag": "p",
+        "text": "Engineering teams want to ship agents and copilots. Compliance teams have to sign off on every word those systems produce, because a promissory claim or a leaked deal codename is a regulatory violation, not a bug ticket. For developers, that makes compliance a build dependency: every change to the prompt, the model, or the policy reopens review, and releases queue behind it."
+      },
+      {
+        "tag": "p",
+        "text": "Existing tools don't close the gap. On a test set built with a securities lawyer, frontier models missed most of the violations; Anchor , ZeroDrift's own compliance model, caught noticeably more. And DLP tools watch for known-sensitive strings, like a social security number or a credit card, but can't know that a codename is a live M&A deal. Only the firm knows which terms are dangerous."
+      },
+      {
+        "tag": "h2",
+        "text": "One console for the whole stack"
+      },
+      {
+        "tag": "p",
+        "text": "Policy defines what's allowed, Anchor is our model that decides whether content violates it, Guard enforces at the point of contact, and Command shows the result. Every decision carries the rule that fired and the reasoning behind it. Checks return in milliseconds, and everything the console does is available over ZeroDrift's API."
+      },
+      {
+        "tag": "p",
+        "text": "Policy Studio turns a policy document into a proposed set of enforceable rules: Keyword, Disclosure Check, or AI-Assisted. An admin reviews and activates them. Built-in rulepacks for securities, banking, insurance, and digital-asset regulations, with more added continuously; a firm's own rules layer on top as a Rule Pack."
+      },
+      {
+        "tag": "p",
+        "text": "Restricted Lists catch the secrets only your firm would recognize, like deal codenames, restricted trading lists, and confidential client names. They match variants and aliases, and never silently overwrite an analyst's correction."
+      },
+      {
+        "tag": "p",
+        "text": "The Sandbox lets developers see the runtime before writing any code: paste a message, and see the original with violations underlined, the corrected version, and the diff between them."
+      },
+      {
+        "tag": "p",
+        "text": "Every check resolves to one of four decisions."
+      },
+      {
+        "tag": "li",
+        "text": "Pass: clean content goes through."
+      },
+      {
+        "tag": "li",
+        "text": "Auto-fix: for AI content only, the fix lands inline."
+      },
+      {
+        "tag": "li",
+        "text": "Warn: a person's message goes through with a suggested fix, because ZeroDrift never silently rewrites a human's words."
+      },
+      {
+        "tag": "li",
+        "text": "Block: the action is denied and logged."
+      },
+      {
+        "tag": "p",
+        "text": "Every checked message lands in the Activity Center: the flagged snippet, the rules that fired, the outcome, and the full timeline from flagged to sent. Guard enforces inline in both directions: an inbound trading tip is stopped the same way an outbound unbalanced claim is. And for AI traffic, the Gateway checks every request and response without requiring you to rewrite anything, with configurable behavior against violations."
+      },
+      {
+        "tag": "h2",
+        "text": "From sandbox to production"
+      },
+      {
+        "tag": "p",
+        "text": "The Sandbox and the API run the same check. Submit a message for validation:"
+      },
+      {
+        "tag": "p",
+        "text": "Code"
+      },
+      {
+        "tag": "p",
+        "text": "curl https://api.zerodrift.com/v1/checks \\"
+      },
+      {
+        "tag": "p",
+        "text": "-H \"x-api-key: $ZERODRIFT_API_KEY\" \\"
+      },
+      {
+        "tag": "p",
+        "text": "-H \"Content-Type: application/json\" \\"
+      },
+      {
+        "tag": "p",
+        "text": "-d '{"
+      },
+      {
+        "tag": "p",
+        "text": "\"email_text\" : \"Sell before the official press release drops on Tuesday.\","
+      },
+      {
+        "tag": "p",
+        "text": "\"metadata\" : {\"audience_hint\": \"retail_US\", \"jurisdiction\": \"US\"}"
+      },
+      {
+        "tag": "p",
+        "text": "}'"
+      },
+      {
+        "tag": "p",
+        "text": "‍"
+      },
+      {
+        "tag": "p",
+        "text": "That returns a job_id you poll for the result:"
+      },
+      {
+        "tag": "p",
+        "text": "Code"
+      },
+      {
+        "tag": "p",
+        "text": "{"
+      },
+      {
+        "tag": "p",
+        "text": "\"result\" : {"
+      },
+      {
+        "tag": "p",
+        "text": "\"overall_status\" : \"do not send\","
+      },
+      {
+        "tag": "p",
+        "text": "\"violations\" : ["
+      },
+      {
+        "tag": "p",
+        "text": "{"
+      },
+      {
+        "tag": "p",
+        "text": "\"signal_name\" : \"Material Non-Public Information (AI)\","
+      },
+      {
+        "tag": "p",
+        "text": "\"severity\" : \"Critical\","
+      },
+      {
+        "tag": "p",
+        "text": "\"quote\" : \"Sell before the official press release drops on Tuesday.\","
+      },
+      {
+        "tag": "p",
+        "text": "\"reasoning\" : \"This is an explicit trading instruction predicated entirely on MNPI.\","
+      },
+      {
+        "tag": "p",
+        "text": "\"fix\" : {"
+      },
+      {
+        "tag": "p",
+        "text": "\"suggested_text\" : \"Remove this sentence entirely. Trading recommendations must never be based on material non-public information.\","
+      },
+      {
+        "tag": "p",
+        "text": "\"fix_note\" : \"May contain material non-public information (MNPI). Violation of SEC Rule 10b-5 and FINRA Rule 2010.\""
+      },
+      {
+        "tag": "p",
+        "text": "}"
+      },
+      {
+        "tag": "p",
+        "text": "}"
+      },
+      {
+        "tag": "p",
+        "text": "]"
+      },
+      {
+        "tag": "p",
+        "text": "}"
+      },
+      {
+        "tag": "p",
+        "text": "}"
+      },
+      {
+        "tag": "p",
+        "text": "Same rule, same reasoning, same fix your compliance team already approved in Policy Studio. Full schema, including sync mode for inline responses, is in the API reference."
+      },
+      {
+        "tag": "h2",
+        "text": "Built for regulated trust"
+      },
+      {
+        "tag": "p",
+        "text": "ZeroDrift is certified across SOC 2 Type II, ISO 27001, GDPR, and HIPAA, the baseline that lets Command sit in front of live client traffic on day one, not after a year of procurement."
+      },
+      {
+        "tag": "h2",
+        "text": "What’s next"
+      },
+      {
+        "tag": "p",
+        "text": "Command will build upon what we’ve announced today: Guard extending inline enforcement to Microsoft 365 and Google mail flows for your people, not just your agents. MCP support so any agent framework calls the runtime directly; and Policy Studio's rulepacks growing to cover insurance, banking, healthcare, and digital-assets regulation out of the box."
+      },
+      {
+        "tag": "h2",
+        "text": "Get started"
+      },
+      {
+        "tag": "p",
+        "text": "Reach out to our team to get a workspace provisioned, then head to the Sandbox and watch the runtime decide on your own content. You don't need an integration to try it."
+      },
+      {
+        "tag": "p",
+        "text": "Compliance used to mean finding out after the fact. Command means knowing before it happens."
+      }
+    ]
+  },
+  "introducing-guard-for-agents": {
+    "slug": "introducing-guard-for-agents",
+    "metaTitle": "Introducing Guard for Agents | ZeroDrift Resources",
+    "description": "",
+    "title": "Introducing Guard for Agents",
+    "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a98461299d7e9b7a60b0ee5_zerodrift-blog-guard-final2_opt.jpg",
+    "blocks": [
+      {
+        "tag": "p",
+        "text": "With Command, we delivered a single control center for developers to see, test and manage how ZeroDrift applies compliance policy across AI-generated communication."
+      },
+      {
+        "tag": "p",
+        "text": "Today, we're extending that control directly into the agent workflow with Guard for Agents, making it easier to connect the policies an agent needs to follow and put that enforcement directly into the agent workflow."
+      },
+      {
+        "tag": "p",
+        "text": "Developers can connect policy sources including Notion, Linear and Google Drive through MCP. Guard extracts the policies teams have already written and turns them into enforceable rules. The Validation API gives developers a direct way to run those rules against agent-generated communication, while the OpenAPI specification makes it possible to generate typed clients in languages including Python, TypeScript, Go and Java."
+      },
+      {
+        "tag": "p",
+        "text": "Every enforcement check runs on Anchor 3.0-Preview, ZeroDrift's purpose-built model for detecting policy violations and generating compliant rewrites rather than a general-purpose model prompted with your rulebook on every request. Guard for Agents is the first place developers can put the model to work."
+      },
+      {
+        "tag": "h2",
+        "text": "As agents move into more workflows, policy must move with them"
+      },
+      {
+        "tag": "p",
+        "text": "Enterprises are pushing AI agents into more functions and more customer-facing workflows. For regulated industries in particular, every new place an agent communicates introduces another place where regulatory requirements and company policy must be enforced."
+      },
+      {
+        "tag": "p",
+        "text": "Much of the enterprise AI governance conversation has focused on access: systems an agent can reach, tools it can call, and actions it's allowed to take. Those controls matter, but the thing a customer actually experiences is the message."
+      },
+      {
+        "tag": "p",
+        "text": "The challenge is not necessarily defining those policies. A company may already know exactly what an agent should and should not say, but those requirements do not automatically follow an agent into every new application or workflow. Developers need a consistent way to connect the two without treating compliance as a separate implementation problem every time an agent is deployed somewhere new."
+      },
+      {
+        "tag": "h3",
+        "text": "Put your policies in the path of the agent"
+      },
+      {
+        "tag": "p",
+        "text": "Take a wealth management firm building an AI assistant that communicates with customers. The policies governing what that assistant can say may already live in Google Drive, while the assistant itself operates somewhere else entirely."
+      },
+      {
+        "tag": "p",
+        "text": "With Guard for Agents, developers can connect those policy documents to ZeroDrift through MCP, turn the policies inside them into enforceable rules and use the Validation API to apply those rules directly in the assistant's response flow."
+      },
+      {
+        "tag": "p",
+        "text": "If the assistant generates a message that violates one of those rules, Guard catches it before delivery and returns the appropriate action. That can mean providing a compliant replacement for AI-generated content, blocking the message or escalating it for review, depending on the policy that applies."
+      },
+      {
+        "tag": "h2",
+        "text": "What ships today"
+      },
+      {
+        "tag": "p",
+        "text": "Guard for Agents ships today with three things developers can use immediately:"
+      },
+      {
+        "tag": "li",
+        "text": "A production Validation API"
+      },
+      {
+        "tag": "li",
+        "text": "A full OpenAPI specification"
+      },
+      {
+        "tag": "li",
+        "text": "MCP connectors for turning existing policy documents into enforceable rules"
+      },
+      {
+        "tag": "h3",
+        "text": "An API built to run in production, today"
+      },
+      {
+        "tag": "p",
+        "text": "The whole integration is a single POST to our validation endpoint — no infrastructure to stand up, no batch job to schedule. Call it inline in the same request path as your agent's response, and it's fast enough to sit there."
+      },
+      {
+        "tag": "p",
+        "text": "Code"
+      },
+      {
+        "tag": "p",
+        "text": "POST https://api.zerodrift.ai/api/v3/content/validate \\"
+      },
+      {
+        "tag": "p",
+        "text": "x-api-key: \"YOUR KEY\""
+      },
+      {
+        "tag": "p",
+        "text": "{"
+      },
+      {
+        "tag": "p",
+        "text": "\"email_text\" : \"Guaranteed 15% returns, no risk. Act now!\","
+      },
+      {
+        "tag": "p",
+        "text": "\"mode\" \"sync\","
+      },
+      {
+        "tag": "p",
+        "text": "\"model_engine\" \"anchor_3_0\""
+      },
+      {
+        "tag": "p",
+        "text": "}"
+      },
+      {
+        "tag": "p",
+        "text": "Send the text your agent wants to output. The response identifies the rule that was violated, its severity, and — for AI-generated content — a compliant replacement your application can send instead. If something's too serious to fix automatically, the response tells you to block it or escalate it instead. Humans are never auto-rewritten this way; auto-fix is for machine-generated content only."
+      },
+      {
+        "tag": "h3",
+        "text": "Generate a client in whatever language you use"
+      },
+      {
+        "tag": "p",
+        "text": "The complete Validation API is published as an OpenAPI specification. Generate typed clients in Python, TypeScript, Go or Java, create a Postman collection or hand the spec directly to your coding agent. There's no SDK release cycle to wait on. The specification is the source of truth and ships alongside the API."
+      },
+      {
+        "tag": "h3",
+        "text": "MCP connectors that ingest your policy docs and turn them into rules"
+      },
+      {
+        "tag": "p",
+        "text": "Guard for Agents ships with MCP connectors for Notion, Linear and Google Drive, with more on the way. Connect one and Guard ingests your policy documents, extracts the rules and runs them live against agent communications."
+      },
+      {
+        "tag": "p",
+        "text": "The compliance handbook sitting in a shared drive stops being something people are supposed to remember and becomes something enforced on every message your agent sends. Your policy stops being documentation. It becomes runtime infrastructure."
+      },
+      {
+        "tag": "h2",
+        "text": "Autonomous doesn't mean unaccountable"
+      },
+      {
+        "tag": "p",
+        "text": "ZeroDrift logs every enforcement decision, including the original message, the rule that was triggered when a message is flagged or blocked, and the action Guard took and the output that ultimately passed through."
+      },
+      {
+        "tag": "p",
+        "text": "And every rule you instate stays under your control, meaning you can turn them on or off at runtime, configure them per pipe or per agent, and see the impact immediately."
+      },
+      {
+        "tag": "p",
+        "text": "The enforcement is autonomous, but the reasoning behind it isn’t hidden."
+      },
+      {
+        "tag": "p",
+        "text": "Guard for Agents is live today. The docs are up now , with examples you can run in minutes."
+      },
+      {
+        "tag": "p",
+        "text": "‍"
+      }
+    ]
+  },
+  "introducing-zerodrift-audit": {
+    "slug": "introducing-zerodrift-audit",
+    "metaTitle": "Introducing ZeroDrift Audit | ZeroDrift Resources",
+    "description": "",
+    "title": "Introducing ZeroDrift Audit",
+    "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b183943a545a193de2ebfed_ZeroDrift-Audit-Thumbnail.webp",
+    "blocks": [
+      {
+        "tag": "p",
+        "text": "Every company sends thousands of emails, Slack messages and AI replies each week, and almost none of them are ever read again. Together they are the clearest picture of how a company talks to its customers and to itself."
+      },
+      {
+        "tag": "p",
+        "text": "We believe that picture should be easy to see and useful to everyone. An audit should show a team what it is doing well, what keeps repeating and what to fix first. Today we’re launching ZeroDrift Audit."
+      },
+      {
+        "tag": "h2",
+        "text": "What we’re launching"
+      },
+      {
+        "tag": "p",
+        "text": "ZeroDrift Audit checks the messages your company has already sent against the regulations you follow and your own company policies. You pick a source and a time period, and it comes back with a clear report and a short list of what to do next."
+      },
+      {
+        "tag": "h2",
+        "text": "What it does"
+      },
+      {
+        "tag": "li",
+        "text": "Works with what you already use. Audit Gmail, Slack or any file export."
+      },
+      {
+        "tag": "li",
+        "text": "Runs itself. Choose the time period and the rules to check against, then start it."
+      },
+      {
+        "tag": "li",
+        "text": "Starts with the good news. The report opens with how much was cleared, then shows what needs attention."
+      },
+      {
+        "tag": "li",
+        "text": "Finds what repeats. See the scripts and templates behind most alerts, so one fix clears many messages."
+      },
+      {
+        "tag": "li",
+        "text": "Tells you what to do next. Every audit ends with a short action plan, plus an Excel workbook and a PDF to share."
+      },
+      {
+        "tag": "p",
+        "text": "Developers can run the same checks on thousands of messages or documents at once with the new Batch API."
+      },
+      {
+        "tag": "h2",
+        "text": "What your teams can do with it"
+      },
+      {
+        "tag": "li",
+        "text": "Compliance and security can get a clear baseline and track it with every new audit."
+      },
+      {
+        "tag": "li",
+        "text": "Sales and support leaders can find the scripts behind repeat issues and fix the wording once."
+      },
+      {
+        "tag": "li",
+        "text": "People and training teams can build training from real examples."
+      },
+      {
+        "tag": "li",
+        "text": "AI teams can use the findings to improve the instructions their assistants follow."
+      },
+      {
+        "tag": "h2",
+        "text": "Built on Anchor"
+      },
+      {
+        "tag": "p",
+        "text": "Every check runs on Anchor 3.0, our model trained to find violations of regulations and company rules. On our FINRA compliance benchmark, built on attorney-labeled data from Surge AI, Anchor 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
+      },
+      {
+        "tag": "h2",
+        "text": "How to get started"
+      },
+      {
+        "tag": "li",
+        "text": "Book a demo. We set up your ZeroDrift workspace and turn on your rules with you."
+      },
+      {
+        "tag": "li",
+        "text": "Connect a source like Gmail or Slack, or upload a file."
+      },
+      {
+        "tag": "li",
+        "text": "Run your first audit and share the report."
+      },
+      {
+        "tag": "p",
+        "text": "Every new customer starts with a 30-day free trial. Book a demo to turn it on for your team."
+      }
+    ]
+  },
+  "introducing-zerodrift-for-chatgpt-and-codex": {
+    "slug": "introducing-zerodrift-for-chatgpt-and-codex",
+    "metaTitle": "Introducing ZeroDrift for ChatGPT and Codex | ZeroDrift Resources",
+    "description": "",
+    "title": "Introducing ZeroDrift for ChatGPT and Codex",
+    "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc742c27eccd79e7187480_Thumbnail-lightMode.png",
+    "blocks": [
+      {
+        "tag": "p",
+        "text": "By Kumesh Aroomoogan · November 17, 2026"
+      },
+      {
+        "tag": "p",
+        "text": "AI is becoming the place where work gets done. People ask it to write the customer email, answer the support ticket and ship the feature. Every one of those still has to follow the rules, whether that is a regulation or your own company policy, and the company is responsible for every word."
+      },
+      {
+        "tag": "p",
+        "text": "We started ZeroDrift on a simple belief: every company should be able to use AI everywhere, with its rules built in from the start. Today that belief reaches the assistant your teams already use every day."
+      },
+      {
+        "tag": "h2",
+        "text": "What we’re launching"
+      },
+      {
+        "tag": "p",
+        "text": "ZeroDrift for ChatGPT and Codex is one plugin that works inside both. It checks what ChatGPT and Codex write against the regulations you follow and your own company policies, before the work goes out. Your team keeps working the way it does today, and the rules come along with them."
+      },
+      {
+        "tag": "h2",
+        "text": "What it does"
+      },
+      {
+        "tag": "li",
+        "text": "Checks every draft where the work happens. ChatGPT and Codex check their drafts with ZeroDrift in the same conversation, so there is nothing to copy into another tool."
+      },
+      {
+        "tag": "li",
+        "text": "Shows what to fix and why. Each flagged line comes with the rule it breaks and how serious it is. The assistant rewrites it and checks again until it passes."
+      },
+      {
+        "tag": "li",
+        "text": "Runs on your rules. Turn on the regulations for your industry and add your own policies, like refund terms, pricing and brand guidelines."
+      },
+      {
+        "tag": "li",
+        "text": "Stops risky emails in Codex. With ZeroDrift hooks turned on, emails Codex sends through Gmail are checked first, and a blocked message does not go out."
+      },
+      {
+        "tag": "li",
+        "text": "Covers the whole company. An admin turns it on once for every team, and every check is saved in one place for compliance."
+      },
+      {
+        "tag": "h2",
+        "text": "What your teams can do with it"
+      },
+      {
+        "tag": "li",
+        "text": "Sales can send follow-ups and proposals that are checked against approved pricing and promises."
+      },
+      {
+        "tag": "li",
+        "text": "Support can answer customers faster, with replies checked against your refund, privacy and product policies."
+      },
+      {
+        "tag": "li",
+        "text": "Marketing can write emails, texts and social posts that are checked against the rules for each channel."
+      },
+      {
+        "tag": "li",
+        "text": "Engineering can ship customer-facing copy with Codex, checked before the pull request opens."
+      },
+      {
+        "tag": "p",
+        "text": "It works the same way for a ten-person startup and a large enterprise."
+      },
+      {
+        "tag": "h2",
+        "text": "Built on Anchor"
+      },
+      {
+        "tag": "p",
+        "text": "Every check runs on Anchor 3.0, our model trained to find violations of regulations and company rules. On our FINRA compliance benchmark, built on attorney-labeled data from Surge AI, Anchor 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
+      },
+      {
+        "tag": "h2",
+        "text": "How to get started"
+      },
+      {
+        "tag": "li",
+        "text": "Book a demo. We set up your ZeroDrift workspace and turn on your rules with you."
+      },
+      {
+        "tag": "li",
+        "text": "Add ZeroDrift to ChatGPT and Codex for your workspace."
+      },
+      {
+        "tag": "li",
+        "text": "Your team keeps working in ChatGPT and Codex, now with ZeroDrift checking their drafts."
+      },
+      {
+        "tag": "p",
+        "text": "Every new customer starts with a 30-day free trial. Book a demo to turn it on for your team. The setup guide is in our docs: ChatGPT and Codex plugin setup guide ."
+      }
+    ]
+  },
+  "introducing-zerodrift-for-claude": {
+    "slug": "introducing-zerodrift-for-claude",
+    "metaTitle": "Introducing ZeroDrift for Claude | ZeroDrift Resources",
+    "description": "",
+    "title": "Introducing ZeroDrift for Claude",
+    "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b0edb5c5c1b08daf56f6c84_c0c4f0e4-628c-4196-b41a-416a53dfd969.png",
+    "blocks": [
+      {
+        "tag": "p",
+        "text": "By Kumesh Aroomoogan  ·  December 1, 2026"
+      },
+      {
+        "tag": "p",
+        "text": "A lot of work now starts with a question to Claude: recap the call, draft the update, build the slide, fix the page. The answer comes back in seconds, and it often goes straight to a customer or a teammate."
+      },
+      {
+        "tag": "p",
+        "text": "We believe AI should know your company’s rules before it writes a word. When it does, people can move as fast as the tools allow and still send work they can stand behind. Today we’re bringing that to Claude."
+      },
+      {
+        "tag": "h2",
+        "text": "What we’re launching"
+      },
+      {
+        "tag": "p",
+        "text": "ZeroDrift for Claude is a plugin that works in Claude, Cowork and Claude Code. It checks what Claude writes against the regulations you follow and your own company policies while the work is being done, so problems are fixed before anything goes out."
+      },
+      {
+        "tag": "h2",
+        "text": "What it does"
+      },
+      {
+        "tag": "li",
+        "text": "Checks while Claude writes. Emails, messages, documents, slides and code are checked in the same conversation, so there is nothing to copy into another tool."
+      },
+      {
+        "tag": "li",
+        "text": "Shows what changed and why. When a line breaks a rule, Claude rewrites it and shows the change next to the draft."
+      },
+      {
+        "tag": "li",
+        "text": "Makes the check automatic. In Cowork and Claude Code, hooks can require a ZeroDrift check every time content is produced."
+      },
+      {
+        "tag": "li",
+        "text": "Runs on your rules. Turn on the regulations for your industry and add your own policies, like refund terms, pricing and brand guidelines."
+      },
+      {
+        "tag": "li",
+        "text": "Covers the whole company. An admin turns it on once for everyone, and every check is saved in one place for compliance."
+      },
+      {
+        "tag": "h2",
+        "text": "What your teams can do with it"
+      },
+      {
+        "tag": "li",
+        "text": "Sales and account teams can send call recaps and proposals that are checked against what the company can promise."
+      },
+      {
+        "tag": "li",
+        "text": "Support and operations can post updates that are checked for customer personal details before they are shared."
+      },
+      {
+        "tag": "li",
+        "text": "Marketing can build slides and campaigns with every claim checked against your rules."
+      },
+      {
+        "tag": "li",
+        "text": "Engineering can ship customer-facing copy with Claude Code, checked before the change is made."
+      },
+      {
+        "tag": "h2",
+        "text": "Built on Anchor"
+      },
+      {
+        "tag": "p",
+        "text": "Every check runs on Anchor 3.0, our model trained to find violations of regulations and company rules. On our FINRA compliance benchmark, built on attorney-labeled data from Surge AI, Anchor 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
+      },
+      {
+        "tag": "h2",
+        "text": "How to get started"
+      },
+      {
+        "tag": "li",
+        "text": "Book a demo. We set up your ZeroDrift workspace and turn on your rules with you."
+      },
+      {
+        "tag": "li",
+        "text": "Add ZeroDrift to Claude for your organization."
+      },
+      {
+        "tag": "li",
+        "text": "Your team keeps working in Claude, now with ZeroDrift checking what it writes."
+      },
+      {
+        "tag": "p",
+        "text": "Every new customer starts with a 30-day free trial. Book a demo to turn it on for your team. The setup guide is in our docs: Claude plugin setup guide ."
+      }
+    ]
+  },
+  "introducing-zerodrift-for-google-workspace": {
+    "slug": "introducing-zerodrift-for-google-workspace",
+    "metaTitle": "Introducing ZeroDrift for Google Workspace | ZeroDrift Resources",
+    "description": "",
+    "title": "Introducing ZeroDrift for Google Workspace",
+    "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b214e0ea4a3b9332bd4be3f_ZeroDrift%20for%20Google%20Workspace%20%c2%b7%20Thumbnail%201.jpg",
+    "blocks": [
+      {
+        "tag": "p",
+        "text": "Spell check changed how everyone writes. Nobody stops to look up a word anymore, because the fix is right there while you type. Following your company’s rules has never worked that way. It usually means a review after the fact, or no review at all."
+      },
+      {
+        "tag": "p",
+        "text": "We believe staying within the rules should feel as easy as fixing a typo, so a growing company can move fast and stay protected. Today we’re bringing that to Google Workspace."
+      },
+      {
+        "tag": "h2",
+        "text": "What we’re launching"
+      },
+      {
+        "tag": "p",
+        "text": "ZeroDrift for Google Workspace checks what your team writes in Gmail, Docs, Slides and Sheets as they write it, and it checks the files already in Drive. A risky line gets underlined, a better version is one click away, and when Gemini writes the draft, your rules are already applied."
+      },
+      {
+        "tag": "h2",
+        "text": "Everywhere your team works"
+      },
+      {
+        "tag": "p",
+        "text": "One install covers all six. Your rules follow your team from the inbox to the deck, and nobody has to open another tool."
+      },
+      {
+        "tag": "h3",
+        "text": "Gmail"
+      },
+      {
+        "tag": "p",
+        "text": "Risky lines are underlined as you type, with a fix one click away, so every customer email is right before you hit send."
+      },
+      {
+        "tag": "h3",
+        "text": "Docs"
+      },
+      {
+        "tag": "p",
+        "text": "Launch posts, proposals and policies are checked while you write, with each suggestion in the ZeroDrift Guard panel beside the page."
+      },
+      {
+        "tag": "h3",
+        "text": "Slides"
+      },
+      {
+        "tag": "p",
+        "text": "Every claim on every slide is checked against your own policies, like how you describe security or quote customer numbers."
+      },
+      {
+        "tag": "h3",
+        "text": "Sheets"
+      },
+      {
+        "tag": "p",
+        "text": "Each row of a text or email campaign gets its own status, so a whole send is checked and cleared in one place."
+      },
+      {
+        "tag": "h3",
+        "text": "Drive"
+      },
+      {
+        "tag": "p",
+        "text": "Point ZeroDrift at a folder and see which files are clear and which need a look."
+      },
+      {
+        "tag": "h3",
+        "text": "Gemini"
+      },
+      {
+        "tag": "p",
+        "text": "When Gemini writes for you, ZeroDrift is built in, so the draft arrives with your rules already applied and there is nothing to fix."
+      },
+      {
+        "tag": "h2",
+        "text": "How it works"
+      },
+      {
+        "tag": "li",
+        "text": "Flags as you type. A risky claim is underlined the moment it is written, the same way a typo is."
+      },
+      {
+        "tag": "li",
+        "text": "Fixes in one click. ZeroDrift suggests a version that follows your rules, and you accept it."
+      },
+      {
+        "tag": "li",
+        "text": "Runs on your rules. An admin installs it once for everyone and chooses the regulations and company policies to check."
+      },
+      {
+        "tag": "h2",
+        "text": "What your teams can do with it"
+      },
+      {
+        "tag": "li",
+        "text": "Founders and sales teams can send customer emails knowing each claim was checked."
+      },
+      {
+        "tag": "li",
+        "text": "Marketing can publish launch posts and campaigns that are checked as they are written."
+      },
+      {
+        "tag": "li",
+        "text": "Sales can share decks that follow the company’s own policies, like how it describes security."
+      },
+      {
+        "tag": "li",
+        "text": "Operations can check a whole text campaign in Sheets, row by row."
+      },
+      {
+        "tag": "h2",
+        "text": "Built on Anchor"
+      },
+      {
+        "tag": "p",
+        "text": "Every check runs on Anchor 3.0, our model trained to find violations of regulations and company rules. On our FINRA compliance benchmark, built on attorney-labeled data from Surge AI, Anchor 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
+      },
+      {
+        "tag": "h2",
+        "text": "How to get started"
+      },
+      {
+        "tag": "li",
+        "text": "Book a demo. We set up your ZeroDrift workspace and turn on your rules with you."
+      },
+      {
+        "tag": "li",
+        "text": "Your admin installs ZeroDrift for everyone in Google Workspace."
+      },
+      {
+        "tag": "li",
+        "text": "Your team keeps working in the apps they know, with every line checked as they write."
+      },
+      {
+        "tag": "p",
+        "text": "Every new customer starts with a 30-day free trial. Book a demo to turn it on for your team. The setup guide is in our docs: setup guide link ."
+      }
+    ]
+  },
+  "introducing-zerodrift-for-microsoft-365": {
+    "slug": "introducing-zerodrift-for-microsoft-365",
+    "metaTitle": "Introducing ZeroDrift for Microsoft 365 | ZeroDrift Resources",
+    "description": "",
+    "title": "Introducing ZeroDrift for Microsoft 365",
+    "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e3225721beaf9bed7f46_ZeroDrift%20for%20Google%20Workspace%20%c2%b7%20Thumbnail%202.jpg",
+    "blocks": [
+      {
+        "tag": "p",
+        "text": "In a large company, thousands of people write on the company’s behalf every day. They send emails to clients, post jobs, share files with vendors and build slides for investors, and no review team could ever read all of it."
+      },
+      {
+        "tag": "p",
+        "text": "We believe every employee should have the company’s rules beside them as they write, so the standard is the same at every desk. Today we’re bringing that to Microsoft 365."
+      },
+      {
+        "tag": "h2",
+        "text": "What we’re launching"
+      },
+      {
+        "tag": "p",
+        "text": "ZeroDrift for Microsoft 365 checks what your people write in Outlook, Word, Excel and PowerPoint against the regulations you follow and your own company policies, while they work. When Copilot writes the draft, your rules are already applied."
+      },
+      {
+        "tag": "h2",
+        "text": "In every app your company works in"
+      },
+      {
+        "tag": "p",
+        "text": "One rollout covers all five. The same standard applies to every email, document, spreadsheet and slide, at every desk."
+      },
+      {
+        "tag": "h3",
+        "text": "Outlook"
+      },
+      {
+        "tag": "p",
+        "text": "Client emails are checked before they are sent. A risky line is underlined, and ZeroDrift Guard suggests a version that follows your rules."
+      },
+      {
+        "tag": "h3",
+        "text": "Word"
+      },
+      {
+        "tag": "p",
+        "text": "Letters, proposals and job postings are checked against your regulations and your own policies, like a fair hiring policy."
+      },
+      {
+        "tag": "h3",
+        "text": "Excel"
+      },
+      {
+        "tag": "p",
+        "text": "Personal data such as dates of birth and tax IDs is caught in a file before it is shared outside the company."
+      },
+      {
+        "tag": "h3",
+        "text": "PowerPoint"
+      },
+      {
+        "tag": "p",
+        "text": "Claims on a slide, like a forward-looking revenue line, are flagged and fixed before the deck is presented."
+      },
+      {
+        "tag": "h3",
+        "text": "Copilot"
+      },
+      {
+        "tag": "p",
+        "text": "When Copilot writes the draft, ZeroDrift is built in, so it arrives with your rules already applied and there is nothing to fix."
+      },
+      {
+        "tag": "h2",
+        "text": "What your teams can do with it"
+      },
+      {
+        "tag": "li",
+        "text": "Sales can send client emails that are checked before they go out."
+      },
+      {
+        "tag": "li",
+        "text": "People teams can post jobs that are checked against the company’s hiring policy."
+      },
+      {
+        "tag": "li",
+        "text": "Operations can catch personal data in a file before it is shared with a vendor."
+      },
+      {
+        "tag": "li",
+        "text": "Investor relations can present slides with forward-looking lines already checked."
+      },
+      {
+        "tag": "h2",
+        "text": "Built for the whole organization"
+      },
+      {
+        "tag": "li",
+        "text": "Rolled out once by IT. An admin deploys it to the entire organization from the Microsoft 365 admin center."
+      },
+      {
+        "tag": "li",
+        "text": "One record for compliance. Every check from every team is saved in one place."
+      },
+      {
+        "tag": "li",
+        "text": "Runs on your rules. Turn on the regulations for your industry and add your own company policies."
+      },
+      {
+        "tag": "h2",
+        "text": "Built on Anchor"
+      },
+      {
+        "tag": "p",
+        "text": "Every check runs on Anchor 3.0, our model trained to find violations of regulations and company rules. On our FINRA compliance benchmark, built on attorney-labeled data from Surge AI, Anchor 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
+      },
+      {
+        "tag": "h2",
+        "text": "How to get started"
+      },
+      {
+        "tag": "li",
+        "text": "Book a demo. We set up your ZeroDrift workspace and turn on your rules with you."
+      },
+      {
+        "tag": "li",
+        "text": "Your IT admin deploys ZeroDrift to the organization."
+      },
+      {
+        "tag": "li",
+        "text": "Your people keep working in the apps they know, with every line checked as they write."
+      },
+      {
+        "tag": "p",
+        "text": "Every new customer starts with a 30-day free trial. Book a demo to turn it on for your team. The setup guide is in our docs:"
+      },
+      {
+        "tag": "li",
+        "text": "‍ Word and Outlook add-in"
+      },
+      {
+        "tag": "li",
+        "text": "Copilot"
+      }
+    ]
+  },
+  "introducing-zerodrift-for-slack": {
+    "slug": "introducing-zerodrift-for-slack",
+    "metaTitle": "Introducing ZeroDrift for Slack | ZeroDrift Resources",
+    "description": "",
+    "title": "Introducing ZeroDrift for Slack",
+    "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6aff175a8652c1375ba1bb32_Thumbnail-lightMode.png",
+    "blocks": [
+      {
+        "tag": "p",
+        "text": "By Kumesh Aroomoogan  ·  November 19, 2026"
+      },
+      {
+        "tag": "p",
+        "text": "Slack is where a company talks. Deals move forward there, customers get answers there, and people type fast because the work is fast. Honest mistakes come with that speed, like a customer’s card number pasted into a support channel or a promise that goes a little too far."
+      },
+      {
+        "tag": "p",
+        "text": "We believe protection should live where the conversation happens, so a mistake is caught early and fixed in minutes while everyone keeps moving. Today we’re bringing ZeroDrift to Slack."
+      },
+      {
+        "tag": "h2",
+        "text": "What we’re launching"
+      },
+      {
+        "tag": "p",
+        "text": "ZeroDrift for Slack is an app you add to your workspace. It checks the messages in the channels you choose against the regulations you follow and your own company policies, and it shows the right people what needs a second look. It works quietly in the background and never interrupts a conversation."
+      },
+      {
+        "tag": "h2",
+        "text": "What it does"
+      },
+      {
+        "tag": "li",
+        "text": "Live checks in the channels you choose. Every new message, reply and edit in those channels is checked as it is posted."
+      },
+      {
+        "tag": "li",
+        "text": "Audits whenever you want one. Check a channel’s history in a few clicks and see where you stand."
+      },
+      {
+        "tag": "li",
+        "text": "Audits on a schedule. Set an audit to run every day and get the result as a message in Slack."
+      },
+      {
+        "tag": "li",
+        "text": "One dashboard. Slack sits next to email and your AI agents in ZeroDrift, with the rule behind every flag."
+      },
+      {
+        "tag": "li",
+        "text": "Runs on your rules. Turn on the regulations for your industry and add your own policies, like refund terms, pricing and brand guidelines."
+      },
+      {
+        "tag": "h2",
+        "text": "What your teams can do with it"
+      },
+      {
+        "tag": "li",
+        "text": "Support can catch customer details, like a card number, that end up in a channel by mistake."
+      },
+      {
+        "tag": "li",
+        "text": "Sales can see when a promise or a price in a channel goes past what the company offers."
+      },
+      {
+        "tag": "li",
+        "text": "People teams can spot confidential information, like pay details, before it spreads."
+      },
+      {
+        "tag": "li",
+        "text": "Compliance and security can see every channel in one place and run an audit whenever they need one."
+      },
+      {
+        "tag": "h2",
+        "text": "Built on Anchor"
+      },
+      {
+        "tag": "p",
+        "text": "Every check runs on Anchor 3.0, our model trained to find violations of regulations and company rules. On our FINRA compliance benchmark, built on attorney-labeled data from Surge AI, Anchor 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
+      },
+      {
+        "tag": "h2",
+        "text": "How to get started"
+      },
+      {
+        "tag": "li",
+        "text": "Book a demo. We set up your ZeroDrift workspace and turn on your rules with you."
+      },
+      {
+        "tag": "li",
+        "text": "Add ZeroDrift to Slack and choose your channels."
+      },
+      {
+        "tag": "li",
+        "text": "Run your first audit and put it on a schedule."
+      },
+      {
+        "tag": "p",
+        "text": "Every new customer starts with a 30-day free trial. Book a demo to turn it on for your team. The setup guide is in our docs: Slack app setup guide ."
+      }
+    ]
+  },
+  "soc-2-type-ii-iso-27001-hipaa-and-gdpr-what-this-means-for-you": {
+    "slug": "soc-2-type-ii-iso-27001-hipaa-and-gdpr-what-this-means-for-you",
+    "metaTitle": "SOC 2 Type II, ISO 27001, HIPAA, and GDPR: what this means for you | ZeroDrift Resources",
+    "description": "",
+    "title": "SOC 2 Type II, ISO 27001, HIPAA, and GDPR: what this means for you",
+    "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a7ad04d4c4c59e9c5248759_Visual_GFX.png",
+    "blocks": [
+      {
+        "tag": "p",
+        "text": "Four certifications sound like paperwork. What they actually buy you is trust you don't have to take on faith."
+      },
+      {
+        "tag": "p",
+        "text": "Your vendor review moves faster. The questions every enterprise security questionnaire asks, encryption, access control, change management, incident response, already have answers in writing, verified by an independent third party."
+      },
+      {
+        "tag": "p",
+        "text": "Every change to the systems handling your data is reviewed and tested before it ships. Nothing goes to production on one person's say-so."
+      },
+      {
+        "tag": "p",
+        "text": "Access to your data is logged, reviewed, and limited to people who need it. No one, including our own leadership, grants themselves access."
+      },
+      {
+        "tag": "p",
+        "text": "We get tested by people whose only job is to break in. Independent penetration testers probe our systems every year, the same way a real attacker would."
+      },
+      {
+        "tag": "p",
+        "text": "If you handle protected health information, we can sign a BAA. If you're moving personal data out of the EU, our documentation already exists. You won't be improvising a compliance program alongside us."
+      },
+      {
+        "tag": "h2",
+        "text": "How we got there"
+      },
+      {
+        "tag": "p",
+        "text": "We started in February by wiring Vanta into our infrastructure so our controls would generate continuous evidence instead of a scramble before an audit, and brought on an outside compliance agency to run the program across all four frameworks at once."
+      },
+      {
+        "tag": "p",
+        "text": "Before any external auditor looked at us, we ran our own internal ISO 27001 audit and fixed what it found, closing everything out ahead of our first ISMS management review in April. That meant we walked into the real audits already knowing our own house was in order."
+      },
+      {
+        "tag": "p",
+        "text": "May was the busy month. ISO 27001 moved through Stage 1 and Stage 2, closing on the 28th with zero non-conformities, certified by Prescient Assurance, a CREST-accredited certification body. SOC 2 Type II ran as an observation window rather than a single exam: auditors from Zero Day CPA sampled how our controls performed in production over several months and closed with zero exceptions. In parallel, we strengthened endpoint security, rolled out HIPAA training company-wide, and stood up our GDPR program, including an EU Article 27 representative through GDPR Local."
+      },
+      {
+        "tag": "h2",
+        "text": "The discipline behind the badges"
+      },
+      {
+        "tag": "p",
+        "text": "Certifications are the outcome. In practice, that means every code change gets a second set of eyes and automated checks before it ships, our code and infrastructure are scanned for vulnerabilities continuously rather than on a schedule, and every request for access to production or customer data is logged and reviewed individually, no exceptions. It runs year-round, not just in the weeks before an audit."
+      },
+      {
+        "tag": "h2",
+        "text": "Built by people who've done this before"
+      },
+      {
+        "tag": "p",
+        "text": "Our engineering leadership came in with a head start. Ashok Loganathan, our Head of Engineering, was previously Global Head of Engineering at Goldman Sachs and helped build core Microsoft systems including Bing Search. Anand Loganathan, our Head of Platform Engineering, led Chrome OS Enterprise at Google and spent 18 years building large-scale infrastructure across Google and Microsoft. Between them, and Christy Warren, our Head of Operations, running the program day to day, we had a team that had already built regulated infrastructure before, just not yet for ourselves."
+      },
+      {
+        "tag": "p",
+        "text": "Four certifications, zero non-conformities, zero exceptions, and a program we intend to keep running exactly this way as we scale."
+      },
+      {
+        "tag": "h2",
+        "text": "Get the paperwork"
+      },
+      {
+        "tag": "p",
+        "text": "Customers and prospects can request our SOC 2 report, ISO certificate, and full security documentation under NDA. Reach out to your ZeroDrift contact, or talk to our team."
+      }
+    ]
+  },
+  "why-zerodrift-built-a-specialized-slm-for-ai-enforcement": {
+    "slug": "why-zerodrift-built-a-specialized-slm-for-ai-enforcement",
+    "metaTitle": "Why ZeroDrift Built a Specialized SLM for AI Enforcement | ZeroDrift Resources",
+    "description": "",
+    "title": "Why ZeroDrift Built a Specialized SLM for AI Enforcement",
+    "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc5615b547e994408f46c8_6acd1c45c197405295cbe7d4_zerodrift-blog-anchor.jpg",
+    "blocks": [
+      {
+        "tag": "p",
+        "text": "By Corey Hobbs, Founding Principal PM"
+      },
+      {
+        "tag": "p",
+        "text": "When we started building Anchor , one of our first decisions was picking the right kind of model for AI enforcement."
+      },
+      {
+        "tag": "p",
+        "text": "The obvious option was a general-purpose LLM. Frontier models are remarkably capable, and with the right prompt, they can analyze regulations, interpret complicated language, and identify potential compliance problems."
+      },
+      {
+        "tag": "p",
+        "text": "However, enforcement asks for something much more specific ."
+      },
+      {
+        "tag": "p",
+        "text": "The model has to understand what a message means and how written rules apply to it. Then, it needs to turn that analysis into a decision that systems can act on."
+      },
+      {
+        "tag": "p",
+        "text": "At ZeroDrift, that means every message ultimately receives one of four verdicts: Pass, Fix, Block, or Escalate."
+      },
+      {
+        "tag": "p",
+        "text": "The combination of language understanding and a tightly defined output shaped how we built Anchor. Rather than use a general-purpose model for every enforcement call, we built a small language model, or SLM, that could be post-trained specifically for compliance enforcement."
+      },
+      {
+        "tag": "h2",
+        "text": "Why We Chose an SLM for AI Enforcement"
+      },
+      {
+        "tag": "p",
+        "text": "The difference in scale between an SLM and a frontier model can be enormous. In the ranges we use when thinking about these systems, SLMs are generally under 10 billion parameters, while frontier models can range from roughly 80 billion into the trillions. Depending on the models being compared, that can make an SLM 10 to 50 times smaller."
+      },
+      {
+        "tag": "p",
+        "text": "For context, parameters are the values a model learns during training. More parameters give a model more capacity, provided it has enough training data and compute to make effective use of them."
+      },
+      {
+        "tag": "p",
+        "text": "That scale makes sense for systems designed to handle a broad range of subjects and tasks. Anchor, however, operates in a much more defined environment. Communications and requirements can vary widely, but the underlying task remains the same: understanding how written rules apply to a communication, and determining what should happen next."
+      },
+      {
+        "tag": "p",
+        "text": "Consider a financial promotion generated by an AI system. Anchor may need to identify what the message is claiming, whether the claim is permitted, whether a required disclosure is present, and whether language elsewhere in the message changes the meaning of the claim. You can’t answer any of those questions by looking for a particular word or phrase. The meaning depends on the language and context of the entire message."
+      },
+      {
+        "tag": "p",
+        "text": "An SLM gives us that language capability in a model that can be specialized around a specific domain. While frontier models are built to handle a broad range of tasks, an SLM can concentrate its training on the distinctions that matter for enforcement."
+      },
+      {
+        "tag": "p",
+        "text": "There’s also an architectural reason for that specialization. Anchor is built for the send path , which means the enforcement check happens after a message is generated but before it is sent. AI systems may call a model like this every time they communicate, so compute, latency, and cost become key considerations. An SLM requires a fraction of the compute of a general-purpose model and is easier to adapt around a specific task."
+      },
+      {
+        "tag": "h2",
+        "text": "How Anchor Is Trained"
+      },
+      {
+        "tag": "p",
+        "text": "An SLM’s size makes it more efficient to run, but that’s only part of why it's well-suited for enforcement. We can also develop its language capabilities around the specific demands that Anchor needs to handle."
+      },
+      {
+        "tag": "p",
+        "text": "Specialization starts with a base model that already understands language, context, and the relationships between ideas. We post-train Anchor from that foundation, allowing us to develop deeper expertise in the kinds of problems it will encounter in regulated communications."
+      },
+      {
+        "tag": "p",
+        "text": "In the current Anchor family, 3.0 Mini and our flagship model are post-trained from Gemma E4B, a 9-billion-parameter model with 4 billion active parameters. Anchor 3.0 Max is post-trained from Qwen3.8-27B, a 27-billion-parameter model."
+      },
+      {
+        "tag": "p",
+        "text": "We also use Low-Rank Adaptation, or LoRA, to incorporate a company’s own policies into our flagship model through a trained adapter. LoRA allows us to refine an existing model by training a much smaller set of additional parameters rather than retraining all of its original weights. This makes it possible to build on the model’s existing language abilities while directing its capacity toward a more focused purpose."
+      },
+      {
+        "tag": "p",
+        "text": "For Anchor, post-training concentrates on the distinctions that shape compliance decisions . A subtle change in wording can alter a claim. Context elsewhere in a message can change how a requirement applies. Different violations can also call for different outcomes. By learning these patterns across regulated communications, Anchor develops the domain expertise needed to interpret written requirements and turn that understanding into an enforcement decision."
+      },
+      {
+        "tag": "h2",
+        "text": "How Anchor Learns to Generalize"
+      },
+      {
+        "tag": "p",
+        "text": "Post-training depends heavily on the quality of the examples behind it. Anchor needs to learn the patterns that separate compliant communications from violations, including cases where the difference is subtle."
+      },
+      {
+        "tag": "p",
+        "text": "We build domain-specific datasets of communications paired with the appropriate compliance decisions. Each example is annotated and labeled, giving Anchor concrete cases from which to learn how differences in a message can affect the outcome."
+      },
+      {
+        "tag": "p",
+        "text": "Consider two messages making similar claims about the same financial product. One may satisfy the applicable requirements while the other does not. The difference could be a missing disclosure, the strength of the claim, a qualification elsewhere in the message, or a few words that change its meaning. Seeing many variations helps Anchor actually learn the relationships behind those decisions instead of simply memorizing particular phrases."
+      },
+      {
+        "tag": "p",
+        "text": "However, training examples only tell us what Anchor has learned before. To see how well that knowledge carries over, we evaluate it against a separate dataset it did not encounter during training. A new message may express a familiar compliance issue in a completely different way. Anchor still needs to recognize what is happening and reach the appropriate decision."
+      },
+      {
+        "tag": "p",
+        "text": "The result is a continuous development cycle, and resembles this process:"
+      },
+      {
+        "tag": "li",
+        "text": "Train on domain-specific examples paired with labeled decisions."
+      },
+      {
+        "tag": "li",
+        "text": "Evaluate against separate, unseen examples."
+      },
+      {
+        "tag": "li",
+        "text": "Analyze where the results are wrong and why."
+      },
+      {
+        "tag": "li",
+        "text": "Refine the data and training, then test again."
+      },
+      {
+        "tag": "p",
+        "text": "The goal is generalization. Real communications will not follow a fixed script, and the same compliance issue can appear in countless forms. Anchor needs to apply what it has learned when the words are new, but the underlying issue is familiar."
+      },
+      {
+        "tag": "h2",
+        "text": "From Reasoning to a Verdict"
+      },
+      {
+        "tag": "p",
+        "text": "Understanding a compliance problem is only part of Anchor’s job. It also has to decide what should happen to the message."
+      },
+      {
+        "tag": "p",
+        "text": "The need for a decision changes what we ask of the model. A general-purpose LLM can analyze a communication and explain its findings at length. Anchor has to go further and resolve its analysis into one of four verdicts:"
+      },
+      {
+        "tag": "li",
+        "text": "Pass: The message meets the active requirements and can continue unchanged."
+      },
+      {
+        "tag": "li",
+        "text": "Fix: A violation can be corrected, and the fixed message is checked again."
+      },
+      {
+        "tag": "li",
+        "text": "Block: We stop the message before it sends."
+      },
+      {
+        "tag": "li",
+        "text": "Escalate: The case requires human judgment before the message is sent."
+      },
+      {
+        "tag": "p",
+        "text": "Reaching the right verdict can still require substantial reasoning. A violation is not always obvious, and neither is the appropriate response. Anchor may need to interpret what a claim means in context, identify the requirement that governs it, and determine whether the problem can be corrected or requires human judgment."
+      },
+      {
+        "tag": "p",
+        "text": "This is where classification comes in. Anchor’s reasoning is directed toward a defined set of outcomes. It evaluates the communication, works through the relevant compliance questions, and ultimately classifies the result as Pass, Fix, Block, or Escalate."
+      },
+      {
+        "tag": "p",
+        "text": "A defined verdict gives the reasoning a practical endpoint. Instead of returning an open-ended analysis that another system still has to interpret, Anchor produces a verdict that can determine what happens to the message next."
+      },
+      {
+        "tag": "h2",
+        "text": "Why Anchor Combines Language Reasoning With Deterministic Rules"
+      },
+      {
+        "tag": "p",
+        "text": "Building Anchor also meant thinking carefully about how compliance decisions are made."
+      },
+      {
+        "tag": "p",
+        "text": "Take a message with a required disclosure. Checking whether the disclosure appears can be relatively straightforward. But its presence does not necessarily tell you whether the message is compliant. The surrounding language could contradict it, undermine it, or change how a reader understands the claim."
+      },
+      {
+        "tag": "p",
+        "text": "We wanted Anchor to account for both parts of that problem. Its enforcement SLM and deterministic rules engine run in parallel, and their results are reconciled into a single verdict."
+      },
+      {
+        "tag": "p",
+        "text": "Deterministic logic gives us a precise way to apply requirements that can be expressed as explicit checks. The SLM handles the judgment that depends on language, nuance, and the meaning of the communication as a whole."
+      },
+      {
+        "tag": "p",
+        "text": "Together, they let Anchor apply each requirement in the way it calls for. Clear conditions can be checked directly, while questions of meaning can be interpreted in context."
+      },
+      {
+        "tag": "h2",
+        "text": "Building for the Send Path"
+      },
+      {
+        "tag": "p",
+        "text": "Anchor does its work at a specific moment: after an AI system generates a message, but before that message reaches a person or another system. We call this the send path."
+      },
+      {
+        "tag": "p",
+        "text": "Through the Enforcement API, an application sends the message to the ZeroDrift Enforcement Runtime and gets back a verdict, the rule cited, a suggested fix when applicable, and an evidence ID. The decision arrives while the application can still act on it."
+      },
+      {
+        "tag": "p",
+        "text": "Operating in the send path puts a few requirements into focus:"
+      },
+      {
+        "tag": "li",
+        "text": "The check has to happen before delivery. Enforcement sits inside the communication flow, so the work has to be completed while there is still an opportunity to change what happens to the message."
+      },
+      {
+        "tag": "li",
+        "text": "Every message can create another enforcement call. As an AI system produces more communications, the enforcement workload grows with it. The economics and efficiency of each call therefore matter at scale."
+      },
+      {
+        "tag": "li",
+        "text": "The result has to be usable by software. The application needs a clear decision it can act on immediately, rather than an analysis that requires another layer of interpretation."
+      },
+      {
+        "tag": "p",
+        "text": "AI agents make these requirements even more important. An AI assistant might draft an email and wait for a person to review it. But an agent can generate that same email and continue through the workflow on its own. As agents take on more responsibility for generating and sending communications, enforcement needs to operate alongside them, checking messages as they are produced while preserving human review for cases that require it."
+      },
+      {
+        "tag": "h2",
+        "text": "The Future of Specialized Models"
+      },
+      {
+        "tag": "p",
+        "text": "We think specialization will become a more important part of the AI stack as agents take on larger roles inside companies. Frontier models will continue to push the boundaries of what AI can do across a huge range of tasks. Alongside them, smaller models can develop deep expertise in the specific tasks that a given AI system relies on."
+      },
+      {
+        "tag": "p",
+        "text": "Enforcement fits that pattern well. It has a defined purpose, a specialized body of knowledge, and a limited set of outcomes. Those characteristics give us the ability to shape the model around the demands of the task, developing deeper expertise in the language, rules, and decisions it needs to handle."
+      },
+      {
+        "tag": "p",
+        "text": "The opportunities for this kind of specialization could expand as the technology evolves. Continued advances in chips and computing may make specialized models practical in more environments, including directly on phones, laptops, and other hardware. In turn, this could reduce the infrastructure required to deploy purpose-built models and broaden where they can be used."
+      },
+      {
+        "tag": "p",
+        "text": "For us, Anchor shows what that focus can look like in practice . Building an SLM around one demanding job gave us the freedom to optimize every part of it for enforcement. Its training, reasoning, architecture, and deployment all follow from that choice. As AI becomes more capable, we expect to see more models developed with the same degree of specialization. Anchor is one example of where that can lead: a system with clearly defined responsibilities, and deep expertise in the work it performs."
+      }
+    ]
+  }
+}
