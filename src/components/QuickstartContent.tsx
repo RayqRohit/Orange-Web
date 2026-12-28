@@ -61,25 +61,45 @@ const VERDICT_TYPES = [
   {
     verdict: "pass",
     label: "Pass",
-    desc: "The output is compliant and safe to deliver immediately.",
+    action: "Deliver immediately",
+    glow: "radial-gradient(ellipse 70% 80% at 0% 0%, rgba(52,211,153,0.09) 0%, transparent 70%)",
+    accent: "hover:border-emerald-500/45",
+    badge: "text-emerald-400 bg-emerald-500/10 border-emerald-500/25",
+    snippet: 'if (verdict === "pass") return deliver(output);',
+    desc: "The output is compliant with all active regulations and firm policies.",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4060320e5984388e11e_clean.svg",
   },
   {
     verdict: "needs_changes",
     label: "Rewrite / Fix",
-    desc: "Violation detected — a compliant rewrite is returned in suggested_fix.",
+    action: "Apply suggested_fix",
+    glow: "radial-gradient(ellipse 70% 80% at 0% 0%, rgba(243,178,58,0.10) 0%, transparent 70%)",
+    accent: "hover:border-[#f3b23a]/50",
+    badge: "text-[#f3b23a] bg-[#f3b23a]/10 border-[#f3b23a]/25",
+    snippet: 'if (verdict === "needs_changes") return res.suggested_fix;',
+    desc: "Violation detected — a compliant rewrite is returned ready for send.",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c1ce7c60654d518ae3_command-03.svg",
   },
   {
     verdict: "do_not_use",
     label: "Block",
+    action: "Halt delivery",
+    glow: "radial-gradient(ellipse 70% 80% at 0% 0%, rgba(239,68,68,0.09) 0%, transparent 70%)",
+    accent: "hover:border-red-500/45",
+    badge: "text-red-400 bg-red-500/10 border-red-500/25",
+    snippet: 'if (verdict === "do_not_use") return reject(res.evidence_id);',
     desc: "Critical risk — stop the output before it reaches the customer or system.",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c15999bd422691fea2_command-01.svg",
   },
   {
     verdict: "escalate",
     label: "Escalate",
-    desc: "High-risk content routed to compliance or supervisor review before send.",
+    action: "Route to review",
+    glow: "radial-gradient(ellipse 70% 80% at 0% 0%, rgba(251,191,36,0.09) 0%, transparent 70%)",
+    accent: "hover:border-amber-400/45",
+    badge: "text-amber-300 bg-amber-400/10 border-amber-400/25",
+    snippet: 'if (verdict === "escalate") return queueReview(res);',
+    desc: "High-risk content queued for compliance or supervisor sign-off.",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg",
   },
 ];
@@ -94,10 +114,27 @@ function CopyButton({ text }: { text: string }) {
         setCopied(true);
         setTimeout(() => setCopied(false), 1500);
       }}
-      className="font-label text-[10px] uppercase tracking-[0.06em] text-white/45 hover:text-white transition-colors"
+      className={`px-2.5 py-1 rounded-[4px] border font-label text-[11.5px] uppercase tracking-[0.06em] transition-colors ${
+        copied
+          ? "border-emerald-500/40 text-emerald-400 bg-emerald-500/10"
+          : "border-white/[0.1] text-white/55 hover:text-white hover:border-white/25"
+      }`}
     >
-      {copied ? "Copied" : "Copy"}
+      {copied ? "✓ Copied" : "Copy"}
     </button>
+  );
+}
+
+function StepBadge({ num }: { num: string }) {
+  return (
+    <div className="inline-flex items-center gap-2.5 mb-4">
+      <span className="w-[26px] h-[26px] rounded-full border border-[#f3b23a]/50 bg-[#f3b23a]/10 text-[#f3b23a] font-label text-[12.5px] font-semibold flex items-center justify-center">
+        {num}
+      </span>
+      <span className="font-label text-[12.5px] uppercase tracking-[0.08em] text-[#f3b23a]">
+        Step {num}
+      </span>
+    </div>
   );
 }
 
@@ -143,10 +180,13 @@ export default function QuickstartContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-5 md:px-10">
-      <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-12 lg:gap-16 items-start">
+    <section className="w-full bg-[#222222] text-white py-20 md:py-24 px-5 md:px-10">
+      <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[230px_1fr] gap-12 lg:gap-16 items-start">
         {/* Sticky Left TOC Rail */}
         <aside className="hidden lg:block sticky top-32 pt-2">
+          <div className="font-label text-[11.5px] uppercase tracking-[0.08em] text-white/35 mb-4">
+            On this page
+          </div>
           <nav className="relative flex flex-col">
             {TOC_ITEMS.map((item, idx) => {
               const isActive = idx === activeIdx;
@@ -159,7 +199,7 @@ export default function QuickstartContent() {
                     className="group flex items-baseline gap-3 py-1"
                   >
                     <span
-                      className={`font-label text-[11px] font-medium ${
+                      className={`font-label text-[12.5px] font-medium ${
                         isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
                       }`}
                     >
@@ -178,7 +218,7 @@ export default function QuickstartContent() {
                     </span>
                   </a>
                   {!isLast && (
-                    <div className="relative w-px h-[46px] ml-[9px] my-1 bg-white/15">
+                    <div className="relative w-px h-[44px] ml-[9px] my-1 bg-white/15">
                       <div
                         className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
                         style={{
@@ -194,44 +234,149 @@ export default function QuickstartContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-24 md:space-y-32">
+        <div className="min-w-0 w-full space-y-24">
           {/* ===== //01 OVERVIEW ===== */}
           <div id="overview" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            {/* Compact Status Strip */}
+            <div className="flex flex-wrap items-center gap-2.5 mb-6">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-[#f3b23a]/30 bg-[#f3b23a]/10 font-label text-[12px] uppercase tracking-[0.06em] text-[#f3b23a]">
+                <span className="w-[6px] h-[6px] rounded-full bg-[#f3b23a]" />
+                ~5 min setup
+              </span>
+              <span className="px-3 py-1 rounded-full border border-white/10 bg-[#1a1a1a] font-label text-[12px] uppercase tracking-[0.06em] text-white/60">
+                REST / JSON
+              </span>
+              <span className="px-3 py-1 rounded-full border border-white/10 bg-[#1a1a1a] font-label text-[12px] uppercase tracking-[0.06em] text-white/60">
+                OpenAPI 3.1
+              </span>
+            </div>
+
+            <h2 className="font-heading text-[38px] sm:text-[44px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
               First enforced message in minutes.
             </h2>
-            <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[680px] mb-10">
+            <p className="text-[18px] leading-[1.6] text-white/60 max-w-[680px] mb-10">
               The ZeroDrift Enforcement API acts as a real-time compliance and
               security firewall for AI-generated content. Send text from any LLM
-              or agent and get back a structured verdict — Pass, Rewrite, Block,
-              or Escalate — with rule citations and an evidence ID.
+              or agent and get back a structured verdict with rule citations and
+              an audit-ready evidence ID.
             </p>
 
-            <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#343434]">
-                <div className="p-6">
-                  <div className="font-label text-[10px] uppercase tracking-[0.07em] text-white/45 mb-2">
-                    Base URL
+            {/* Elevated Quick Reference + Interactive Step Jump Panel */}
+            <div className="p-[6px] rounded-[16px] border border-white/[0.07] bg-white/[0.02]">
+              <div
+                className="rounded-[10px] border border-[#343434] bg-[#181818] overflow-hidden"
+                style={{
+                  backgroundImage:
+                    "radial-gradient(ellipse 55% 80% at 8% 0%, rgba(243,178,58,0.07) 0%, transparent 70%)",
+                }}
+              >
+                {/* Top 3 key specs */}
+                <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#2d2d2d]">
+                  <div className="p-6 flex flex-col justify-between gap-3">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-label text-[11.5px] uppercase tracking-[0.08em] text-white/45">
+                        Base URL
+                      </span>
+                      <CopyButton text="https://api.zerodrift.ai" />
+                    </div>
+                    <div>
+                      <code className="font-label text-[15.5px] text-[#f3b23a] block">
+                        https://api.zerodrift.ai
+                      </code>
+                      <span className="text-[13.5px] text-white/40 mt-1 block">
+                        HTTPS only · JSON payloads
+                      </span>
+                    </div>
                   </div>
-                  <code className="font-label text-[13px] text-[#f3b23a]">
-                    https://api.zerodrift.ai
-                  </code>
+
+                  <div className="p-6 flex flex-col justify-between gap-3">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-label text-[11.5px] uppercase tracking-[0.08em] text-white/45">
+                        Auth Header
+                      </span>
+                      <CopyButton text="x-api-key: zd_..." />
+                    </div>
+                    <div>
+                      <code className="font-label text-[15.5px] text-white/95 block">
+                        x-api-key: zd_...
+                      </code>
+                      <span className="text-[13.5px] text-white/40 mt-1 block">
+                        Required on every request
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="p-6 flex flex-col justify-between gap-3">
+                    <span className="font-label text-[11.5px] uppercase tracking-[0.08em] text-white/45">
+                      Default Engine
+                    </span>
+                    <div>
+                      <div className="flex items-center gap-2">
+                        <span className="w-[7px] h-[7px] rounded-full bg-emerald-400" />
+                        <code className="font-label text-[15.5px] text-emerald-400">
+                          anchor_3_0
+                        </code>
+                      </div>
+                      <span className="text-[13.5px] text-white/40 mt-1 block">
+                        Flagship low-latency sync engine
+                      </span>
+                    </div>
+                  </div>
                 </div>
-                <div className="p-6">
-                  <div className="font-label text-[10px] uppercase tracking-[0.07em] text-white/45 mb-2">
-                    Auth Header
-                  </div>
-                  <code className="font-label text-[13px] text-white/90">
-                    x-api-key: zd_...
-                  </code>
-                </div>
-                <div className="p-6">
-                  <div className="font-label text-[10px] uppercase tracking-[0.07em] text-white/45 mb-2">
-                    Default Engine
-                  </div>
-                  <code className="font-label text-[13px] text-white/90">
-                    anchor_3_0
-                  </code>
+
+                {/* Bottom interactive 3-step jump bar */}
+                <div className="border-t border-[#2d2d2d] bg-[#151515]/80 p-4 grid grid-cols-1 md:grid-cols-[1fr_28px_1fr_28px_1fr] gap-2.5 md:gap-0 items-center">
+                  {[
+                    {
+                      num: "01",
+                      label: "Provision API Key",
+                      sub: "From Command settings",
+                      href: "#api-key",
+                    },
+                    {
+                      num: "02",
+                      label: "POST /validate",
+                      sub: "Send LLM output",
+                      href: "#first-request",
+                    },
+                    {
+                      num: "03",
+                      label: "Act on Verdict",
+                      sub: "Pass, rewrite, or block",
+                      href: "#verdicts",
+                    },
+                  ].map((s, idx) => (
+                    <React.Fragment key={s.num}>
+                      <a
+                        href={s.href}
+                        className="group rounded-[8px] border border-white/[0.08] bg-[#1c1c1c] hover:border-[#f3b23a]/45 hover:bg-[#221e17] px-4 py-3.5 flex items-center justify-between gap-3 transition-colors"
+                      >
+                        <div className="flex items-center gap-3.5 min-w-0">
+                          <span className="font-label text-[12.5px] font-medium text-[#f3b23a] bg-[#f3b23a]/10 border border-[#f3b23a]/30 rounded-[5px] px-2 py-1 shrink-0">
+                            {s.num}
+                          </span>
+                          <div className="min-w-0">
+                            <div className="font-label text-[14px] text-white/95 group-hover:text-white truncate">
+                              {s.label}
+                            </div>
+                            <div className="text-[13px] text-white/45 truncate">
+                              {s.sub}
+                            </div>
+                          </div>
+                        </div>
+                        <span className="text-white/25 group-hover:text-[#f3b23a] font-label text-[13.5px] transition-colors shrink-0">
+                          ↓
+                        </span>
+                      </a>
+                      {idx < 2 && (
+                        <div className="hidden md:flex items-center justify-center">
+                          <span className="w-[20px] h-[20px] rounded-[4px] border border-white/[0.08] bg-[#1c1c1c] flex items-center justify-center text-[#f3b23a] font-label text-[11.5px]">
+                            →
+                          </span>
+                        </div>
+                      )}
+                    </React.Fragment>
+                  ))}
                 </div>
               </div>
             </div>
@@ -239,138 +384,188 @@ export default function QuickstartContent() {
 
           {/* ===== //02 GET YOUR API KEY ===== */}
           <div id="api-key" className="scroll-mt-28">
-            <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
-              Step 01
-            </div>
-            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <StepBadge num="01" />
+            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-4 max-w-[780px]">
               Provision and configure your API key.
             </h2>
-            <p className="text-[16px] leading-[1.6] text-white/60 max-w-[660px] mb-8">
-              Log in to ZeroDrift Command, open{" "}
-              <span className="text-white/90">Developers → API Keys</span> (or{" "}
-              <span className="text-white/90">Settings → API → Keys</span>), and
-              create a key. Store it safely in your environment variables.
+            <p className="text-[17.5px] leading-[1.6] text-white/60 max-w-[660px] mb-8">
+              Log in to ZeroDrift Command, navigate to{" "}
+              <span className="text-white/95 font-medium">
+                Developers → API Keys
+              </span>{" "}
+              (or <span className="text-white/95">Settings → API → Keys</span>),
+              and store it in your environment.
             </p>
 
-            <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden">
-                <div className="h-[34px] px-4 border-b border-[#2e2e2e] bg-[#181818] flex items-center justify-between">
-                  <span className="font-label text-[10px] uppercase tracking-[0.06em] text-white/45">
-                    Shell
-                  </span>
+            <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+              <div className="rounded-[8px] border border-[#343434] bg-[#161616] overflow-hidden">
+                <div className="h-[40px] px-4 border-b border-[#2e2e2e] bg-[#1d1d1d] flex items-center justify-between">
+                  <div className="flex items-center gap-3">
+                    <div className="flex items-center gap-1.5">
+                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
+                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
+                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
+                    </div>
+                    <span className="font-label text-[12px] uppercase tracking-[0.06em] text-white/45">
+                      Terminal
+                    </span>
+                  </div>
                   <CopyButton text='export ZERODRIFT_API_KEY="zd_..."' />
                 </div>
-                <pre className="p-5 font-label text-[12.5px] leading-[1.7] text-white/85 whitespace-pre-wrap">
+                <pre className="p-5 font-label text-[14.5px] leading-[1.7] text-white/90 whitespace-pre-wrap">
+                  <span className="text-white/35 mr-2">$</span>
                   <span className="text-[#f3b23a]">export</span>{" "}
-                  ZERODRIFT_API_KEY=&quot;zd_...&quot;
+                  ZERODRIFT_API_KEY=
+                  <span className="text-emerald-400">&quot;zd_...&quot;</span>
                 </pre>
               </div>
             </div>
           </div>
 
-          {/* ===== //03 SEND YOUR FIRST REQUEST ===== */}
+          {/* ===== //03 SEND YOUR FIRST REQUEST (Side-by-side live console) ===== */}
           <div id="first-request" className="scroll-mt-28">
-            <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
-              Step 02
-            </div>
-            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <StepBadge num="02" />
+            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-4 max-w-[780px]">
               Send your first validation request.
             </h2>
-            <p className="text-[16px] leading-[1.6] text-white/60 max-w-[660px] mb-8">
-              Make a synchronous <code className="font-label text-[#f3b23a]">POST</code>{" "}
-              request to{" "}
-              <code className="font-label text-white/85">/api/v3/content/validate</code>{" "}
-              using <code className="font-label text-white/85">anchor_3_0</code>.
+            <p className="text-[17.5px] leading-[1.6] text-white/60 max-w-[680px] mb-8">
+              Make a synchronous{" "}
+              <code className="font-label text-[#f3b23a] bg-[#f3b23a]/10 px-1.5 py-0.5 rounded-[3px] text-[14.5px]">
+                POST
+              </code>{" "}
+              call to{" "}
+              <code className="font-label text-white/90">
+                /api/v3/content/validate
+              </code>{" "}
+              and inspect the structured verdict right away.
             </p>
 
-            <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden">
-                <div className="h-[40px] px-4 border-b border-[#2e2e2e] bg-[#181818] flex items-center justify-between">
-                  <div className="flex items-center gap-1">
-                    {(
-                      [
-                        { id: "curl", label: "cURL" },
-                        { id: "ts", label: "TypeScript" },
-                        { id: "python", label: "Python" },
-                      ] as const
-                    ).map((t) => (
-                      <button
-                        key={t.id}
-                        type="button"
-                        onClick={() => setLang(t.id)}
-                        className={`px-3 py-1 rounded-[4px] font-label text-[11px] transition-colors ${
-                          lang === t.id
-                            ? "bg-[#2a251a] text-[#f3b23a] border border-[#f3b23a]/30"
-                            : "text-white/45 hover:text-white/80 border border-transparent"
-                        }`}
-                      >
-                        {t.label}
-                      </button>
-                    ))}
+            <div className="grid grid-cols-1 xl:grid-cols-[1.15fr_0.85fr] gap-4">
+              {/* Request Window */}
+              <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+                <div className="h-full rounded-[8px] border border-[#343434] bg-[#161616] overflow-hidden flex flex-col">
+                  <div className="h-[44px] px-4 border-b border-[#2e2e2e] bg-[#1d1d1d] flex items-center justify-between gap-2">
+                    <div className="flex items-center gap-1">
+                      {(
+                        [
+                          { id: "curl", label: "cURL" },
+                          { id: "ts", label: "TypeScript" },
+                          { id: "python", label: "Python" },
+                        ] as const
+                      ).map((t) => (
+                        <button
+                          key={t.id}
+                          type="button"
+                          onClick={() => setLang(t.id)}
+                          className={`px-3 py-1 rounded-[4px] font-label text-[12.5px] transition-colors ${
+                            lang === t.id
+                              ? "bg-[#2b2418] text-[#f3b23a] border border-[#f3b23a]/35"
+                              : "text-white/45 hover:text-white/85 border border-transparent"
+                          }`}
+                        >
+                          {t.label}
+                        </button>
+                      ))}
+                    </div>
+                    <CopyButton text={CODE_EXAMPLES[lang]} />
                   </div>
-                  <CopyButton text={CODE_EXAMPLES[lang]} />
+                  <pre className="p-5 font-label text-[13.5px] leading-[1.75] text-white/85 whitespace-pre-wrap break-words overflow-x-auto flex-1">
+                    {CODE_EXAMPLES[lang]}
+                  </pre>
                 </div>
-                <pre className="p-6 font-label text-[12.5px] leading-[1.72] text-white/80 whitespace-pre-wrap break-words overflow-x-auto">
-                  {CODE_EXAMPLES[lang]}
-                </pre>
               </div>
-            </div>
 
-            {/* Example Response */}
-            <div className="mt-5 p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="rounded-[8px] border border-[#343434] bg-[#181818] overflow-hidden">
-                <div className="px-5 py-2.5 border-b border-[#2e2e2e] bg-[#1e1e1e] font-label text-[10.5px] uppercase tracking-[0.07em] text-white/50 flex items-center justify-between">
-                  <span>Response · 200 OK</span>
-                  <span className="text-[#f3b23a]">needs_changes</span>
+              {/* Response Window */}
+              <div className="p-[6px] rounded-[14px] border border-[#f3b23a]/20 bg-[#f3b23a]/[0.02]">
+                <div className="h-full rounded-[8px] border border-[#f3b23a]/30 bg-[#161616] overflow-hidden flex flex-col">
+                  <div className="h-[44px] px-4 border-b border-[#2e2e2e] bg-[#1f1c16] font-label text-[12px] uppercase tracking-[0.07em] flex items-center justify-between">
+                    <span className="text-white/65 flex items-center gap-2">
+                      <span className="w-[7px] h-[7px] rounded-full bg-emerald-400" />
+                      200 OK · Response
+                    </span>
+                    <span className="px-2 py-0.5 rounded-[3px] border border-[#f3b23a]/35 bg-[#f3b23a]/10 text-[#f3b23a]">
+                      needs_changes
+                    </span>
+                  </div>
+                  <pre className="p-5 font-label text-[13.5px] leading-[1.75] text-white/75 whitespace-pre-wrap break-words flex-1">
+                    {`{\n  `}
+                    <span className="text-[#f3b23a]">&quot;verdict&quot;</span>:{" "}
+                    <span className="text-emerald-400">&quot;needs_changes&quot;</span>,{`\n  `}
+                    <span className="text-[#f3b23a]">&quot;risk_level&quot;</span>:{" "}
+                    <span className="text-red-400">&quot;high&quot;</span>,{`\n  `}
+                    <span className="text-[#f3b23a]">&quot;violations&quot;</span>: [{`\n    {\n      `}
+                    <span className="text-[#f3b23a]">&quot;rule_cited&quot;</span>:{" "}
+                    <span className="text-white/90">&quot;FINRA Rule 2210&quot;</span>,{`\n      `}
+                    <span className="text-[#f3b23a]">&quot;policy_match&quot;</span>:{" "}
+                    <span className="text-white/90">&quot;Promissory Language&quot;</span>
+                    {`\n    }\n  ` }],{`\n  `}
+                    <span className="text-[#f3b23a]">&quot;suggested_fix&quot;</span>:{" "}
+                    <span className="text-emerald-400/90">
+                      &quot;Returns depend on market conditions and are not guaranteed.&quot;
+                    </span>,{`\n  `}
+                    <span className="text-[#f3b23a]">&quot;evidence_id&quot;</span>:{" "}
+                    <span className="text-white/85">&quot;evd_9x2f81&quot;</span>
+                    {`\n}`}
+                  </pre>
                 </div>
-                <pre className="p-6 font-label text-[12.5px] leading-[1.72] text-white/75 whitespace-pre-wrap break-words">
-                  {`{\n  `}
-                  <span className="text-[#f3b23a]">&quot;verdict&quot;</span>: &quot;needs_changes&quot;,{"\n  "}
-                  <span className="text-[#f3b23a]">&quot;risk_level&quot;</span>: &quot;high&quot;,{"\n  "}
-                  <span className="text-[#f3b23a]">&quot;violations&quot;</span>: [{"\n    {\n      "}
-                  <span className="text-[#f3b23a]">&quot;rule_cited&quot;</span>: &quot;FINRA Rule 2210&quot;,{"\n      "}
-                  <span className="text-[#f3b23a]">&quot;policy_match&quot;</span>: &quot;Promissory Performance Language&quot;{"\n    }\n  "}],{"\n  "}
-                  <span className="text-[#f3b23a]">&quot;suggested_fix&quot;</span>: &quot;Returns depend on market conditions and are not guaranteed.&quot;,{"\n  "}
-                  <span className="text-[#f3b23a]">&quot;evidence_id&quot;</span>: &quot;evd_9x2f81&quot;{"\n}"}
-                </pre>
               </div>
             </div>
           </div>
 
-          {/* ===== //04 INTERPRET THE VERDICT ===== */}
+          {/* ===== //04 INTERPRET THE VERDICT (2x2 Interactive Cards) ===== */}
           <div id="verdicts" className="scroll-mt-28">
+            <StepBadge num="03" />
             <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-8 max-w-[780px]">
               Interpret the verdict.
             </h2>
 
-            <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="rounded-[8px] border border-[#343434] bg-[#1e1e1e] divide-y divide-[#343434] overflow-hidden">
-                {VERDICT_TYPES.map((v) => (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {VERDICT_TYPES.map((v) => (
+                <div
+                  key={v.verdict}
+                  className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex"
+                >
                   <div
-                    key={v.verdict}
-                    className="px-6 py-5 flex flex-col sm:flex-row sm:items-center gap-4"
+                    className={`w-full rounded-[9px] border border-[#343434] bg-[#181818] ${v.accent} transition-colors overflow-hidden flex flex-col justify-between`}
+                    style={{ backgroundImage: v.glow }}
                   >
-                    <div className="flex items-center gap-3 sm:w-[210px] shrink-0">
-                      <img
-                        src={v.icon}
-                        alt=""
-                        className="w-[20px] h-[20px] object-contain shrink-0"
-                      />
-                      <div>
-                        <div className="font-heading text-[20px] leading-tight text-white">
-                          {v.label}
+                    <div className="px-5 py-4 border-b border-[#2c2c2c] flex items-center justify-between gap-3">
+                      <div className="flex items-center gap-3 min-w-0">
+                        <span className="w-[40px] h-[40px] rounded-[8px] border border-white/[0.09] bg-[#202020]/90 flex items-center justify-center shrink-0">
+                          <img
+                            src={v.icon}
+                            alt=""
+                            className="w-[20px] h-[20px] object-contain"
+                          />
+                        </span>
+                        <div className="min-w-0">
+                          <h3 className="font-heading text-[22px] leading-tight text-white truncate">
+                            {v.label}
+                          </h3>
+                          <code className="font-label text-[12px] text-white/45">
+                            {v.verdict}
+                          </code>
                         </div>
-                        <code className="font-label text-[10.5px] text-[#f3b23a]">
-                          {v.verdict}
-                        </code>
                       </div>
+                      <span
+                        className={`px-2.5 py-1 rounded-[4px] border font-label text-[11px] uppercase tracking-[0.05em] whitespace-nowrap shrink-0 ${v.badge}`}
+                      >
+                        {v.action}
+                      </span>
                     </div>
-                    <p className="text-[14px] leading-[1.55] text-white/60">
-                      {v.desc}
-                    </p>
+
+                    <div className="px-5 py-4 flex-1">
+                      <p className="text-[15.5px] leading-[1.55] text-white/65">
+                        {v.desc}
+                      </p>
+                    </div>
+
+                    <div className="px-5 py-3 border-t border-[#2c2c2c] bg-[#141414]/80 font-label text-[12.5px] text-white/55 truncate">
+                      <code className="text-white/75">{v.snippet}</code>
+                    </div>
                   </div>
-                ))}
-              </div>
+                </div>
+              ))}
             </div>
           </div>
 
@@ -381,43 +576,67 @@ export default function QuickstartContent() {
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div className="p-[6px] rounded-[12px] border border-[#f3b23a]/25 bg-[#f3b23a]/[0.03]">
-                <div className="h-full rounded-[8px] border border-[#f3b23a]/35 bg-[#1a1a1a] p-6">
-                  <div className="flex items-center justify-between mb-3">
-                    <code className="font-label text-[12px] text-[#f3b23a]">
+              <div className="p-[6px] rounded-[14px] border border-[#f3b23a]/25 bg-[#f3b23a]/[0.03]">
+                <div className="h-full rounded-[8px] border border-[#f3b23a]/35 bg-[#1a1a1a] p-6 flex flex-col gap-4">
+                  <div className="flex items-center justify-between">
+                    <code className="font-label text-[14.5px] text-[#f3b23a]">
                       anchor_3_0
                     </code>
-                    <span className="font-label text-[9.5px] uppercase tracking-[0.06em] px-2 py-0.5 rounded-[3px] border border-[#f3b23a]/35 text-[#f3b23a]">
+                    <span className="font-label text-[11px] uppercase tracking-[0.06em] px-2.5 py-0.5 rounded-[3px] border border-[#f3b23a]/35 bg-[#f3b23a]/10 text-[#f3b23a]">
                       Flagship
                     </span>
                   </div>
-                  <h3 className="font-heading text-[24px] text-white mb-2">
-                    Anchor 3.0
-                  </h3>
-                  <p className="text-[14px] leading-[1.55] text-white/60">
-                    Fastest production enforcement engine for SEC, FINRA, HIPAA,
-                    FCA, and GDPR regulatory rulepacks.
-                  </p>
+                  <div>
+                    <h3 className="font-heading text-[26px] text-white mb-2">
+                      Anchor 3.0
+                    </h3>
+                    <p className="text-[15.5px] leading-[1.55] text-white/60">
+                      Fastest production enforcement engine for SEC, FINRA,
+                      HIPAA, FCA, and GDPR regulatory rulepacks.
+                    </p>
+                  </div>
+                  <div className="pt-4 mt-auto border-t border-white/[0.07] grid grid-cols-2 gap-3 font-label text-[12.5px]">
+                    <div>
+                      <div className="text-white/35 uppercase mb-0.5">Latency</div>
+                      <div className="text-white/90">Ultra-low (sync)</div>
+                    </div>
+                    <div>
+                      <div className="text-white/35 uppercase mb-0.5">Best for</div>
+                      <div className="text-white/90">Real-time chat &amp; agents</div>
+                    </div>
+                  </div>
                 </div>
               </div>
 
-              <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
-                <div className="h-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] p-6">
-                  <div className="flex items-center justify-between mb-3">
-                    <code className="font-label text-[12px] text-white/80">
+              <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+                <div className="h-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] p-6 flex flex-col gap-4">
+                  <div className="flex items-center justify-between">
+                    <code className="font-label text-[14.5px] text-white/85">
                       anchor_3_0_max
                     </code>
-                    <span className="font-label text-[9.5px] uppercase tracking-[0.06em] px-2 py-0.5 rounded-[3px] border border-white/15 text-white/55">
+                    <span className="font-label text-[11px] uppercase tracking-[0.06em] px-2.5 py-0.5 rounded-[3px] border border-white/15 text-white/55">
                       Custom Policies
                     </span>
                   </div>
-                  <h3 className="font-heading text-[24px] text-white mb-2">
-                    Anchor 3.0 Max
-                  </h3>
-                  <p className="text-[14px] leading-[1.55] text-white/60">
-                    Extended reasoning engine recommended when enforcing custom
-                    policy imports and nuanced firm-level adapters.
-                  </p>
+                  <div>
+                    <h3 className="font-heading text-[26px] text-white mb-2">
+                      Anchor 3.0 Max
+                    </h3>
+                    <p className="text-[15.5px] leading-[1.55] text-white/60">
+                      Extended reasoning engine recommended when enforcing
+                      custom policy imports and nuanced firm-level adapters.
+                    </p>
+                  </div>
+                  <div className="pt-4 mt-auto border-t border-white/[0.07] grid grid-cols-2 gap-3 font-label text-[12.5px]">
+                    <div>
+                      <div className="text-white/35 uppercase mb-0.5">Adapters</div>
+                      <div className="text-white/90">Custom policy ready</div>
+                    </div>
+                    <div>
+                      <div className="text-white/35 uppercase mb-0.5">Best for</div>
+                      <div className="text-white/90">Complex firm rulepacks</div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -429,7 +648,7 @@ export default function QuickstartContent() {
               Next steps.
             </h2>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               {[
                 {
                   code: "//01",
@@ -453,20 +672,20 @@ export default function QuickstartContent() {
                 <Link
                   key={card.code}
                   href={card.href}
-                  className="group p-6 rounded-[10px] border border-[#343434] bg-[#1a1a1a] hover:border-[#f3b23a]/50 hover:bg-[#1f1d19] transition-colors flex flex-col justify-between min-h-[156px]"
+                  className="group p-6 rounded-[12px] border border-[#343434] bg-[#1a1a1a] hover:border-[#f3b23a]/50 hover:bg-[#1f1d19] transition-colors flex flex-col justify-between min-h-[168px]"
                 >
                   <div>
-                    <div className="font-label text-[10.5px] text-[#f3b23a] mb-2">
+                    <div className="font-label text-[12px] text-[#f3b23a] mb-2">
                       {card.code}
                     </div>
-                    <h3 className="font-heading text-[22px] text-white mb-2">
+                    <h3 className="font-heading text-[23px] text-white mb-2">
                       {card.title}
                     </h3>
-                    <p className="text-[13.5px] leading-[1.5] text-white/55">
+                    <p className="text-[15px] leading-[1.55] text-white/55">
                       {card.desc}
                     </p>
                   </div>
-                  <div className="mt-5 font-label text-[11px] uppercase tracking-[0.06em] text-white/45 group-hover:text-[#f3b23a] transition-colors">
+                  <div className="mt-5 font-label text-[12.5px] uppercase tracking-[0.06em] text-white/45 group-hover:text-[#f3b23a] transition-colors">
                     Explore →
                   </div>
                 </Link>

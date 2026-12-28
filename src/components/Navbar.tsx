@@ -185,7 +185,7 @@ const NAV_ITEMS = [
   { label: "Models", hasDropdown: true },
   { label: "Solutions", hasDropdown: true },
   { label: "Developers", hasDropdown: true },
-  { label: "Pricing", hasDropdown: false, href: "#contact" },
+  { label: "Pricing", hasDropdown: false, href: "/pricing" },
   { label: "Company", hasDropdown: true },
 ];
 
