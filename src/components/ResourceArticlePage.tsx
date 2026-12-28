@@ -106,7 +106,7 @@ export default function ResourceArticlePage({
             {article.title}
           </h1>
           {article.description && (
-            <p className="text-[16px] leading-[1.6] text-white/65 max-w-[720px] pt-2">
+            <p className="text-[17.5px] leading-[1.6] text-white/65 max-w-[820px] pt-2">
               {article.description}
             </p>
           )}
@@ -130,7 +130,7 @@ export default function ResourceArticlePage({
 
       {/* ===== ARTICLE BODY (Clean centered single-column editorial prose + all media) ===== */}
       <section className="relative z-10 w-full text-white pb-20 md:pb-28 px-5 md:px-10">
-        <div className="max-w-[700px] mx-auto space-y-10">
+        <div className="max-w-[820px] mx-auto space-y-10">
           <article className="w-full space-y-5">
             {article.blocks.map((block, idx) => {
               if (block.tag === "quote" && (block.label || block.text)) {
@@ -140,12 +140,12 @@ export default function ResourceArticlePage({
                     className="my-8 py-1 pl-6 border-l border-[#f3b23a] space-y-2"
                   >
                     {block.label && (
-                      <div className="text-[18px] leading-[1.4] tracking-[-0.01rem] text-[#f3b23a]">
+                      <div className="text-[19px] leading-[1.4] tracking-[-0.01rem] text-[#f3b23a]">
                         {block.label}
                       </div>
                     )}
                     {block.text && (
-                      <p className="text-[21px] sm:text-[22px] leading-[1.45] text-[#d9d9d9]">
+                      <p className="text-[22px] sm:text-[24px] leading-[1.45] text-[#d9d9d9]">
                         {block.text}
                       </p>
                     )}
@@ -173,7 +173,7 @@ export default function ResourceArticlePage({
                       {/* Thin spacer strip */}
                       <div className="h-[6px] border-b border-[#353535] bg-black/[0.06]" />
                       {/* Code lines */}
-                      <pre className="p-5 sm:p-6 overflow-x-auto font-mono text-[12.5px] leading-[1.65] text-white/80">
+                      <pre className="p-5 sm:p-6 overflow-x-auto font-mono text-[13.5px] leading-[1.65] text-white/80">
                         <code>
                           {formatted.split("\n").map((line, li) => (
                             <div key={li}>{renderHighlightedLine(line)}</div>
@@ -195,7 +195,7 @@ export default function ResourceArticlePage({
                       />
                     </div>
                     {block.caption && (
-                      <figcaption className="text-center text-[13.5px] italic leading-[1.5] text-white/55">
+                      <figcaption className="text-center text-[14.5px] italic leading-[1.5] text-white/55">
                         {block.caption}
                       </figcaption>
                     )}
@@ -215,7 +215,7 @@ export default function ResourceArticlePage({
                       />
                     </div>
                     {block.caption && (
-                      <figcaption className="text-center text-[13.5px] italic leading-[1.5] text-white/55">
+                      <figcaption className="text-center text-[14.5px] italic leading-[1.5] text-white/55">
                         {block.caption}
                       </figcaption>
                     )}
@@ -234,7 +234,7 @@ export default function ResourceArticlePage({
                       />
                     </div>
                     {block.caption && (
-                      <figcaption className="text-center text-[13.5px] italic leading-[1.5] text-white/55">
+                      <figcaption className="text-center text-[14.5px] italic leading-[1.5] text-white/55">
                         {block.caption}
                       </figcaption>
                     )}
@@ -245,7 +245,7 @@ export default function ResourceArticlePage({
                 return (
                   <h2
                     key={idx}
-                    className="font-heading text-[26px] sm:text-[30px] leading-[1.2] text-white font-semibold pt-6"
+                    className="font-heading text-[30px] sm:text-[34px] leading-[1.2] text-white font-semibold pt-6"
                   >
                     {block.text}
                   </h2>
@@ -255,7 +255,7 @@ export default function ResourceArticlePage({
                 return (
                   <h3
                     key={idx}
-                    className="font-heading text-[21px] sm:text-[23px] leading-[1.25] text-white/95 font-medium pt-3"
+                    className="font-heading text-[23px] sm:text-[26px] leading-[1.25] text-white/95 font-medium pt-3"
                   >
                     {block.text}
                   </h3>
@@ -265,7 +265,7 @@ export default function ResourceArticlePage({
                 return (
                   <div
                     key={idx}
-                    className="flex items-start gap-3 pl-2 text-[16.5px] leading-[1.7] text-white/80"
+                    className="flex items-start gap-3 pl-2 text-[18px] sm:text-[18.5px] leading-[1.72] text-white/80"
                   >
                     <span className="text-[#f3b23a] mt-[2px] shrink-0">•</span>
                     <span>
@@ -286,7 +286,7 @@ export default function ResourceArticlePage({
               return (
                 <p
                   key={idx}
-                  className="text-[16.5px] leading-[1.72] text-white/80"
+                  className="text-[18px] sm:text-[18.5px] leading-[1.75] text-white/80"
                 >
                   {block.lead ? (
                     <>

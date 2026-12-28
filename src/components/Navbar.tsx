@@ -207,52 +207,60 @@ export default function Navbar() {
       {/* Top TechCrunch Announcement Banner (homepage "/" only) */}
       {showBanner && (
       <div
-        className={`w-full px-2 bg-[#222222] transition-all duration-300 ${
-          scrolled ? "h-0 overflow-hidden opacity-0" : "opacity-100"
+        className={`grid w-full transition-[grid-template-rows,opacity] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+          scrolled ? "grid-rows-[0fr] opacity-0 pointer-events-none" : "grid-rows-[1fr] opacity-100"
         }`}
       >
-        <div className="w-full px-2 bg-[#1a1a1a] rounded-b-[16px] flex items-center justify-center">
-          <a
-            href="https://techcrunch.com/2026/06/02/zerodrift-raises-10-million-to-protect-ai-models-from-themselves/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group inline-flex items-center justify-center gap-3 px-3 py-4 text-white text-[13.5px] hover:opacity-95 transition-opacity"
+        <div className="overflow-hidden">
+          <div
+            className={`w-full px-2 bg-[#222222] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+              scrolled ? "-translate-y-full" : "translate-y-0"
+            }`}
           >
-            <TechCrunchIcon className="w-[22px] h-[14px] shrink-0" />
-            <span className="font-semibold tracking-[-0.01em] truncate">
-              ZeroDrift Raises $10M Seed Round to Protect AI Models from Themselves
-            </span>
-            <span className="inline-flex items-center justify-center w-5 h-5 rounded-[6px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
-              <svg
-                viewBox="0 0 12 12"
-                fill="none"
-                className="w-3 h-3"
-                aria-hidden="true"
+            <div className="w-full px-2 bg-[#1a1a1a] rounded-b-[16px] flex items-center justify-center">
+              <a
+                href="https://techcrunch.com/2026/06/02/zerodrift-raises-10-million-to-protect-ai-models-from-themselves/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center justify-center gap-3 px-3 py-4 text-white text-[13.5px] hover:opacity-95 transition-opacity"
               >
-                <path
-                  d="M9.875 5.86279L2.375 5.86279"
-                  stroke="currentColor"
-                  strokeWidth="1.25"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-                <path
-                  d="M6.8501 2.8505L9.8751 5.8625L6.8501 8.875"
-                  stroke="currentColor"
-                  strokeWidth="1.25"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
-            </span>
-          </a>
+                <TechCrunchIcon className="w-[22px] h-[14px] shrink-0" />
+                <span className="font-semibold tracking-[-0.01em] truncate">
+                  ZeroDrift Raises $10M Seed Round to Protect AI Models from Themselves
+                </span>
+                <span className="inline-flex items-center justify-center w-5 h-5 rounded-[6px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
+                  <svg
+                    viewBox="0 0 12 12"
+                    fill="none"
+                    className="w-3 h-3"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M9.875 5.86279L2.375 5.86279"
+                      stroke="currentColor"
+                      strokeWidth="1.25"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                    <path
+                      d="M6.8501 2.8505L9.8751 5.8625L6.8501 8.875"
+                      stroke="currentColor"
+                      strokeWidth="1.25"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
       )}
 
       {/* Main Floating Navbar */}
       <div
-        className={`w-full transition-all duration-300 ${
+        className={`w-full transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
           scrolled ? "pt-4 px-4 md:px-6" : "pt-6 px-4 md:px-6"
         }`}
       >
