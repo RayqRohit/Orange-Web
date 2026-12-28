@@ -125,7 +125,7 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//00",
       label: "Overview",
       desc: "Build with the enforcement API.",
-      href: "#developers",
+      href: "/developers",
     },
     {
       code: "//01",
