@@ -145,7 +145,7 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//00",
       label: "Company",
       desc: "The team building the Enforcement Runtime.",
-      href: "#investors",
+      href: "/company/company",
     },
     {
       code: "//01",
@@ -157,7 +157,7 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//02",
       label: "Careers",
       desc: "We're hiring in New York.",
-      href: "#contact",
+      href: "/company/company#careers",
     },
     {
       code: "//03",

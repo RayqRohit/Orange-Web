@@ -1,0 +1,439 @@
+"use client";
+
+import React, { useEffect, useState } from "react";
+
+const TOC_ITEMS = [
+  { id: "story", code: "//01", label: "Our Story" },
+  { id: "team", code: "//02", label: "Team" },
+  { id: "investors", code: "//03", label: "Investors" },
+  { id: "careers", code: "//04", label: "Careers" },
+];
+
+const PEDIGREE_LOGOS = [
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae5c7671b48ac3203870c_DeepMind_logo.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae5db6c5e1f3f0192c0fb_Microsoft_logo.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae5eba03b7dea4ba9576a_Goldman_Sachs_logo.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae5f8226178a845076a55_GitHub_Logo.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae60aaa08dc15205ccc4c_Google_logo.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae61b764d377fba5f6004_Adobe_Corporate_logo.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae636fb6ecd0dfb49c87e_c3ai_logo.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae6525c822c13b3fe996f_Zoom_Communications_ogo.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae66677765dd7b7eb327a_Walmart_logo.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9aedc98f2f15f5ff9f721f_McKesson_logo.svg",
+];
+
+const TEAM_MEMBERS = [
+  {
+    name: "Kumesh Aroomoogan",
+    role: "Founder & CEO",
+    bio: "Serial AI Founder // Built and Exited Accern // $70M+ Raised // 13+ Years in Enterprise AI",
+    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a240c0e2bde23886a46df76_team-06.jpg",
+  },
+  {
+    name: "Ashok Loganathan",
+    role: "Founding Head of Engineering",
+    bio: "Ex-Microsoft and Goldman Sachs // Built Core Microsoft Bing Systems // 20+ Years in AI and Engineering",
+    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a240c169401d162eb425b95_team-05.jpg",
+  },
+  {
+    name: "Anand Loganathan",
+    role: "Founding Head of Platforms",
+    bio: "Ex-Google and Microsoft // Led Google Chrome OS Enterprise // 18+ Years Building Enterprise Platforms",
+    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a240c1d45841096e85c0792_team-04.jpg",
+  },
+  {
+    name: "Christy Warren",
+    role: "Founding Head of Operations",
+    bio: "Ex-McKesson and Northrop Grumman // 14+ Years in Executive Operations",
+    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a240c2b9238ab0bbd525da0_team-01.jpg",
+  },
+  {
+    name: "Corey Hobbs",
+    role: "Founding Principal Product Manager",
+    bio: "Ex-GitHub, Adobe, Zoom, and Astronomer // Built GitHub Marketplace // 10+ Years in Developer Platforms",
+    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a776e6ecdda46ac3d2cab12_team-07.jpg",
+  },
+  {
+    name: "Halley Young, PhD",
+    role: "Founding Applied AI Scientist",
+    bio: "Ex-Google DeepMind and Microsoft AI // Penn PhD // Research in Controllable Generative AI",
+    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a776ed23fc87e8931d975ab_team-08.jpg",
+  },
+  {
+    name: "Pavel Gasanov",
+    role: "Senior Software Engineer",
+    bio: "14+ Years Building Enterprise Software // Built Fortune 500 and Million-User Systems",
+    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a240c2754dbb1a98a91b5ac_team-02.jpg",
+  },
+  {
+    name: "Tony Lu",
+    role: "Senior GTM Engineer",
+    bio: "Ex-C3 AI, Fractal, and Mu Sigma // 17+ Years in Enterprise Technology and AI",
+    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a240cc16c87c45a3a904278_team-03.jpg",
+  },
+  {
+    name: "John Jung",
+    role: "Senior Software Engineer",
+    bio: "Ex-Adobe and Walmart Tech // 10+ Years Building Enterprise Software",
+    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a8b8de91621e066e9c4e39e_johncodex.png",
+  },
+];
+
+const INVESTOR_LOGOS = [
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbae213e32476fe0ddd70_speedrin.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbad7b6113635fb5085a6_reign.png",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbac7c6c95b73e181f24d_pitchdrive.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbabe50737dcbcaa9e7cd_active-capital.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbab87d2619c3e2c1cd33_geek.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbaaff338ddaf9f9b5adc_converge.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbaa07240986af8d8c026_%26%26logo.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dba916a8c4c864ca265cf_atlas.svg",
+  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dba766fd583e3d4596afe_founders.svg",
+];
+
+const OPEN_ROLES = [
+  {
+    title: "Senior Enterprise Account Executive",
+    location: "New York",
+    summary:
+      "You are our first dedicated closer, focused on enterprise deals and large accounts. This is a 0 to 1 role. You sell side by side with the Founder & CEO, who drives these deals with you, and with a GTM Engineer who builds the tooling behind the motion. The product is live, early enterprise customers are in production, and there are doors open that need closing. Your job is to turn those early wins into a repeatable process, then scale it.",
+  },
+  {
+    title: "Principal Product Marketing Manager",
+    location: "New York",
+    summary:
+      "You own how the market understands ZeroDrift and the enforcement category we created. Our buyers are technical and senior: Heads of AI, AI governance and risk leaders, CISOs, CTOs, and engineering leaders, alongside compliance teams and the C-suite at the most regulated firms in the world. Your job is to turn a deeply technical product into a story those buyers trust and repeat. You are ZeroDrift's cheerleader, the person who carries the narrative everywhere it needs to go. This is a hands-on, individual-contributor role. You will be our first marketing hire, working directly with the founder, with the ownership and equity upside that come with defining a category from day one.",
+  },
+  {
+    title: "Senior Backend Engineer",
+    location: "New York",
+    summary:
+      "You build the systems that let any app or AI agent ask ZeroDrift, in milliseconds, whether a message is allowed. You own how agents and developers connect to us, and the backend that keeps every rule current. This is a hands-on, individual-contributor role with real say over the architecture. You will be one of our first engineers, shaping the architecture of a new category, with the ownership and equity upside to match.",
+  },
+  {
+    title: "Operations & Workplace Intern",
+    location: "New York",
+    summary:
+      "You'll work side-by-side with our Head of Operations, helping keep the heartbeat of the company running. Your home base is making our in-office days run smoothly, but this is much more than office management: you'll take on rotating projects across sales, marketing, product, and research, and see how the whole company fits together. No two weeks will look the same. If you're highly organized, love solving problems, and are excited by the idea of wearing multiple hats, you'll make a real impact from day one, learn directly from experienced leaders, and grow alongside a fast-moving AI company.",
+  },
+];
+
+export default function CompanyContent() {
+  const [activeIdx, setActiveIdx] = useState(0);
+  const [progresses, setProgresses] = useState<number[]>(() =>
+    TOC_ITEMS.map(() => 0)
+  );
+  const [openRole, setOpenRole] = useState<number | null>(0);
+
+  useEffect(() => {
+    let rafId = 0;
+    const update = () => {
+      const anchorY = window.innerHeight * 0.35;
+      const next = TOC_ITEMS.map(() => 0);
+      let active = 0;
+      TOC_ITEMS.forEach((item, idx) => {
+        const el = document.getElementById(item.id);
+        if (!el) return;
+        const rect = el.getBoundingClientRect();
+        const p = Math.min(
+          1,
+          Math.max(0, (anchorY - rect.top) / Math.max(rect.height, 1))
+        );
+        next[idx] = p;
+        if (rect.top <= anchorY) active = idx;
+      });
+      setActiveIdx(active);
+      setProgresses(next);
+    };
+    const onScroll = () => {
+      cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+    return () => {
+      cancelAnimationFrame(rafId);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, []);
+
+  return (
+    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-5 md:px-10">
+      <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[220px_1fr] gap-12 lg:gap-16 items-start">
+        {/* Sticky Left TOC Rail */}
+        <aside className="hidden lg:block sticky top-32 pt-2">
+          <nav className="relative flex flex-col">
+            {TOC_ITEMS.map((item, idx) => {
+              const isActive = idx === activeIdx;
+              const isPassed = idx < activeIdx;
+              const isLast = idx === TOC_ITEMS.length - 1;
+              return (
+                <div key={item.id} className="relative flex flex-col">
+                  <a
+                    href={`#${item.id}`}
+                    className="group flex items-baseline gap-3 py-1"
+                  >
+                    <span
+                      className={`font-label text-[11px] font-medium ${
+                        isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
+                      }`}
+                    >
+                      {item.code}
+                    </span>
+                    <span
+                      className={`font-heading text-[17px] leading-snug transition-colors ${
+                        isActive
+                          ? "text-white"
+                          : isPassed
+                          ? "text-white/75"
+                          : "text-white/40 group-hover:text-white/75"
+                      }`}
+                    >
+                      {item.label}
+                    </span>
+                  </a>
+                  {!isLast && (
+                    <div className="relative w-px h-[48px] ml-[9px] my-1 bg-white/15">
+                      <div
+                        className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
+                        style={{
+                          transform: `scaleY(${(progresses[idx] ?? 0).toFixed(4)})`,
+                        }}
+                      />
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </nav>
+        </aside>
+
+        {/* Right Content Column */}
+        <div className="min-w-0 w-full space-y-28 md:space-y-36">
+          {/* ===== //01 STORY ===== */}
+          <div id="story" className="scroll-mt-28">
+            <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
+              Firewalls Block. ZeroDrift Enforces.
+            </div>
+            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-6 max-w-[820px]">
+              Compliance was built to record violations. We built ZeroDrift to
+              prevent them.
+            </h2>
+            <div className="space-y-4 text-[16.5px] leading-[1.62] text-white/60 max-w-[700px] mb-10">
+              <p>
+                Every regulated firm that got fined had a supervision system.
+                Those systems record the violation after the message has already
+                been sent.
+              </p>
+              <p>
+                AI changes the speed and surface area of the problem. Agents,
+                copilots, chatbots, and content systems generate thousands of
+                regulated communications across every business surface, in real
+                time.
+              </p>
+              <p>
+                Every regulated enterprise will need a way to govern what AI
+                says before it reaches the outside world. ZeroDrift is the
+                runtime that makes that possible.
+              </p>
+            </div>
+
+            {/* We Enforce Box */}
+            <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02] mb-12">
+              <div
+                className="rounded-[9px] border border-[#343434] bg-[#181818] p-7 md:p-9"
+                style={{
+                  backgroundImage:
+                    "radial-gradient(ellipse 65% 90% at 95% 50%, rgba(243,178,58,0.08) 0%, transparent 70%)",
+                }}
+              >
+                <div className="font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
+                  We Enforce
+                </div>
+                <h3 className="font-heading text-[28px] md:text-[34px] text-white font-normal mb-4">
+                  Firewalls block. ZeroDrift enforces.
+                </h3>
+                <p className="text-[15.5px] leading-[1.65] text-white/65 max-w-[760px]">
+                  You know what a firewall does: traffic in, traffic out, block
+                  or allow. ZeroDrift is that, for AI. Except we don&apos;t just
+                  block. We read every AI message against your policies and pass
+                  it, rewrite it, block it, or escalate it. Before it&apos;s
+                  sent. That&apos;s why we call it the Enforcement Runtime.
+                </p>
+              </div>
+            </div>
+
+            {/* Team pedigree logo bar */}
+            <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
+              <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] p-6">
+                <div className="font-label text-[10px] uppercase tracking-[0.08em] text-white/40 mb-5 text-center">
+                  Built by engineers &amp; operators from
+                </div>
+                <div className="grid grid-cols-2 sm:grid-cols-5 gap-6 items-center justify-items-center">
+                  {PEDIGREE_LOGOS.map((src) => (
+                    <img
+                      key={src}
+                      src={src}
+                      alt=""
+                      className="h-[24px] max-w-[116px] object-contain opacity-70 hover:opacity-100 transition-opacity brightness-0 invert"
+                    />
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* ===== //02 TEAM ===== */}
+          <div id="team" className="scroll-mt-28">
+            <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
+              Team
+            </div>
+            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-4">
+              The team building ZeroDrift.
+            </h2>
+            <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[600px] mb-10">
+              A focused team working at the intersection of AI, compliance,
+              security, and enterprise infrastructure.
+            </p>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {TEAM_MEMBERS.map((member) => (
+                <div
+                  key={member.name}
+                  className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex"
+                >
+                  <div className="w-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden flex flex-col">
+                    <div className="px-4 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
+                      ZeroDrift Team
+                    </div>
+                    <div className="aspect-[4/3.6] w-full bg-[#151515] overflow-hidden border-b border-[#2e2e2e]">
+                      <img
+                        src={member.photo}
+                        alt={member.name}
+                        className="w-full h-full object-cover object-top"
+                      />
+                    </div>
+                    <div className="p-5 flex-1 flex flex-col justify-between gap-4">
+                      <div>
+                        <div className="font-heading text-[22px] text-white leading-tight mb-1">
+                          {member.name}
+                        </div>
+                        <div className="font-label text-[11px] text-[#f3b23a] mb-3">
+                          {member.role}
+                        </div>
+                        <p className="font-label text-[11.5px] leading-[1.55] text-white/55">
+                          {member.bio}
+                        </p>
+                      </div>
+                      <a
+                        href="https://www.linkedin.com/"
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1.5 font-label text-[11px] uppercase tracking-[0.06em] text-white/45 hover:text-[#f3b23a] transition-colors w-fit"
+                      >
+                        <span>LinkedIn</span>
+                        <span>→</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* ===== //03 INVESTORS ===== */}
+          <div id="investors" className="scroll-mt-28">
+            <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
+              Investors
+            </div>
+            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10">
+              Backed by leading AI venture funds.
+            </h2>
+
+            <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+              <div className="rounded-[9px] border border-[#343434] bg-[#1a1a1a] grid grid-cols-2 sm:grid-cols-3 overflow-hidden">
+                {INVESTOR_LOGOS.map((src, idx) => (
+                  <div
+                    key={src}
+                    className={`h-[120px] p-6 border-[#2e2e2e] flex items-center justify-center border-b ${
+                      idx >= 6 ? "sm:border-b-0" : "sm:border-b"
+                    } ${(idx + 1) % 3 !== 0 ? "sm:border-r" : "sm:border-r-0"} ${
+                      idx % 2 === 0 ? "border-r sm:border-r-auto" : "border-r-0"
+                    }`}
+                  >
+                    <img
+                      src={src}
+                      alt=""
+                      className="max-h-[34px] max-w-[140px] object-contain opacity-80 hover:opacity-100 transition-opacity"
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          {/* ===== //04 CAREERS ===== */}
+          <div id="careers" className="scroll-mt-28">
+            <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
+              Careers · Open Roles
+            </div>
+            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10">
+              We&apos;re hiring in New York.
+            </h2>
+
+            <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+              <div className="rounded-[9px] border border-[#343434] bg-[#1a1a1a] divide-y divide-[#2e2e2e] overflow-hidden">
+                {OPEN_ROLES.map((role, idx) => {
+                  const isOpen = openRole === idx;
+                  return (
+                    <div key={role.title} className="bg-[#1a1a1a]">
+                      <button
+                        type="button"
+                        onClick={() => setOpenRole(isOpen ? null : idx)}
+                        className="w-full px-6 py-5 flex flex-wrap items-center justify-between gap-3 text-left hover:bg-white/[0.02] transition-colors"
+                      >
+                        <div className="flex items-center gap-3 min-w-0">
+                          <span className="text-[#f3b23a] font-label text-[12px]">
+                            →
+                          </span>
+                          <span className="font-heading text-[23px] text-white font-normal">
+                            {role.title}
+                          </span>
+                        </div>
+                        <div className="flex items-center gap-4 font-label text-[11.5px]">
+                          <span className="px-2.5 py-1 rounded-[4px] border border-white/10 text-white/55">
+                            {role.location}
+                          </span>
+                          <span className="text-[#f3b23a]">
+                            {isOpen ? "−" : "+"}
+                          </span>
+                        </div>
+                      </button>
+
+                      {isOpen && (
+                        <div className="px-6 pb-6 pt-1 border-t border-[#262626] bg-[#171717]">
+                          <p className="text-[14.5px] leading-[1.65] text-white/65 max-w-[760px] mt-4 mb-5">
+                            {role.summary}
+                          </p>
+                          <a
+                            href="mailto:careers@zerodrift.com"
+                            className="inline-flex items-center gap-2 px-4 py-2 rounded-[5px] border border-[#f3b23a]/40 bg-[#f3b23a]/10 hover:bg-[#f3b23a]/15 font-label text-[12px] text-[#f3b23a] transition-colors"
+                          >
+                            <span>Apply</span>
+                            <span>→</span>
+                          </a>
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
