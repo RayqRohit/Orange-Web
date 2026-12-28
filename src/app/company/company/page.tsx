@@ -15,82 +15,124 @@ export default function CompanyPage() {
     <main className="min-h-screen w-full bg-[#222222] text-white overflow-x-clip">
       <Navbar />
 
-      {/* ===== HERO ===== */}
+      {/* ===== HERO (Exact /platform/guard 5-track hairline grid — no video) ===== */}
       <div className="relative w-full bg-[#222222] px-2 pt-2">
-        <section className="relative w-full rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06]">
+        <section className="relative w-full min-h-[calc(100vh-16px)] rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] flex flex-col">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1abf36350b6a58ab912002_cc52d4965b4b66b46714c5827d7b515c_hero-bg.jpg"
+              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a79a0d8ef73f18d36a78086_zerodrift-hero.webp"
               alt=""
-              className="w-full h-full object-cover object-center opacity-100"
+              className="w-full h-full object-cover object-left-bottom opacity-95"
             />
             <div
               className="absolute inset-0"
               style={{
                 background:
-                  "linear-gradient(180deg, rgba(16,16,16,0.12) 0%, rgba(16,16,16,0.38) 70%, rgba(20,20,20,0.72) 100%)",
+                  "linear-gradient(180deg, rgba(16,16,16,0.32) 0%, rgba(16,16,16,0.18) 55%, rgba(16,16,16,0.52) 100%)",
               }}
             />
           </div>
 
-          <div className="relative z-10 w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[540px] md:min-h-[660px]">
-            <div className="hidden lg:block" />
-            <div className="hidden lg:block border-x border-white/[0.08]" />
-            <div className="flex flex-col justify-end px-6 md:px-10 pb-14 md:pb-18 pt-44 md:pt-56">
+          <div className="relative z-10 w-full flex-1 grid grid-cols-1 lg:grid-cols-[33.5%_16px_1fr_16px_260px] lg:grid-rows-[270px_16px_1fr_16px_minmax(190px,auto)]">
+            {/* Row 1: Top spacer under navbar */}
+            <div className="hidden lg:block h-[270px] border-b border-white/[0.08]" />
+            <div className="hidden lg:block h-[270px] border-x border-b border-white/[0.08]" />
+            <div className="hidden lg:block h-[270px] border-b border-white/[0.08]" />
+            <div className="hidden lg:block h-[270px] border-x border-b border-white/[0.08]" />
+            <div className="hidden lg:block h-[270px] border-b border-white/[0.08]" />
+
+            {/* Row 2: 16px horizontal hairline track */}
+            <div className="hidden lg:block lg:col-span-5 h-[16px] border-b border-white/[0.08]" />
+
+            {/* Row 3 Left (spanning Title + Description rows): Company Info Card (NO video) */}
+            <div className="lg:row-span-3 p-4 lg:p-5 flex items-stretch pt-28 lg:pt-5">
+              <div className="w-full rounded-[10px] border border-white/[0.12] bg-[#161616]/85 backdrop-blur-md p-6 flex flex-col justify-between gap-6">
+                <div>
+                  <div className="font-label text-[10px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
+                    // ZeroDrift
+                  </div>
+                  <div className="font-heading text-[26px] leading-[1.15] text-white font-normal mb-5">
+                    Enforcement before delivery.
+                  </div>
+                  <div className="space-y-3 border-t border-white/[0.08] pt-5 font-label text-[12px]">
+                    <div className="flex items-start gap-2.5 text-white/80">
+                      <span className="text-[#f3b23a]">→</span>
+                      <span>Enforcement before delivery.</span>
+                    </div>
+                    <div className="flex items-start gap-2.5 text-white/80">
+                      <span className="text-[#f3b23a]">→</span>
+                      <span>Trust at enterprise scale.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="border-t border-white/[0.08] pt-4 grid grid-cols-2 gap-4 font-label">
+                  <div>
+                    <span className="text-white/40 block text-[9.5px] uppercase tracking-[0.07em] mb-1">
+                      Headquarters
+                    </span>
+                    <span className="text-[12px] text-white/90">
+                      4 World Trade Center, NY
+                    </span>
+                  </div>
+                  <div>
+                    <span className="text-white/40 block text-[9.5px] uppercase tracking-[0.07em] mb-1">
+                      Founded
+                    </span>
+                    <span className="text-[12px] text-white/90">2026</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Vertical 16px hairline gutter */}
+            <div className="hidden lg:block lg:row-span-3 border-x border-white/[0.08]" />
+
+            {/* Row 3 Right: Eyebrow + H1 Title */}
+            <div className="lg:col-span-3 px-6 md:px-10 py-10 lg:py-14 flex flex-col justify-center border-b border-white/[0.08]">
               <div className="font-label text-[11px] font-medium uppercase tracking-[0.08em] text-[#ff7114] mb-3">
                 Company
               </div>
-              <h1 className="font-heading text-[48px] sm:text-[62px] md:text-[74px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[920px] mb-5">
-                We are building the Enforcement Runtime for AI.
+              <h1 className="font-heading text-[46px] sm:text-[60px] md:text-[72px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[820px]">
+                We are building the
+                <br />
+                Enforcement Runtime for AI.
               </h1>
-              <p className="text-[17px] leading-[1.6] text-white/75 max-w-[660px] mb-8">
+            </div>
+
+            {/* Row 4 Right: 16px horizontal track */}
+            <div className="hidden lg:block lg:col-span-3 h-[16px] border-b border-white/[0.08]" />
+
+            {/* Row 5 Middle: Description */}
+            <div className="px-6 md:px-10 py-8 lg:py-10 flex items-center">
+              <p className="text-[16px] leading-[1.6] text-white/70 max-w-[540px]">
                 AI is becoming the voice of every regulated enterprise.
                 ZeroDrift is the enforcement runtime that decides what AI says
                 before it reaches customers, employees, regulators, and the
                 public.
               </p>
+            </div>
 
-              <div className="flex flex-wrap items-center gap-3 mb-10">
-                <Link
-                  href="/#contact"
-                  className="group inline-flex items-center gap-2.5 h-[48px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14.5px] font-medium transition-colors"
-                >
-                  <span>Get a Demo</span>
-                  <span className="transition-transform group-hover:translate-x-0.5">
-                    →
-                  </span>
-                </Link>
-                <a
-                  href="#careers"
-                  className="inline-flex items-center gap-2.5 h-[48px] px-6 rounded-[4px] border border-white/20 bg-black/40 hover:bg-white/10 text-white text-[14.5px] font-medium transition-colors"
-                >
-                  <span>View Open Roles</span>
-                </a>
-              </div>
+            {/* Vertical 16px gutter */}
+            <div className="hidden lg:block border-x border-white/[0.08]" />
 
-              {/* Meta bar */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 max-w-[920px] font-label text-[11.5px]">
-                <div className="px-4 py-3 rounded-[6px] border border-white/10 bg-black/35 backdrop-blur-sm text-white/80">
-                  <span className="text-[#f3b23a] mr-1.5">→</span>
-                  Enforcement before delivery.
-                </div>
-                <div className="px-4 py-3 rounded-[6px] border border-white/10 bg-black/35 backdrop-blur-sm text-white/80">
-                  <span className="text-[#f3b23a] mr-1.5">→</span>
-                  Trust at enterprise scale.
-                </div>
-                <div className="px-4 py-3 rounded-[6px] border border-white/10 bg-black/35 backdrop-blur-sm text-white/75">
-                  <span className="text-white/40 block text-[9.5px] uppercase tracking-[0.06em]">
-                    Headquarters
-                  </span>
-                  4 World Trade Center, NY
-                </div>
-                <div className="px-4 py-3 rounded-[6px] border border-white/10 bg-black/35 backdrop-blur-sm text-white/75">
-                  <span className="text-white/40 block text-[9.5px] uppercase tracking-[0.06em]">
-                    Founded
-                  </span>
-                  2026
-                </div>
-              </div>
+            {/* Row 5 Right: CTA Buttons */}
+            <div className="px-6 pb-10 lg:px-6 lg:py-10 flex flex-col items-start lg:items-center justify-center gap-3">
+              <Link
+                href="/#contact"
+                className="group w-full max-w-[200px] inline-flex items-center justify-center gap-3 h-[50px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14.5px] font-medium transition-colors"
+              >
+                <span>Get a Demo</span>
+                <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-[#ff7114] text-[11px] transition-transform duration-200 group-hover:translate-x-0.5">
+                  →
+                </span>
+              </Link>
+              <a
+                href="#careers"
+                className="w-full max-w-[200px] inline-flex items-center justify-center h-[44px] px-6 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium transition-colors"
+              >
+                View Open Roles
+              </a>
             </div>
           </div>
         </section>
