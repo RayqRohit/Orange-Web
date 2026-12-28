@@ -99,8 +99,7 @@ const ARTICLES: Article[] = [
     title: "Why ZeroDrift Built a Specialized SLM for AI Enforcement",
     excerpt:
       "Anchor is ZeroDrift's small language model for compliance enforcement. Here's why we chose an SLM, and how post-training shapes the model.",
-    thumbnail:
-      "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc5615b547e994408f46c8_6acd1c45c197405295cbe7d4_zerodrift-blog-anchor.jpg",
+    thumbnail: "/images/slm-cover.jpg",
   },
   {
     slug: "introducing-guard-for-agents",
@@ -171,15 +170,18 @@ export default function ResourcesContent() {
       <div className="max-w-[1380px] mx-auto space-y-16 md:space-y-20">
         {/* ===== FEATURED ARTICLE (Exact borderless split reference) ===== */}
         <div className="grid grid-cols-1 lg:grid-cols-[1.02fr_1fr] gap-8 lg:gap-14 items-center">
-          <div className="p-[6px] rounded-[16px] border border-white/[0.08] bg-white/[0.02]">
+          <Link
+            href={`/resources/${featured.slug}`}
+            className="group p-[6px] rounded-[16px] border border-white/[0.08] bg-white/[0.02] block"
+          >
             <div className="aspect-[16/10.5] w-full rounded-[11px] overflow-hidden border border-white/[0.08] bg-[#141414]">
               <img
                 src={featured.thumbnail}
                 alt={featured.title}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
               />
             </div>
-          </div>
+          </Link>
 
           <div className="flex flex-col justify-center">
             <div className="flex flex-wrap items-center gap-3 font-label text-[11px] uppercase tracking-[0.06em] mb-4">
@@ -188,21 +190,26 @@ export default function ResourcesContent() {
               <span className="text-white/40">// {featured.readTime}</span>
             </div>
             <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[46px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[520px]">
-              {featured.title}
+              <Link
+                href={`/resources/${featured.slug}`}
+                className="hover:text-[#f3b23a] transition-colors"
+              >
+                {featured.title}
+              </Link>
             </h2>
             <p className="text-[16px] leading-[1.6] text-white/60 mb-8 max-w-[500px]">
               {featured.excerpt}
             </p>
             <div>
-              <a
-                href="#latest"
+              <Link
+                href={`/resources/${featured.slug}`}
                 className="group inline-flex items-center gap-3 h-[48px] px-6 rounded-[6px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14.5px] font-medium transition-colors"
               >
                 <span>Read more</span>
                 <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-white text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>
-              </a>
+              </Link>
             </div>
           </div>
         </div>
@@ -218,7 +225,7 @@ export default function ResourcesContent() {
             {
               title: "Regulatory Library",
               desc: "13 rulepacks, built and maintained by ZeroDrift. Activate one in Policy.",
-              href: "/platform/policy",
+              href: "/regulatory-library/overview",
             },
           ].map((card) => (
             <Link
@@ -309,11 +316,12 @@ export default function ResourcesContent() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {filtered.map((art) => (
-              <div
+              <Link
                 key={art.slug}
-                className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex"
+                href={`/resources/${art.slug}`}
+                className="group p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex cursor-pointer"
               >
-                <article className="group w-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] hover:border-white/[0.14] transition-colors overflow-hidden flex flex-col">
+                <article className="w-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] group-hover:border-[#f3b23a]/40 transition-colors overflow-hidden flex flex-col">
                   <div className="aspect-[16/9.5] w-full bg-[#141414] overflow-hidden border-b border-[#2e2e2e]">
                     <img
                       src={art.thumbnail}
@@ -330,7 +338,7 @@ export default function ResourcesContent() {
                         <span className="text-white/35">// {art.date}</span>
                         <span className="text-white/35">// {art.readTime}</span>
                       </div>
-                      <h3 className="font-heading text-[21px] leading-[1.2] text-white font-normal mb-2.5">
+                      <h3 className="font-heading text-[21px] leading-[1.2] text-white group-hover:text-[#f3b23a] transition-colors font-normal mb-2.5">
                         {art.title}
                       </h3>
                       <p className="text-[13.5px] leading-[1.55] text-white/55">
@@ -339,7 +347,7 @@ export default function ResourcesContent() {
                     </div>
                   </div>
                 </article>
-              </div>
+              </Link>
             ))}
           </div>
           {filtered.length === 0 && (

@@ -23,28 +23,43 @@
         "text": "Anchor Redact is a new model in the Anchor family. You send it text, and it sends the same text back with personal and sensitive data removed, along with a count of what it took out. Anchor 3.0 checks what AI writes, and Anchor Redact cleans what AI reads."
       },
       {
+        "tag": "iframe",
+        "src": "https://www.youtube.com/embed/cGPlbqGScaE",
+        "caption": ""
+      },
+      {
         "tag": "h2",
         "text": "What it does"
       },
       {
         "tag": "li",
-        "text": "Removes five kinds of data. Names, emails, phone numbers, addresses and account numbers."
+        "lead": "Removes five kinds of data.",
+        "text": "Names, emails, phone numbers, addresses and account numbers."
       },
       {
         "tag": "li",
-        "text": "Keeps the meaning. Each item can be replaced with a label, masked or removed, so the text still makes sense to a person or a model."
+        "lead": "Keeps the meaning.",
+        "text": "Each item can be replaced with a label, masked or removed, so the text still makes sense to a person or a model."
       },
       {
         "tag": "li",
-        "text": "Understands context. It reads the words around each item and checks numbers such as card numbers, which helps it find things simple pattern matching misses."
+        "lead": "Understands context.",
+        "text": "It reads the words around each item and checks numbers such as card numbers, which helps it find things simple pattern matching misses."
       },
       {
         "tag": "li",
-        "text": "Protects what you send. It runs on ZeroDrift’s own infrastructure, so your text never goes to a third-party AI provider. Text sent in real time is not stored, and the removed values are never sent back."
+        "lead": "Protects what you send.",
+        "text": "It runs on ZeroDrift’s own infrastructure, so your text never goes to a third-party AI provider. Text sent in real time is not stored, and the removed values are never sent back."
       },
       {
         "tag": "li",
-        "text": "Simple to add. It is one API call from any app, agent or workflow."
+        "lead": "Simple to add.",
+        "text": "It is one API call from any app, agent or workflow."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b1133ae73ddcf37c6427eec_a4789080.png",
+        "caption": "The same message before and after Anchor Redact."
       },
       {
         "tag": "h2",
@@ -52,19 +67,28 @@
       },
       {
         "tag": "li",
-        "text": "AI and engineering teams can clean prompts and documents before they reach a model."
+        "lead": "AI and engineering teams",
+        "text": "can clean prompts and documents before they reach a model."
       },
       {
         "tag": "li",
-        "text": "Data teams can prepare real conversations for training and analysis."
+        "lead": "Data teams",
+        "text": "can prepare real conversations for training and analysis."
       },
       {
         "tag": "li",
-        "text": "Support and operations can share tickets and transcripts with partners after the personal details are removed."
+        "lead": "Support and operations",
+        "text": "can share tickets and transcripts with partners after the personal details are removed."
       },
       {
         "tag": "li",
-        "text": "Security and compliance get one consistent way to remove sensitive data across the company."
+        "lead": "Security and compliance",
+        "text": "get one consistent way to remove sensitive data across the company."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b1133ae73ddcf37c6427ee9_3603d62c.png",
+        "caption": "The five kinds of data Anchor Redact removes."
       },
       {
         "tag": "p",
@@ -116,11 +140,8 @@
         "text": "Here's that question made concrete. An agent drafts a client email:"
       },
       {
-        "tag": "p",
-        "text": "Original:"
-      },
-      {
-        "tag": "p",
+        "tag": "quote",
+        "label": "Original:",
         "text": "“This investment is guaranteed to return 12% annually.”"
       },
       {
@@ -128,11 +149,8 @@
         "text": "Before it ever reaches an inbox, ZeroDrift flags the promissory claim, rewrites it, and shows the diff:"
       },
       {
-        "tag": "p",
-        "text": "Corrected:"
-      },
-      {
-        "tag": "p",
+        "tag": "quote",
+        "label": "Corrected:",
         "text": "““This investment has historically performed well, though past performance doesn't guarantee future returns.\"”"
       },
       {
@@ -169,15 +187,18 @@
       },
       {
         "tag": "p",
-        "text": "Policy defines what's allowed, Anchor is our model that decides whether content violates it, Guard enforces at the point of contact, and Command shows the result. Every decision carries the rule that fired and the reasoning behind it. Checks return in milliseconds, and everything the console does is available over ZeroDrift's API."
+        "lead": "Policy",
+        "text": "defines what's allowed, Anchor is our model that decides whether content violates it, Guard enforces at the point of contact, and Command shows the result. Every decision carries the rule that fired and the reasoning behind it. Checks return in milliseconds, and everything the console does is available over ZeroDrift's API."
       },
       {
         "tag": "p",
-        "text": "Policy Studio turns a policy document into a proposed set of enforceable rules: Keyword, Disclosure Check, or AI-Assisted. An admin reviews and activates them. Built-in rulepacks for securities, banking, insurance, and digital-asset regulations, with more added continuously; a firm's own rules layer on top as a Rule Pack."
+        "lead": "Policy Studio",
+        "text": "turns a policy document into a proposed set of enforceable rules: Keyword, Disclosure Check, or AI-Assisted. An admin reviews and activates them. Built-in rulepacks for securities, banking, insurance, and digital-asset regulations, with more added continuously; a firm's own rules layer on top as a Rule Pack."
       },
       {
         "tag": "p",
-        "text": "Restricted Lists catch the secrets only your firm would recognize, like deal codenames, restricted trading lists, and confidential client names. They match variants and aliases, and never silently overwrite an analyst's correction."
+        "lead": "Restricted Lists",
+        "text": "catch the secrets only your firm would recognize, like deal codenames, restricted trading lists, and confidential client names. They match variants and aliases, and never silently overwrite an analyst's correction."
       },
       {
         "tag": "p",
@@ -216,36 +237,9 @@
         "text": "The Sandbox and the API run the same check. Submit a message for validation:"
       },
       {
-        "tag": "p",
-        "text": "Code"
-      },
-      {
-        "tag": "p",
-        "text": "curl https://api.zerodrift.com/v1/checks \\"
-      },
-      {
-        "tag": "p",
-        "text": "-H \"x-api-key: $ZERODRIFT_API_KEY\" \\"
-      },
-      {
-        "tag": "p",
-        "text": "-H \"Content-Type: application/json\" \\"
-      },
-      {
-        "tag": "p",
-        "text": "-d '{"
-      },
-      {
-        "tag": "p",
-        "text": "\"email_text\" : \"Sell before the official press release drops on Tuesday.\","
-      },
-      {
-        "tag": "p",
-        "text": "\"metadata\" : {\"audience_hint\": \"retail_US\", \"jurisdiction\": \"US\"}"
-      },
-      {
-        "tag": "p",
-        "text": "}'"
+        "tag": "codeblock",
+        "label": "Code",
+        "text": "curl https://api.zerodrift.com/v1/checks \\\n-H \"x-api-key: $ZERODRIFT_API_KEY\" \\\n-H \"Content-Type: application/json\" \\\n-d '{\n\"email_text\": \"Sell before the official press release drops on Tuesday.\",\n\"metadata\": {\"audience_hint\": \"retail_US\", \"jurisdiction\": \"US\"}\n}'"
       },
       {
         "tag": "p",
@@ -256,76 +250,9 @@
         "text": "That returns a job_id you poll for the result:"
       },
       {
-        "tag": "p",
-        "text": "Code"
-      },
-      {
-        "tag": "p",
-        "text": "{"
-      },
-      {
-        "tag": "p",
-        "text": "\"result\" : {"
-      },
-      {
-        "tag": "p",
-        "text": "\"overall_status\" : \"do not send\","
-      },
-      {
-        "tag": "p",
-        "text": "\"violations\" : ["
-      },
-      {
-        "tag": "p",
-        "text": "{"
-      },
-      {
-        "tag": "p",
-        "text": "\"signal_name\" : \"Material Non-Public Information (AI)\","
-      },
-      {
-        "tag": "p",
-        "text": "\"severity\" : \"Critical\","
-      },
-      {
-        "tag": "p",
-        "text": "\"quote\" : \"Sell before the official press release drops on Tuesday.\","
-      },
-      {
-        "tag": "p",
-        "text": "\"reasoning\" : \"This is an explicit trading instruction predicated entirely on MNPI.\","
-      },
-      {
-        "tag": "p",
-        "text": "\"fix\" : {"
-      },
-      {
-        "tag": "p",
-        "text": "\"suggested_text\" : \"Remove this sentence entirely. Trading recommendations must never be based on material non-public information.\","
-      },
-      {
-        "tag": "p",
-        "text": "\"fix_note\" : \"May contain material non-public information (MNPI). Violation of SEC Rule 10b-5 and FINRA Rule 2010.\""
-      },
-      {
-        "tag": "p",
-        "text": "}"
-      },
-      {
-        "tag": "p",
-        "text": "}"
-      },
-      {
-        "tag": "p",
-        "text": "]"
-      },
-      {
-        "tag": "p",
-        "text": "}"
-      },
-      {
-        "tag": "p",
-        "text": "}"
+        "tag": "codeblock",
+        "label": "Code",
+        "text": "{\n\"result\": {\n\"overall_status\": \"do not send\",\n\"violations\": [\n{\n\"signal_name\": \"Material Non-Public Information (AI)\",\n\"severity\": \"Critical\",\n\"quote\": \"Sell before the official press release drops on Tuesday.\",\n\"reasoning\": \"This is an explicit trading instruction predicated entirely on MNPI.\",\n\"fix\": {\n\"suggested_text\": \"Remove this sentence entirely. Trading recommendations must never be based on material non-public information.\",\n\"fix_note\": \"May contain material non-public information (MNPI). Violation of SEC Rule 10b-5 and FINRA Rule 2010.\"\n}\n}\n]\n}\n}"
       },
       {
         "tag": "p",
@@ -445,36 +372,9 @@
         "text": "The whole integration is a single POST to our validation endpoint — no infrastructure to stand up, no batch job to schedule. Call it inline in the same request path as your agent's response, and it's fast enough to sit there."
       },
       {
-        "tag": "p",
-        "text": "Code"
-      },
-      {
-        "tag": "p",
-        "text": "POST https://api.zerodrift.ai/api/v3/content/validate \\"
-      },
-      {
-        "tag": "p",
-        "text": "x-api-key: \"YOUR KEY\""
-      },
-      {
-        "tag": "p",
-        "text": "{"
-      },
-      {
-        "tag": "p",
-        "text": "\"email_text\" : \"Guaranteed 15% returns, no risk. Act now!\","
-      },
-      {
-        "tag": "p",
-        "text": "\"mode\" \"sync\","
-      },
-      {
-        "tag": "p",
-        "text": "\"model_engine\" \"anchor_3_0\""
-      },
-      {
-        "tag": "p",
-        "text": "}"
+        "tag": "codeblock",
+        "label": "Code",
+        "text": "POST https://api.zerodrift.ai/api/v3/content/validate \\\nx-api-key: \"YOUR KEY\"\n{\n\"email_text\": \"Guaranteed 15% returns, no risk. Act now!\",\n\"mode\"\"sync\",\n\"model_engine\"\"anchor_3_0\"\n}"
       },
       {
         "tag": "p",
@@ -550,32 +450,47 @@
         "text": "ZeroDrift Audit checks the messages your company has already sent against the regulations you follow and your own company policies. You pick a source and a time period, and it comes back with a clear report and a short list of what to do next."
       },
       {
+        "tag": "iframe",
+        "src": "https://www.youtube.com/embed/l3UWVuxlKFA",
+        "caption": ""
+      },
+      {
         "tag": "h2",
         "text": "What it does"
       },
       {
         "tag": "li",
-        "text": "Works with what you already use. Audit Gmail, Slack or any file export."
+        "lead": "Works with what you already use.",
+        "text": "Audit Gmail, Slack or any file export."
       },
       {
         "tag": "li",
-        "text": "Runs itself. Choose the time period and the rules to check against, then start it."
+        "lead": "Runs itself.",
+        "text": "Choose the time period and the rules to check against, then start it."
       },
       {
         "tag": "li",
-        "text": "Starts with the good news. The report opens with how much was cleared, then shows what needs attention."
+        "lead": "Starts with the good news.",
+        "text": "The report opens with how much was cleared, then shows what needs attention."
       },
       {
         "tag": "li",
-        "text": "Finds what repeats. See the scripts and templates behind most alerts, so one fix clears many messages."
+        "lead": "Finds what repeats.",
+        "text": "See the scripts and templates behind most alerts, so one fix clears many messages."
       },
       {
         "tag": "li",
-        "text": "Tells you what to do next. Every audit ends with a short action plan, plus an Excel workbook and a PDF to share."
+        "lead": "Tells you what to do next.",
+        "text": "Every audit ends with a short action plan, plus an Excel workbook and a PDF to share."
       },
       {
         "tag": "p",
         "text": "Developers can run the same checks on thousands of messages or documents at once with the new Batch API."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b1838fd63c4789e4f121ce6_a14e09d1.png",
+        "caption": "Setting up an audit: pick a source, a time period and the rules to check against."
       },
       {
         "tag": "h2",
@@ -583,19 +498,28 @@
       },
       {
         "tag": "li",
-        "text": "Compliance and security can get a clear baseline and track it with every new audit."
+        "lead": "Compliance and security",
+        "text": "can get a clear baseline and track it with every new audit."
       },
       {
         "tag": "li",
-        "text": "Sales and support leaders can find the scripts behind repeat issues and fix the wording once."
+        "lead": "Sales and support leaders",
+        "text": "can find the scripts behind repeat issues and fix the wording once."
       },
       {
         "tag": "li",
-        "text": "People and training teams can build training from real examples."
+        "lead": "People and training teams",
+        "text": "can build training from real examples."
       },
       {
         "tag": "li",
-        "text": "AI teams can use the findings to improve the instructions their assistants follow."
+        "lead": "AI teams",
+        "text": "can use the findings to improve the instructions their assistants follow."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b1838fd63c4789e4f121ce9_f9e0b70b.png",
+        "caption": "The audit summary shows what was cleared first, then the key findings."
       },
       {
         "tag": "h2",
@@ -622,6 +546,11 @@
         "text": "Run your first audit and share the report."
       },
       {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b1838fd63c4789e4f121cec_705cd2fd.png",
+        "caption": "Every audit ends with a short action plan."
+      },
+      {
         "tag": "p",
         "text": "Every new customer starts with a 30-day free trial. Book a demo to turn it on for your team."
       }
@@ -636,7 +565,8 @@
     "blocks": [
       {
         "tag": "p",
-        "text": "By Kumesh Aroomoogan · November 17, 2026"
+        "lead": "By Kumesh Aroomoogan",
+        "text": "· November 17, 2026"
       },
       {
         "tag": "p",
@@ -655,28 +585,43 @@
         "text": "ZeroDrift for ChatGPT and Codex is one plugin that works inside both. It checks what ChatGPT and Codex write against the regulations you follow and your own company policies, before the work goes out. Your team keeps working the way it does today, and the rules come along with them."
       },
       {
+        "tag": "iframe",
+        "src": "https://www.youtube.com/embed/WuCllIGE8Yc",
+        "caption": ""
+      },
+      {
         "tag": "h2",
         "text": "What it does"
       },
       {
         "tag": "li",
-        "text": "Checks every draft where the work happens. ChatGPT and Codex check their drafts with ZeroDrift in the same conversation, so there is nothing to copy into another tool."
+        "lead": "Checks every draft where the work happens.",
+        "text": "ChatGPT and Codex check their drafts with ZeroDrift in the same conversation, so there is nothing to copy into another tool."
       },
       {
         "tag": "li",
-        "text": "Shows what to fix and why. Each flagged line comes with the rule it breaks and how serious it is. The assistant rewrites it and checks again until it passes."
+        "lead": "Shows what to fix and why.",
+        "text": "Each flagged line comes with the rule it breaks and how serious it is. The assistant rewrites it and checks again until it passes."
       },
       {
         "tag": "li",
-        "text": "Runs on your rules. Turn on the regulations for your industry and add your own policies, like refund terms, pricing and brand guidelines."
+        "lead": "Runs on your rules.",
+        "text": "Turn on the regulations for your industry and add your own policies, like refund terms, pricing and brand guidelines."
       },
       {
         "tag": "li",
-        "text": "Stops risky emails in Codex. With ZeroDrift hooks turned on, emails Codex sends through Gmail are checked first, and a blocked message does not go out."
+        "lead": "Stops risky emails in Codex.",
+        "text": "With ZeroDrift hooks turned on, emails Codex sends through Gmail are checked first, and a blocked message does not go out."
       },
       {
         "tag": "li",
-        "text": "Covers the whole company. An admin turns it on once for every team, and every check is saved in one place for compliance."
+        "lead": "Covers the whole company.",
+        "text": "An admin turns it on once for every team, and every check is saved in one place for compliance."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc48fe0cbb775748edf073_6afc48b275bafd4e2ed89bd4_zerodrift-chatgpt-codex-1-chatgpt.png",
+        "caption": "ZeroDrift flags four issues in a draft email, right inside ChatGPT."
       },
       {
         "tag": "h2",
@@ -684,19 +629,28 @@
       },
       {
         "tag": "li",
-        "text": "Sales can send follow-ups and proposals that are checked against approved pricing and promises."
+        "lead": "Sales",
+        "text": "can send follow-ups and proposals that are checked against approved pricing and promises."
       },
       {
         "tag": "li",
-        "text": "Support can answer customers faster, with replies checked against your refund, privacy and product policies."
+        "lead": "Support",
+        "text": "can answer customers faster, with replies checked against your refund, privacy and product policies."
       },
       {
         "tag": "li",
-        "text": "Marketing can write emails, texts and social posts that are checked against the rules for each channel."
+        "lead": "Marketing",
+        "text": "can write emails, texts and social posts that are checked against the rules for each channel."
       },
       {
         "tag": "li",
-        "text": "Engineering can ship customer-facing copy with Codex, checked before the pull request opens."
+        "lead": "Engineering",
+        "text": "can ship customer-facing copy with Codex, checked before the pull request opens."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc48fe0cbb775748edf070_6afc48b23168b077b2ed760b_zerodrift-chatgpt-codex-2-codex.png",
+        "caption": "Codex rewrites a promotional text message, ZeroDrift passes it, and the pull request opens."
       },
       {
         "tag": "p",
@@ -727,6 +681,11 @@
         "text": "Your team keeps working in ChatGPT and Codex, now with ZeroDrift checking their drafts."
       },
       {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc48fe0cbb775748edf06d_6afc48b39ac17527b26feac6_zerodrift-chatgpt-codex-3-workspace.png",
+        "caption": "One switch turns ZeroDrift on for the whole workspace."
+      },
+      {
         "tag": "p",
         "text": "Every new customer starts with a 30-day free trial. Book a demo to turn it on for your team. The setup guide is in our docs: ChatGPT and Codex plugin setup guide ."
       }
@@ -741,7 +700,8 @@
     "blocks": [
       {
         "tag": "p",
-        "text": "By Kumesh Aroomoogan  ·  December 1, 2026"
+        "lead": "By Kumesh Aroomoogan",
+        "text": "·  December 1, 2026"
       },
       {
         "tag": "p",
@@ -760,28 +720,43 @@
         "text": "ZeroDrift for Claude is a plugin that works in Claude, Cowork and Claude Code. It checks what Claude writes against the regulations you follow and your own company policies while the work is being done, so problems are fixed before anything goes out."
       },
       {
+        "tag": "iframe",
+        "src": "https://www.youtube.com/embed/_-zTMumHRbc",
+        "caption": ""
+      },
+      {
         "tag": "h2",
         "text": "What it does"
       },
       {
         "tag": "li",
-        "text": "Checks while Claude writes. Emails, messages, documents, slides and code are checked in the same conversation, so there is nothing to copy into another tool."
+        "lead": "Checks while Claude writes.",
+        "text": "Emails, messages, documents, slides and code are checked in the same conversation, so there is nothing to copy into another tool."
       },
       {
         "tag": "li",
-        "text": "Shows what changed and why. When a line breaks a rule, Claude rewrites it and shows the change next to the draft."
+        "lead": "Shows what changed and why.",
+        "text": "When a line breaks a rule, Claude rewrites it and shows the change next to the draft."
       },
       {
         "tag": "li",
-        "text": "Makes the check automatic. In Cowork and Claude Code, hooks can require a ZeroDrift check every time content is produced."
+        "lead": "Makes the check automatic.",
+        "text": "In Cowork and Claude Code, hooks can require a ZeroDrift check every time content is produced."
       },
       {
         "tag": "li",
-        "text": "Runs on your rules. Turn on the regulations for your industry and add your own policies, like refund terms, pricing and brand guidelines."
+        "lead": "Runs on your rules.",
+        "text": "Turn on the regulations for your industry and add your own policies, like refund terms, pricing and brand guidelines."
       },
       {
         "tag": "li",
-        "text": "Covers the whole company. An admin turns it on once for everyone, and every check is saved in one place for compliance."
+        "lead": "Covers the whole company.",
+        "text": "An admin turns it on once for everyone, and every check is saved in one place for compliance."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6aff130c609b04fd677bbb3c_6aff12e15c5bcc58754cb7b5_zerodrift-claude-1-email.png",
+        "caption": "Claude drafts a client email with ZeroDrift built in and shows the one line it rewrote."
       },
       {
         "tag": "h2",
@@ -789,19 +764,28 @@
       },
       {
         "tag": "li",
-        "text": "Sales and account teams can send call recaps and proposals that are checked against what the company can promise."
+        "lead": "Sales and account teams",
+        "text": "can send call recaps and proposals that are checked against what the company can promise."
       },
       {
         "tag": "li",
-        "text": "Support and operations can post updates that are checked for customer personal details before they are shared."
+        "lead": "Support and operations",
+        "text": "can post updates that are checked for customer personal details before they are shared."
       },
       {
         "tag": "li",
-        "text": "Marketing can build slides and campaigns with every claim checked against your rules."
+        "lead": "Marketing",
+        "text": "can build slides and campaigns with every claim checked against your rules."
       },
       {
         "tag": "li",
-        "text": "Engineering can ship customer-facing copy with Claude Code, checked before the change is made."
+        "lead": "Engineering",
+        "text": "can ship customer-facing copy with Claude Code, checked before the change is made."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6aff130c609b04fd677bbb42_6aff12e1f7425a1fdd4b6bd7_zerodrift-claude-2-claude-code.png",
+        "caption": "Claude Code adds a fee note to a checkout page, with the customer-facing line checked first."
       },
       {
         "tag": "h2",
@@ -826,6 +810,11 @@
       {
         "tag": "li",
         "text": "Your team keeps working in Claude, now with ZeroDrift checking what it writes."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6aff130c609b04fd677bbb3f_6aff12e14c7d3c3803a69785_zerodrift-claude-3-admin.png",
+        "caption": "An admin turns ZeroDrift on for everyone in the organization."
       },
       {
         "tag": "p",
@@ -857,8 +846,18 @@
         "text": "ZeroDrift for Google Workspace checks what your team writes in Gmail, Docs, Slides and Sheets as they write it, and it checks the files already in Drive. A risky line gets underlined, a better version is one click away, and when Gemini writes the draft, your rules are already applied."
       },
       {
+        "tag": "iframe",
+        "src": "https://www.youtube.com/embed/WDBcWkhjB8A",
+        "caption": ""
+      },
+      {
         "tag": "h2",
         "text": "Everywhere your team works"
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b211b4c3e38dda983d0ce9f_team-google-.png",
+        "caption": "Gmail · Docs · Slides · Sheets · Drive · Gemini"
       },
       {
         "tag": "p",
@@ -873,12 +872,22 @@
         "text": "Risky lines are underlined as you type, with a fix one click away, so every customer email is right before you hit send."
       },
       {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f9515_789127e0.png",
+        "caption": "ZeroDrift flags two lines in a customer email and offers a fix for each."
+      },
+      {
         "tag": "h3",
         "text": "Docs"
       },
       {
         "tag": "p",
         "text": "Launch posts, proposals and policies are checked while you write, with each suggestion in the ZeroDrift Guard panel beside the page."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f9518_980fdb5e.png",
+        "caption": "The ZeroDrift Guard panel in Google Docs, with a suggested fix for each line."
       },
       {
         "tag": "h3",
@@ -889,12 +898,22 @@
         "text": "Every claim on every slide is checked against your own policies, like how you describe security or quote customer numbers."
       },
       {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f951b_b66ef328.png",
+        "caption": "A sales slide with two claims flagged against the company’s own policies."
+      },
+      {
         "tag": "h3",
         "text": "Sheets"
       },
       {
         "tag": "p",
         "text": "Each row of a text or email campaign gets its own status, so a whole send is checked and cleared in one place."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f9524_1735af09.png",
+        "caption": "A text campaign in Sheets with a ZeroDrift status on every row."
       },
       {
         "tag": "h3",
@@ -905,6 +924,11 @@
         "text": "Point ZeroDrift at a folder and see which files are clear and which need a look."
       },
       {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f951e_fa44caa9.png",
+        "caption": "A shared drive after a folder check, with the clear files and the few to review."
+      },
+      {
         "tag": "h3",
         "text": "Gemini"
       },
@@ -913,20 +937,28 @@
         "text": "When Gemini writes for you, ZeroDrift is built in, so the draft arrives with your rules already applied and there is nothing to fix."
       },
       {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f9521_2d23b976.png",
+        "caption": "Gemini writes a welcome email with ZeroDrift built in."
+      },
+      {
         "tag": "h2",
         "text": "How it works"
       },
       {
         "tag": "li",
-        "text": "Flags as you type. A risky claim is underlined the moment it is written, the same way a typo is."
+        "lead": "Flags as you type.",
+        "text": "A risky claim is underlined the moment it is written, the same way a typo is."
       },
       {
         "tag": "li",
-        "text": "Fixes in one click. ZeroDrift suggests a version that follows your rules, and you accept it."
+        "lead": "Fixes in one click.",
+        "text": "ZeroDrift suggests a version that follows your rules, and you accept it."
       },
       {
         "tag": "li",
-        "text": "Runs on your rules. An admin installs it once for everyone and chooses the regulations and company policies to check."
+        "lead": "Runs on your rules.",
+        "text": "An admin installs it once for everyone and chooses the regulations and company policies to check."
       },
       {
         "tag": "h2",
@@ -934,19 +966,23 @@
       },
       {
         "tag": "li",
-        "text": "Founders and sales teams can send customer emails knowing each claim was checked."
+        "lead": "Founders and sales teams",
+        "text": "can send customer emails knowing each claim was checked."
       },
       {
         "tag": "li",
-        "text": "Marketing can publish launch posts and campaigns that are checked as they are written."
+        "lead": "Marketing",
+        "text": "can publish launch posts and campaigns that are checked as they are written."
       },
       {
         "tag": "li",
-        "text": "Sales can share decks that follow the company’s own policies, like how it describes security."
+        "lead": "Sales",
+        "text": "can share decks that follow the company’s own policies, like how it describes security."
       },
       {
         "tag": "li",
-        "text": "Operations can check a whole text campaign in Sheets, row by row."
+        "lead": "Operations",
+        "text": "can check a whole text campaign in Sheets, row by row."
       },
       {
         "tag": "h2",
@@ -1002,8 +1038,18 @@
         "text": "ZeroDrift for Microsoft 365 checks what your people write in Outlook, Word, Excel and PowerPoint against the regulations you follow and your own company policies, while they work. When Copilot writes the draft, your rules are already applied."
       },
       {
+        "tag": "iframe",
+        "src": "https://www.youtube.com/embed/RPW0CzcECts",
+        "caption": ""
+      },
+      {
         "tag": "h2",
         "text": "In every app your company works in"
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e3cd18c4d0434342dbca_microsoft-apps.png",
+        "caption": "Outlook · Word · Excel · PowerPoint · Copilot"
       },
       {
         "tag": "p",
@@ -1018,12 +1064,22 @@
         "text": "Client emails are checked before they are sent. A risky line is underlined, and ZeroDrift Guard suggests a version that follows your rules."
       },
       {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e4cf997e1bc0afd851c4_image5%201.jpg",
+        "caption": "ZeroDrift Guard flags two lines in an Outlook email and suggests a fix for each."
+      },
+      {
         "tag": "h3",
         "text": "Word"
       },
       {
         "tag": "p",
         "text": "Letters, proposals and job postings are checked against your regulations and your own policies, like a fair hiring policy."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e4e6e516130b99bfd61d_image7%201.jpg",
+        "caption": "A job posting in Word with two phrases flagged against the company’s fair hiring policy."
       },
       {
         "tag": "h3",
@@ -1034,12 +1090,22 @@
         "text": "Personal data such as dates of birth and tax IDs is caught in a file before it is shared outside the company."
       },
       {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e4f67af8a10ba9f97ab2_image8%201.jpg",
+        "caption": "Two columns of personal data flagged in a file that is about to go to a vendor."
+      },
+      {
         "tag": "h3",
         "text": "PowerPoint"
       },
       {
         "tag": "p",
         "text": "Claims on a slide, like a forward-looking revenue line, are flagged and fixed before the deck is presented."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e502997e1bc0afd86520_image2%201.jpg",
+        "caption": "A forward-looking line on an earnings slide, with a suggested fix."
       },
       {
         "tag": "h3",
@@ -1050,24 +1116,33 @@
         "text": "When Copilot writes the draft, ZeroDrift is built in, so it arrives with your rules already applied and there is nothing to fix."
       },
       {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e512cf4a61741db2b875_image11%201.jpg",
+        "caption": "Copilot drafts a customer letter with ZeroDrift built in."
+      },
+      {
         "tag": "h2",
         "text": "What your teams can do with it"
       },
       {
         "tag": "li",
-        "text": "Sales can send client emails that are checked before they go out."
+        "lead": "Sales",
+        "text": "can send client emails that are checked before they go out."
       },
       {
         "tag": "li",
-        "text": "People teams can post jobs that are checked against the company’s hiring policy."
+        "lead": "People teams",
+        "text": "can post jobs that are checked against the company’s hiring policy."
       },
       {
         "tag": "li",
-        "text": "Operations can catch personal data in a file before it is shared with a vendor."
+        "lead": "Operations",
+        "text": "can catch personal data in a file before it is shared with a vendor."
       },
       {
         "tag": "li",
-        "text": "Investor relations can present slides with forward-looking lines already checked."
+        "lead": "Investor relations",
+        "text": "can present slides with forward-looking lines already checked."
       },
       {
         "tag": "h2",
@@ -1075,15 +1150,23 @@
       },
       {
         "tag": "li",
-        "text": "Rolled out once by IT. An admin deploys it to the entire organization from the Microsoft 365 admin center."
+        "lead": "Rolled out once by IT.",
+        "text": "An admin deploys it to the entire organization from the Microsoft 365 admin center."
       },
       {
         "tag": "li",
-        "text": "One record for compliance. Every check from every team is saved in one place."
+        "lead": "One record for compliance.",
+        "text": "Every check from every team is saved in one place."
       },
       {
         "tag": "li",
-        "text": "Runs on your rules. Turn on the regulations for your industry and add your own company policies."
+        "lead": "Runs on your rules.",
+        "text": "Turn on the regulations for your industry and add your own company policies."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e51dd1d7293c18ea2ba7_image1%203.jpg",
+        "caption": "One Activity view shows every check across Outlook, Word, Excel, PowerPoint and Copilot."
       },
       {
         "tag": "h2",
@@ -1110,6 +1193,11 @@
         "text": "Your people keep working in the apps they know, with every line checked as they write."
       },
       {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e525f3e34f5fb709a897_image3%201.jpg",
+        "caption": "IT deploys ZeroDrift to the entire organization in one step."
+      },
+      {
         "tag": "p",
         "text": "Every new customer starts with a 30-day free trial. Book a demo to turn it on for your team. The setup guide is in our docs:"
       },
@@ -1132,7 +1220,8 @@
     "blocks": [
       {
         "tag": "p",
-        "text": "By Kumesh Aroomoogan  ·  November 19, 2026"
+        "lead": "By Kumesh Aroomoogan",
+        "text": "·  November 19, 2026"
       },
       {
         "tag": "p",
@@ -1151,28 +1240,43 @@
         "text": "ZeroDrift for Slack is an app you add to your workspace. It checks the messages in the channels you choose against the regulations you follow and your own company policies, and it shows the right people what needs a second look. It works quietly in the background and never interrupts a conversation."
       },
       {
+        "tag": "iframe",
+        "src": "https://www.youtube.com/embed/GdTH-UmvXRM",
+        "caption": ""
+      },
+      {
         "tag": "h2",
         "text": "What it does"
       },
       {
         "tag": "li",
-        "text": "Live checks in the channels you choose. Every new message, reply and edit in those channels is checked as it is posted."
+        "lead": "Live checks in the channels you choose.",
+        "text": "Every new message, reply and edit in those channels is checked as it is posted."
       },
       {
         "tag": "li",
-        "text": "Audits whenever you want one. Check a channel’s history in a few clicks and see where you stand."
+        "lead": "Audits whenever you want one.",
+        "text": "Check a channel’s history in a few clicks and see where you stand."
       },
       {
         "tag": "li",
-        "text": "Audits on a schedule. Set an audit to run every day and get the result as a message in Slack."
+        "lead": "Audits on a schedule.",
+        "text": "Set an audit to run every day and get the result as a message in Slack."
       },
       {
         "tag": "li",
-        "text": "One dashboard. Slack sits next to email and your AI agents in ZeroDrift, with the rule behind every flag."
+        "lead": "One dashboard.",
+        "text": "Slack sits next to email and your AI agents in ZeroDrift, with the rule behind every flag."
       },
       {
         "tag": "li",
-        "text": "Runs on your rules. Turn on the regulations for your industry and add your own policies, like refund terms, pricing and brand guidelines."
+        "lead": "Runs on your rules.",
+        "text": "Turn on the regulations for your industry and add your own policies, like refund terms, pricing and brand guidelines."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afd76ea683a8508714af15a_6afd76a88d23431ae7ed055f_zerodrift-slack-1-channels.png",
+        "caption": "Choose the channels ZeroDrift covers from its Home tab in Slack."
       },
       {
         "tag": "h2",
@@ -1180,19 +1284,28 @@
       },
       {
         "tag": "li",
-        "text": "Support can catch customer details, like a card number, that end up in a channel by mistake."
+        "lead": "Support",
+        "text": "can catch customer details, like a card number, that end up in a channel by mistake."
       },
       {
         "tag": "li",
-        "text": "Sales can see when a promise or a price in a channel goes past what the company offers."
+        "lead": "Sales",
+        "text": "can see when a promise or a price in a channel goes past what the company offers."
       },
       {
         "tag": "li",
-        "text": "People teams can spot confidential information, like pay details, before it spreads."
+        "lead": "People teams",
+        "text": "can spot confidential information, like pay details, before it spreads."
       },
       {
         "tag": "li",
-        "text": "Compliance and security can see every channel in one place and run an audit whenever they need one."
+        "lead": "Compliance and security",
+        "text": "can see every channel in one place and run an audit whenever they need one."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afd76ea683a8508714af160_6afd76a9606cf082f3858552_zerodrift-slack-2-activity.png",
+        "caption": "A Slack message appears in ZeroDrift’s Activity view with the rule it touched."
       },
       {
         "tag": "h2",
@@ -1219,6 +1332,11 @@
         "text": "Run your first audit and put it on a schedule."
       },
       {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afd76ea683a8508714af15d_6afd76a933b4d0a14e98cb68_zerodrift-slack-3-home-audit.png",
+        "caption": "ZeroDrift’s Home tab in Slack shows the latest audit and what is scheduled."
+      },
+      {
         "tag": "p",
         "text": "Every new customer starts with a 30-day free trial. Book a demo to turn it on for your team. The setup guide is in our docs: Slack app setup guide ."
       }
@@ -1237,23 +1355,28 @@
       },
       {
         "tag": "p",
-        "text": "Your vendor review moves faster. The questions every enterprise security questionnaire asks, encryption, access control, change management, incident response, already have answers in writing, verified by an independent third party."
+        "lead": "Your vendor review moves faster.",
+        "text": "The questions every enterprise security questionnaire asks, encryption, access control, change management, incident response, already have answers in writing, verified by an independent third party."
       },
       {
         "tag": "p",
-        "text": "Every change to the systems handling your data is reviewed and tested before it ships. Nothing goes to production on one person's say-so."
+        "lead": "Every change to the systems handling your data is reviewed and tested before it ships.",
+        "text": "Nothing goes to production on one person's say-so."
       },
       {
         "tag": "p",
-        "text": "Access to your data is logged, reviewed, and limited to people who need it. No one, including our own leadership, grants themselves access."
+        "lead": "Access to your data is logged, reviewed, and limited to people who need it.",
+        "text": "No one, including our own leadership, grants themselves access."
       },
       {
         "tag": "p",
-        "text": "We get tested by people whose only job is to break in. Independent penetration testers probe our systems every year, the same way a real attacker would."
+        "lead": "We get tested by people whose only job is to break in.",
+        "text": "Independent penetration testers probe our systems every year, the same way a real attacker would."
       },
       {
         "tag": "p",
-        "text": "If you handle protected health information, we can sign a BAA. If you're moving personal data out of the EU, our documentation already exists. You won't be improvising a compliance program alongside us."
+        "lead": "If you handle protected health information, we can sign a BAA. If you're moving personal data out of the EU, our documentation already exists.",
+        "text": "You won't be improvising a compliance program alongside us."
       },
       {
         "tag": "h2",
@@ -1306,11 +1429,12 @@
     "metaTitle": "Why ZeroDrift Built a Specialized SLM for AI Enforcement | ZeroDrift Resources",
     "description": "",
     "title": "Why ZeroDrift Built a Specialized SLM for AI Enforcement",
-    "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc5615b547e994408f46c8_6acd1c45c197405295cbe7d4_zerodrift-blog-anchor.jpg",
+    "coverImage": "/images/slm-cover.jpg",
     "blocks": [
       {
         "tag": "p",
-        "text": "By Corey Hobbs, Founding Principal PM"
+        "lead": "By Corey Hobbs, Founding Principal PM",
+        "text": ""
       },
       {
         "tag": "p",
@@ -1375,6 +1499,11 @@
       {
         "tag": "p",
         "text": "Specialization starts with a base model that already understands language, context, and the relationships between ideas. We post-train Anchor from that foundation, allowing us to develop deeper expertise in the kinds of problems it will encounter in regulated communications."
+      },
+      {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6acd52e7a44f525f940af2ad_zerodrift-blog-anchor-1.png",
+        "caption": ""
       },
       {
         "tag": "p",
@@ -1446,19 +1575,23 @@
       },
       {
         "tag": "li",
-        "text": "Pass: The message meets the active requirements and can continue unchanged."
+        "lead": "Pass:",
+        "text": "The message meets the active requirements and can continue unchanged."
       },
       {
         "tag": "li",
-        "text": "Fix: A violation can be corrected, and the fixed message is checked again."
+        "lead": "Fix:",
+        "text": "A violation can be corrected, and the fixed message is checked again."
       },
       {
         "tag": "li",
-        "text": "Block: We stop the message before it sends."
+        "lead": "Block:",
+        "text": "We stop the message before it sends."
       },
       {
         "tag": "li",
-        "text": "Escalate: The case requires human judgment before the message is sent."
+        "lead": "Escalate:",
+        "text": "The case requires human judgment before the message is sent."
       },
       {
         "tag": "p",
@@ -1489,6 +1622,11 @@
         "text": "We wanted Anchor to account for both parts of that problem. Its enforcement SLM and deterministic rules engine run in parallel, and their results are reconciled into a single verdict."
       },
       {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6acd1f09b40eb4003970a995_zerodrift-blog-anchor-2.png",
+        "caption": ""
+      },
+      {
         "tag": "p",
         "text": "Deterministic logic gives us a precise way to apply requirements that can be expressed as explicit checks. The SLM handles the judgment that depends on language, nuance, and the meaning of the communication as a whole."
       },
@@ -1505,6 +1643,11 @@
         "text": "Anchor does its work at a specific moment: after an AI system generates a message, but before that message reaches a person or another system. We call this the send path."
       },
       {
+        "tag": "image",
+        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6acfc3f498d98c269f4537b2_zerodrift-blog-anchor-3a.png",
+        "caption": ""
+      },
+      {
         "tag": "p",
         "text": "Through the Enforcement API, an application sends the message to the ZeroDrift Enforcement Runtime and gets back a verdict, the rule cited, a suggested fix when applicable, and an evidence ID. The decision arrives while the application can still act on it."
       },
@@ -1514,15 +1657,18 @@
       },
       {
         "tag": "li",
-        "text": "The check has to happen before delivery. Enforcement sits inside the communication flow, so the work has to be completed while there is still an opportunity to change what happens to the message."
+        "lead": "The check has to happen before delivery.",
+        "text": "Enforcement sits inside the communication flow, so the work has to be completed while there is still an opportunity to change what happens to the message."
       },
       {
         "tag": "li",
-        "text": "Every message can create another enforcement call. As an AI system produces more communications, the enforcement workload grows with it. The economics and efficiency of each call therefore matter at scale."
+        "lead": "Every message can create another enforcement call.",
+        "text": "As an AI system produces more communications, the enforcement workload grows with it. The economics and efficiency of each call therefore matter at scale."
       },
       {
         "tag": "li",
-        "text": "The result has to be usable by software. The application needs a clear decision it can act on immediately, rather than an analysis that requires another layer of interpretation."
+        "lead": "The result has to be usable by software.",
+        "text": "The application needs a clear decision it can act on immediately, rather than an analysis that requires another layer of interpretation."
       },
       {
         "tag": "p",
