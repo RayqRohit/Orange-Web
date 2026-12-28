@@ -247,6 +247,7 @@ function AgentEnforcementStream() {
   const [stepIdx, setStepIdx] = useState(0);
   const [charCount, setCharCount] = useState(0);
   const [glitching, setGlitching] = useState(false);
+  const scrollRef = React.useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     let timer = 0;
@@ -254,16 +255,17 @@ function AgentEnforcementStream() {
     if (glitching) {
       timer = window.setTimeout(() => {
         setGlitching(false);
-        setStepIdx((prev) => (prev + 1) % STREAM_STEPS.length);
+        setStepIdx(0);
         setCharCount(0);
-      }, 650);
+        scrollRef.current?.scrollTo({ top: 0, behavior: "smooth" });
+      }, 380);
       return () => clearTimeout(timer);
     }
 
     if (charCount < current.body.length) {
       timer = window.setTimeout(() => {
-        setCharCount((c) => Math.min(current.body.length, c + 1));
-      }, 58);
+        setCharCount((c) => Math.min(current.body.length, c + 2));
+      }, 28);
       return () => clearTimeout(timer);
     }
 
@@ -274,8 +276,17 @@ function AgentEnforcementStream() {
         setStepIdx((prev) => prev + 1);
         setCharCount(0);
       }
-    }, 1800);
+    }, 900);
     return () => clearTimeout(timer);
+  }, [stepIdx, charCount, glitching]);
+
+  useEffect(() => {
+    if (scrollRef.current && !glitching) {
+      scrollRef.current.scrollTo({
+        top: scrollRef.current.scrollHeight,
+        behavior: "smooth",
+      });
+    }
   }, [stepIdx, charCount, glitching]);
 
   const visibleSteps = STREAM_STEPS.slice(0, stepIdx + 1);
@@ -289,12 +300,15 @@ function AgentEnforcementStream() {
           <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
         </div>
 
-        <div className="p-5 flex flex-col gap-4 font-label text-[11.5px] leading-[1.6] overflow-hidden flex-1">
-          <div className="text-[12.5px] font-medium text-white/90">
+        <div
+          ref={scrollRef}
+          className="relative p-5 pb-16 flex flex-col gap-4 font-label text-[11.5px] leading-[1.6] max-h-[410px] overflow-y-auto flex-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        >
+          <div className="text-[12.5px] font-medium text-white/90 shrink-0">
             Real-time AI Agent Enforcement
           </div>
 
-          <div className="space-y-0.5 text-[11.5px]">
+          <div className="space-y-0.5 text-[11.5px] shrink-0">
             <div>
               <span className="text-white/45">Source: </span>
               <span className="text-white/85">Wealth Management Chatbot</span>
@@ -313,16 +327,15 @@ function AgentEnforcementStream() {
             </div>
           </div>
 
-          <div className="space-y-2.5 mt-1">
-            {visibleSteps.slice(-2).map((s, localIdx, arr) => {
-              const isCurrent = localIdx === arr.length - 1;
+          <div className="space-y-2.5 mt-1 shrink-0">
+            {visibleSteps.map((s, idx) => {
+              const isCurrent = idx === visibleSteps.length - 1;
               const text = isCurrent ? s.body.slice(0, charCount) : s.body;
               return (
                 <div
                   key={s.label}
-                  className={`rounded-[5px] border border-[#2e2e2e] bg-[#1e1e1e]/80 p-3.5 transition-opacity duration-300 ${
-                    glitching && isCurrent ? "opacity-45" : "opacity-100"
-                  }`}
+                  className={`rounded-[5px] border border-[#2e2e2e] bg-[#1e1e1e]/80 p-3.5 transition-opacity duration-300 ${glitching && isCurrent ? "opacity-45" : "opacity-100"
+                    }`}
                 >
                   <div className={`text-[10.5px] mb-1.5 ${s.tone}`}>
                     {s.label}
@@ -424,20 +437,18 @@ export default function DevelopersContent() {
                     className="group flex items-baseline gap-3 py-1"
                   >
                     <span
-                      className={`font-label text-[11px] font-medium ${
-                        isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
-                      }`}
+                      className={`font-label text-[11px] font-medium ${isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
+                        }`}
                     >
                       {item.code}
                     </span>
                     <span
-                      className={`font-heading text-[17px] leading-snug transition-colors ${
-                        isActive
-                          ? "text-white"
-                          : isPassed
+                      className={`font-heading text-[17px] leading-snug transition-colors ${isActive
+                        ? "text-white"
+                        : isPassed
                           ? "text-white/75"
                           : "text-white/40 group-hover:text-white/75"
-                      }`}
+                        }`}
                     >
                       {item.label}
                     </span>
@@ -855,11 +866,9 @@ export default function DevelopersContent() {
                   {BUILD_SURFACES.map((s, idx) => (
                     <div
                       key={s.name}
-                      className={`p-6 md:p-7 border-[#343434] flex flex-col gap-2.5 ${
-                        idx < 4 ? "sm:border-b" : "sm:border-b-0"
-                      } ${idx % 2 === 0 ? "sm:border-r" : "sm:border-r-0"} ${
-                        idx < 5 ? "border-b" : "border-b-0"
-                      }`}
+                      className={`p-6 md:p-7 border-[#343434] flex flex-col gap-2.5 ${idx < 4 ? "sm:border-b" : "sm:border-b-0"
+                        } ${idx % 2 === 0 ? "sm:border-r" : "sm:border-r-0"} ${idx < 5 ? "border-b" : "border-b-0"
+                        }`}
                     >
                       <div className="flex items-center gap-2.5">
                         <span className="w-[22px] h-[22px] rounded-[4px] border border-white/[0.08] bg-[#242424] flex items-center justify-center shrink-0">
@@ -890,126 +899,204 @@ export default function DevelopersContent() {
 
           {/* ===== //05 VERDICTS ===== */}
           <div id="verdicts" className="scroll-mt-28">
-            <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
-              Verdicts Your App Can Understand
-            </div>
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
+            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10">
               Every check returns an actionable decision.
             </h2>
 
-            <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="rounded-[8px] border border-[#343434] bg-[#1e1e1e] overflow-hidden divide-y divide-[#343434]">
-                {VERDICTS.map((v) => (
-                  <div
-                    key={v.name}
-                    className="grid grid-cols-1 sm:grid-cols-[220px_1fr] divide-y sm:divide-y-0 sm:divide-x divide-[#343434]"
-                  >
-                    <div className="px-6 py-4 bg-[#222222] flex items-center gap-3">
-                      <img
-                        src={v.icon}
-                        alt=""
-                        className="w-[20px] h-[20px] object-contain shrink-0"
-                      />
-                      <span className="font-heading text-[20px] text-white font-normal">
-                        {v.name}
+            <div className="p-[8px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+              <div className="grid grid-cols-1 lg:grid-cols-[1.02fr_16px_1fr] items-stretch">
+                {/* Left: 5 verdict rows */}
+                <div className="rounded-[8px] border border-[#343434] bg-[#1e1e1e] overflow-hidden divide-y divide-[#343434]">
+                  {VERDICTS.map((v) => (
+                    <div
+                      key={v.name}
+                      className="px-6 py-5 flex items-center gap-5"
+                    >
+                      <div className="flex items-center gap-3 w-[132px] shrink-0">
+                        <img
+                          src={v.icon}
+                          alt=""
+                          className="w-[20px] h-[20px] object-contain shrink-0"
+                        />
+                        <span className="font-heading text-[21px] text-white/95 font-normal">
+                          {v.name}
+                        </span>
+                      </div>
+                      <span className="text-[13.5px] leading-[1.5] text-white/55">
+                        {v.desc}
                       </span>
                     </div>
-                    <div className="px-6 py-4 bg-[#1a1a1a] flex items-center font-label text-[13px] text-white/65">
-                      {v.desc}
-                    </div>
+                  ))}
+                </div>
+
+                {/* Thin vertical gutter */}
+                <div
+                  aria-hidden="true"
+                  className="hidden lg:block border-x border-white/[0.05] my-1"
+                />
+
+                {/* Right: 5 official compliance badges on radial-faded dark grid */}
+                <div
+                  className="rounded-[8px] border border-[#343434] bg-[#191919] flex items-center justify-center p-8 min-h-[240px] mt-4 lg:mt-0"
+                  style={{
+                    backgroundImage:
+                      "radial-gradient(ellipse 65% 65% at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 75%), linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px)",
+                    backgroundSize: "100% 100%, 14px 14px, 14px 14px",
+                  }}
+                >
+                  <div className="flex flex-wrap items-center justify-center gap-4">
+                    {[
+                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b981d503d973ad660c01_AICPA.svg",
+                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b953ef4f6618e73a9815_ISO.svg",
+                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a7a4e0a48eb07d3f18c1491_HIPAA.svg",
+                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a7a4e237d16484e20c6c914_SOC.svg",
+                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b94bc9a204dd3a432bca_GDPR.svg",
+                    ].map((src) => (
+                      <div
+                        key={src}
+                        className="w-[48px] h-[48px] rounded-[6px] border border-white/[0.09] bg-[#1e1e1e]/95 flex items-center justify-center p-2"
+                      >
+                        <img
+                          src={src}
+                          alt=""
+                          className="w-full h-full object-contain opacity-90"
+                        />
+                      </div>
+                    ))}
                   </div>
-                ))}
+                </div>
               </div>
             </div>
           </div>
 
           {/* ===== //06 API SURFACE ===== */}
           <div id="api-surface" className="scroll-mt-28">
-            <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
-              API Surface
-            </div>
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
-              Start with validation. Extend into custom policy enforcement.
+            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[820px]">
+              Start with validation.
+              <br />
+              Extend into custom policy enforcement.
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {API_SURFACE.map((group) => (
-                <div
-                  key={group.code}
-                  className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex"
-                >
-                  <div className="w-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden flex flex-col">
-                    <div className="px-5 py-2 border-b border-[#343434] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                      ZeroDrift Developer Platform
-                    </div>
-                    <div className="px-5 py-3.5 border-b border-[#343434] bg-[#222222] flex items-baseline gap-2.5">
-                      <span className="font-label text-[11px] text-[#f3b23a]">
-                        {group.code}
-                      </span>
-                      <h3 className="font-heading text-[22px] text-white font-normal">
-                        {group.title}
-                      </h3>
-                    </div>
-                    <div className="divide-y divide-[#343434] flex-1">
-                      {group.items.map((ep) => (
-                        <div
-                          key={ep.label}
-                          className="px-5 py-3 flex items-center gap-3 font-label text-[12.5px] text-white/70"
-                        >
-                          <span
-                            className={`text-[9.5px] px-1.5 py-0.5 rounded-[3px] border shrink-0 w-[44px] text-center ${
-                              ep.method === "GET"
-                                ? "border-emerald-500/35 text-emerald-400 bg-emerald-500/10"
-                                : "border-[#f3b23a]/35 text-[#f3b23a] bg-[#f3b23a]/10"
-                            }`}
+              {API_SURFACE.map((group) => {
+                const showBottomGrid = group.code === "//B" || group.code === "//D";
+                return (
+                  <div
+                    key={group.code}
+                    className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex"
+                  >
+                    <div className="w-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden flex flex-col">
+                      <div className="h-[34px] px-3.5 border-b border-[#2e2e2e] bg-[#181818] flex items-center gap-1.5">
+                        <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
+                        <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
+                        <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
+                      </div>
+                      <div className="px-5 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
+                        ZeroDrift Developer Platform
+                      </div>
+                      <div className="px-5 py-4 border-b border-[#2e2e2e] bg-[#1e1e1e] flex items-baseline gap-2.5">
+                        <span className="font-label text-[11px] text-[#f3b23a]">
+                          {group.code}
+                        </span>
+                        <h3 className="font-heading text-[24px] leading-tight text-white/95 font-normal">
+                          {group.title}
+                        </h3>
+                      </div>
+                      <div className="h-[8px] border-b border-[#2e2e2e] bg-[#161616]/55" />
+                      <div className={`divide-y divide-[#2e2e2e] ${showBottomGrid ? "" : "flex-1"}`}>
+                        {group.items.map((ep) => (
+                          <div
+                            key={ep.label}
+                            className="px-5 py-3.5 flex items-center gap-2.5 font-label text-[12.5px] text-white/80"
                           >
-                            {ep.method}
-                          </span>
-                          <span>{ep.label}</span>
-                        </div>
-                      ))}
+                            <span className="text-[#f3b23a] text-[12px]">→</span>
+                            <span>
+                              {group.code === "//D"
+                                ? ep.label
+                                : `${ep.method} ${ep.label}`}
+                            </span>
+                          </div>
+                        ))}
+                      </div>
+                      {showBottomGrid && (
+                        <div
+                          aria-hidden="true"
+                          className="flex-1 min-h-[42px] border-t border-[#2e2e2e] bg-[#171717]"
+                          style={{
+                            backgroundImage:
+                              "linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px)",
+                            backgroundSize: "14px 14px",
+                          }}
+                        />
+                      )}
                     </div>
                   </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           </div>
 
           {/* ===== //07 BUILT FOR PLATFORM TEAMS ===== */}
           <div id="platform-teams" className="scroll-mt-28">
-            <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
-              Built for Platform Teams
-            </div>
             <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
               The controls enterprise developers need.
             </h2>
 
-            <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="rounded-[8px] border border-[#343434] bg-[#1e1e1e] overflow-hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
-                {PLATFORM_TEAMS.map((item, idx) => (
-                  <div
-                    key={item.code}
-                    className={`p-6 md:p-7 border-[#343434] flex flex-col ${
-                      idx < 3 ? "lg:border-b" : "lg:border-b-0"
-                    } ${idx < 4 ? "md:border-b" : "md:border-b-0"} ${
-                      idx % 2 === 0 ? "md:border-r" : "md:border-r-0"
-                    } ${(idx + 1) % 3 !== 0 ? "lg:border-r" : "lg:border-r-0"} ${
-                      idx < 5 ? "border-b" : "border-b-0"
-                    }`}
-                  >
-                    <div className="flex items-baseline gap-2 mb-2.5">
-                      <span className="font-label text-[10.5px] text-[#f3b23a] shrink-0">
-                        {item.code}
-                      </span>
-                      <h3 className="font-heading text-[21px] leading-snug text-white/95 font-normal">
-                        {item.title}
-                      </h3>
+            <div className="p-[8px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+              <div className="rounded-[8px] border border-[#343434] bg-[#1e1e1e] overflow-hidden grid grid-cols-1 lg:grid-cols-[1fr_280px]">
+                {/* Left 2x3 seamless ruled grid */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:border-r border-[#343434]">
+                  {PLATFORM_TEAMS.map((item, idx) => (
+                    <div
+                      key={item.code}
+                      className={`p-6 md:p-7 border-[#343434] flex flex-col ${idx < 4 ? "sm:border-b" : "sm:border-b-0"
+                        } ${idx % 2 === 0 ? "sm:border-r" : "sm:border-r-0"} ${idx < 5 ? "border-b" : "border-b-0"
+                        }`}
+                    >
+                      <div className="flex items-baseline gap-2 mb-2.5">
+                        <span className="font-label text-[10.5px] text-[#f3b23a] shrink-0">
+                          {item.code}
+                        </span>
+                        <h3 className="font-heading text-[21px] leading-snug text-white/95 font-normal">
+                          {item.title}
+                        </h3>
+                      </div>
+                      <p className="text-[13.5px] leading-[1.55] text-white/55 pl-[24px]">
+                        {item.desc}
+                      </p>
                     </div>
-                    <p className="text-[13.5px] leading-[1.55] text-white/55 pl-[24px]">
-                      {item.desc}
-                    </p>
+                  ))}
+                </div>
+
+                {/* Right 2x2 verdict icon tiles on radial-faded dark grid */}
+                <div
+                  className="bg-[#191919] border-t lg:border-t-0 border-[#343434] flex items-center justify-center p-10 min-h-[260px]"
+                  style={{
+                    backgroundImage:
+                      "radial-gradient(ellipse 65% 65% at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 75%), linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px)",
+                    backgroundSize: "100% 100%, 14px 14px, 14px 14px",
+                  }}
+                >
+                  <div className="grid grid-cols-2 gap-6">
+                    {[
+                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4060320e5984388e11e_clean.svg",
+                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c1ce7c60654d518ae3_command-03.svg",
+                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c15999bd422691fea2_command-01.svg",
+                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg",
+                    ].map((src) => (
+                      <div
+                        key={src}
+                        className="w-[62px] h-[62px] rounded-[6px] border border-white/[0.08] bg-[#222222]/90 flex items-center justify-center"
+                      >
+                        <img
+                          src={src}
+                          alt=""
+                          className="w-[22px] h-[22px] object-contain"
+                        />
+                      </div>
+                    ))}
                   </div>
-                ))}
+                </div>
               </div>
             </div>
           </div>
