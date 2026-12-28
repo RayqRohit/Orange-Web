@@ -33,10 +33,10 @@ export default function PricingPage() {
             />
           </div>
 
-          <div className="relative z-10 w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[360px] md:min-h-[430px]">
+          <div className="relative z-10 w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[560px] md:min-h-[700px]">
             <div className="hidden lg:block" />
             <div className="hidden lg:block border-x border-white/[0.08]" />
-            <div className="flex flex-col justify-end px-6 md:px-10 pb-12 md:pb-14 pt-36 md:pt-44">
+            <div className="flex flex-col justify-end px-6 md:px-10 pb-20 md:pb-24 pt-52 md:pt-72">
               <div className="flex items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-2">
                 <span className="text-[#ff7114]">Pricing</span>
               </div>

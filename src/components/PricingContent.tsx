@@ -122,51 +122,40 @@ export default function PricingContent() {
             {PLANS.map((plan) => (
               <div
                 key={plan.name}
-                className={`p-[6px] rounded-[14px] flex ${
-                  plan.featured
-                    ? "border border-[#f3b23a]/35 bg-[#f3b23a]/[0.04]"
-                    : "border border-white/[0.06] bg-white/[0.02]"
-                }`}
+                className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex"
               >
                 <div
                   className={`w-full rounded-[9px] border overflow-hidden flex flex-col ${
                     plan.featured
-                      ? "border-[#f3b23a]/40 bg-[#1a1813]"
+                      ? "border-white/[0.14] bg-black"
                       : "border-[#343434] bg-[#1a1a1a]"
                   }`}
                 >
-                  {/* Header */}
-                  <div className="p-6 md:p-7 border-b border-[#2e2e2e]">
-                    <div className="flex items-center justify-between gap-2 mb-3">
-                      <h3 className="font-heading text-[30px] leading-none text-white font-normal">
-                        {plan.name}
-                      </h3>
-                      {plan.featured && (
-                        <span className="font-label text-[10px] uppercase tracking-[0.07em] px-2.5 py-1 rounded-[4px] border border-[#f3b23a]/35 bg-[#f3b23a]/10 text-[#f3b23a]">
-                          Popular
-                        </span>
-                      )}
+                  {/* Header (consistent min-height so spec rows align across all 3 cards) */}
+                  <div className="p-6 md:p-7 border-b border-white/[0.08] lg:min-h-[214px] flex flex-col">
+                    <div className="font-label text-[11px] uppercase tracking-[0.08em] text-white/50 mb-4">
+                      {plan.name}
                     </div>
-                    <div className="font-heading text-[24px] text-white/95 mb-1">
+                    <h3 className="font-heading text-[36px] md:text-[40px] leading-[1.06] text-white font-normal mb-2">
                       {plan.price}
-                    </div>
-                    <div className="font-label text-[11.5px] text-white/45 mb-4">
+                    </h3>
+                    <div className="font-label text-[12px] text-white/45 mb-5">
                       {plan.billing}
                     </div>
-                    <p className="text-[14.5px] leading-[1.55] text-white/60">
+                    <p className="text-[14.5px] leading-[1.55] text-white/80">
                       {plan.desc}
                     </p>
                   </div>
 
                   {/* Key specs */}
-                  <div className="divide-y divide-[#2e2e2e] border-b border-[#2e2e2e]">
+                  <div className="divide-y divide-white/[0.08] border-b border-white/[0.08]">
                     {plan.specs.map((spec) => (
                       <div
                         key={spec.label}
-                        className="px-6 md:px-7 py-3.5 flex items-center justify-between gap-4 font-label text-[12.5px]"
+                        className="px-6 md:px-7 py-4 flex items-center justify-between gap-4 font-label text-[12.5px]"
                       >
                         <span className="text-white/45">{spec.label}</span>
-                        <span className="text-white/90 font-medium">
+                        <span className="text-white/95 font-medium">
                           {spec.value}
                         </span>
                       </div>
@@ -175,14 +164,14 @@ export default function PricingContent() {
 
                   {/* Includes */}
                   <div className="p-6 md:p-7 flex-1 flex flex-col">
-                    <div className="font-label text-[10.5px] uppercase tracking-[0.07em] text-white/45 mb-4">
+                    <div className="font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a] mb-5">
                       {plan.includesTitle}
                     </div>
-                    <ul className="space-y-3 mb-8 flex-1">
+                    <ul className="space-y-3.5 mb-8 flex-1">
                       {plan.includes.map((item) => (
                         <li
                           key={item}
-                          className="flex items-start gap-2.5 text-[14px] leading-[1.45] text-white/75"
+                          className="flex items-start gap-2.5 text-[14px] leading-[1.45] text-white/80"
                         >
                           <span className="text-[#f3b23a] font-label text-[12px] pt-[1px] shrink-0">
                             →
@@ -194,10 +183,10 @@ export default function PricingContent() {
 
                     <Link
                       href={plan.href}
-                      className={`group w-full h-[46px] rounded-[6px] inline-flex items-center justify-center gap-2 font-label text-[12.5px] font-medium transition-colors ${
+                      className={`group w-full h-[50px] rounded-[4px] inline-flex items-center justify-center gap-2 font-label text-[15px] font-medium transition-colors ${
                         plan.featured
                           ? "bg-[#ff7114] hover:bg-[#ff8330] text-black"
-                          : "border border-white/[0.14] bg-[#222222] hover:bg-white/[0.07] text-white"
+                          : "border border-white/[0.16] bg-[#1e1e1e] hover:bg-white/[0.07] text-white"
                       }`}
                     >
                       <span>{plan.cta}</span>
@@ -259,58 +248,57 @@ export default function PricingContent() {
           </div>
 
           {/* Rulepacks (13 live + Your own policies) */}
-          <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
-            <div className="rounded-[9px] border border-[#343434] bg-[#1a1a1a] overflow-hidden">
-              <div className="px-6 py-4 border-b border-[#2e2e2e] bg-[#202020] flex flex-wrap items-baseline justify-between gap-2">
-                <h3 className="font-heading text-[24px] text-white font-normal">
-                  Rulepacks
-                </h3>
-                <span className="font-label text-[11.5px] text-[#f3b23a]">
-                  13 live · about 325 rules · always current
-                </span>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
-                {RULEPACKS.map((rp, idx) => {
-                  const isCustom = Boolean(rp.custom);
-                  return (
-                    <div
-                      key={rp.title}
-                      className={`p-6 border-[#2e2e2e] flex flex-col gap-2.5 border-b ${
-                        idx >= 12 ? "lg:border-b-0" : "lg:border-b"
-                      } ${(idx + 1) % 3 !== 0 ? "lg:border-r" : "lg:border-r-0"} ${
-                        idx % 2 === 0 ? "sm:border-r lg:border-r-auto" : "sm:border-r-0"
-                      } ${isCustom ? "bg-[#221e16]/70" : ""}`}
+          <div>
+            <div className="pb-3.5 mb-5 border-b border-[#343434] flex flex-wrap items-center justify-between gap-2">
+              <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a]">
+                Rulepacks
+              </span>
+              <span className="font-label text-[12px] text-white/55">
+                13 live · about 325 rules · always current
+              </span>
+            </div>
+
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+              {RULEPACKS.map((rp) => {
+                const isCustom = Boolean(rp.custom);
+                return (
+                  <div
+                    key={rp.title}
+                    className={`rounded-[8px] border p-4 flex flex-col gap-3 transition-colors ${
+                      isCustom
+                        ? "border-white/[0.12] bg-black hover:border-[#f3b23a]/40"
+                        : "border-white/[0.07] bg-[#1a1a1a] hover:border-white/[0.14]"
+                    }`}
+                  >
+                    <span
+                      className={`font-label text-[9.5px] uppercase tracking-[0.07em] ${
+                        isCustom ? "text-[#f3b23a]" : "text-white/40"
+                      }`}
                     >
-                      <div className="flex items-center gap-2">
-                        <span
-                          className={`font-label text-[10px] uppercase tracking-[0.06em] px-2 py-0.5 rounded-[3px] border ${
-                            isCustom
-                              ? "border-[#f3b23a]/40 text-[#f3b23a] bg-[#f3b23a]/10"
-                              : "border-white/10 text-white/50 bg-white/[0.03]"
-                          }`}
-                        >
-                          {rp.region}
-                        </span>
-                        <span
-                          className={`font-label text-[11.5px] font-medium ${
-                            isCustom ? "text-[#f3b23a]" : "text-white/85"
-                          }`}
-                        >
-                          {rp.code}
-                        </span>
-                      </div>
-                      <h4 className="font-heading text-[21px] leading-snug text-white font-normal">
+                      {rp.region}
+                    </span>
+
+                    <div
+                      className={`h-[46px] rounded-[5px] border flex items-center justify-center ${
+                        isCustom
+                          ? "border-white/[0.08] bg-[#0b0b0b] font-label text-[18px] text-white/85"
+                          : "border-white/[0.05] bg-[#242424] font-heading text-[21px] text-white/95"
+                      }`}
+                    >
+                      {rp.code}
+                    </div>
+
+                    <div className="pt-0.5">
+                      <h4 className="text-[13.5px] font-medium leading-snug text-white/90 mb-1">
                         {rp.title}
                       </h4>
-                      <div className="font-label text-[12px] text-white/45">
+                      <div className="font-label text-[9.5px] uppercase tracking-[0.06em] text-white/40">
                         {rp.detail}
                       </div>
                     </div>
-                  );
-                })}
-                {/* Empty filler cell on 3-col desktop grid for 14 items */}
-                <div className="hidden lg:block bg-[#161616]/50" />
-              </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </div>
