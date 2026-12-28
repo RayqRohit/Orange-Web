@@ -128,7 +128,7 @@ export default function CompanyPage() {
                 </span>
               </Link>
               <a
-                href="#careers"
+                href="#open-roles"
                 className="w-full max-w-[200px] inline-flex items-center justify-center h-[44px] px-6 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium transition-colors"
               >
                 View Open Roles

@@ -1,0 +1,194 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import Navbar from "@/components/Navbar";
+import CompanySecurityContent from "@/components/CompanySecurityContent";
+import { FooterSection } from "@/components/DevXTrustFooter";
+
+export const metadata: Metadata = {
+  title: "Security | ZeroDrift",
+  description:
+    "Security built for regulated enterprises. Data protection, access control, infrastructure security, and compliance operations.",
+};
+
+export default function CompanySecurityPage() {
+  return (
+    <main className="min-h-screen w-full bg-[#222222] text-white overflow-x-clip">
+      <Navbar />
+
+      {/* ===== HERO (Exact /company/company 5-track architectural hairline grid) ===== */}
+      <div className="relative w-full bg-[#222222] px-2 pt-2">
+        <section className="relative w-full min-h-[calc(100vh-16px)] rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] flex flex-col">
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
+            <img
+              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a79a0d8ef73f18d36a78086_zerodrift-hero.webp"
+              alt=""
+              className="w-full h-full object-cover object-left-bottom opacity-95"
+            />
+            <div
+              className="absolute inset-0"
+              style={{
+                background:
+                  "linear-gradient(180deg, rgba(16,16,16,0.32) 0%, rgba(16,16,16,0.18) 55%, rgba(16,16,16,0.52) 100%)",
+              }}
+            />
+          </div>
+
+          <div className="relative z-10 w-full flex-1 grid grid-cols-1 lg:grid-cols-[33.5%_16px_1fr_16px_260px] lg:grid-rows-[270px_16px_1fr_16px_minmax(190px,auto)]">
+            {/* Row 1: Top spacer under navbar */}
+            <div className="hidden lg:block h-[270px] border-b border-white/[0.08]" />
+            <div className="hidden lg:block h-[270px] border-x border-b border-white/[0.08]" />
+            <div className="hidden lg:block h-[270px] border-b border-white/[0.08]" />
+            <div className="hidden lg:block h-[270px] border-x border-b border-white/[0.08]" />
+            <div className="hidden lg:block h-[270px] border-b border-white/[0.08]" />
+
+            {/* Row 2: 16px horizontal hairline track */}
+            <div className="hidden lg:block lg:col-span-5 h-[16px] border-b border-white/[0.08]" />
+
+            {/* Row 3 Left (spanning Title + Description rows): Security Posture Card */}
+            <div className="lg:row-span-3 p-4 lg:p-5 flex items-stretch pt-28 lg:pt-5">
+              <div className="w-full rounded-[10px] border border-white/[0.12] bg-[#161616]/85 backdrop-blur-md p-6 flex flex-col justify-between gap-6">
+                <div>
+                  <div className="font-label text-[10px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
+                    // Security Posture
+                  </div>
+                  <div className="font-heading text-[26px] leading-[1.15] text-white font-normal mb-5">
+                    Enterprise-grade trust by default.
+                  </div>
+                  <div className="space-y-3 border-t border-white/[0.08] pt-5 font-label text-[12px]">
+                    <div className="flex items-start gap-2.5 text-white/80">
+                      <span className="text-[#f3b23a]">→</span>
+                      <span>End-to-end encryption &amp; tenant isolation</span>
+                    </div>
+                    <div className="flex items-start gap-2.5 text-white/80">
+                      <span className="text-[#f3b23a]">→</span>
+                      <span>Continuous monitoring &amp; audit readiness</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="border-t border-white/[0.08] pt-4">
+                  <span className="text-white/40 block font-label text-[9.5px] uppercase tracking-[0.07em] mb-3">
+                    Standards Aligned
+                  </span>
+                  <div className="flex flex-wrap items-center gap-2 font-label text-[10.5px] text-white/80">
+                    {["SOC 2 Type II", "ISO 27001", "GDPR", "HIPAA"].map((badge) => (
+                      <span
+                        key={badge}
+                        className="px-2.5 py-1 rounded-[4px] border border-white/[0.1] bg-white/[0.04]"
+                      >
+                        {badge}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Vertical 16px hairline gutter */}
+            <div className="hidden lg:block lg:row-span-3 border-x border-white/[0.08]" />
+
+            {/* Row 3 Right: Breadcrumb + H1 Title */}
+            <div className="lg:col-span-3 px-6 md:px-10 py-10 lg:py-14 flex flex-col justify-center border-b border-white/[0.08]">
+              <div className="flex items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-3">
+                <Link
+                  href="/company/company"
+                  className="text-white/55 hover:text-white transition-colors"
+                >
+                  Company
+                </Link>
+                <span className="text-white/35">/</span>
+                <span className="text-[#ff7114]">Security</span>
+              </div>
+              <h1 className="font-heading text-[46px] sm:text-[60px] md:text-[72px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[820px]">
+                Security built for
+                <br />
+                regulated enterprises.
+              </h1>
+            </div>
+
+            {/* Row 4 Right: 16px horizontal track */}
+            <div className="hidden lg:block lg:col-span-3 h-[16px] border-b border-white/[0.08]" />
+
+            {/* Row 5 Middle: Description */}
+            <div className="px-6 md:px-10 py-8 lg:py-10 flex items-center">
+              <p className="text-[16px] leading-[1.6] text-white/70 max-w-[540px]">
+                ZeroDrift is built for companies that need enterprise-grade
+                security, compliance, and privacy controls to deploy AI across
+                regulated communication workflows.
+              </p>
+            </div>
+
+            {/* Vertical 16px gutter */}
+            <div className="hidden lg:block border-x border-white/[0.08]" />
+
+            {/* Row 5 Right: CTA Buttons */}
+            <div className="px-6 pb-10 lg:px-6 lg:py-10 flex flex-col items-start lg:items-center justify-center gap-3">
+              <a
+                href="#trust-center"
+                className="group w-full max-w-[208px] inline-flex items-center justify-center gap-2.5 h-[50px] px-5 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors whitespace-nowrap"
+              >
+                <span>Visit Trust Center</span>
+                <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-[#ff7114] text-[11px] transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
+                  →
+                </span>
+              </a>
+              <a
+                href="mailto:security@zerodrift.com"
+                className="w-full max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium transition-colors"
+              >
+                Contact Security
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <CompanySecurityContent />
+
+      {/* ===== FINAL CTA ===== */}
+      <section className="relative w-full bg-[#222222] px-2 pt-4 pb-8">
+        <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
+          <video
+            muted
+            loop
+            playsInline
+            autoPlay
+            className="absolute inset-0 w-full h-full object-cover pointer-events-none"
+          >
+            <source src="https://soulmates-mdb.b-cdn.net/gradient_shape.mp4" type="video/mp4" />
+          </video>
+
+          <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
+            <div className="hidden md:block md:col-span-7 border-b border-white/25" />
+            <div className="hidden md:block md:col-span-7 z-20 border-b border-white/25" />
+            <div className="hidden md:block" />
+            <div className="hidden md:block border-x border-white/25" />
+            <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
+              <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
+                Autonomous doesn&apos;t mean unaccountable.
+              </h2>
+            </div>
+            <div className="hidden md:block border-x border-white/25" />
+            <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
+              <Link
+                href="/#contact"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+              >
+                <span>Get a Demo</span>
+                <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
+                  →
+                </span>
+              </Link>
+            </div>
+            <div className="hidden md:block border-x border-white/25" />
+            <div className="hidden md:block" />
+            <div className="hidden md:block md:col-span-7 z-20 border-t border-white/25" />
+            <div className="hidden md:block md:col-span-7 border-t border-white/25" />
+          </div>
+        </div>
+      </section>
+
+      <FooterSection />
+    </main>
+  );
+}

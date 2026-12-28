@@ -6,7 +6,7 @@ const TOC_ITEMS = [
   { id: "story", code: "//01", label: "Our Story" },
   { id: "team", code: "//02", label: "Team" },
   { id: "investors", code: "//03", label: "Investors" },
-  { id: "careers", code: "//04", label: "Careers" },
+  { id: "open-roles", code: "//04", label: "Careers" },
 ];
 
 const PEDIGREE_LOGOS = [
@@ -430,73 +430,115 @@ export default function CompanyContent() {
             </div>
           </div>
 
-          {/* ===== //04 CAREERS ===== */}
-          <div id="careers" className="scroll-mt-28">
-            <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
-              Careers · Open Roles
-            </div>
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10">
-              We&apos;re hiring in New York.
+          {/* ===== //04 CAREERS / OPEN ROLES (Exact company#open-roles reference) ===== */}
+          <div id="open-roles" className="scroll-mt-28">
+            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-3">
+              Open roles
             </h2>
+            <p className="text-[16.5px] text-white/55 mb-10">
+              We&apos;re hiring in New York.
+            </p>
 
             <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="rounded-[9px] border border-[#343434] bg-[#1a1a1a] divide-y divide-[#2e2e2e] overflow-hidden">
-                {OPEN_ROLES.map((role, idx) => {
-                  const isOpen = openRole === idx;
-                  return (
-                    <div key={role.title} className="bg-[#1a1a1a]">
-                      <button
-                        type="button"
-                        onClick={() => setOpenRole(isOpen ? null : idx)}
-                        className="w-full px-6 py-5 flex flex-wrap items-center justify-between gap-3 text-left hover:bg-white/[0.02] transition-colors"
-                      >
-                        <div className="flex items-center gap-3 min-w-0">
-                          <span className="text-[#f3b23a] font-label text-[12px]">
-                            →
-                          </span>
-                          <span className="font-heading text-[23px] text-white font-normal">
-                            {role.title}
-                          </span>
-                        </div>
-                        <div className="flex items-center gap-4 font-label text-[11.5px]">
-                          <span className="px-2.5 py-1 rounded-[4px] border border-white/10 text-white/55">
-                            {role.location}
-                          </span>
-                          <span
-                            className={`text-[#f3b23a] inline-block text-[16px] leading-none transition-transform duration-300 ease-out ${
-                              isOpen ? "rotate-45" : "rotate-0"
-                            }`}
-                          >
-                            +
-                          </span>
-                        </div>
-                      </button>
+              <div className="rounded-[9px] border border-[#343434] bg-[#1a1a1a] overflow-hidden">
+                {/* Table Header */}
+                <div className="px-6 py-4 bg-[#1f1f1f] border-b border-[#2e2e2e] flex items-center gap-2.5">
+                  <img
+                    src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                    alt=""
+                    className="w-[16px] h-[16px] object-contain shrink-0"
+                  />
+                  <h3 className="font-heading text-[24px] text-white font-normal">
+                    Open Roles
+                  </h3>
+                </div>
+                <div className="h-[10px] w-full border-b border-[#2e2e2e] bg-[#161616]/60" />
 
-                      <div
-                        className={`grid transition-[grid-template-rows,opacity] duration-350 ease-[cubic-bezier(0.22,1,0.36,1)] ${
-                          isOpen
-                            ? "grid-rows-[1fr] opacity-100"
-                            : "grid-rows-[0fr] opacity-0"
-                        }`}
-                      >
-                        <div className="overflow-hidden">
-                          <div className="px-6 pb-6 pt-1 border-t border-[#262626] bg-[#171717]">
-                            <p className="text-[14.5px] leading-[1.65] text-white/65 mt-4 mb-5">
-                              {role.summary}
-                            </p>
+                <div className="divide-y divide-[#2e2e2e]">
+                  {OPEN_ROLES.map((role, idx) => {
+                    const isOpen = openRole === idx;
+                    return (
+                      <div key={role.title} className="bg-[#1a1a1a]">
+                        {/* 3-col ruled header row */}
+                        <div className="grid grid-cols-1 md:grid-cols-[1fr_180px_140px] divide-y md:divide-y-0 md:divide-x divide-[#2e2e2e]">
+                          <button
+                            type="button"
+                            onClick={() => setOpenRole(isOpen ? null : idx)}
+                            className="px-6 py-4 flex items-center gap-3 text-left hover:bg-white/[0.02] transition-colors"
+                          >
+                            <span className="text-[#f3b23a] font-label text-[12px] shrink-0">
+                              →
+                            </span>
+                            <span className="font-heading text-[21px] text-white/95 font-normal">
+                              {role.title}
+                            </span>
+                          </button>
+
+                          <div className="px-6 py-4 flex items-center font-label text-[12.5px] text-white/55">
+                            {role.location}
+                          </div>
+
+                          <div className="px-5 py-3.5 flex items-center justify-between md:justify-center gap-3">
                             <a
                               href="mailto:careers@zerodrift.com"
-                              className="inline-flex items-center gap-2 px-4 py-2 rounded-[5px] border border-[#f3b23a]/40 bg-[#f3b23a]/10 hover:bg-[#f3b23a]/15 font-label text-[12px] text-[#f3b23a] transition-colors"
+                              className="group inline-flex items-center gap-2 text-[13.5px] font-medium text-white hover:opacity-90 transition-opacity"
                             >
                               <span>Apply</span>
-                              <span>→</span>
+                              <span className="inline-flex items-center justify-center w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
+                                <svg
+                                  viewBox="0 0 12 12"
+                                  fill="none"
+                                  className="w-2.5 h-2.5"
+                                  aria-hidden="true"
+                                >
+                                  <path
+                                    d="M9.875 5.86279L2.375 5.86279"
+                                    stroke="currentColor"
+                                    strokeWidth="1.4"
+                                    strokeLinecap="round"
+                                    strokeLinejoin="round"
+                                  />
+                                  <path
+                                    d="M6.8501 2.8505L9.8751 5.8625L6.8501 8.875"
+                                    stroke="currentColor"
+                                    strokeWidth="1.4"
+                                    strokeLinecap="round"
+                                    strokeLinejoin="round"
+                                  />
+                                </svg>
+                              </span>
                             </a>
+                            <button
+                              type="button"
+                              aria-label={isOpen ? "Collapse role" : "Expand role"}
+                              onClick={() => setOpenRole(isOpen ? null : idx)}
+                              className={`text-[#f3b23a] inline-block text-[16px] leading-none transition-transform duration-300 ease-out ${isOpen ? "rotate-45" : "rotate-0"
+                                }`}
+                            >
+                              +
+                            </button>
+                          </div>
+                        </div>
+
+                        {/* Smooth full-width description panel */}
+                        <div
+                          className={`grid transition-[grid-template-rows,opacity] duration-350 ease-[cubic-bezier(0.22,1,0.36,1)] ${isOpen
+                            ? "grid-rows-[1fr] opacity-100"
+                            : "grid-rows-[0fr] opacity-0"
+                            }`}
+                        >
+                          <div className="overflow-hidden">
+                            <div className="px-6 py-5 border-t border-[#262626] bg-[#171717]">
+                              <p className="text-[14.5px] leading-[1.65] text-white/65">
+                                {role.summary}
+                              </p>
+                            </div>
                           </div>
                         </div>
                       </div>
-                    </div>
-                  );
-                })}
+                    );
+                  })}
+                </div>
               </div>
             </div>
           </div>
