@@ -161,7 +161,7 @@ export default function Hero({
                     href={ctaHref}
                     className="group w-full sm:w-auto lg:min-w-[172px] h-[52px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[14.5px] font-semibold inline-flex items-center justify-between gap-3 whitespace-nowrap transition-colors duration-200"
                   >
-                    <span>Book a Briefing</span>
+                    <span>Get Access</span>
                     <ArrowRightCircle
                       bgClass="bg-black text-white"
                       sizeClass="w-[22px] h-[22px]"
@@ -195,7 +195,7 @@ export default function Hero({
                   href={ctaHref}
                   className="group w-full sm:w-auto lg:min-w-[196px] h-[60px] px-7 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[15.5px] font-semibold inline-flex items-center justify-between gap-3 whitespace-nowrap transition-colors duration-200"
                 >
-                  <span>Book a Briefing</span>
+                  <span>Get Access</span>
                   <ArrowRightCircle
                     bgClass="bg-black text-white"
                     sizeClass="w-[26px] h-[26px]"

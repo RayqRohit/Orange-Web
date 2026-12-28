@@ -18,175 +18,175 @@ interface DropdownItem {
 }
 
 const DROPDOWNS: Record<string, DropdownItem[]> = {
-  Platform: [
+  Product: [
     {
       code: "//00",
       label: "Overview",
-      desc: "The AI Firewall & Red-Team Runtime.",
+      desc: "See how Ironwall AI protects your models.",
       href: "/platform/overview",
     },
     {
       code: "//01",
       label: "Rules",
-      desc: "Prompt-injection and DLP detections.",
+      desc: "Set custom safety and data rules.",
       href: "/platform/policy",
     },
     {
       code: "//02",
       label: "Firewall",
-      desc: "Live blocking for every model & agent.",
+      desc: "Block risky prompts and leaks live.",
       href: "/platform/guard",
     },
     {
       code: "//03",
-      label: "Console",
-      desc: "Threat telemetry and audit controls.",
+      label: "Dashboard",
+      desc: "Track every alert, log, and block.",
       href: "/platform/command",
     },
   ],
-  Models: [
+  Security: [
     {
       code: "//00",
-      label: "Sentinel 3.0",
-      desc: "Our specialized AI security model.",
+      label: "Sentinel AI",
+      desc: "Our fast security model built for LLMs.",
       href: "/model/anchor",
     },
     {
       code: "//01",
-      label: "Benchmark Report",
-      desc: "Red-team evals across 40+ attacks.",
+      label: "Benchmarks",
+      desc: "Real test results against 40+ attacks.",
       href: "/model/anchor-3-benchmark",
     },
   ],
-  Solutions: [
+  Teams: [
     {
       code: "//00",
-      label: "All Solutions",
-      desc: "Ironwall AI detects, neutralizes, and blocks adversarial prompts, data exfiltration, and unsafe tool calls across every model and agent in production.",
+      label: "All Teams",
+      desc: "Ironwall AI blocks prompt attacks, data leaks, and unsafe actions across every industry and team.",
       href: "/solutions",
     },
     {
       code: "//01",
-      label: "Financial Services",
-      desc: "Zero-leakage AI defense for banks & funds.",
+      label: "Finance",
+      desc: "Safe AI workflows for banks and funds.",
       href: "/solutions/financial-services",
     },
     {
       code: "//02",
       label: "Insurance",
-      desc: "Secure AI underwriting & claims agents.",
+      desc: "Protect claims and underwriting AI.",
       href: "/solutions/insurance",
     },
     {
       code: "//03",
       label: "Healthcare",
-      desc: "PHI-safe guardrails for clinical AI.",
+      desc: "Keep patient data safe inside AI.",
       href: "/solutions/healthcare",
     },
     {
       code: "//04",
-      label: "AI Platforms & Vendors",
-      desc: "Ship LLM apps with defense built in.",
+      label: "AI Startups",
+      desc: "Ship LLM features safely from day one.",
       href: "/solutions/ai-platforms-vendors",
     },
     {
       code: "//05",
       label: "Security",
-      desc: "Block jailbreaks and injections live.",
+      desc: "Stop jailbreaks and leaks in real time.",
       href: "/solutions/security",
     },
     {
       code: "//06",
-      label: "AI Leadership",
-      desc: "Unified risk visibility across models.",
+      label: "Leadership",
+      desc: "Clear visibility across all AI usage.",
       href: "/solutions/ai-leadership",
     },
     {
       code: "//07",
-      label: "Engineering",
-      desc: "One low-latency proxy for any LLM.",
+      label: "Engineers",
+      desc: "One simple API in front of any model.",
       href: "/solutions/engineering",
     },
     {
       code: "//08",
       label: "Red Teams",
-      desc: "Continuous adversarial probe suites.",
+      desc: "Automated stress testing for your AI.",
       href: "/solutions/compliance",
     },
     {
       code: "//09",
-      label: "AI Agents & Copilots",
-      desc: "Sandbox tool calls before execution.",
+      label: "AI Agents",
+      desc: "Keep agent actions inside safe limits.",
       href: "/solutions/ai-agents-copilots",
     },
   ],
-  Developers: [
+  Docs: [
     {
       code: "//00",
       label: "Overview",
-      desc: "Build with the Ironwall Firewall API.",
+      desc: "Start building with the Ironwall API.",
       href: "/developers",
     },
     {
       code: "//01",
       label: "Quickstart",
-      desc: "First protected prompt in minutes.",
+      desc: "Protect your first prompt in minutes.",
       href: "/developers/quickstart",
     },
     {
       code: "//02",
-      label: "API Reference",
-      desc: "Every endpoint, OpenAPI spec included.",
+      label: "API Docs",
+      desc: "Complete endpoints and examples.",
       href: "/developers/api-reference",
     },
   ],
-  Company: [
+  About: [
     {
       code: "//00",
-      label: "Company",
-      desc: "The team building Ironwall AI.",
+      label: "Our Team",
+      desc: "The people building Ironwall AI.",
       href: "/company/company",
     },
     {
       code: "//01",
-      label: "Security",
-      desc: "How we protect enterprise AI stacks.",
+      label: "Trust",
+      desc: "How we keep your data private.",
       href: "/company/security",
     },
     {
       code: "//02",
       label: "Careers",
-      desc: "We're hiring security engineers.",
+      desc: "See open roles and join us.",
       href: "/company/company#open-roles",
     },
     {
       code: "//03",
-      label: "Resources",
-      desc: "Threat research, guides, and blog.",
+      label: "Blog",
+      desc: "Guides, research, and updates.",
       href: "/resources",
     },
     {
       code: "//04",
       label: "Glossary",
-      desc: "AI security & red-teaming terms.",
+      desc: "Simple definitions of AI security.",
       href: "/glossary/ai-enforcement-glossary",
     },
     {
       code: "//05",
       label: "Contact",
-      desc: "Talk to sales, security, or press.",
+      desc: "Reach sales, support, or press.",
       href: "/company/contact",
     },
   ],
 };
 
 const NAV_ITEMS = [
-  { label: "Platform", hasDropdown: true },
-  { label: "Models", hasDropdown: true },
-  { label: "Solutions", hasDropdown: true },
-  { label: "Developers", hasDropdown: true },
+  { label: "Product", hasDropdown: true },
+  { label: "Security", hasDropdown: true },
+  { label: "Teams", hasDropdown: true },
+  { label: "Docs", hasDropdown: true },
   { label: "Pricing", hasDropdown: false, href: "/pricing" },
-  { label: "Company", hasDropdown: true },
+  { label: "About", hasDropdown: true },
 ];
 
 export default function Navbar() {
@@ -300,14 +300,14 @@ export default function Navbar() {
                     {openDropdown === item.label && DROPDOWNS[item.label] && (
                       <div
                         className={`absolute top-full left-0 pt-[20px] ${
-                          item.label === "Solutions"
+                          item.label === "Teams"
                             ? "min-w-[36rem]"
-                            : item.label === "Platform"
+                            : item.label === "Product"
                             ? "min-w-[29rem]"
                             : "min-w-[16.5rem]"
                         }`}
                       >
-                        {item.label === "Solutions" ? (
+                        {item.label === "Teams" ? (
                           <div className="bg-[#222222] border-t border-l border-[#2c2c2c] rounded-[4px] overflow-hidden shadow-2xl">
                             {/* //00 Full-width header */}
                             <Link
@@ -317,14 +317,14 @@ export default function Navbar() {
                             >
                               <div className="flex items-start gap-2">
                                 <span className="font-mono-zd text-[9px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
-                                  {DROPDOWNS.Solutions[0].code}
+                                  {DROPDOWNS.Teams[0].code}
                                 </span>
                                 <span className="font-label text-[13px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
-                                  {DROPDOWNS.Solutions[0].label}
+                                  {DROPDOWNS.Teams[0].label}
                                 </span>
                               </div>
                               <p className="font-label text-[12.5px] leading-[1.4] text-white/60 mt-1 pl-[31px] max-w-[440px]">
-                                {DROPDOWNS.Solutions[0].desc}
+                                {DROPDOWNS.Teams[0].desc}
                               </p>
                             </Link>
 
@@ -333,7 +333,7 @@ export default function Navbar() {
                               By Industry
                             </div>
                             <div className="grid grid-cols-2">
-                              {DROPDOWNS.Solutions.slice(1, 5).map((sub) => (
+                              {DROPDOWNS.Teams.slice(1, 5).map((sub) => (
                                 <a
                                   key={sub.label}
                                   href={sub.href}
@@ -355,12 +355,12 @@ export default function Navbar() {
                               ))}
                             </div>
 
-                            {/* BY TEAM */}
+                            {/* BY ROLE */}
                             <div className="px-[16px] py-[7px] border-r border-b border-[#2c2c2c] font-label text-[10px] font-medium uppercase tracking-[0.06em] text-white/45 bg-[#1d1d1d]">
-                              By Team
+                              By Role
                             </div>
                             <div className="grid grid-cols-2">
-                              {DROPDOWNS.Solutions.slice(5, 9).map((sub) => (
+                              {DROPDOWNS.Teams.slice(5, 9).map((sub) => (
                                 <a
                                   key={sub.label}
                                   href={sub.href}
@@ -382,12 +382,12 @@ export default function Navbar() {
                               ))}
                             </div>
 
-                            {/* BY SURFACE */}
+                            {/* BY TOOL */}
                             <div className="px-[16px] py-[7px] border-r border-b border-[#2c2c2c] font-label text-[10px] font-medium uppercase tracking-[0.06em] text-white/45 bg-[#1d1d1d]">
-                              By Surface
+                              By Tool
                             </div>
                             <div className="grid grid-cols-2">
-                              {DROPDOWNS.Solutions.slice(9, 10).map((sub) => (
+                              {DROPDOWNS.Teams.slice(9, 10).map((sub) => (
                                 <a
                                   key={sub.label}
                                   href={sub.href}
@@ -413,7 +413,7 @@ export default function Navbar() {
                         ) : (
                           <div
                             className={`bg-[#222222] border-t border-l border-[#2c2c2c] rounded-[4px] grid overflow-hidden shadow-2xl ${
-                              item.label === "Platform" ? "grid-cols-2" : "grid-cols-1"
+                              item.label === "Product" ? "grid-cols-2" : "grid-cols-1"
                             }`}
                           >
                             {DROPDOWNS[item.label].map((sub) => (
@@ -459,13 +459,13 @@ export default function Navbar() {
                 href="/demo"
                 className="h-full px-7 rounded-[6px] bg-white text-black text-[15px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-white/90 transition-colors"
               >
-                Book a Briefing
+                Get Access
               </a>
               <a
                 href="/signin"
                 className="h-full px-7 rounded-[6px] bg-[#2a2a2a] text-white text-[15px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-[#343434] transition-colors"
               >
-                Console Login
+                Log in
               </a>
             </div>
           </div>
@@ -518,14 +518,14 @@ export default function Navbar() {
               onClick={() => setMobileOpen(false)}
               className="h-10 rounded-[4px] bg-white text-black text-[13.5px] font-semibold flex items-center justify-center"
             >
-              Book a Briefing
+              Get Access
             </a>
             <a
               href="/signin"
               onClick={() => setMobileOpen(false)}
               className="h-10 rounded-[4px] bg-[#1a1a1a] border border-white/15 text-white text-[13.5px] font-medium flex items-center justify-center"
             >
-              Console Login
+              Log in
             </a>
           </div>
         </div>

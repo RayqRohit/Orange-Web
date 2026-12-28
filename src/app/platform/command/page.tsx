@@ -6,9 +6,9 @@ import CommandContent from "@/components/CommandContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Command: Live AI Compliance Oversight | ZeroDrift",
+  title: "Dashboard - Live AI Threat Monitoring | Ironwall AI",
   description:
-    "Command is the live control room for AI enforcement: every verdict, rule, and rewrite across your company, with the evidence trail regulators ask for.",
+    "Dashboard is your live security hub: track every blocked injection, redacted secret, alert, and audit trace across all AI models and agents.",
 };
 
 export default function CommandPage() {
@@ -18,18 +18,18 @@ export default function CommandPage() {
 
       {/* ===== HERO SECTION (Exact same unified 5-track design as main page "/") ===== */}
       <Hero
-        eyebrow="Command"
-        titleLine1="Every AI compliance decision,"
+        eyebrow="Dashboard"
+        titleLine1="Every AI threat event,"
         titleLine2="in one control room."
-        description="Command gives compliance, AI, and security teams a live view of every enforcement decision across every AI communication surface, with the controls to act on them."
+        description="Dashboard gives security, DevOps, and leadership teams a live feed of every prompt scan, blocked attack, and red-team finding across your entire AI stack."
         videoCover="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a7b237e4e4e8e39ead58512_CommandLaunch-cover-ezgif.com-video-to-avif-converter.avif"
         videoUrl="https://vz-9e21b0f0-4b9.b-cdn.net/08b4c252-de73-4319-b489-e68bd32d29c9/playlist.m3u8"
-        ctaHref="/#contact"
+        ctaHref="/demo"
         hasBanner={false}
         wideTitle
       />
 
-      {/* ===== ZERODRIFT DEVELOPER PLATFORM ARCHITECTURE DIAGRAM ===== */}
+      {/* ===== IRONWALL SECURITY ARCHITECTURE DIAGRAM ===== */}
       <section className="w-full bg-[#222222] px-4 md:px-10 pt-16 md:pt-20 pb-4">
         <div className="max-w-[1380px] mx-auto">
           <div className="w-full p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
@@ -41,7 +41,7 @@ export default function CommandPage() {
                     <div className="rounded-[6px] border border-[#343434] bg-[#1f1f1f] overflow-hidden">
                       <div className="px-4 py-2.5 border-b border-[#343434] bg-[#222222]">
                         <span className="font-label text-[9.5px] uppercase tracking-[0.06em] text-white/45">
-                          Zerodrift Developer Platform
+                          Ironwall AI Security Platform
                         </span>
                       </div>
                       <div className="px-4 py-5 flex items-start gap-2.5">
@@ -75,7 +75,7 @@ export default function CommandPage() {
                     <div className="rounded-[6px] border border-[#343434] bg-[#1f1f1f] overflow-hidden">
                       <div className="px-4 py-2.5 border-b border-[#343434] bg-[#222222]">
                         <span className="font-label text-[9.5px] uppercase tracking-[0.06em] text-white/45">
-                          Zerodrift Developer Platform
+                          Ironwall AI Security Platform
                         </span>
                       </div>
                       <div className="grid grid-cols-1 sm:grid-cols-2 divide-y sm:divide-y-0 sm:divide-x divide-[#343434]">
@@ -84,7 +84,7 @@ export default function CommandPage() {
                             //A
                           </span>
                           <span className="font-heading text-[20px] leading-tight text-white font-normal">
-                            ZeroDrift Enforcement API
+                            Ironwall Inspect API
                           </span>
                         </div>
                         <div className="px-5 py-6 flex items-baseline gap-2.5">
@@ -92,7 +92,7 @@ export default function CommandPage() {
                             //B
                           </span>
                           <span className="font-heading text-[20px] leading-tight text-white/60 font-normal">
-                            B ZeroDrift Guard
+                            Ironwall Inline Firewall
                           </span>
                         </div>
                       </div>
@@ -119,7 +119,7 @@ export default function CommandPage() {
                     <div className="rounded-[6px] border border-[#343434] bg-[#1f1f1f] overflow-hidden">
                       <div className="px-4 py-2.5 border-b border-[#343434] bg-[#222222]">
                         <span className="font-label text-[9.5px] uppercase tracking-[0.06em] text-white/45">
-                          Zerodrift Developer Platform
+                          Ironwall AI Security Platform
                         </span>
                       </div>
                       <div className="overflow-x-auto">
@@ -127,38 +127,38 @@ export default function CommandPage() {
                           <tbody className="divide-y divide-[#343434]">
                             <tr className="divide-x divide-[#343434]">
                               <td className="px-4 py-3 text-white/50 whitespace-nowrap w-[110px]">
-                                Verdict:
+                                Action:
                               </td>
                               <td className="px-4 py-3 text-white/90 font-medium whitespace-nowrap">
-                                REWRITE
+                                BLOCK
                               </td>
                               <td className="px-4 py-3 text-white/50 whitespace-nowrap w-[110px]">
-                                Rule Cited:
+                                Framework:
                               </td>
                               <td className="px-4 py-3 text-white/90 whitespace-nowrap">
-                                FINRA Rule 2210
+                                OWASP LLM01:2025
                               </td>
                             </tr>
                             <tr className="divide-x divide-[#343434]">
                               <td className="px-4 py-3 text-white/50 whitespace-nowrap">
-                                Policy Match:
+                                Threat Match:
                               </td>
                               <td colSpan={3} className="px-4 py-3 text-white/85">
-                                Promissory Performance Language
+                                Direct Prompt Injection &amp; Key Extraction
                               </td>
                             </tr>
                             <tr className="divide-x divide-[#343434]">
                               <td className="px-4 py-3 text-white/50 whitespace-nowrap">
-                                Evidence ID:
+                                Trace ID:
                               </td>
                               <td className="px-4 py-3 text-white/85 whitespace-nowrap">
-                                evd_9x2f81
+                                trc_8f4a2c
                               </td>
                               <td className="px-4 py-3 text-white/50 whitespace-nowrap">
-                                Safe Output:
+                                Latency:
                               </td>
                               <td className="px-4 py-3 text-white/85 whitespace-nowrap">
-                                Generated
+                                14ms inline
                               </td>
                             </tr>
                           </tbody>
@@ -174,7 +174,7 @@ export default function CommandPage() {
                     <div className="rounded-[6px] border border-[#343434] bg-[#1f1f1f] overflow-hidden">
                       <div className="px-4 py-2.5 border-b border-[#343434] bg-[#222222]">
                         <span className="font-label text-[9.5px] uppercase tracking-[0.06em] text-white/45">
-                          Zerodrift Developer Platform
+                          Ironwall AI Security Platform
                         </span>
                       </div>
                       <div className="px-4 py-5 flex items-start gap-2.5">
@@ -185,9 +185,9 @@ export default function CommandPage() {
                           className="w-3.5 h-3.5 object-contain shrink-0 mt-[6px]"
                         />
                         <p className="font-heading text-[20px] leading-[1.2] text-white/85 font-normal">
-                          Safe response delivered.
+                          Threat neutralized.
                           <br />
-                          Evidence logged.
+                          Trace logged to SIEM.
                         </p>
                       </div>
                     </div>
@@ -233,7 +233,7 @@ export default function CommandPage() {
 
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                See every AI compliance decision in one place.
+                Monitor every AI security event in one place.
               </h2>
             </div>
 
@@ -241,10 +241,10 @@ export default function CommandPage() {
 
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/#contact"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                href="/demo"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors whitespace-nowrap"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   <svg
                     viewBox="0 0 12 12"

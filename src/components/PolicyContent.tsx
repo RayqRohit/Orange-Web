@@ -4,121 +4,121 @@ import React, { useEffect, useState } from "react";
 import { ZeroDriftMark } from "./Icons";
 
 const TOC_ITEMS = [
-  { id: "pre-built-rulepacks", code: "//01", label: "Pre-Built Rulepacks" },
-  { id: "your-policies-on-top", code: "//02", label: "Your Policies, On Top" },
+  { id: "pre-built-rulepacks", code: "//01", label: "Detection Packs" },
+  { id: "your-policies-on-top", code: "//02", label: "Custom Rules" },
   {
     id: "from-policy-to-enforcement",
     code: "//03",
-    label: "From Policy to Enforcement",
+    label: "From Rule to Action",
   },
-  { id: "example-controls", code: "//04", label: "Example Controls" },
+  { id: "example-controls", code: "//04", label: "Example Rules" },
 ];
 
 const RULEPACKS = [
   {
     code: "//01",
-    title: "Financial Services",
-    status: "Available",
+    title: "Prompt Injection",
+    status: "Live",
     available: true,
-    desc: "SEC Marketing Rule, FINRA Rule 2210, FCA financial promotions, MiFID II, CFTC, NFA, MSRB, and 30+ regimes.",
+    desc: "Direct overrides, indirect RAG poisoning, delimiter escapes, base64 smuggling, and multi-turn jailbreaks mapped to OWASP LLM01.",
   },
   {
     code: "//02",
-    title: "Insurance",
-    status: "Available",
+    title: "Data & Secret Leaks",
+    status: "Live",
     available: true,
-    desc: "NAIC model rules, state communication and advertising regulations, agent and policyholder disclosure rules.",
+    desc: "API keys, cloud tokens, SQL dumps, PII, SSNs, and proprietary source code redacted before leaving your model or reaching users.",
   },
   {
     code: "//03",
-    title: "Healthcare",
-    status: "Coming",
+    title: "Agent Tool Abuse",
+    status: "Beta",
     available: false,
-    desc: "HIPAA, HITECH, FDA promotional standards, and CMS communication requirements.",
+    desc: "Blocks unauthorized webhook calls, shell execution, mass data exports, and cross-tenant permission escalation by AI agents.",
   },
 ];
 
 const FIRM_POLICIES = [
   {
     code: "//A",
-    title: "Firm Policies",
-    desc: "Internal standards for communication, disclosures, and approvals.",
+    title: "Safety Rules",
+    desc: "Baseline blocks for jailbreaks, system prompt extraction, and toxic outputs.",
   },
   {
     code: "//B",
-    title: "AI Policies",
-    desc: "Approved use cases, model behavior, and agent rules.",
+    title: "Agent Guardrails",
+    desc: "Strict allowlists for which tools, parameters, and domains an agent may call.",
   },
   {
     code: "//C",
-    title: "Restricted Lists",
-    desc: "Securities, data, clients, regions, and products.",
+    title: "Blocklists",
+    desc: "Internal repo names, credentials, restricted hosts, and confidential terms.",
   },
   {
     code: "//D",
-    title: "Disclosures",
-    desc: "Required language, disclaimers, and risk statements.",
+    title: "DLP Patterns",
+    desc: "Custom regex and semantic detectors for PII, PHI, and financial data.",
   },
   {
     code: "//E",
-    title: "Approval Rules",
-    desc: "What can pass, what needs review, and what blocks.",
+    title: "Action Routing",
+    desc: "Choose Allow, Redact, Block, or Quarantine per rule and severity level.",
   },
 ];
 
 const POLICY_STEPS = [
   {
     num: "1",
-    title: "Activate Rulepack",
-    desc: "Industry regulations mapped to controls",
+    title: "Enable Rule Pack",
+    desc: "OWASP LLM Top 10 and NIST AI RMF detections ready in one click.",
   },
   {
     num: "2",
-    title: "Add firm Policies",
-    desc: "Disclosures, restricted lists, approvals, custom rules.",
+    title: "Add Custom Rules",
+    desc: "Blocklists, regex secrets, allowed tools, and domain rules.",
   },
   {
     num: "3",
-    title: "Connect Surfaces",
-    desc: "Email, chat, documents, voice, video, agents, and APIs.",
+    title: "Connect Endpoints",
+    desc: "LLM APIs, RAG pipelines, copilots, Slack bots, and AI agents.",
   },
   {
     num: "4",
-    title: "Enforce Communications",
-    desc: "Every message evaluated in real time.",
+    title: "Inspect Live Traffic",
+    desc: "Every prompt and tool call scored in under 20ms inline.",
   },
 ];
 
 const EXAMPLE_CONTROLS = [
   {
-    rule: "FINRA Rule 2210",
-    risk: "Promissory claims",
-    enforcement: "Rewrite or block",
-  },
-  {
-    rule: "SEC Marketing Rule",
-    risk: "Unbalanced performance",
-    enforcement: "Rewrite",
-  },
-  {
-    rule: "Firm AI Policy 4.2",
-    risk: "Unapproved AI output",
-    enforcement: "Escalate",
-  },
-  {
-    rule: "Restricted Data Class A",
-    risk: "Confidential data",
+    rule: "OWASP LLM01",
+    risk: "Direct prompt injection",
     enforcement: "Block",
   },
   {
-    rule: "Marketing Claims Policy",
-    risk: "Missing disclosure",
-    enforcement: "Rewrite",
+    rule: "OWASP LLM02",
+    risk: "API key or token leak",
+    enforcement: "Redact",
   },
   {
-    rule: "Advisor Communication Policy",
-    risk: "Suitability language",
-    enforcement: "Rewrite or escalate",
+    rule: "Agent Policy 2.4",
+    risk: "Unknown webhook call",
+    enforcement: "Quarantine",
+  },
+  {
+    rule: "Secret Pattern A",
+    risk: "Internal credentials",
+    enforcement: "Block",
+  },
+  {
+    rule: "RAG Integrity Check",
+    risk: "Hidden instruction in PDF",
+    enforcement: "Strip & Log",
+  },
+  {
+    rule: "System Prompt Guard",
+    risk: "Instruction extraction",
+    enforcement: "Block & Alert",
   },
 ];
 
@@ -227,12 +227,12 @@ export default function PolicyContent() {
           {/* //01 Pre-Built Rulepacks */}
           <div id="pre-built-rulepacks" className="scroll-mt-32">
             <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
-              Activate your industry&apos;s regulations in one click.
+              Turn on battle-tested detections in one click.
             </h2>
             <p className="text-[17px] sm:text-[18px] leading-[1.5] text-white/55 max-w-[540px] mb-10">
-              ZeroDrift maintains the rulepacks. You activate them.
+              Ironwall maintains the attack signatures. You toggle them on.
               <br />
-              Coverage stays current as regulations change.
+              Protection stays updated as new jailbreaks emerge.
             </p>
 
             {/* 2-Column Asymmetric Connected Rulepack Grid (exact match to Image 2) */}
@@ -326,22 +326,21 @@ export default function PolicyContent() {
             </div>
 
             <p className="text-[17px] sm:text-[18px] leading-[1.55] text-white/55 max-w-[580px]">
-              Each rulepack is built and maintained by ZeroDrift&apos;s
-              regulatory team and mapped directly to enforcement actions. When a
-              regulation changes, the rulepack updates automatically across
-              every connected surface.
+              Each detection pack is built and stress-tested by Ironwall&apos;s
+              red-team researchers. Whenever a new bypass technique hits the
+              wild, updated signatures roll out across every connected endpoint.
             </p>
           </div>
 
           {/* //02 Your Policies, On Top */}
           <div id="your-policies-on-top" className="scroll-mt-32">
             <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
-              Layer your firm&apos;s rules over the regulatory baseline.
+              Layer your own security rules over the baseline.
             </h2>
             <p className="text-[17px] sm:text-[18px] leading-[1.55] text-white/55 max-w-[540px] mb-10">
-              Connect your existing policy library or build custom rules.
-              Everything you add layers on top of the activated rulepacks, so
-              firm-specific controls and regulatory coverage enforce together.
+              Define custom regex patterns, secret formats, and allowed tool
+              schemas. Everything you add stacks cleanly on top of the active
+              detection packs so org-specific defenses run automatically.
             </p>
 
             {/* Double-Bordered 5-Row Ruled Policy Table (exact match to Image 2) */}
@@ -374,9 +373,9 @@ export default function PolicyContent() {
           {/* //03 From Policy to Enforcement */}
           <div id="from-policy-to-enforcement" className="scroll-mt-32">
             <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10">
-              From regulations and policies
+              From security rule
               <br />
-              to real-time enforcement.
+              to live blocking.
             </h2>
 
             {/* 4 Stacked Double-Bordered Step Cards with Amber Down-Arrow Rows (exact match to Image 2) */}
@@ -393,24 +392,24 @@ export default function PolicyContent() {
                         <h3 className="font-heading text-[20px] leading-[1.15] text-white/85 font-normal">
                           {step.num === "1" ? (
                             <>
-                              Activate
+                              Enable
                               <br />
-                              Rulepack
+                              Rule Pack
                             </>
                           ) : step.num === "2" ? (
                             <>
-                              Add firm
+                              Add Custom
                               <br />
-                              Policies
+                              Rules
                             </>
                           ) : step.num === "3" ? (
                             <>
                               Connect
                               <br />
-                              Surfaces
+                              Endpoints
                             </>
                           ) : (
-                            "Enforce Communications"
+                            "Inspect Live Traffic"
                           )}
                         </h3>
                       </div>
@@ -448,11 +447,11 @@ export default function PolicyContent() {
           {/* //04 Example Controls */}
           <div id="example-controls" className="scroll-mt-32">
             <h2 className="font-heading text-[38px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5">
-              Every rule maps to a verdict.
+              Every rule maps to an action.
             </h2>
             <p className="text-[17px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[600px] mb-12">
-              Every rule in Policy maps to an enforcement action: pass, rewrite,
-              block, or escalate. Here is what that looks like.
+              Every rule returns a deterministic action: Allow, Redact, Block,
+              or Quarantine. Here is how common threats are handled.
             </p>
 
             {/* Double-Bordered Controls Mapping Table */}
@@ -469,7 +468,7 @@ export default function PolicyContent() {
                           Risk
                         </th>
                         <th className="px-6 py-4 font-label text-[11px] font-medium uppercase tracking-[0.06em] text-white/50">
-                          Enforcement
+                          Action
                         </th>
                       </tr>
                     </thead>

@@ -5,51 +5,51 @@ import PolicyContent from "@/components/PolicyContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Policy - Regulations and Company Rules | ZeroDrift",
+  title: "Rules - Security Policies & Detection Packs | Ironwall AI",
   description:
-    "Activate pre-built rulepacks for SEC, FINRA, NAIC, and more. Add your own company policies on top. ZeroDrift enforces every rule on everything AI says, in real time.",
+    "Enable pre-built rule packs for OWASP LLM Top 10, NIST AI RMF, and secret scanning. Add custom company rules on top and enforce them on every model call.",
 };
 
 const POLICY_WINDOWS = [
   {
     code: "//A",
-    title: "Pre-Built Rulepacks",
+    title: "Detection Packs",
     items: [
-      { label: "Financial Services" },
-      { label: "Insurance" },
-      { label: "Healthcare" },
+      { label: "Prompt Injection (LLM01)" },
+      { label: "Data & Secret Leaks" },
+      { label: "Tool & Agent Abuse" },
     ],
   },
   {
     code: "//B",
-    title: "Your Firm Policies",
+    title: "Custom Rules",
     items: [
-      { label: "AI Policy 4.2" },
-      { label: "Marketing Claims Policy" },
-      { label: "Client Communication Standard" },
-      { label: "Advisor Disclosure Requirements" },
+      { label: "Block System Prompt Leaks" },
+      { label: "PCI & API Key Redaction" },
+      { label: "Allowed Tool Allowlist" },
+      { label: "RAG Source Verification" },
     ],
   },
   {
     code: "//C",
-    title: "Restricted Lists",
+    title: "Blocklists",
     items: [
-      { label: "Restricted securities" },
-      { label: "Restricted clients" },
-      { label: "Restricted jurisdictions" },
-      { label: "Restricted data classes" },
+      { label: "Restricted API keys" },
+      { label: "Internal repo names" },
+      { label: "Blocked outbound domains" },
+      { label: "Sensitive PII classes" },
     ],
   },
   {
     code: "//D",
-    title: "Enforcement",
+    title: "Actions",
     items: [
       {
-        label: "Pass",
+        label: "Allow",
         icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4060320e5984388e11e_clean.svg",
       },
       {
-        label: "Rewrite",
+        label: "Redact",
         icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c1ce7c60654d518ae3_command-03.svg",
       },
       {
@@ -57,7 +57,7 @@ const POLICY_WINDOWS = [
         icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c15999bd422691fea2_command-01.svg",
       },
       {
-        label: "Escalate",
+        label: "Quarantine",
         icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg",
       },
     ],
@@ -99,12 +99,12 @@ export default function PolicyPage() {
               <div className="hidden lg:block border-x border-white/[0.08]" />
               <div className="flex flex-col justify-end px-6 md:px-10 pb-10 md:pb-12 pt-36 md:pt-44">
                 <span className="font-label text-[11px] font-medium uppercase tracking-[0.06em] text-[#ff7114] block mb-2">
-                  Policy
+                  Rules
                 </span>
                 <h1 className="font-heading text-[52px] sm:text-[64px] md:text-[74px] leading-[1.01] tracking-[-0.025em] text-white font-normal">
                   Every rule,
                   <br />
-                  written once.
+                  set once.
                 </h1>
               </div>
             </div>
@@ -147,7 +147,7 @@ export default function PolicyPage() {
                     {/* Subhead */}
                     <div className="px-4 py-2.5 border-b border-white/[0.07]">
                       <span className="font-label text-[11px] uppercase tracking-[0.08em] text-white/40">
-                        Policy
+                        Rules
                       </span>
                     </div>
 
@@ -224,8 +224,7 @@ export default function PolicyPage() {
 
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                See how ZeroDrift enforces AI communication before it&apos;s
-                sent.
+                See how Ironwall AI enforces security rules before prompts run.
               </h2>
             </div>
 
@@ -233,10 +232,10 @@ export default function PolicyPage() {
 
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/#contact"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                href="/demo"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors whitespace-nowrap"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   <svg
                     viewBox="0 0 12 12"

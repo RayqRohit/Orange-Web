@@ -6,9 +6,9 @@ import GuardContent from "@/components/GuardContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Enforcement for AI Agents | ZeroDrift",
+  title: "Firewall - Live Defense for AI Agents | Ironwall AI",
   description:
-    "Put ZeroDrift in front of any AI agent or LLM with one API call. Every response is checked and fixed before it reaches users.",
+    "Put Ironwall AI in front of any LLM or autonomous agent with one API call. Every prompt and tool call is scanned and protected in real time.",
 };
 
 export default function GuardPage() {
@@ -18,13 +18,13 @@ export default function GuardPage() {
 
       {/* ===== HERO SECTION (Exact same design & unified 5-track grid as main page "/") ===== */}
       <Hero
-        eyebrow="Guard"
-        titleLine1="Enforcement for"
+        eyebrow="Firewall"
+        titleLine1="Live defense for"
         titleLine2="AI agents."
-        description="Route AI outputs through ZeroDrift before they reach users. Send each output to the enforcement API and act on the verdict. Clean responses go through. Violations are rewritten, blocked, or escalated."
+        description="Route every prompt and tool call through Ironwall AI before it hits your model or API. Clean traffic passes in milliseconds. Injections, jailbreaks, and secret leaks are blocked cold."
         videoCover="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a9826f64515fe2ae8673a3f_ZeroDrife-Guard-Cover-ezgif.com-video-to-avif-converter.avif"
         videoUrl="https://vz-9e21b0f0-4b9.b-cdn.net/9d91ced7-1e4d-4d33-9111-4adf5fe19281/playlist.m3u8"
-        ctaHref="/#contact"
+        ctaHref="/demo"
         hasBanner={false}
         wideTitle
       />
@@ -56,8 +56,7 @@ export default function GuardPage() {
 
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Add compliance enforcement to your AI stack without rebuilding
-                it.
+                Add an AI firewall to your stack without rebuilding it.
               </h2>
             </div>
 
@@ -65,10 +64,10 @@ export default function GuardPage() {
 
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/#contact"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                href="/demo"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors whitespace-nowrap"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   <svg
                     viewBox="0 0 12 12"

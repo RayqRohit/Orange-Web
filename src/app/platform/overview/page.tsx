@@ -7,20 +7,20 @@ import { FooterSection } from "@/components/DevXTrustFooter";
 import { ZeroDriftLogo } from "@/components/Icons";
 
 export const metadata: Metadata = {
-  title: "Platform Overview | ZeroDrift",
+  title: "Product Overview | Ironwall AI",
   description:
-    "ZeroDrift is the Enforcement Runtime for AI. One runtime across every AI surface returning Pass, Fix, Block, or Escalate before messages are sent.",
+    "Ironwall AI is the real-time AI firewall and red-teaming platform. One inline layer across every LLM, agent, and tool call returning Allow, Redact, Block, or Quarantine.",
 };
 
-const SURFACES = ["AGENTS", "EMAIL", "CHAT", "MARKETING", "DOCS", "APIS"];
+const SURFACES = ["AGENTS", "COPILOTS", "CHAT", "RAG", "TOOLS", "APIS"];
 
 const OUTPUT_VERDICTS = [
   {
-    label: "PASSED",
+    label: "ALLOWED",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b9435f1ccb067524a4db_Icon%20Approved.svg",
   },
   {
-    label: "FIXED",
+    label: "REDACTED",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b94361facbefc5278cfe_Icon%20rewritten.svg",
   },
   {
@@ -28,7 +28,7 @@ const OUTPUT_VERDICTS = [
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b94361facbefc5278cfb_Icon%20blocked.svg",
   },
   {
-    label: "ESCALATED",
+    label: "QUARANTINED",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg",
   },
 ];
@@ -72,10 +72,10 @@ export default function PlatformOverviewPage() {
             <div className="hidden lg:block border-r border-b border-white/[0.08]" />
             <div className="px-6 md:px-8 pb-12 pt-10 border-b border-white/[0.08]">
               <div className="font-mono-zd text-[10.5px] uppercase tracking-[0.06em] text-[#ff7114] mb-3">
-                Platform
+                Product
               </div>
               <h1 className="font-heading text-[48px] sm:text-[64px] lg:text-[74px] leading-[1.0] tracking-[-0.025em] text-white font-normal">
-                One runtime.
+                One firewall.
                 <br />
                 Every AI surface.
               </h1>
@@ -86,11 +86,11 @@ export default function PlatformOverviewPage() {
             <div className="hidden lg:block border-t border-r border-b border-white/[0.08]" />
             <div className="px-6 md:px-8 py-9 md:py-11 border-t border-b border-white/[0.08]">
               <p className="text-[16.5px] sm:text-[18px] leading-[1.5] text-white/65 max-w-[540px]">
-                ZeroDrift is the Enforcement Runtime for AI, starting with
-                compliance enforcement on AI-generated and AI-assisted
-                communications. It enforces regulations, company policies, and
-                security controls before messages are sent, returning one of
-                four verdicts: Pass, Fix, Block, or Escalate.
+                Ironwall AI sits inline between your users, agents, and LLMs.
+                It inspects every prompt, context chunk, and tool call for
+                injections, jailbreaks, and secret leaks before execution -
+                returning one of four actions: Allow, Redact, Block, or
+                Quarantine.
               </p>
             </div>
 
@@ -177,7 +177,7 @@ export default function PlatformOverviewPage() {
                           →
                         </span>
                         <span className="font-heading text-[18px] leading-none text-white/75">
-                          Enforcement Runtime
+                          Security Firewall
                         </span>
                       </div>
                     </div>
@@ -261,8 +261,7 @@ export default function PlatformOverviewPage() {
             {/* Row 3, Col 3: Heading cell */}
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                See how ZeroDrift enforces AI communication before it&apos;s
-                sent.
+                See how Ironwall AI stops prompt attacks before they execute.
               </h2>
             </div>
 
@@ -272,10 +271,10 @@ export default function PlatformOverviewPage() {
             {/* Row 3, Col 5: CTA button cell */}
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/#contact"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                href="/demo"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors whitespace-nowrap"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   <svg
                     viewBox="0 0 12 12"

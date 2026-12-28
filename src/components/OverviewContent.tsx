@@ -5,72 +5,72 @@ import Link from "next/link";
 import ScenarioTerminal from "./ScenarioTerminal";
 
 const TOC_ITEMS = [
-  { id: "ai-enforcement-runtime", code: "//01", label: "AI Enforcement Runtime" },
-  { id: "platform-products", code: "//02", label: "Platform Products" },
-  { id: "how-enforcement-works", code: "//03", label: "How Enforcement Works" },
+  { id: "ai-firewall-runtime", code: "//01", label: "AI Firewall Runtime" },
+  { id: "platform-products", code: "//02", label: "Core Modules" },
+  { id: "how-firewall-works", code: "//03", label: "How Inspection Works" },
   {
-    id: "ai-communication-coverage",
+    id: "ai-surface-coverage",
     code: "//04",
-    label: "AI Communication Coverage",
+    label: "AI Surface Coverage",
   },
 ];
 
 const PRODUCTS = [
   {
     code: "//01",
-    title: "Anchor",
-    desc: "The compliance enforcement model.",
-    href: "/#anchor",
+    title: "Sentinel",
+    desc: "Our specialized AI security model built to detect injections, jailbreaks, and leaks.",
+    href: "/model/anchor",
   },
   {
     code: "//02",
-    title: "Policy",
-    desc: "Regulations, firm policies, restricted lists, disclosures, and approvals in one place.",
-    href: "/#platform",
+    title: "Rules",
+    desc: "OWASP LLM Top 10, secret patterns, blocked domains, and custom security rules in one place.",
+    href: "/platform/policy",
   },
   {
     code: "//03",
-    title: "Command",
-    desc: "Live oversight, approvals, evidence, and controls. Every verdict in one place.",
-    href: "/#platform",
+    title: "Dashboard",
+    desc: "Live alerts, attack traces, audit logs, and SIEM exports. Every event in one place.",
+    href: "/platform/command",
   },
   {
     code: "//04",
-    title: "Guard",
-    desc: "Runtime enforcement for AI agents, APIs, and integrations.",
-    href: "/#platform",
+    title: "Firewall",
+    desc: "Low-latency inline proxy for AI agents, tool calls, and production APIs.",
+    href: "/platform/guard",
   },
 ];
 
 const COVERAGE_CARDS = [
   {
     title: "AI Agents",
-    desc: "Agent outputs, recommendations, and handoffs.",
+    desc: "Tool calls, memory reads, and autonomous actions.",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc28c89451e429ffff_Bot.svg",
   },
   {
-    title: "Email",
-    desc: "Advisor messages, marketing emails, and customer comms.",
+    title: "Copilots",
+    desc: "Employee assistants, coding agents, and internal chat.",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc81c60eedf19c0f26_email.svg",
   },
   {
-    title: "Chat and Messaging",
-    desc: "Client portals, chatbots, and internal copilots.",
+    title: "Chat Apps",
+    desc: "Customer-facing bots, portals, and support widgets.",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc29b58e74fa66c3dd_Chat.svg",
   },
   {
-    title: "Marketing",
-    desc: "Campaigns, claims, disclosures, and approvals.",
+    title: "RAG Pipelines",
+    desc: "Retrieved documents, indirect injections, and citations.",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc321baeb989e77af5_Web%20page%204.svg",
   },
   {
-    title: "Documents",
-    desc: "Reports, proposals, summaries, and client materials.",
+    title: "Tool Calls",
+    desc: "Database queries, webhooks, and external API actions.",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efcce7c60654d4038c0_Document%203%20lines.svg",
   },
   {
-    title: "APIs",
-    desc: "Model outputs, integrations, and enterprise systems.",
+    title: "Model APIs",
+    desc: "OpenAI, Anthropic, Gemini, and self-hosted endpoints.",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc6b8fa6046c3091f4_Code.svg",
   },
 ];
@@ -194,38 +194,36 @@ export default function OverviewContent() {
 
         {/* ===== RIGHT CONTINUOUS CONTENT COLUMN ===== */}
         <div className="min-w-0 w-full space-y-28 md:space-y-36">
-          {/* //01 AI Enforcement Runtime */}
-          <div id="ai-enforcement-runtime" className="scroll-mt-32">
+          {/* //01 AI Firewall Runtime */}
+          <div id="ai-firewall-runtime" className="scroll-mt-32">
             <h2 className="font-heading text-[38px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-6">
-              What is an AI enforcement runtime?
+              What is an AI security firewall?
             </h2>
             <p className="text-[17px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[600px] mb-5">
-              An enforcement runtime sits between an AI system and its
-              recipients, enforcing written rules on messages before they are
-              sent. It determines whether each message should receive a verdict
-              of Pass, Fix, Block, or Escalate, and records the decision as
-              evidence.
+              An AI security firewall sits inline between your users, agents,
+              and language models, scanning every prompt and response before it
+              runs. It decides in milliseconds whether to Allow, Redact, Block,
+              or Quarantine each request and logs the full threat trace.
             </p>
             <p className="text-[17px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[600px]">
-              These written rules can include regulations, company policies, and
-              security controls. By enforcing them before messages are sent, the
-              runtime helps companies address violations before AI-generated
-              communications reach their recipients.
+              Traditional WAFs only understand HTTP payloads and regex rules.
+              Ironwall understands natural-language attacks - stopping direct
+              and indirect prompt injections, jailbreaks, secret leaks, and
+              unsafe tool calls before damage happens.
             </p>
           </div>
 
           {/* //02 Platform Products */}
           <div id="platform-products" className="scroll-mt-32">
             <h2 className="font-heading text-[38px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5">
-              Four products. One runtime.
+              Four modules. One defense layer.
             </h2>
             <p className="text-[17px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[620px] mb-12">
-              ZeroDrift brings four products together in one enforcement
-              runtime. Policy holds the rules governing AI communications.
-              Anchor evaluates messages against those rules and returns
-              enforcement verdicts. Guard connects enforcement to AI
-              communication workflows, while Command provides visibility into
-              decisions and supporting evidence.
+              Ironwall AI combines four core modules in one unified runtime.
+              Rules store your security policies and threat signatures. Sentinel
+              scores every payload in real time. Firewall connects inline to
+              your models and agents, while Dashboard gives security teams live
+              visibility, alerts, and audit logs.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-0">
@@ -261,7 +259,7 @@ export default function OverviewContent() {
                       href={p.href}
                       className="group inline-flex items-center gap-2.5 text-[15.5px] font-medium text-white hover:text-[#ff7114] transition-colors"
                     >
-                      <span>Learn more</span>
+                      <span>Explore {p.title}</span>
                       <OrangeArrowBadge />
                     </Link>
                   </div>
@@ -291,7 +289,7 @@ export default function OverviewContent() {
                     href={PRODUCTS[3].href}
                     className="group inline-flex items-center gap-2.5 text-[15.5px] font-medium text-white hover:text-[#ff7114] transition-colors"
                   >
-                    <span>Learn more</span>
+                    <span>Explore {PRODUCTS[3].title}</span>
                     <OrangeArrowBadge />
                   </Link>
                 </div>
@@ -337,33 +335,31 @@ export default function OverviewContent() {
             </div>
           </div>
 
-          {/* //03 How Enforcement Works */}
-          <div id="how-enforcement-works" className="scroll-mt-32">
+          {/* //03 How Inspection Works */}
+          <div id="how-firewall-works" className="scroll-mt-32">
             <h2 className="font-heading text-[38px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5">
-              From AI output
+              From raw prompt
               <br />
-              to compliant delivery.
+              to verified execution.
             </h2>
             <p className="text-[17px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[600px] mb-10">
-              ZeroDrift checks AI-generated and AI-assisted communications
-              against written rules before they&apos;re sent. Anchor evaluates
-              the message, the applicable rules determine the enforcement
-              requirements, and each decision results in a verdict of Pass, Fix,
-              Block, or Escalate. The verdict and cited rule are logged as
-              evidence, giving teams a record of what happened before the
-              message was sent.
+              Ironwall AI scans every inbound prompt and outbound response in
+              parallel with deterministic signatures and Sentinel. Based on your
+              active threat rules, each request returns Allow, Redact, Block, or
+              Quarantine. Every verdict cites its OWASP LLM category and records
+              a tamper-evident trace for your security team.
             </p>
 
             {/* Visual Diagram */}
             <div className="mb-10">
               <img
                 src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6ae1eadffb1f1df1d37b4101_from-to-delivery.avif"
-                alt="From AI output to compliant delivery"
+                alt="From raw prompt to verified execution"
                 className="w-full h-auto block"
               />
             </div>
 
-            {/* Two Stacked Glossary Callout Rows */}
+            {/* Two Stacked Callout Rows */}
             <div className="max-w-[640px] p-[8px] rounded-[12px] border border-white/[0.06] bg-[#262626]">
               <div className="rounded-[8px] border border-[#343434] bg-[#222222] overflow-hidden">
                 {/* Top 8px gutter */}
@@ -371,7 +367,7 @@ export default function OverviewContent() {
 
                 {/* Row 1 */}
                 <Link
-                  href="/#anchor"
+                  href="/model/anchor"
                   className="group grid grid-cols-1 sm:grid-cols-[1fr_8px_auto] items-stretch"
                 >
                   <div className="flex items-start gap-2.5 px-6 sm:pl-7 sm:pr-5 py-5 sm:border-r border-[#343434] transition-colors group-hover:bg-white/[0.02]">
@@ -382,7 +378,7 @@ export default function OverviewContent() {
                       className="w-3 h-3 object-contain shrink-0 mt-[6px]"
                     />
                     <h3 className="font-heading text-[18px] sm:text-[20px] leading-[1.25] text-white font-normal">
-                      Learn more about AI compliance enforcement.
+                      Learn how Sentinel detects prompt injections in under 20ms.
                     </h3>
                   </div>
                   <div className="hidden sm:block w-[8px] bg-[#222222] border-r border-[#343434]" />
@@ -426,8 +422,8 @@ export default function OverviewContent() {
                       className="w-3 h-3 object-contain shrink-0 mt-[6px]"
                     />
                     <h3 className="font-heading text-[18px] sm:text-[20px] leading-[1.25] text-white font-normal">
-                      Learn how to integrate enforcement into AI applications and
-                      communication workflows.
+                      Integrate the inline firewall into your LLM stack in
+                      minutes.
                     </h3>
                   </div>
                   <div className="hidden sm:block w-[8px] bg-[#222222] border-r border-[#343434]" />
@@ -461,12 +457,12 @@ export default function OverviewContent() {
             </div>
           </div>
 
-          {/* //04 AI Communication Coverage */}
-          <div id="ai-communication-coverage" className="scroll-mt-32">
+          {/* //04 AI Surface Coverage */}
+          <div id="ai-surface-coverage" className="scroll-mt-32">
             <h2 className="font-heading text-[38px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-12">
-              Built for every place
+              Protected across every
               <br />
-              AI communicates.
+              surface AI touches.
             </h2>
 
             {/* Unified Double-Bordered Coverage + Live Scenario Panel */}
