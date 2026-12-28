@@ -176,20 +176,18 @@ export default function CompanyContent() {
                     className="group flex items-baseline gap-3 py-1"
                   >
                     <span
-                      className={`font-label text-[11px] font-medium ${
-                        isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
-                      }`}
+                      className={`font-label text-[11px] font-medium ${isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
+                        }`}
                     >
                       {item.code}
                     </span>
                     <span
-                      className={`font-heading text-[17px] leading-snug transition-colors ${
-                        isActive
-                          ? "text-white"
-                          : isPassed
+                      className={`font-heading text-[17px] leading-snug transition-colors ${isActive
+                        ? "text-white"
+                        : isPassed
                           ? "text-white/75"
                           : "text-white/40 group-hover:text-white/75"
-                      }`}
+                        }`}
                     >
                       {item.label}
                     </span>
@@ -217,11 +215,11 @@ export default function CompanyContent() {
             <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
               Firewalls Block. ZeroDrift Enforces.
             </div>
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-6 max-w-[820px]">
+            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-6">
               Compliance was built to record violations. We built ZeroDrift to
               prevent them.
             </h2>
-            <div className="space-y-4 text-[16.5px] leading-[1.62] text-white/60 max-w-[700px] mb-10">
+            <div className="space-y-4 text-[16.5px] leading-[1.62] text-white/60 mb-10">
               <p>
                 Every regulated firm that got fined had a supervision system.
                 Those systems record the violation after the message has already
@@ -242,45 +240,73 @@ export default function CompanyContent() {
 
             {/* We Enforce Box */}
             <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02] mb-12">
-              <div
-                className="rounded-[9px] border border-[#343434] bg-[#181818] p-7 md:p-9"
-                style={{
-                  backgroundImage:
-                    "radial-gradient(ellipse 65% 90% at 95% 50%, rgba(243,178,58,0.08) 0%, transparent 70%)",
-                }}
-              >
-                <div className="font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                  We Enforce
+              <div className="relative rounded-[9px] border border-[#343434] bg-[#181818] p-7 md:p-9 overflow-hidden">
+                {/* Smooth blurred amber glow orb */}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -right-28 top-1/2 -translate-y-1/2 w-[520px] h-[520px] rounded-full bg-[#f3b23a]/16 blur-[140px]"
+                />
+                {/* Ultra-fine SVG noise dither overlay to eliminate 8-bit gradient banding */}
+                <svg
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 w-full h-full opacity-[0.055] mix-blend-overlay"
+                >
+                  <filter id="zd-dither-noise">
+                    <feTurbulence
+                      type="fractalNoise"
+                      baseFrequency="0.85"
+                      numOctaves="2"
+                      stitchTiles="stitch"
+                    />
+                    <feColorMatrix type="saturate" values="0" />
+                  </filter>
+                  <rect width="100%" height="100%" filter="url(#zd-dither-noise)" />
+                </svg>
+                <div className="relative z-10">
+                  <div className="font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
+                    We Enforce
+                  </div>
+                  <h3 className="font-heading text-[28px] md:text-[34px] text-white font-normal mb-4">
+                    Firewalls block. ZeroDrift enforces.
+                  </h3>
+                  <p className="text-[15.5px] leading-[1.65] text-white/65 max-w-[760px]">
+                    You know what a firewall does: traffic in, traffic out, block
+                    or allow. ZeroDrift is that, for AI. Except we don&apos;t just
+                    block. We read every AI message against your policies and pass
+                    it, rewrite it, block it, or escalate it. Before it&apos;s
+                    sent. That&apos;s why we call it the Enforcement Runtime.
+                  </p>
                 </div>
-                <h3 className="font-heading text-[28px] md:text-[34px] text-white font-normal mb-4">
-                  Firewalls block. ZeroDrift enforces.
-                </h3>
-                <p className="text-[15.5px] leading-[1.65] text-white/65 max-w-[760px]">
-                  You know what a firewall does: traffic in, traffic out, block
-                  or allow. ZeroDrift is that, for AI. Except we don&apos;t just
-                  block. We read every AI message against your policies and pass
-                  it, rewrite it, block it, or escalate it. Before it&apos;s
-                  sent. That&apos;s why we call it the Enforcement Runtime.
-                </p>
               </div>
             </div>
 
-            {/* Team pedigree logo bar */}
-            <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] p-6">
-                <div className="font-label text-[10px] uppercase tracking-[0.08em] text-white/40 mb-5 text-center">
-                  Built by engineers &amp; operators from
-                </div>
-                <div className="grid grid-cols-2 sm:grid-cols-5 gap-6 items-center justify-items-center">
-                  {PEDIGREE_LOGOS.map((src) => (
+            {/* Team pedigree logo grid (4 per row on dark grid with corner dots) */}
+            <div
+              className="relative border border-white/[0.08] bg-[#181818] p-8 md:p-10"
+              style={{
+                backgroundImage:
+                  "linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px)",
+                backgroundSize: "14px 14px",
+              }}
+            >
+              <span aria-hidden="true" className="hidden lg:block absolute -left-[3px] -top-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
+              <span aria-hidden="true" className="hidden lg:block absolute -right-[3px] -top-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
+              <span aria-hidden="true" className="hidden lg:block absolute -left-[3px] -bottom-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
+              <span aria-hidden="true" className="hidden lg:block absolute -right-[3px] -bottom-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
+
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
+                {PEDIGREE_LOGOS.map((src) => (
+                  <div
+                    key={src}
+                    className="h-[78px] rounded-[6px] border border-white/[0.07] bg-[#1f1f1f]/95 hover:border-white/[0.14] transition-colors flex items-center justify-center px-6"
+                  >
                     <img
-                      key={src}
                       src={src}
                       alt=""
-                      className="h-[24px] max-w-[116px] object-contain opacity-70 hover:opacity-100 transition-opacity brightness-0 invert"
+                      className="max-h-[28px] max-w-[126px] object-contain opacity-65 hover:opacity-95 transition-opacity brightness-0 invert"
                     />
-                  ))}
-                </div>
+                  </div>
+                ))}
               </div>
             </div>
           </div>
@@ -331,10 +357,32 @@ export default function CompanyContent() {
                         href="https://www.linkedin.com/"
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center gap-1.5 font-label text-[11px] uppercase tracking-[0.06em] text-white/45 hover:text-[#f3b23a] transition-colors w-fit"
+                        className="group inline-flex items-center gap-2.5 text-[13.5px] font-medium text-white hover:opacity-90 transition-opacity w-fit"
                       >
                         <span>LinkedIn</span>
-                        <span>→</span>
+                        <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
+                          <svg
+                            viewBox="0 0 12 12"
+                            fill="none"
+                            className="w-3 h-3"
+                            aria-hidden="true"
+                          >
+                            <path
+                              d="M9.875 5.86279L2.375 5.86279"
+                              stroke="currentColor"
+                              strokeWidth="1.35"
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                            />
+                            <path
+                              d="M6.8501 2.8505L9.8751 5.8625L6.8501 8.875"
+                              stroke="currentColor"
+                              strokeWidth="1.35"
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                            />
+                          </svg>
+                        </span>
                       </a>
                     </div>
                   </div>
@@ -352,21 +400,29 @@ export default function CompanyContent() {
               Backed by leading AI venture funds.
             </h2>
 
-            <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="rounded-[9px] border border-[#343434] bg-[#1a1a1a] grid grid-cols-2 sm:grid-cols-3 overflow-hidden">
-                {INVESTOR_LOGOS.map((src, idx) => (
+            <div
+              className="relative border border-white/[0.08] bg-[#181818] p-8 md:p-10"
+              style={{
+                backgroundImage:
+                  "linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px)",
+                backgroundSize: "14px 14px",
+              }}
+            >
+              <span aria-hidden="true" className="hidden lg:block absolute -left-[3px] -top-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
+              <span aria-hidden="true" className="hidden lg:block absolute -right-[3px] -top-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
+              <span aria-hidden="true" className="hidden lg:block absolute -left-[3px] -bottom-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
+              <span aria-hidden="true" className="hidden lg:block absolute -right-[3px] -bottom-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
+
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-5">
+                {INVESTOR_LOGOS.map((src) => (
                   <div
                     key={src}
-                    className={`h-[120px] p-6 border-[#2e2e2e] flex items-center justify-center border-b ${
-                      idx >= 6 ? "sm:border-b-0" : "sm:border-b"
-                    } ${(idx + 1) % 3 !== 0 ? "sm:border-r" : "sm:border-r-0"} ${
-                      idx % 2 === 0 ? "border-r sm:border-r-auto" : "border-r-0"
-                    }`}
+                    className="h-[78px] rounded-[6px] border border-white/[0.07] bg-[#1f1f1f]/95 hover:border-white/[0.14] transition-colors flex items-center justify-center px-6"
                   >
                     <img
                       src={src}
                       alt=""
-                      className="max-h-[34px] max-w-[140px] object-contain opacity-80 hover:opacity-100 transition-opacity"
+                      className="max-h-[30px] max-w-[132px] object-contain opacity-75 hover:opacity-100 transition-opacity"
                     />
                   </div>
                 ))}
@@ -406,26 +462,38 @@ export default function CompanyContent() {
                           <span className="px-2.5 py-1 rounded-[4px] border border-white/10 text-white/55">
                             {role.location}
                           </span>
-                          <span className="text-[#f3b23a]">
-                            {isOpen ? "−" : "+"}
+                          <span
+                            className={`text-[#f3b23a] inline-block text-[16px] leading-none transition-transform duration-300 ease-out ${
+                              isOpen ? "rotate-45" : "rotate-0"
+                            }`}
+                          >
+                            +
                           </span>
                         </div>
                       </button>
 
-                      {isOpen && (
-                        <div className="px-6 pb-6 pt-1 border-t border-[#262626] bg-[#171717]">
-                          <p className="text-[14.5px] leading-[1.65] text-white/65 max-w-[760px] mt-4 mb-5">
-                            {role.summary}
-                          </p>
-                          <a
-                            href="mailto:careers@zerodrift.com"
-                            className="inline-flex items-center gap-2 px-4 py-2 rounded-[5px] border border-[#f3b23a]/40 bg-[#f3b23a]/10 hover:bg-[#f3b23a]/15 font-label text-[12px] text-[#f3b23a] transition-colors"
-                          >
-                            <span>Apply</span>
-                            <span>→</span>
-                          </a>
+                      <div
+                        className={`grid transition-[grid-template-rows,opacity] duration-350 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                          isOpen
+                            ? "grid-rows-[1fr] opacity-100"
+                            : "grid-rows-[0fr] opacity-0"
+                        }`}
+                      >
+                        <div className="overflow-hidden">
+                          <div className="px-6 pb-6 pt-1 border-t border-[#262626] bg-[#171717]">
+                            <p className="text-[14.5px] leading-[1.65] text-white/65 mt-4 mb-5">
+                              {role.summary}
+                            </p>
+                            <a
+                              href="mailto:careers@zerodrift.com"
+                              className="inline-flex items-center gap-2 px-4 py-2 rounded-[5px] border border-[#f3b23a]/40 bg-[#f3b23a]/10 hover:bg-[#f3b23a]/15 font-label text-[12px] text-[#f3b23a] transition-colors"
+                            >
+                              <span>Apply</span>
+                              <span>→</span>
+                            </a>
+                          </div>
                         </div>
-                      )}
+                      </div>
                     </div>
                   );
                 })}

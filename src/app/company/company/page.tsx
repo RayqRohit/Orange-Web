@@ -138,6 +138,88 @@ export default function CompanyPage() {
         </section>
       </div>
 
+      {/* ===== COMPANY HIGHLIGHTS & HQ STRIP (Exact company.html reference) ===== */}
+      <div className="relative z-20 w-full bg-[#222222] pt-8 md:pt-12 pl-2 sm:pl-4 lg:pl-[19%] pr-2 sm:pr-4 lg:pr-8">
+        <div className="rounded-[14px] bg-[#1a1a1a] border border-white/[0.06] p-5 sm:p-6">
+          <div className="grid grid-cols-1 lg:grid-cols-[1.08fr_0.92fr] gap-5 items-stretch">
+            {/* Left framed box with 4 corner dots */}
+            <div className="relative border border-white/[0.08] bg-[#191919] flex flex-col">
+              <span aria-hidden="true" className="hidden lg:block absolute -left-[3px] -top-[3px] w-[5px] h-[5px] rounded-full bg-white/30 z-10" />
+              <span aria-hidden="true" className="hidden lg:block absolute -right-[3px] -top-[3px] w-[5px] h-[5px] rounded-full bg-white/30 z-10" />
+              <span aria-hidden="true" className="hidden lg:block absolute -left-[3px] -bottom-[3px] w-[5px] h-[5px] rounded-full bg-white/30 z-10" />
+              <span aria-hidden="true" className="hidden lg:block absolute -right-[3px] -bottom-[3px] w-[5px] h-[5px] rounded-full bg-white/30 z-10" />
+
+              <div className="px-7 py-8 flex items-start gap-3.5 flex-1">
+                <span className="text-[#f3b23a] font-label text-[16px] pt-[12px] shrink-0">
+                  →
+                </span>
+                <div className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal">
+                  Enforcement
+                  <br />
+                  before delivery.
+                </div>
+              </div>
+
+              <div className="h-[8px] border-y border-white/[0.08] bg-[#161616]/60" />
+
+              <div className="px-7 py-8 flex items-start gap-3.5">
+                <span className="text-[#f3b23a] font-label text-[16px] pt-[10px] shrink-0">
+                  →
+                </span>
+                <div className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal">
+                  Trust at enterprise scale.
+                </div>
+              </div>
+            </div>
+
+            {/* Right double-bordered ZeroDrift HQ card */}
+            <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex">
+              <div className="w-full rounded-[8px] border border-[#343434] bg-[#191919] overflow-hidden flex flex-col">
+                <div className="px-5 py-4 border-b border-[#2e2e2e] flex items-center gap-2.5 bg-[#1e1e1e]">
+                  <img
+                    src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                    alt=""
+                    className="w-[16px] h-[16px] object-contain shrink-0"
+                  />
+                  <span className="font-label text-[13.5px] font-medium text-white/85">
+                    ZeroDrift
+                  </span>
+                </div>
+
+                <table className="w-full text-left border-collapse font-label text-[13px]">
+                  <tbody className="divide-y divide-[#2e2e2e]">
+                    <tr className="divide-x divide-[#2e2e2e]">
+                      <td className="px-5 py-4 text-white/45 w-[36%] whitespace-nowrap">
+                        Headquarters:
+                      </td>
+                      <td className="px-5 py-4 text-white/90">
+                        4 World Trade Center, New York
+                      </td>
+                    </tr>
+                    <tr className="divide-x divide-[#2e2e2e]">
+                      <td className="px-5 py-4 text-white/45 whitespace-nowrap">
+                        Founded:
+                      </td>
+                      <td className="px-5 py-4 text-white/90">2026</td>
+                    </tr>
+                  </tbody>
+                </table>
+
+                <div
+                  aria-hidden="true"
+                  className="flex-1 min-h-[112px] border-t border-[#2e2e2e] bg-[#161616]"
+                  style={{
+                    backgroundImage:
+                      "radial-gradient(ellipse 65% 75% at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 75%), linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px)",
+                    backgroundSize: "100% 100%, 14px 14px, 14px 14px",
+                  }}
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <CompanyContent />
 
       {/* ===== FINAL CTA ===== */}
