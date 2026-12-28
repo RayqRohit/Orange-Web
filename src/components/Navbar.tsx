@@ -131,13 +131,13 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//01",
       label: "Quickstart",
       desc: "First enforced message in minutes.",
-      href: "https://docs.zerodrift.com/",
+      href: "/developers/quickstart",
     },
     {
       code: "//02",
       label: "API Reference",
       desc: "Every endpoint, OpenAPI spec included.",
-      href: "https://docs.zerodrift.com/api-reference/introduction",
+      href: "/developers/api-reference",
     },
   ],
   Company: [

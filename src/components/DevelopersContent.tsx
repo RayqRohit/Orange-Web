@@ -533,15 +533,13 @@ export default function DevelopersContent() {
                     </div>
                   </div>
                   <div className="p-5 border-t border-[#343434]">
-                    <a
-                      href="https://docs.zerodrift.com/api-reference/introduction"
-                      target="_blank"
-                      rel="noreferrer"
+                    <Link
+                      href="/developers/api-reference"
                       className="inline-flex items-center gap-2.5 px-4 py-2 rounded-[5px] border border-white/[0.14] bg-[#181818] hover:bg-white/[0.06] font-label text-[12px] text-white transition-colors"
                     >
                       <span>View API Docs</span>
                       <span className="text-[#f3b23a]">→</span>
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </div>
@@ -574,15 +572,13 @@ export default function DevelopersContent() {
                     ))}
                   </div>
                   <div className="p-5 border-t border-[#343434]">
-                    <a
-                      href="https://docs.zerodrift.com/"
-                      target="_blank"
-                      rel="noreferrer"
+                    <Link
+                      href="/developers/quickstart"
                       className="inline-flex items-center gap-2.5 px-4 py-2 rounded-[5px] border border-white/[0.14] bg-[#181818] hover:bg-white/[0.06] font-label text-[12px] text-white transition-colors"
                     >
                       <span>Generate a Client</span>
                       <span className="text-[#f3b23a]">→</span>
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </div>
