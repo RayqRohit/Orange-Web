@@ -58,26 +58,31 @@ const SEGMENTS = [
     code: "//A",
     title: "Wealth Management & RIAs",
     desc: "Advisor emails, client portals, and marketing enforced under the SEC Marketing Rule and Reg BI.",
+    href: "/solutions/financial-services/wealth-management",
   },
   {
     code: "//B",
     title: "Broker-Dealers",
     desc: "FINRA 2210 communications, supervision requirements, and exam-ready evidence.",
+    href: "/solutions/financial-services/broker-dealers",
   },
   {
     code: "//C",
     title: "Banks",
     desc: "Customer communications, disclosures, and internal AI tools under prudential and consumer rules.",
+    href: "/solutions/financial-services/banks",
   },
   {
     code: "//D",
     title: "Asset Managers & Hedge Funds",
     desc: "Fund language, performance claims, and investor communications checked before they go out.",
+    href: "/solutions/financial-services/asset-managers",
   },
   {
     code: "//E",
     title: "Fintechs and AI Vendors",
     desc: "Ship AI features to regulated financial customers with enforcement built in.",
+    href: "/solutions/financial-services/fintechs",
   },
 ];
 
@@ -395,7 +400,7 @@ export default function FinancialServicesContent() {
                       </div>
                       <div className="px-6 py-4 border-t border-[#2e2e2e]">
                         <Link
-                          href="/#contact"
+                          href={seg.href}
                           className="group inline-flex items-center gap-2.5 text-[14px] font-medium text-white hover:text-[#f3b23a] transition-colors pl-[24px]"
                         >
                           <span>Learn more</span>
@@ -430,7 +435,7 @@ export default function FinancialServicesContent() {
                       </div>
                       <div className="px-6 py-4 border-t border-[#2e2e2e]">
                         <Link
-                          href="/#contact"
+                          href={seg.href}
                           className="group inline-flex items-center gap-2.5 text-[14px] font-medium text-white hover:text-[#f3b23a] transition-colors pl-[24px]"
                         >
                           <span>Learn more</span>
