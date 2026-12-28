@@ -3,17 +3,17 @@ import "./globals.css";
 import ScrollIndicator from "@/components/ScrollIndicator";
 
 export const metadata: Metadata = {
-  title: "ZeroDrift | The Enforcement Runtime for AI",
+  title: "Ironwall AI | The AI Firewall & Red-Teaming Platform",
   description:
-    "ZeroDrift checks everything AI says against regulations like SEC, FINRA, and HIPAA plus your own company policies, then fixes or blocks violations before they're sent.",
+    "Ironwall AI inspects every prompt, tool call, and LLM output in real time - blocking prompt injections, data leaks, and jailbreaks before they reach production.",
   icons: {
     icon: "/assets/favicon.jpg",
     apple: "/assets/favicon.jpg",
   },
   openGraph: {
-    title: "ZeroDrift | The Enforcement Runtime for AI",
+    title: "Ironwall AI | The AI Firewall & Red-Teaming Platform",
     description:
-      "ZeroDrift checks everything AI says against regulations like SEC, FINRA, and HIPAA plus your own company policies, then fixes or blocks violations before they're sent.",
+      "Ironwall AI inspects every prompt, tool call, and LLM output in real time - blocking prompt injections, data leaks, and jailbreaks before they reach production.",
     type: "website",
   },
 };

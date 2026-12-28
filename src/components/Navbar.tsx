@@ -22,39 +22,39 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
     {
       code: "//00",
       label: "Overview",
-      desc: "The Enforcement Runtime for AI.",
+      desc: "The AI Firewall & Red-Team Runtime.",
       href: "/platform/overview",
     },
     {
       code: "//01",
-      label: "Policy",
-      desc: "Regulations and company rules.",
+      label: "Rules",
+      desc: "Prompt-injection and DLP detections.",
       href: "/platform/policy",
     },
     {
       code: "//02",
-      label: "GUARD",
-      desc: "Enforcement where AI communicates.",
+      label: "Firewall",
+      desc: "Live blocking for every model & agent.",
       href: "/platform/guard",
     },
     {
       code: "//03",
-      label: "Command",
-      desc: "Live oversight and controls.",
+      label: "Console",
+      desc: "Threat telemetry and audit controls.",
       href: "/platform/command",
     },
   ],
   Models: [
     {
       code: "//00",
-      label: "Anchor 3.0",
-      desc: "The compliance enforcement model.",
+      label: "Sentinel 3.0",
+      desc: "Our specialized AI security model.",
       href: "/model/anchor",
     },
     {
       code: "//01",
       label: "Benchmark Report",
-      desc: "The first compliance enforcement model.",
+      desc: "Red-team evals across 40+ attacks.",
       href: "/model/anchor-3-benchmark",
     },
   ],
@@ -62,61 +62,61 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
     {
       code: "//00",
       label: "All Solutions",
-      desc: "ZeroDrift validates, rewrites, and blocks AI-generated communication across the industries, agents, and workflows where compliance risk is highest.",
+      desc: "Ironwall AI detects, neutralizes, and blocks adversarial prompts, data exfiltration, and unsafe tool calls across every model and agent in production.",
       href: "/solutions",
     },
     {
       code: "//01",
       label: "Financial Services",
-      desc: "Compliant AI team comms, on every rule.",
+      desc: "Zero-leakage AI defense for banks & funds.",
       href: "/solutions/financial-services",
     },
     {
       code: "//02",
       label: "Insurance",
-      desc: "Compliant AI policyholder & claims comms.",
+      desc: "Secure AI underwriting & claims agents.",
       href: "/solutions/insurance",
     },
     {
       code: "//03",
       label: "Healthcare",
-      desc: "Compliant AI patient & payer comms.",
+      desc: "PHI-safe guardrails for clinical AI.",
       href: "/solutions/healthcare",
     },
     {
       code: "//04",
       label: "AI Platforms & Vendors",
-      desc: "Ship AI products with enforcement built in.",
+      desc: "Ship LLM apps with defense built in.",
       href: "/solutions/ai-platforms-vendors",
     },
     {
       code: "//05",
       label: "Security",
-      desc: "Real-time controls for risky AI outputs.",
+      desc: "Block jailbreaks and injections live.",
       href: "/solutions/security",
     },
     {
       code: "//06",
       label: "AI Leadership",
-      desc: "See and govern all AI comms, firm-wide.",
+      desc: "Unified risk visibility across models.",
       href: "/solutions/ai-leadership",
     },
     {
       code: "//07",
       label: "Engineering",
-      desc: "One API call in front of any LLM.",
+      desc: "One low-latency proxy for any LLM.",
       href: "/solutions/engineering",
     },
     {
       code: "//08",
-      label: "Compliance",
-      desc: "Enforce every rule in real time, exam-ready.",
+      label: "Red Teams",
+      desc: "Continuous adversarial probe suites.",
       href: "/solutions/compliance",
     },
     {
       code: "//09",
-      label: "AI agents & Copilots",
-      desc: "Stop risky agent outputs before they're sent.",
+      label: "AI Agents & Copilots",
+      desc: "Sandbox tool calls before execution.",
       href: "/solutions/ai-agents-copilots",
     },
   ],
@@ -124,13 +124,13 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
     {
       code: "//00",
       label: "Overview",
-      desc: "Build with the enforcement API.",
+      desc: "Build with the Ironwall Firewall API.",
       href: "/developers",
     },
     {
       code: "//01",
       label: "Quickstart",
-      desc: "First enforced message in minutes.",
+      desc: "First protected prompt in minutes.",
       href: "/developers/quickstart",
     },
     {
@@ -144,37 +144,37 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
     {
       code: "//00",
       label: "Company",
-      desc: "The team building the Enforcement Runtime.",
+      desc: "The team building Ironwall AI.",
       href: "/company/company",
     },
     {
       code: "//01",
       label: "Security",
-      desc: "We protect regulated enterprise data.",
+      desc: "How we protect enterprise AI stacks.",
       href: "/company/security",
     },
     {
       code: "//02",
       label: "Careers",
-      desc: "We're hiring in New York.",
+      desc: "We're hiring security engineers.",
       href: "/company/company#open-roles",
     },
     {
       code: "//03",
       label: "Resources",
-      desc: "Research, guides, and the blog",
+      desc: "Threat research, guides, and blog.",
       href: "/resources",
     },
     {
       code: "//04",
       label: "Glossary",
-      desc: "The terms behind the Enforcement Runtime.",
+      desc: "AI security & red-teaming terms.",
       href: "/glossary/ai-enforcement-glossary",
     },
     {
       code: "//05",
       label: "Contact",
-      desc: "Talk to sales, support, or press.",
+      desc: "Talk to sales, security, or press.",
       href: "/company/contact",
     },
   ],
@@ -219,14 +219,12 @@ export default function Navbar() {
           >
             <div className="w-full px-2 bg-[#1a1a1a] rounded-b-[16px] flex items-center justify-center">
               <a
-                href="https://techcrunch.com/2026/06/02/zerodrift-raises-10-million-to-protect-ai-models-from-themselves/"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/company/press"
                 className="group inline-flex items-center justify-center gap-3 px-3 py-4 text-white text-[13.5px] hover:opacity-95 transition-opacity"
               >
                 <TechCrunchIcon className="w-[22px] h-[14px] shrink-0" />
                 <span className="font-semibold tracking-[-0.01em] truncate">
-                  ZeroDrift Raises $10M Seed Round to Protect AI Models from Themselves
+                  Ironwall AI Raises $12M Seed Round to Stop Prompt Injections in Production
                 </span>
                 <span className="inline-flex items-center justify-center w-5 h-5 rounded-[6px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
                   <svg
@@ -269,7 +267,7 @@ export default function Navbar() {
           <Link
             href="/"
             className="h-[58px] px-6 py-1 rounded-[8px] bg-black flex items-center justify-center hover:bg-[#0c0c0c] transition-colors"
-            aria-label="ZeroDrift Homepage"
+            aria-label="Ironwall AI Homepage"
           >
             <ZeroDriftLogo />
           </Link>
@@ -461,13 +459,13 @@ export default function Navbar() {
                 href="/demo"
                 className="h-full px-7 rounded-[6px] bg-white text-black text-[15px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-white/90 transition-colors"
               >
-                Get a Demo
+                Book a Briefing
               </a>
               <a
                 href="/signin"
                 className="h-full px-7 rounded-[6px] bg-[#2a2a2a] text-white text-[15px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-[#343434] transition-colors"
               >
-                Sign in
+                Console Login
               </a>
             </div>
           </div>
@@ -516,18 +514,18 @@ export default function Navbar() {
           </div>
           <div className="grid grid-cols-2 gap-2 mt-4">
             <a
-              href="#contact"
+              href="/demo"
               onClick={() => setMobileOpen(false)}
               className="h-10 rounded-[4px] bg-white text-black text-[13.5px] font-semibold flex items-center justify-center"
             >
-              Get a Demo
+              Book a Briefing
             </a>
             <a
-              href="#contact"
+              href="/signin"
               onClick={() => setMobileOpen(false)}
               className="h-10 rounded-[4px] bg-[#1a1a1a] border border-white/15 text-white text-[13.5px] font-medium flex items-center justify-center"
             >
-              Sign in
+              Console Login
             </a>
           </div>
         </div>

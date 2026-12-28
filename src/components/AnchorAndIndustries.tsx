@@ -4,26 +4,26 @@ import { ZeroDriftMark } from "./Icons";
 const LEFT_PILLARS = [
   {
     code: "//01",
-    title: "Deterministic where it matters. Intelligent where it needs context.",
-    desc: "A rules engine and the Anchor SLM check every message in parallel. One verdict.",
+    title: "Deterministic signatures. Semantic detection.",
+    desc: "Fast regex rules and the Sentinel SLM inspect every request in parallel. One verdict.",
   },
   {
     code: "//02",
-    title: "Every verdict is explainable.",
-    desc: "Each decision cites the exact rule behind it.",
+    title: "Every block is explainable.",
+    desc: "Each event cites the exact attack class, OWASP ID, and triggering span.",
   },
 ];
 
 const RIGHT_PILLARS = [
   {
     code: "//03",
-    title: "Every rewrite is enforced.",
-    desc: "Violations are rewritten, blocked, or escalated. Rewrites are checked again before it's sent.",
+    title: "Built for red-team speed.",
+    desc: "Continuously updated against jailbreaks, indirect injections, and encoding bypasses.",
   },
   {
     code: "//04",
-    title: "Tuned to your company.",
-    desc: "Your policies, restricted lists, approval flows, and voice.",
+    title: "Tuned to your stack.",
+    desc: "Your secret patterns, allowed domains, tool permissions, and escalation webhooks.",
   },
 ];
 
@@ -31,13 +31,13 @@ const SPEC_GROUPS = [
   {
     heading: "Architecture",
     rows: [
-      { label: "Model:", value: "Anchor 3.0" },
+      { label: "Model:", value: "Sentinel 3.0" },
       {
         label: "Design:",
         value:
-          "An enforcement SLM and a deterministic rules engine. One verdict.",
+          "A security-tuned SLM and a deterministic rule engine. One verdict.",
       },
-      { label: "Decisions:", value: "Pass • Rewrite • Block • Escalate" },
+      { label: "Actions:", value: "Allow • Redact • Block • Quarantine" },
     ],
   },
   {
@@ -46,17 +46,17 @@ const SPEC_GROUPS = [
       {
         label: "Coverage:",
         value:
-          "Global financial services, insurance, healthcare, and custom company policies",
+          "Prompt injections, jailbreaks, PII/secret exfiltration, tool abuse, and custom rules",
       },
       {
-        label: "Revalidation & Explainability:",
+        label: "Explainability & Audit:",
         value:
-          "Every rewrite re-checked before it's sent. Every decision cites its rule.",
+          "Every blocked payload maps to OWASP LLM Top 10 and MITRE ATLAS techniques.",
       },
-      { label: "Modality:", value: "Text" },
+      { label: "Modality:", value: "Text, JSON & Tool Calls" },
       {
         label: "Deployment:",
-        value: "Cloud or in-VPC. SOC 2 certified. No customer data retained.",
+        value: "Cloud, self-hosted, or in-VPC. SOC 2 certified. Zero prompt retention.",
       },
     ],
   },
@@ -64,19 +64,19 @@ const SPEC_GROUPS = [
     heading: "Specs",
     rows: [
       {
-        label: "Speed:",
+        label: "Latency:",
         value:
-          "Built for the send path. Checks happen in real time, without slowing conversations down.",
+          "Sub-20ms inline scoring on the request path, without slowing down streaming.",
       },
       {
         label: "Accuracy:",
         value:
-          "Trained for one job. Anchor catches violations that general-purpose models miss, and every rewrite is checked again.",
+          "Adversarially trained on millions of live attacks. Catches multi-turn and obfuscated exploits general LLMs miss.",
       },
       {
         label: "Cost:",
         value:
-          "A small model, not a big one. Policies are built in, so every check uses a fraction of the compute of a general-purpose model.",
+          "A compact specialized model. Runs at a fraction of the compute cost of calling a frontier LLM as a guard.",
       },
     ],
   },
@@ -87,25 +87,25 @@ const INDUSTRIES = [
     code: "//01",
     title: "Financial Services",
     line1:
-      "Enforces SEC, FINRA, FCA, MiFID II, and 30+ regimes on every AI-generated message.",
+      "Stops prompt injections, secret leakage, and unauthorized trading tool calls across internal AI systems.",
     line2:
-      "For broker-dealers, RIAs, asset managers, hedge funds, banks, and wealth platforms.",
+      "For banks, broker-dealers, hedge funds, fintechs, and institutional trading desks.",
   },
   {
     code: "//02",
     title: "Insurance",
     line1:
-      "Enforces NAIC, state DOI, and market conduct rules on AI-generated communication.",
+      "Protects underwriting, claims, and policyholder AI agents from social engineering and data exfiltration.",
     line2:
-      "For AI agents and copilots across policyholder service, underwriting, and claims.",
+      "For carriers, MGAs, and insurtech teams shipping customer-facing copilots.",
   },
   {
     code: "//03",
     title: "Healthcare",
     line1:
-      "Enforces HIPAA, CMS, FDA, and healthcare privacy requirements on every AI-generated communication.",
+      "Prevents PHI leakage, unsafe tool execution, and adversarial manipulation across clinical AI workflows.",
     line2:
-      "For providers, payers, digital health platforms, and healthcare AI systems.",
+      "For hospitals, payers, digital health platforms, and medical AI vendors.",
   },
 ];
 
@@ -142,7 +142,7 @@ function IndustryCard({
           href="#contact"
           className="group inline-flex items-center gap-2.5 text-[15.5px] font-medium text-white hover:text-[#ff7114] transition-colors"
         >
-          <span>Learn more</span>
+          <span>View Defenses</span>
           <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-[4px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
             <svg
               viewBox="0 0 12 12"
@@ -188,7 +188,7 @@ export default function AnchorAndIndustries() {
             <h2 className="font-heading text-[44px] sm:text-[62px] md:text-[72px] leading-[1.06] tracking-[-0.025em] text-white font-normal inline-flex flex-wrap items-center justify-center gap-x-3">
               <span>Introducing</span>
               <span className="relative inline-block px-2 border border-[#ff7114]/75">
-                Anchor.
+                Sentinel.
                 {/* 4 tiny orange corner handles */}
                 <span className="pointer-events-none absolute -top-[3px] -left-[3px] w-[5px] h-[5px] bg-[#ff7114]" />
                 <span className="pointer-events-none absolute -top-[3px] -right-[3px] w-[5px] h-[5px] bg-[#ff7114]" />
@@ -198,10 +198,9 @@ export default function AnchorAndIndustries() {
             </h2>
 
             <p className="text-[16px] sm:text-[19px] leading-[1.45] text-white/55 max-w-[540px] mx-auto mt-6">
-              Introducing Anchor. The compliance enforcement model. A small
-              language model built for one job: enforcing your regulations,
-              policies, and security controls on everything AI says. In real
-              time.
+              Meet Sentinel 3.0. A purpose-built security SLM engineered for one
+              mission: stopping prompt injections, jailbreaks, and secret leaks
+              across every AI agent in real time.
             </p>
           </div>
 
@@ -265,7 +264,7 @@ export default function AnchorAndIndustries() {
                     className="w-6 h-6 object-contain shrink-0"
                   />
                   <h3 className="font-heading text-[20px] leading-none text-white font-normal">
-                    Anchor Model Specifications
+                    Sentinel Model Specifications
                   </h3>
                 </div>
 
@@ -323,7 +322,7 @@ export default function AnchorAndIndustries() {
               href="#contact"
               className="group inline-flex items-center gap-3.5 h-[58px] px-9 rounded-[6px] bg-[#1f1f1f] hover:bg-[#282828] border border-white/[0.12] text-white text-[15.5px] font-semibold tracking-[-0.01em] transition-colors"
             >
-              <span>Read about Anchor</span>
+              <span>Inspect Sentinel Specs</span>
               <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
                 <svg
                   viewBox="0 0 12 12"
@@ -354,13 +353,13 @@ export default function AnchorAndIndustries() {
           {/* Centered Heading + Subtitle */}
           <div className="text-center mb-14 md:mb-16">
             <h2 className="font-heading text-[38px] sm:text-[48px] md:text-[54px] leading-[1.04] tracking-[-0.02em] text-white font-normal">
-              Built for the companies
+              Built for teams that
               <br />
-              regulators watch most closely.
+              can&apos;t afford an AI breach.
             </h2>
             <p className="text-[17.5px] sm:text-[19px] leading-[1.45] text-white/55 max-w-[490px] mx-auto mt-5">
-              Deep coverage for the regulatory regimes that govern customer
-              communication, marketing, disclosures, and AI-generated outputs.
+              Hardened defenses for high-stakes industries deploying autonomous
+              agents, copilots, and customer-facing LLMs at scale.
             </p>
           </div>
 

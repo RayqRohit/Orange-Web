@@ -23,12 +23,12 @@ interface HeroProps {
 
 export default function Hero({
   eyebrow,
-  titleLine1 = "The Enforcement",
-  titleLine2 = "Runtime for AI.",
-  description = "Every regulation, pre-loaded. Your policies, trained on top. Enforced on everything AI says. Before it's sent.",
+  titleLine1 = "The AI Firewall",
+  titleLine2 = "for Production.",
+  description = "Prompt-injection defense, secret scanning, and automated red-teaming. Sitting inline on every model call. Before an exploit hits.",
   videoCover = HERO_THUMBNAIL,
   videoUrl = VIDEO_HLS_URL,
-  ctaHref = "#contact",
+  ctaHref = "/demo",
   hasBanner = true,
   wideTitle = false,
 }: HeroProps = {}) {
@@ -100,7 +100,7 @@ export default function Hero({
                 onKeyDown={(e) => {
                   if (e.key === "Enter" || e.key === " ") setLightboxOpen(true);
                 }}
-                aria-label="Play ZeroDrift introduction video"
+                aria-label="Play Ironwall AI introduction video"
               >
                 <img
                   src={videoCover}
@@ -113,7 +113,7 @@ export default function Hero({
                 {/* Center Frosted Glass "Click to play" Pill */}
                 <div className="absolute inset-0 flex items-center justify-center">
                   <span className="h-[54px] px-8 rounded-[6px] bg-white/20 hover:bg-white/30 backdrop-blur-[16px] border border-white/25 inline-flex items-center gap-3 text-white text-[14.5px] font-medium tracking-[-0.01em] transition-all duration-200 group-hover:scale-[1.02]">
-                    <span>Click to play</span>
+                    <span>Watch Overview</span>
                     <PlayIcon className="w-[20px] h-[20px]" />
                   </span>
                 </div>
@@ -159,9 +159,9 @@ export default function Hero({
                   <a
                     data-hero-reveal
                     href={ctaHref}
-                    className="group w-full sm:w-auto lg:w-[172px] h-[52px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[14.5px] font-semibold inline-flex items-center justify-between gap-3 transition-colors duration-200"
+                    className="group w-full sm:w-auto lg:min-w-[172px] h-[52px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[14.5px] font-semibold inline-flex items-center justify-between gap-3 whitespace-nowrap transition-colors duration-200"
                   >
-                    <span>Get a Demo</span>
+                    <span>Book a Briefing</span>
                     <ArrowRightCircle
                       bgClass="bg-black text-white"
                       sizeClass="w-[22px] h-[22px]"
@@ -193,9 +193,9 @@ export default function Hero({
                 <a
                   data-hero-reveal
                   href={ctaHref}
-                  className="group w-full sm:w-auto lg:w-[196px] h-[60px] px-7 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[15.5px] font-semibold inline-flex items-center justify-between gap-3 transition-colors duration-200"
+                  className="group w-full sm:w-auto lg:min-w-[196px] h-[60px] px-7 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[15.5px] font-semibold inline-flex items-center justify-between gap-3 whitespace-nowrap transition-colors duration-200"
                 >
-                  <span>Get a Demo</span>
+                  <span>Book a Briefing</span>
                   <ArrowRightCircle
                     bgClass="bg-black text-white"
                     sizeClass="w-[26px] h-[26px]"

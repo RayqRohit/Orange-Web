@@ -52,28 +52,28 @@ const INVESTOR_GROUPS = [
 ];
 
 const INPUTS = [
-  "AGENTS",
-  "CHAT",
-  "SYSTEMS",
-  "EMAIL",
-  "DOCS",
-  "MARKETING",
+  "AI AGENTS",
+  "COPILOTS",
+  "TOOL CALLS",
+  "RAG PIPELINES",
+  "CHAT APPS",
+  "INTERNAL APIS",
 ];
 
 const OUTPUTS = [
-  "CUSTOMERS",
-  "EMPLOYEES",
-  "COUNTERPARTIES",
-  "AI AGENTS",
-  "SYSTEMS",
-  "PUBLIC",
+  "VERIFIED PROMPTS",
+  "CLEAN OUTPUTS",
+  "SANDBOXED TOOLS",
+  "BLOCKED INJECTIONS",
+  "REDACTED SECRETS",
+  "AUDIT LOGS",
 ];
 
-const STEP_1_WORDS = "One runtime.".split(" ");
+const STEP_1_WORDS = "One firewall.".split(" ");
 const STEP_2_WORDS = "Every AI surface.".split(" ");
 
 const STATEMENT_WORDS =
-  "ZeroDrift is an enforcement runtime: it checks every AI message against the rules that apply to your company and fixes or blocks the ones that break them.".split(
+  "Ironwall AI is a real-time security firewall: it inspects every prompt, tool call, and model response for injections, jailbreaks, and leaks - and blocks threats before they execute.".split(
     " "
   );
 
@@ -244,13 +244,13 @@ export default function InvestorsAndRuntime() {
               <h2 className="font-heading text-[40px] sm:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal">
                 Backed by leading
                 <br />
-                AI venture
+                security &amp; AI
                 <br />
-                capital companies.
+                venture investors.
               </h2>
               <p className="font-heading text-[18px] sm:text-[19px] leading-[1.35] text-white/50 mt-5 max-w-[330px]">
-                Built by a team from Google DeepMind, Microsoft, Goldman Sachs,
-                and GitHub.
+                Built by security researchers and engineers from Google,
+                Cloudflare, Microsoft, and GitHub.
               </p>
             </div>
 
