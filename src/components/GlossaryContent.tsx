@@ -136,10 +136,26 @@ const AI_TERMS: Term[] = [
 ];
 
 const EXPLORE_MORE = [
-  { title: "What is an Enforcement Runtime?", code: "//01" },
-  { title: "What is Real-Time AI Compliance?", code: "//02" },
-  { title: "What is AI Enforcement?", code: "//03" },
-  { title: "What Are AI Guardrails?", code: "//04" },
+  {
+    title: "What is an Enforcement Runtime?",
+    code: "//01",
+    href: "/glossary/what-is-an-enforcement-runtime",
+  },
+  {
+    title: "What is Real-Time AI Compliance?",
+    code: "//02",
+    href: "/glossary/what-is-real-time-ai-compliance",
+  },
+  {
+    title: "What is AI Enforcement?",
+    code: "//03",
+    href: "/glossary/what-is-ai-enforcement",
+  },
+  {
+    title: "What Are AI Guardrails?",
+    code: "//04",
+    href: "/glossary/what-are-ai-guardrails",
+  },
 ];
 
 function TermCard({ item }: { item: Term }) {
@@ -262,7 +278,7 @@ export default function GlossaryContent() {
           <div className="space-y-6">
             <div className="relative p-6 md:p-7 rounded-[16px] bg-[#191919]/95 border border-white/[0.06]">
               <Link
-                href="#zerodrift-terms"
+                href="/glossary/what-is-an-enforcement-runtime"
                 className="relative z-10 group w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col"
               >
                 {/* Top row: icon+title | empty #242424 cell */}
@@ -420,7 +436,7 @@ export default function GlossaryContent() {
                 {EXPLORE_MORE.map((item) => (
                   <Link
                     key={item.title}
-                    href="/resources"
+                    href={item.href}
                     className="group p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex"
                   >
                     <div className="w-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] group-hover:border-[#f3b23a]/40 transition-colors overflow-hidden grid grid-cols-[1fr_76px] items-stretch">
