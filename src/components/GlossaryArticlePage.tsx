@@ -230,60 +230,10 @@ export default function GlossaryArticlePage({
             className="w-full min-w-[480px] max-w-none h-auto"
           />
         </div>
-        <div className="relative z-10 max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[230px_1fr] gap-12 lg:gap-14 items-start">
-          {/* Sticky Scroll-Progress TOC */}
-          <aside className="hidden lg:block sticky top-32 pt-2">
-            <nav className="relative flex flex-col">
-              {tocItems.map((item, idx) => {
-                const isActive = idx === activeIdx;
-                const isPassed = idx < activeIdx;
-                const isLast = idx === tocItems.length - 1;
-                return (
-                  <div key={item.id} className="relative flex flex-col">
-                    <a
-                      href={`#${item.id}`}
-                      className="group flex items-baseline gap-3 py-1"
-                    >
-                      <span
-                        className={`font-label text-[11px] font-medium transition-colors ${
-                          isActive || isPassed
-                            ? "text-[#f3b23a]"
-                            : "text-white/35 group-hover:text-white/60"
-                        }`}
-                      >
-                        {item.code}
-                      </span>
-                      <span
-                        className={`font-heading text-[20px] leading-snug transition-colors ${
-                          isActive
-                            ? "text-white"
-                            : isPassed
-                            ? "text-white/75"
-                            : "text-white/35 group-hover:text-white/65"
-                        }`}
-                      >
-                        {item.label}
-                      </span>
-                    </a>
-                    {!isLast && (
-                      <div className="relative ml-[14px] my-1.5 w-px h-[46px] bg-white/15 overflow-hidden">
-                        <div
-                          className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
-                          style={{
-                            transform: `scaleY(${(progresses[idx] ?? 0).toFixed(4)})`,
-                          }}
-                        />
-                      </div>
-                    )}
-                  </div>
-                );
-              })}
-            </nav>
-          </aside>
-
-          {/* Right Content Sections */}
-          <div className="min-w-0 w-full space-y-24">
-            {/* //01 Definition (Exact reference double-line card + orange arrow + bottom fade) */}
+        <div className="relative z-10 max-w-[1380px] mx-auto space-y-24 md:space-y-32">
+          {/* Standalone Featured Definition Card (Independent above sticky TOC grid) */}
+          <div className="grid grid-cols-1 lg:grid-cols-[230px_1fr] gap-12 lg:gap-14 items-start">
+            <div className="hidden lg:block" />
             <div id="definition" className="scroll-mt-28">
               <div className="relative p-6 md:p-7 rounded-[16px] bg-[#191919]/95 border border-white/[0.06]">
                 <Link
@@ -338,7 +288,6 @@ export default function GlossaryArticlePage({
                     </div>
                   </div>
                 </Link>
-                {/* Bottom fade overlay matching /developers & /glossary/ai-enforcement-glossary */}
                 <div
                   aria-hidden="true"
                   className="pointer-events-none absolute -inset-x-[1px] -bottom-[1px] h-[96px] z-30"
@@ -349,172 +298,275 @@ export default function GlossaryArticlePage({
                 />
               </div>
             </div>
+          </div>
 
-            {/* //02 How it works */}
-            <div id="how-it-works" className="scroll-mt-28 space-y-8">
-              <div>
-                <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                  {data.howEyebrow}
+          <div className="grid grid-cols-1 lg:grid-cols-[230px_1fr] gap-12 lg:gap-14 items-start">
+            {/* Sticky Scroll-Progress TOC */}
+            <aside className="hidden lg:block sticky top-32 pt-2">
+              <nav className="relative flex flex-col">
+                {tocItems.map((item, idx) => {
+                  const isActive = idx === activeIdx;
+                  const isPassed = idx < activeIdx;
+                  const isLast = idx === tocItems.length - 1;
+                  return (
+                    <div key={item.id} className="relative flex flex-col">
+                      <a
+                        href={`#${item.id}`}
+                        className="group flex items-baseline gap-3 py-1"
+                      >
+                        <span
+                          className={`font-label text-[11px] font-medium transition-colors ${isActive || isPassed
+                            ? "text-[#f3b23a]"
+                            : "text-white/35 group-hover:text-white/60"
+                            }`}
+                        >
+                          {item.code}
+                        </span>
+                        <span
+                          className={`font-heading text-[20px] leading-snug transition-colors ${isActive
+                            ? "text-white"
+                            : isPassed
+                              ? "text-white/75"
+                              : "text-white/35 group-hover:text-white/65"
+                            }`}
+                        >
+                          {item.label}
+                        </span>
+                      </a>
+                      {!isLast && (
+                        <div className="relative ml-[14px] my-1.5 w-px h-[46px] bg-white/15 overflow-hidden">
+                          <div
+                            className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
+                            style={{
+                              transform: `scaleY(${(progresses[idx] ?? 0).toFixed(4)})`,
+                            }}
+                          />
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
+              </nav>
+            </aside>
+
+            {/* Right Content Sections */}
+            <div className="min-w-0 w-full space-y-24">
+              {/* //01 How it works */}
+              <div id="how-it-works" className="scroll-mt-28 space-y-8">
+                <div>
+                  <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
+                    {data.howEyebrow}
+                  </div>
+                  <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.08] text-white font-normal">
+                    {data.howHeading}
+                  </h2>
                 </div>
-                <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.08] text-white font-normal">
-                  {data.howHeading}
-                </h2>
-              </div>
 
-              <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
-                <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden grid grid-cols-1 md:grid-cols-2">
-                  {data.howSteps.map((step, idx) => (
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  {data.howSteps.map((step) => (
                     <div
                       key={step.code}
-                      className={`p-6 md:p-7 flex flex-col gap-2.5 border-[#2e2e2e] ${
-                        idx < data.howSteps.length - 1 ? "border-b" : "border-b-0"
-                      } ${idx % 2 === 0 ? "md:border-r" : "md:border-r-0"} ${
-                        idx < 2 ? "md:border-b" : "md:border-b-0"
-                      }`}
+                      className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex"
                     >
-                      <span className="font-label text-[10.5px] uppercase tracking-[0.06em] text-[#f3b23a]">
-                        {step.code}
-                      </span>
-                      <h3 className="font-heading text-[24px] leading-snug text-white font-normal">
-                        {step.title}
-                      </h3>
-                      <p className="text-[15.5px] leading-[1.55] text-white/65">
-                        {step.desc}
-                      </p>
+                      <div className="w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col">
+                        {/* Top row: icon+title | empty #242424 fill cell */}
+                        <div className="grid grid-cols-[auto_1fr] items-stretch">
+                          <div className="px-5 py-3.5 flex items-center gap-2.5 border-r border-[#2e2e2e]">
+                            <img
+                              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                              alt=""
+                              className="w-[14px] h-[14px] object-contain shrink-0"
+                            />
+                            <h3 className="font-heading text-[24px] leading-[1.15] text-white/95 font-normal">
+                              {step.title}
+                            </h3>
+                          </div>
+                          <div className="bg-[#242424] border-l border-[#2e2e2e] ml-[6px]" />
+                        </div>
+
+                        {/* Thin horizontal hairline divider bar */}
+                        <div className="h-[6px] w-full border-y border-[#2e2e2e] bg-[#161616]/60" />
+
+                        {/* Bottom row: description | subtle double vertical gutter */}
+                        <div className="grid grid-cols-[1fr_14px] items-stretch flex-1">
+                          <div className="px-6 py-6 flex items-center border-r border-[#2e2e2e]">
+                            <p className="text-[16px] leading-[1.55] text-white/65">
+                              {step.desc}
+                            </p>
+                          </div>
+                          <div className="bg-[#1a1a1a]/50 border-l border-[#2e2e2e] ml-[6px]" />
+                        </div>
+                      </div>
                     </div>
                   ))}
                 </div>
+
+                {data.howNote && (
+                  <p className="text-[15.5px] leading-[1.65] text-white/65 border-l-2 border-[#f3b23a]/60 pl-5">
+                    {data.howNote}
+                  </p>
+                )}
               </div>
 
-              {data.howNote && (
-                <p className="text-[15.5px] leading-[1.65] text-white/65 border-l-2 border-[#f3b23a]/60 pl-5">
-                  {data.howNote}
-                </p>
-              )}
-            </div>
-
-            {/* //03 What it is not */}
-            <div id="what-it-is-not" className="scroll-mt-28 space-y-8">
-              <div>
-                <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                  {data.notEyebrow}
+              {/* //03 What it is not */}
+              <div id="what-it-is-not" className="scroll-mt-28 space-y-8">
+                <div>
+                  <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
+                    {data.notEyebrow}
+                  </div>
+                  <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.08] text-white font-normal">
+                    {data.notHeading}
+                  </h2>
                 </div>
-                <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.08] text-white font-normal">
-                  {data.notHeading}
-                </h2>
-              </div>
 
-              <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
-                <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden grid grid-cols-1 md:grid-cols-2">
-                  {data.notItems.map((item, idx) => (
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  {data.notItems.map((item) => (
                     <div
                       key={item.code}
-                      className={`p-6 md:p-7 flex flex-col gap-2.5 border-[#2e2e2e] ${
-                        idx < data.notItems.length - 1 ? "border-b" : "border-b-0"
-                      } ${idx % 2 === 0 ? "md:border-r" : "md:border-r-0"} ${
-                        idx < 2 ? "md:border-b" : "md:border-b-0"
-                      }`}
+                      className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex"
                     >
-                      <span className="font-label text-[10.5px] uppercase tracking-[0.06em] text-[#f3b23a]">
-                        {item.code}
-                      </span>
-                      <h3 className="font-heading text-[22px] leading-snug text-white font-normal">
-                        {item.title}
-                      </h3>
-                      <p className="text-[15.5px] leading-[1.55] text-white/65">
-                        {item.desc}
-                      </p>
+                      <div className="w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col">
+                        {/* Top row: icon+title | empty #242424 fill cell */}
+                        <div className="grid grid-cols-[auto_1fr] items-stretch">
+                          <div className="px-5 py-3.5 flex items-center gap-2.5 border-r border-[#2e2e2e]">
+                            <img
+                              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                              alt=""
+                              className="w-[14px] h-[14px] object-contain shrink-0"
+                            />
+                            <h3 className="font-heading text-[22px] leading-[1.15] text-white/95 font-normal">
+                              {item.title}
+                            </h3>
+                          </div>
+                          <div className="bg-[#242424] border-l border-[#2e2e2e] ml-[6px]" />
+                        </div>
+
+                        {/* Thin horizontal hairline divider bar */}
+                        <div className="h-[6px] w-full border-y border-[#2e2e2e] bg-[#161616]/60" />
+
+                        {/* Bottom row: description | subtle double vertical gutter */}
+                        <div className="grid grid-cols-[1fr_14px] items-stretch flex-1">
+                          <div className="px-6 py-6 flex items-center border-r border-[#2e2e2e]">
+                            <p className="text-[16px] leading-[1.55] text-white/65">
+                              {item.desc}
+                            </p>
+                          </div>
+                          <div className="bg-[#1a1a1a]/50 border-l border-[#2e2e2e] ml-[6px]" />
+                        </div>
+                      </div>
                     </div>
                   ))}
                 </div>
               </div>
-            </div>
 
-            {/* //04 Why now / Why it matters */}
-            <div id="why-now" className="scroll-mt-28 space-y-8">
-              <div>
-                <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                  {data.whyLabel}
+              {/* //04 Why now / Why it matters */}
+              <div id="why-now" className="scroll-mt-28 space-y-8">
+                <div>
+                  <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
+                    {data.whyLabel}
+                  </div>
+                  <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.08] text-white font-normal">
+                    {data.whyHeading}
+                  </h2>
                 </div>
-                <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.08] text-white font-normal">
-                  {data.whyHeading}
-                </h2>
-              </div>
 
-              {data.whyStats && data.whyStats.length > 0 && (
-                <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
-                  <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#2e2e2e]">
+                {data.whyStats && data.whyStats.length > 0 && (
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     {data.whyStats.map((stat) => (
-                      <div key={stat.value} className="p-6 md:p-8 space-y-3">
-                        <div className="font-heading text-[42px] sm:text-[52px] leading-none text-[#f3b23a] font-normal">
-                          {stat.value}
-                        </div>
-                        <p className="text-[15.5px] leading-[1.55] text-white/80">
-                          {stat.desc}
-                        </p>
-                        <div className="font-label text-[11px] uppercase tracking-[0.06em] text-white/40 pt-1">
-                          {stat.source}
+                      <div
+                        key={stat.value}
+                        className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex"
+                      >
+                        <div className="w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col">
+                          {/* Top row: icon+stat value | empty #242424 fill cell */}
+                          <div className="grid grid-cols-[auto_1fr] items-stretch">
+                            <div className="px-5 py-3.5 flex items-center gap-2.5 border-r border-[#2e2e2e]">
+                              <img
+                                src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                                alt=""
+                                className="w-[14px] h-[14px] object-contain shrink-0"
+                              />
+                              <h3 className="font-heading text-[24px] leading-[1.15] text-white/95 font-normal">
+                                {stat.value}
+                              </h3>
+                            </div>
+                            <div className="bg-[#242424] border-l border-[#2e2e2e] ml-[6px]" />
+                          </div>
+
+                          {/* Thin horizontal hairline divider bar */}
+                          <div className="h-[6px] w-full border-y border-[#2e2e2e] bg-[#161616]/60" />
+
+                          {/* Bottom row: description + italic source | subtle double vertical gutter */}
+                          <div className="grid grid-cols-[1fr_14px] items-stretch flex-1">
+                            <div className="px-6 py-6 flex flex-col justify-between gap-4 border-r border-[#2e2e2e]">
+                              <p className="text-[16px] leading-[1.55] text-white/75">
+                                {stat.desc}
+                              </p>
+                              <p className="text-[14.5px] italic leading-[1.5] text-white/45">
+                                {stat.source}
+                              </p>
+                            </div>
+                            <div className="bg-[#1a1a1a]/50 border-l border-[#2e2e2e] ml-[6px]" />
+                          </div>
                         </div>
                       </div>
                     ))}
                   </div>
-                </div>
-              )}
+                )}
 
-              <p className="text-[16.5px] leading-[1.7] text-white/75">
-                {data.whyBody}
-              </p>
-            </div>
-
-            {/* //05 FAQ (Smooth CSS grid accordion) */}
-            <div id="faq" className="scroll-mt-28 space-y-8">
-              <div>
-                <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                  FAQ
-                </div>
-                <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.08] text-white font-normal">
-                  Common questions.
-                </h2>
+                <p className="text-[16.5px] leading-[1.7] text-white/75">
+                  {data.whyBody}
+                </p>
               </div>
 
-              <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
-                <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden divide-y divide-[#2e2e2e]">
-                  {data.faqs.map((faq, idx) => {
-                    const isOpen = openFaq === idx;
-                    return (
-                      <div key={faq.q}>
-                        <button
-                          type="button"
-                          onClick={() => setOpenFaq(isOpen ? null : idx)}
-                          className="w-full px-6 md:px-7 py-5 flex items-center justify-between gap-4 text-left hover:bg-[#222222] transition-colors cursor-pointer"
-                        >
-                          <span className="font-heading text-[21px] sm:text-[23px] leading-snug text-white/95 font-normal">
-                            {faq.q}
-                          </span>
-                          <span
-                            className={`text-[#f3b23a] font-label text-[20px] leading-none shrink-0 transition-transform duration-300 ${
-                              isOpen ? "rotate-45" : "rotate-0"
-                            }`}
+              {/* //05 FAQ (Smooth CSS grid accordion) */}
+              <div id="faq" className="scroll-mt-28 space-y-8">
+                <div>
+                  <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
+                    FAQ
+                  </div>
+                  <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.08] text-white font-normal">
+                    Common questions.
+                  </h2>
+                </div>
+
+                <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+                  <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden divide-y divide-[#2e2e2e]">
+                    {data.faqs.map((faq, idx) => {
+                      const isOpen = openFaq === idx;
+                      return (
+                        <div key={faq.q}>
+                          <button
+                            type="button"
+                            onClick={() => setOpenFaq(isOpen ? null : idx)}
+                            className="w-full px-6 md:px-7 py-5 flex items-center justify-between gap-4 text-left hover:bg-[#222222] transition-colors cursor-pointer"
                           >
-                            +
-                          </span>
-                        </button>
-                        <div
-                          className={`grid transition-all duration-300 ease-in-out ${
-                            isOpen
+                            <span className="font-heading text-[21px] sm:text-[23px] leading-snug text-white/95 font-normal">
+                              {faq.q}
+                            </span>
+                            <span
+                              className={`text-[#f3b23a] font-label text-[20px] leading-none shrink-0 transition-transform duration-300 ${isOpen ? "rotate-45" : "rotate-0"
+                                }`}
+                            >
+                              +
+                            </span>
+                          </button>
+                          <div
+                            className={`grid transition-all duration-300 ease-in-out ${isOpen
                               ? "grid-rows-[1fr] opacity-100"
                               : "grid-rows-[0fr] opacity-0"
-                          }`}
-                        >
-                          <div className="overflow-hidden">
-                            <p className="px-6 md:px-7 pb-6 text-[15.5px] leading-[1.65] text-white/70 w-full">
-                              {faq.a}
-                            </p>
+                              }`}
+                          >
+                            <div className="overflow-hidden">
+                              <p className="px-6 md:px-7 pb-6 text-[15.5px] leading-[1.65] text-white/70 w-full">
+                                {faq.a}
+                              </p>
+                            </div>
                           </div>
                         </div>
-                      </div>
-                    );
-                  })}
+                      );
+                    })}
+                  </div>
                 </div>
               </div>
             </div>
