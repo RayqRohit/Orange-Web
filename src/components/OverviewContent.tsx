@@ -136,7 +136,7 @@ export default function OverviewContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-6 md:px-10">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-6 md:px-10">
       <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[260px_1fr] gap-12 lg:gap-16 items-start">
         {/* ===== LEFT STICKY TOC RAIL (exact match to Image 2: continuous tall rail + live scroll progress fill) ===== */}
         <aside className="hidden lg:block sticky top-32 pt-2">
@@ -193,19 +193,19 @@ export default function OverviewContent() {
         </aside>
 
         {/* ===== RIGHT CONTINUOUS CONTENT COLUMN ===== */}
-        <div className="min-w-0 w-full space-y-28 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36">
           {/* //01 AI Firewall Runtime */}
           <div id="ai-firewall-runtime" className="scroll-mt-32">
-            <h2 className="font-heading text-[38px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-6">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 sm:mb-6">
               What is an AI security firewall?
             </h2>
-            <p className="text-[17px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[600px] mb-5">
+            <p className="text-[16px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[600px] mb-5">
               An AI security firewall sits inline between your users, agents,
               and language models, scanning every prompt and response before it
               runs. It decides in milliseconds whether to Allow, Redact, Block,
               or Quarantine each request and logs the full threat trace.
             </p>
-            <p className="text-[17px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[600px]">
+            <p className="text-[16px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[600px]">
               Traditional WAFs only understand HTTP payloads and regex rules.
               Ironwall understands natural-language attacks - stopping direct
               and indirect prompt injections, jailbreaks, secret leaks, and
@@ -215,10 +215,10 @@ export default function OverviewContent() {
 
           {/* //02 Platform Products */}
           <div id="platform-products" className="scroll-mt-32">
-            <h2 className="font-heading text-[38px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5">
               Four modules. One defense layer.
             </h2>
-            <p className="text-[17px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[620px] mb-12">
+            <p className="text-[16px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[620px] mb-10 sm:mb-12">
               Ironwall AI combines four core modules in one unified runtime.
               Rules store your security policies and threat signatures. Sentinel
               scores every payload in real time. Firewall connects inline to
@@ -337,12 +337,12 @@ export default function OverviewContent() {
 
           {/* //03 How Inspection Works */}
           <div id="how-firewall-works" className="scroll-mt-32">
-            <h2 className="font-heading text-[38px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5">
               From raw prompt
               <br />
               to verified execution.
             </h2>
-            <p className="text-[17px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[600px] mb-10">
+            <p className="text-[16px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[600px] mb-10">
               Ironwall AI scans every inbound prompt and outbound response in
               parallel with deterministic signatures and Sentinel. Based on your
               active threat rules, each request returns Allow, Redact, Block, or
@@ -350,13 +350,53 @@ export default function OverviewContent() {
               a tamper-evident trace for your security team.
             </p>
 
-            {/* Visual Diagram */}
+            {/* Visual Diagram: Desktop horizontal image | Mobile vertical step cards */}
             <div className="mb-10">
               <img
                 src="/images/assets/from-to-delivery.avif"
                 alt="From raw prompt to verified execution"
-                className="w-full h-auto block"
+                className="hidden md:block w-full h-auto"
               />
+              <div className="md:hidden flex flex-col items-center gap-3">
+                {[
+                  { code: "//01", title: "Capture", desc: "AI prompt or tool call" },
+                  { code: "//02", title: "Evaluate", desc: "Against rules and Sentinel" },
+                  { code: "//03", title: "Decide", desc: "Allow, redact, block, or quarantine" },
+                  { code: "//04", title: "Deliver", desc: "Verified execution or block" },
+                  { code: "//05", title: "Log", desc: "Verdict, rule, audit trace" },
+                ].map((step, idx, arr) => (
+                  <React.Fragment key={step.code}>
+                    <div className="w-full p-[6px] rounded-[10px] border border-white/[0.06] bg-[#1a1a1a]">
+                      <div className="rounded-[6px] border border-white/[0.08] bg-[#1c1c1c] overflow-hidden">
+                        <div className="px-4 py-2.5 border-b border-white/[0.06] font-label text-[10px] font-medium uppercase tracking-[0.06em] text-white/45">
+                          How Inspection Works
+                        </div>
+                        <div className="px-4 py-4">
+                          <div className="flex items-baseline gap-2.5 mb-1.5">
+                            <span className="font-mono-zd text-[9.5px] text-[#f3b23a] shrink-0">
+                              {step.code}
+                            </span>
+                            <h3 className="font-heading text-[22px] leading-[1.1] text-white font-normal">
+                              {step.title}
+                            </h3>
+                          </div>
+                          <p className="text-[14px] leading-[1.45] text-white/55 pl-[31px]">
+                            {step.desc}
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    {idx < arr.length - 1 && (
+                      <span
+                        aria-hidden="true"
+                        className="w-8 h-8 rounded-[5px] bg-[#1c1c1c] border border-white/[0.08] flex items-center justify-center text-[#f3b23a] text-[13px]"
+                      >
+                        ↓
+                      </span>
+                    )}
+                  </React.Fragment>
+                ))}
+              </div>
             </div>
 
             {/* Two Stacked Callout Rows */}
@@ -459,14 +499,14 @@ export default function OverviewContent() {
 
           {/* //04 AI Surface Coverage */}
           <div id="ai-surface-coverage" className="scroll-mt-32">
-            <h2 className="font-heading text-[38px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-12">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-8 sm:mb-12">
               Protected across every
               <br />
               surface AI touches.
             </h2>
 
             {/* Unified Double-Bordered Coverage + Live Scenario Panel */}
-            <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
+            <div className="p-[4px] sm:p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
               <div className="grid grid-cols-1 md:grid-cols-[1fr_1fr_1.15fr] gap-0 rounded-[8px] overflow-hidden border border-[#2b2b2b] bg-[#222222]">
                 {/* Row 1, Col 1: AI Agents (with right arrow) */}
                 <Link

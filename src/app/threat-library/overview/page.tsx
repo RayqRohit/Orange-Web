@@ -307,8 +307,14 @@ export default function RegulatoryLibraryOverviewPage() {
       {/* ===== FINAL CTA ===== */}
       <section className="relative z-20 w-full bg-[#222222] px-2 pt-4 pb-8">
         <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
-          <video muted loop playsInline autoPlay className="absolute inset-0 w-full h-full object-cover pointer-events-none">
-            <source src="/videos/gradient-shape.mp4" type="video/mp4" />
+          <video
+            muted
+            loop
+            playsInline
+            autoPlay
+            className="absolute inset-0 w-full h-full object-cover pointer-events-none"
+          >
+            <source src="/videos/cta-wave.mp4" type="video/mp4" />
           </video>
           <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
             <div className="hidden md:block md:col-span-7 border-b border-white/25" />

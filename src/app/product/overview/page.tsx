@@ -70,11 +70,11 @@ export default function PlatformOverviewPage() {
             <div className="hidden lg:block min-h-[195px]" />
 
             <div className="hidden lg:block border-r border-b border-white/[0.08]" />
-            <div className="px-6 md:px-8 pb-12 pt-10 border-b border-white/[0.08]">
+            <div className="px-5 sm:px-6 md:px-8 pb-10 lg:pb-12 pt-[88px] lg:pt-10 border-b border-white/[0.08]">
               <div className="font-mono-zd text-[10.5px] uppercase tracking-[0.06em] text-[#ff7114] mb-3">
                 Product
               </div>
-              <h1 className="font-heading text-[48px] sm:text-[64px] lg:text-[74px] leading-[1.0] tracking-[-0.025em] text-white font-normal">
+              <h1 className="font-heading text-[40px] sm:text-[64px] lg:text-[74px] leading-[1.0] tracking-[-0.025em] text-white font-normal">
                 One firewall.
                 <br />
                 Every AI surface.
@@ -84,8 +84,8 @@ export default function PlatformOverviewPage() {
             <div className="hidden lg:block lg:col-span-2 h-[16px]" />
 
             <div className="hidden lg:block border-t border-r border-b border-white/[0.08]" />
-            <div className="px-6 md:px-8 py-9 md:py-11 border-t border-b border-white/[0.08]">
-              <p className="text-[16.5px] sm:text-[18px] leading-[1.5] text-white/65 max-w-[540px]">
+            <div className="px-5 sm:px-6 md:px-8 py-8 md:py-11 border-t border-b border-white/[0.08]">
+              <p className="text-[16px] sm:text-[18px] leading-[1.5] text-white/65 max-w-[540px]">
                 Ironwall AI sits inline between your users, agents, and LLMs.
                 It inspects every prompt, context chunk, and tool call for
                 injections, jailbreaks, and secret leaks before execution -
@@ -99,9 +99,9 @@ export default function PlatformOverviewPage() {
         </div>
 
         {/* Runtime Architecture Diagram Card */}
-        <div className="relative z-20 px-4 sm:px-8 md:px-10 -mt-[145px] md:-mt-[175px]">
+        <div className="relative z-20 px-2 sm:px-8 md:px-10 mt-3 lg:-mt-[175px]">
           <div
-            className="relative w-full max-w-[1160px] mx-auto lg:ml-auto lg:mr-0 p-6 sm:p-8 rounded-t-[16px]"
+            className="relative w-full max-w-[1160px] mx-auto lg:ml-auto lg:mr-0 p-3 sm:p-8 rounded-t-[16px]"
             style={{
               background:
                 "linear-gradient(180deg, #1c1c1c 0%, #1d1d1d 55%, #222222 100%)",
@@ -166,10 +166,10 @@ export default function PlatformOverviewPage() {
                 </div>
 
                 {/* Column 2: Tall Center IRONWALL Card */}
-                <div className="p-5 sm:p-6 flex items-center justify-center border-b lg:border-b-0 lg:border-x border-white/[0.06]">
-                  <div className="w-full h-full min-h-[280px] p-[6px] rounded-[10px] border border-white/[0.06] bg-[#1a1a1a]/60 flex">
+                <div className="p-4 sm:p-6 flex items-center justify-center border-b lg:border-b-0 lg:border-x border-white/[0.06]">
+                  <div className="w-full h-full min-h-[180px] lg:min-h-[280px] p-[6px] rounded-[10px] border border-white/[0.06] bg-[#1a1a1a]/60 flex">
                     <div className="w-full rounded-[6px] border border-white/[0.07] bg-[#151515] flex flex-col justify-between overflow-hidden">
-                      <div className="flex-1 flex items-center justify-center px-6 py-12">
+                      <div className="flex-1 flex items-center justify-center px-6 py-8 lg:py-12">
                         <IronwallLogo />
                       </div>
                       <div className="px-5 py-5 border-t border-white/[0.06] bg-[#191919] flex items-center justify-center gap-2">
@@ -202,14 +202,14 @@ export default function PlatformOverviewPage() {
                         {OUTPUT_VERDICTS.map((item) => (
                           <div
                             key={item.label}
-                            className="px-4 py-6 flex items-center gap-3"
+                            className="px-3 sm:px-4 py-4 sm:py-6 flex items-center gap-2 sm:gap-3"
                           >
                             <img
                               src={item.icon}
                               alt=""
                               className="w-4 h-4 object-contain shrink-0"
                             />
-                            <span className="font-label text-[12px] font-medium uppercase tracking-[0.03em] text-white/85">
+                            <span className="font-label text-[11px] sm:text-[12px] font-medium uppercase tracking-[0.03em] text-white/85">
                               {item.label}
                             </span>
                           </div>
@@ -229,7 +229,7 @@ export default function PlatformOverviewPage() {
 
       {/* ===== FINAL CTA (Exact Reference: Live Orange Gradient Video + Architectural Grid + Black Heading & CTA) ===== */}
       <section className="relative w-full bg-[#222222] px-2 pt-4 pb-8">
-        <div className="relative w-full min-h-[540px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
+        <div className="relative w-full min-h-[420px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
           {/* Animated gradient video background */}
           <video
             muted
@@ -238,14 +238,11 @@ export default function PlatformOverviewPage() {
             autoPlay
             className="absolute inset-0 w-full h-full object-cover pointer-events-none"
           >
-            <source
-              src="/videos/gradient-shape.mp4"
-              type="video/mp4"
-            />
+            <source src="/videos/cta-wave.mp4" type="video/mp4" />
           </video>
 
           {/* Architectural double-line translucent grid overlay (horizontal bands sit cleanly ABOVE vertical lines) */}
-          <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
+          <div className="relative z-10 w-full min-h-[420px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
             {/* Row 1: Top outer band */}
             <div className="hidden md:block md:col-span-7 border-b border-white/25" />
 
@@ -259,8 +256,8 @@ export default function PlatformOverviewPage() {
             <div className="hidden md:block border-x border-white/25" />
 
             {/* Row 3, Col 3: Heading cell */}
-            <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
-              <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
+            <div className="flex items-center px-6 sm:px-10 md:px-12 pt-12 pb-8 md:py-10">
+              <h2 className="font-heading text-[34px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
                 See how Ironwall AI stops prompt attacks before they execute.
               </h2>
             </div>
@@ -269,7 +266,7 @@ export default function PlatformOverviewPage() {
             <div className="hidden md:block border-x border-white/25" />
 
             {/* Row 3, Col 5: CTA button cell */}
-            <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
+            <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-12 md:py-10">
               <Link
                 href="/get-access"
                 className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors whitespace-nowrap"
