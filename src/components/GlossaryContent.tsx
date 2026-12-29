@@ -4,10 +4,10 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 
 const TOC_ITEMS = [
-  { id: "zerodrift-terms", code: "//01", label: "ZeroDrift Terms" },
-  { id: "regulation-terms", code: "//02", label: "Regulation Terms" },
-  { id: "ai-terms", code: "//03", label: "AI Terms" },
-  { id: "explore-more", code: "//04", label: "Explore More" },
+  { id: "zerodrift-terms", code: "//01", label: "Ironwall Terms" },
+  { id: "regulation-terms", code: "//02", label: "Threat Terms" },
+  { id: "ai-terms", code: "//03", label: "AI Security" },
+  { id: "explore-more", code: "//04", label: "Deep Dives" },
 ];
 
 type Term = {
@@ -18,136 +18,136 @@ type Term = {
 
 const ZERODRIFT_TERMS: Term[] = [
   {
-    term: "Anchor",
-    def: "The compliance enforcement model family.",
+    term: "Sentinel 3.0",
+    def: "Ironwall AI's purpose-built security model family for prompt-injection and leak detection.",
     href: "/model/anchor",
   },
   {
-    term: "Command",
-    def: "Live oversight of every verdict.",
+    term: "Dashboard",
+    def: "Live visibility across every alert, trace, redaction, and blocked request.",
     href: "/platform/command",
   },
   {
-    term: "Enforcement API",
-    def: "Send any AI output, get a verdict.",
+    term: "Inspect API",
+    def: "Send any prompt, RAG document, or output and get a security verdict in milliseconds.",
     href: "/developers",
   },
   {
-    term: "Guard",
-    def: "Enforcement where AI communicates.",
+    term: "Firewall",
+    def: "The inline runtime proxy that blocks attacks before they hit your LLM or tools.",
     href: "/platform/guard",
   },
   {
-    term: "Policy",
-    def: "Where your company's rules live.",
+    term: "Rules",
+    def: "Where your custom security, DLP, and tool-safety policies live.",
     href: "/platform/policy",
   },
   {
-    term: "Rulepack",
-    def: "A pre-built, maintained set of enforceable rules for one regulation area.",
+    term: "Detection Pack",
+    def: "A maintained bundle of rules covering one threat category like OWASP LLM01 or secret leaks.",
     href: "/platform/policy",
   },
   {
     term: "Verdict",
-    def: "The runtime's decision on a message: pass, fix, block, or escalate.",
+    def: "The firewall's decision on a request: Allow, Redact, Block, or Quarantine.",
     href: "/platform/overview",
   },
 ];
 
 const REGULATION_TERMS: Term[] = [
   {
-    term: "FINRA 2210",
-    def: "FINRA's rule on communications with the public. Every retail communication from a broker-dealer must be fair, balanced, and not misleading: no promissory language, no exaggerated claims, no performance projections.",
-    href: "/solutions/financial-services/broker-dealers",
+    term: "OWASP LLM01",
+    def: "Prompt Injection: when untrusted input overrides a model's instructions or hijacks an agent's behavior.",
+    href: "/solutions/security",
   },
   {
-    term: "FINRA 3110 (Supervision)",
-    def: "Requires broker-dealers to maintain a supervisory system, including written procedures and review of correspondence and internal communications. Supervision covers an AI-drafted message the same as a human one.",
-    href: "/solutions/financial-services/broker-dealers",
+    term: "Indirect RAG Poisoning",
+    def: "Hidden instructions embedded inside PDFs, emails, tickets, or web pages retrieved by a RAG pipeline.",
+    href: "/solutions/ai-agents-copilots",
   },
   {
-    term: "Off-channel communications",
-    def: "Business communications sent over channels a company does not capture or supervise, such as personal text, WhatsApp, or an unapproved AI tool. U.S. regulators have levied more than $2.8 billion in penalties for it since 2021.",
-    href: "/solutions/financial-services",
+    term: "Data Exfiltration",
+    def: "Attacks that trick a model into leaking secrets, system prompts, or user records via URLs, Markdown, or tool calls.",
+    href: "/solutions/security",
   },
   {
-    term: "Reg BI",
-    def: "The SEC's Regulation Best Interest. When a broker-dealer recommends a security or strategy to a retail customer, the recommendation must be in the customer's best interest, with disclosure, care, and conflict-of-interest obligations attached.",
-    href: "/solutions/financial-services/wealth-management",
+    term: "System Prompt Leakage",
+    def: "OWASP LLM07: extracting hidden developer prompts, business logic, or internal tool schemas from a live app.",
+    href: "/solutions/ai-platforms-vendors",
   },
   {
-    term: "SEC 17a-4",
-    def: "The SEC's recordkeeping rule for broker-dealers. Business communications must be retained in a compliant, tamper-evident format and produced on request. Most off-channel communications fines cite it.",
-    href: "/solutions/financial-services/broker-dealers",
+    term: "Tool Call Abuse",
+    def: "When an agent invokes shell, SQL, email, or payment tools with attacker-controlled parameters.",
+    href: "/solutions/ai-agents-copilots",
   },
   {
-    term: "SEC Marketing Rule",
-    def: "Advisers Act Rule 206(4)-1. Governs how registered investment advisers advertise: no untrue or unsubstantiated statements, strict rules on presenting performance, and conditions on testimonials and endorsements.",
-    href: "/solutions/financial-services/asset-managers",
+    term: "NIST AI RMF",
+    def: "A risk-management framework for mapping, measuring, and managing AI security and reliability risks.",
+    href: "/solutions/ai-leadership",
   },
   {
-    term: "UDAAP",
-    def: "Unfair, Deceptive, or Abusive Acts or Practices, enforced by the CFPB under Dodd-Frank. Applies to any consumer-facing financial communication, including an AI chatbot's answer about a fee or a rate.",
-    href: "/solutions/financial-services/banks",
+    term: "MITRE ATLAS",
+    def: "A knowledge base of adversary tactics and techniques specifically targeting machine learning and LLM systems.",
+    href: "/solutions/compliance",
   },
   {
-    term: "HIPAA marketing rules",
-    def: "The HIPAA Privacy Rule limits how protected health information is used for marketing. Most marketing communications need written patient authorization, and paid promotion has to disclose the payment.",
+    term: "DLP Redaction",
+    def: "Automatically masking API keys, tokens, SSNs, card numbers, and PHI before data leaves your environment.",
     href: "/solutions/healthcare",
   },
 ];
 
 const AI_TERMS: Term[] = [
   {
-    term: "AI guardrails",
-    def: "Filters and classifiers wrapped around a model's inputs and outputs to catch unsafe or off-policy content. Guardrails detect and flag. They do not read a regulation, and they do not fix the message.",
+    term: "AI Firewall",
+    def: "A real-time security layer that inspects prompts, context, outputs, and tool calls to block attacks and leaks.",
     href: "/platform/overview",
   },
   {
-    term: "Examiner-ready evidence",
-    def: "A record of an enforcement decision a regulator can review as-is: the message, the rule cited, the verdict, any fix, and the timestamp. Produced at the moment of enforcement, not reconstructed later.",
-    href: "/platform/command",
+    term: "Red-Teaming",
+    def: "Automated adversarial testing that probes your LLMs and agents with thousands of jailbreaks and injections.",
+    href: "/solutions/compliance",
   },
   {
-    term: "LLM gateway",
-    def: "A proxy between an application and its model providers. It handles routing, keys, logging, rate limits, and pattern-based redaction. A gateway can mask a phone number. It cannot tell whether a sentence violates the Marketing Rule.",
+    term: "LLM Gateway",
+    def: "A proxy between your app and model providers handling routing, keys, rate limits, and inline firewall checks.",
     href: "/developers",
   },
   {
-    term: "MNPI",
-    def: "Material nonpublic information: facts about a company or security that a reasonable investor would act on and that are not yet public. Sending it outside an information barrier can be insider trading, whether a person or a model wrote the message.",
-    href: "/solutions/financial-services",
+    term: "Zero Retention",
+    def: "Security architecture where raw prompts and secrets are inspected in memory and never stored or trained on.",
+    href: "/company/security",
   },
   {
-    term: "Prompt injection",
-    def: "An attack that hides instructions inside a model's input, such as a document or web page, to make the model ignore its rules. An enforcement runtime enforces the output, so a hijacked model's message still has to pass before it ships.",
-    href: "/solutions/ai-agents-copilots",
+    term: "Encoded Jailbreak",
+    def: "Attacks disguised using Base64, hex, homoglyphs, or translation tricks to slip past basic keyword filters.",
+    href: "/model/anchor-3-benchmark",
   },
   {
-    term: "Runtime enforcement",
-    def: "Applying written rules to AI behavior while it happens, in the request path, instead of in a review queue or an archive afterward. This is the market category ZeroDrift operates in.",
+    term: "Runtime Defense",
+    def: "Stopping attacks in the live request path in milliseconds instead of waiting for post-hoc log alerts.",
     href: "/glossary/what-is-an-enforcement-runtime",
   },
   {
-    term: "Small language model (SLM)",
-    def: "A language model with a fraction of a frontier model's size, post-trained for one job. It is faster and cheaper per call, and more accurate inside its domain. Anchor is an SLM.",
+    term: "Small Language Model (SLM)",
+    def: "A fast, compact model trained for a single task. Sentinel 3.0 is an SLM built strictly for AI security.",
     href: "/model/anchor",
   },
 ];
 
 const EXPLORE_MORE = [
   {
-    title: "What is an Enforcement Runtime?",
+    title: "What is an AI Firewall Runtime?",
     code: "//01",
     href: "/glossary/what-is-an-enforcement-runtime",
   },
   {
-    title: "What is Real-Time AI Compliance?",
+    title: "What is Real-Time Prompt Defense?",
     code: "//02",
     href: "/glossary/what-is-real-time-ai-compliance",
   },
   {
-    title: "What is AI Enforcement?",
+    title: "What is AI Red-Teaming?",
     code: "//03",
     href: "/glossary/what-is-ai-enforcement",
   },
@@ -290,7 +290,7 @@ export default function GlossaryContent() {
                       className="w-[18px] h-[18px] object-contain shrink-0"
                     />
                     <h2 className="font-heading text-[26px] sm:text-[29px] leading-tight text-white/95 font-normal">
-                      What is an Enforcement Runtime?
+                      What is an AI Firewall Runtime?
                     </h2>
                   </div>
                   <div className="bg-[#242424] border-l border-[#2e2e2e] ml-[6px]" />
@@ -303,10 +303,10 @@ export default function GlossaryContent() {
                 <div className="grid grid-cols-[1fr_86px] items-stretch">
                   <div className="px-6 py-6 flex items-center border-r border-[#2e2e2e]">
                     <p className="text-[17px] leading-[1.6] text-white/65 max-w-[780px]">
-                      An enforcement runtime is infrastructure that sits in the
-                      send path of AI systems and enforces written rules on every
-                      output: it passes, fixes, blocks, or escalates each message
-                      before delivery, and logs the decision as evidence.
+                      An AI firewall runtime sits directly in the path of your
+                      LLMs and agents, inspecting every prompt, document, and
+                      tool call to Allow, Redact, Block, or Quarantine threats
+                      in milliseconds before they execute.
                     </p>
                   </div>
                   <div className="flex items-center justify-center p-4 bg-[#1a1a1a]/50 border-l border-[#2e2e2e] ml-[6px]">
@@ -379,10 +379,10 @@ export default function GlossaryContent() {
           </aside>
 
           <div className="min-w-0 w-full space-y-24">
-            {/* //01 ZeroDrift Terms */}
+            {/* //01 Ironwall Terms */}
             <div id="zerodrift-terms" className="scroll-mt-28">
               <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                ZeroDrift Terms
+                Ironwall AI Terms
               </div>
               <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.06] text-white font-normal mb-8">
                 The platform, one term at a time.
@@ -394,13 +394,13 @@ export default function GlossaryContent() {
               </div>
             </div>
 
-            {/* //02 Regulation Terms */}
+            {/* //02 Threat Terms */}
             <div id="regulation-terms" className="scroll-mt-28">
               <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                Regulation Terms
+                Threat Terms
               </div>
               <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.06] text-white font-normal mb-8">
-                The rules the runtime enforces.
+                The attacks and frameworks we cover.
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {REGULATION_TERMS.map((item) => (
@@ -409,13 +409,13 @@ export default function GlossaryContent() {
               </div>
             </div>
 
-            {/* //03 AI Terms */}
+            {/* //03 AI Security Terms */}
             <div id="ai-terms" className="scroll-mt-28">
               <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                AI Terms
+                AI Security
               </div>
               <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.06] text-white font-normal mb-8">
-                The vocabulary of enforcement.
+                The vocabulary of runtime defense.
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {AI_TERMS.map((item) => (

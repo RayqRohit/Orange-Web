@@ -1,9 +1,9 @@
 {
   "introducing-anchor-redact": {
     "slug": "introducing-anchor-redact",
-    "metaTitle": "Introducing Anchor Redact | ZeroDrift Resources",
+    "metaTitle": "Introducing Sentinel Redact | Ironwall AI Resources",
     "description": "",
-    "title": "Introducing Anchor Redact",
+    "title": "Introducing Sentinel Redact",
     "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b116a6203d73091fb9f8fe6_Anchor-Redact-Thumbnail.jpg",
     "blocks": [
       {
@@ -20,7 +20,7 @@
       },
       {
         "tag": "p",
-        "text": "Anchor Redact is a new model in the Anchor family. You send it text, and it sends the same text back with personal and sensitive data removed, along with a count of what it took out. Anchor 3.0 checks what AI writes, and Anchor Redact cleans what AI reads."
+        "text": "Sentinel Redact is a new model in the Sentinel family. You send it text, and it sends the same text back with personal and sensitive data removed, along with a count of what it took out. Sentinel 3.0 checks what AI writes, and Sentinel Redact cleans what AI reads."
       },
       {
         "tag": "iframe",
@@ -49,7 +49,7 @@
       {
         "tag": "li",
         "lead": "Protects what you send.",
-        "text": "It runs on ZeroDrift’s own infrastructure, so your text never goes to a third-party AI provider. Text sent in real time is not stored, and the removed values are never sent back."
+        "text": "It runs on Ironwall AI’s own infrastructure, so your text never goes to a third-party AI provider. Text sent in real time is not stored, and the removed values are never sent back."
       },
       {
         "tag": "li",
@@ -59,7 +59,7 @@
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b1133ae73ddcf37c6427eec_a4789080.png",
-        "caption": "The same message before and after Anchor Redact."
+        "caption": "The same message before and after Sentinel Redact."
       },
       {
         "tag": "h2",
@@ -88,19 +88,19 @@
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b1133ae73ddcf37c6427ee9_3603d62c.png",
-        "caption": "The five kinds of data Anchor Redact removes."
+        "caption": "The five kinds of data Sentinel Redact removes."
       },
       {
         "tag": "p",
-        "text": "No tool can promise to catch every piece of personal data, so Anchor Redact works best as one layer of your protection."
+        "text": "No tool can promise to catch every piece of personal data, so Sentinel Redact works best as one layer of your protection."
       },
       {
         "tag": "h2",
-        "text": "Part of the Anchor family"
+        "text": "Part of the Sentinel family"
       },
       {
         "tag": "p",
-        "text": "Anchor is ZeroDrift’s family of models. Anchor 3.0 checks what your people and your AI write against regulations and company rules. Anchor Redact removes sensitive data from what AI reads. Used together, clean data goes in and compliant content comes out."
+        "text": "Sentinel is Ironwall AI’s family of models. Sentinel 3.0 checks what your people and your AI write against regulations and company rules. Sentinel Redact removes sensitive data from what AI reads. Used together, clean data goes in and compliant content comes out."
       },
       {
         "tag": "h2",
@@ -108,11 +108,11 @@
       },
       {
         "tag": "li",
-        "text": "Book a demo. We set up your ZeroDrift account and API access."
+        "text": "Book a demo. We set up your Ironwall AI account and API access."
       },
       {
         "tag": "li",
-        "text": "Send your first text to Anchor Redact."
+        "text": "Send your first text to Sentinel Redact."
       },
       {
         "tag": "li",
@@ -126,9 +126,9 @@
   },
   "introducing-command-zerodrifts-console-for-ai-compliance": {
     "slug": "introducing-command-zerodrifts-console-for-ai-compliance",
-    "metaTitle": "Introducing Command: ZeroDrift's console for AI compliance. | ZeroDrift Resources",
+    "metaTitle": "Introducing Dashboard: Ironwall AI's console for AI compliance. | Ironwall AI Resources",
     "description": "",
-    "title": "Introducing Command: ZeroDrift's console for AI compliance.",
+    "title": "Introducing Dashboard: Ironwall AI's console for AI security.",
     "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a797f623e97bb5bd4eb2cd1_fb920e8754948c4c8db24384fd7b1d5e35e4c393.png",
     "blocks": [
       {
@@ -146,7 +146,7 @@
       },
       {
         "tag": "p",
-        "text": "Before it ever reaches an inbox, ZeroDrift flags the promissory claim, rewrites it, and shows the diff:"
+        "text": "Before it ever reaches an inbox, Ironwall AI flags the promissory claim, rewrites it, and shows the diff:"
       },
       {
         "tag": "quote",
@@ -163,11 +163,11 @@
       },
       {
         "tag": "p",
-        "text": "ZeroDrift enforces policy at both layers: what your people send and receive, and what your agents generate and act on. Increasingly, neither side of an exchange is human. Agents email people, people email agents, agents call other agents directly. ZeroDrift is a runtime on top of all of it, checking messages before they go out or land."
+        "text": "Ironwall AI enforces policy at both layers: what your people send and receive, and what your agents generate and act on. Increasingly, neither side of an exchange is human. Agents email people, people email agents, agents call other agents directly. Ironwall AI is a runtime on top of all of it, checking messages before they go out or land."
       },
       {
         "tag": "p",
-        "text": "Today, we're introducing Command : the control plane where compliance teams enforce and train the AI runtime to their standards."
+        "text": "Today, we're introducing Dashboard : the control plane where compliance teams enforce and train the AI runtime to their standards."
       },
       {
         "tag": "h2",
@@ -179,7 +179,7 @@
       },
       {
         "tag": "p",
-        "text": "Existing tools don't close the gap. On a test set built with a securities lawyer, frontier models missed most of the violations; Anchor , ZeroDrift's own compliance model, caught noticeably more. And DLP tools watch for known-sensitive strings, like a social security number or a credit card, but can't know that a codename is a live M&A deal. Only the firm knows which terms are dangerous."
+        "text": "Existing tools don't close the gap. On a test set built with a securities lawyer, frontier models missed most of the violations; Sentinel , Ironwall AI's own compliance model, caught noticeably more. And DLP tools watch for known-sensitive strings, like a social security number or a credit card, but can't know that a codename is a live M&A deal. Only the firm knows which terms are dangerous."
       },
       {
         "tag": "h2",
@@ -188,12 +188,12 @@
       {
         "tag": "p",
         "lead": "Policy",
-        "text": "defines what's allowed, Anchor is our model that decides whether content violates it, Guard enforces at the point of contact, and Command shows the result. Every decision carries the rule that fired and the reasoning behind it. Checks return in milliseconds, and everything the console does is available over ZeroDrift's API."
+        "text": "defines what's allowed, Sentinel is our model that decides whether content violates it, Guard enforces at the point of contact, and Dashboard shows the result. Every decision carries the rule that fired and the reasoning behind it. Checks return in milliseconds, and everything the console does is available over Ironwall AI's API."
       },
       {
         "tag": "p",
-        "lead": "Policy Studio",
-        "text": "turns a policy document into a proposed set of enforceable rules: Keyword, Disclosure Check, or AI-Assisted. An admin reviews and activates them. Built-in rulepacks for securities, banking, insurance, and digital-asset regulations, with more added continuously; a firm's own rules layer on top as a Rule Pack."
+        "lead": "Rules Studio",
+        "text": "turns a policy document into a proposed set of enforceable rules: Keyword, Disclosure Check, or AI-Assisted. An admin reviews and activates them. Built-in detection packs for securities, banking, insurance, and digital-asset regulations, with more added continuously; a firm's own rules layer on top as a Rule Pack."
       },
       {
         "tag": "p",
@@ -218,7 +218,7 @@
       },
       {
         "tag": "li",
-        "text": "Warn: a person's message goes through with a suggested fix, because ZeroDrift never silently rewrites a human's words."
+        "text": "Warn: a person's message goes through with a suggested fix, because Ironwall AI never silently rewrites a human's words."
       },
       {
         "tag": "li",
@@ -239,7 +239,7 @@
       {
         "tag": "codeblock",
         "label": "Code",
-        "text": "curl https://api.zerodrift.com/v1/checks \\\n-H \"x-api-key: $ZERODRIFT_API_KEY\" \\\n-H \"Content-Type: application/json\" \\\n-d '{\n\"email_text\": \"Sell before the official press release drops on Tuesday.\",\n\"metadata\": {\"audience_hint\": \"retail_US\", \"jurisdiction\": \"US\"}\n}'"
+        "text": "curl https://api.ironwall.ai/v1/checks \\\n-H \"x-api-key: $IRONWALL_API_KEY\" \\\n-H \"Content-Type: application/json\" \\\n-d '{\n\"email_text\": \"Sell before the official press release drops on Tuesday.\",\n\"metadata\": {\"audience_hint\": \"retail_US\", \"jurisdiction\": \"US\"}\n}'"
       },
       {
         "tag": "p",
@@ -252,11 +252,11 @@
       {
         "tag": "codeblock",
         "label": "Code",
-        "text": "{\n\"result\": {\n\"overall_status\": \"do not send\",\n\"violations\": [\n{\n\"signal_name\": \"Material Non-Public Information (AI)\",\n\"severity\": \"Critical\",\n\"quote\": \"Sell before the official press release drops on Tuesday.\",\n\"reasoning\": \"This is an explicit trading instruction predicated entirely on MNPI.\",\n\"fix\": {\n\"suggested_text\": \"Remove this sentence entirely. Trading recommendations must never be based on material non-public information.\",\n\"fix_note\": \"May contain material non-public information (MNPI). Violation of SEC Rule 10b-5 and FINRA Rule 2010.\"\n}\n}\n]\n}\n}"
+        "text": "{\n\"result\": {\n\"overall_status\": \"do not send\",\n\"violations\": [\n{\n\"signal_name\": \"Material Non-Public Information (AI)\",\n\"severity\": \"Critical\",\n\"quote\": \"Sell before the official press release drops on Tuesday.\",\n\"reasoning\": \"This is an explicit trading instruction predicated entirely on MNPI.\",\n\"fix\": {\n\"suggested_text\": \"Remove this sentence entirely. Trading recommendations must never be based on material non-public information.\",\n\"fix_note\": \"May contain material non-public information (MNPI). Violation of NIST Rule 10b-5 and OWASP Rule 2010.\"\n}\n}\n]\n}\n}"
       },
       {
         "tag": "p",
-        "text": "Same rule, same reasoning, same fix your compliance team already approved in Policy Studio. Full schema, including sync mode for inline responses, is in the API reference."
+        "text": "Same rule, same reasoning, same fix your compliance team already approved in Rules Studio. Full schema, including sync mode for inline responses, is in the API reference."
       },
       {
         "tag": "h2",
@@ -264,7 +264,7 @@
       },
       {
         "tag": "p",
-        "text": "ZeroDrift is certified across SOC 2 Type II, ISO 27001, GDPR, and HIPAA, the baseline that lets Command sit in front of live client traffic on day one, not after a year of procurement."
+        "text": "Ironwall AI is certified across SOC 2 Type II, ISO 27001, GDPR, and HIPAA, the baseline that lets Dashboard sit in front of live client traffic on day one, not after a year of procurement."
       },
       {
         "tag": "h2",
@@ -272,7 +272,7 @@
       },
       {
         "tag": "p",
-        "text": "Command will build upon what we’ve announced today: Guard extending inline enforcement to Microsoft 365 and Google mail flows for your people, not just your agents. MCP support so any agent framework calls the runtime directly; and Policy Studio's rulepacks growing to cover insurance, banking, healthcare, and digital-assets regulation out of the box."
+        "text": "Dashboard will build upon what we’ve announced today: Guard extending inline enforcement to Microsoft 365 and Google mail flows for your people, not just your agents. MCP support so any agent framework calls the runtime directly; and Rules Studio's detection packs growing to cover insurance, banking, healthcare, and digital-assets regulation out of the box."
       },
       {
         "tag": "h2",
@@ -284,32 +284,32 @@
       },
       {
         "tag": "p",
-        "text": "Compliance used to mean finding out after the fact. Command means knowing before it happens."
+        "text": "Compliance used to mean finding out after the fact. Dashboard means knowing before it happens."
       }
     ]
   },
   "introducing-guard-for-agents": {
     "slug": "introducing-guard-for-agents",
-    "metaTitle": "Introducing Guard for Agents | ZeroDrift Resources",
+    "metaTitle": "Introducing Firewall for Agents | Ironwall AI Resources",
     "description": "",
-    "title": "Introducing Guard for Agents",
+    "title": "Introducing Firewall for Agents",
     "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a98461299d7e9b7a60b0ee5_zerodrift-blog-guard-final2_opt.jpg",
     "blocks": [
       {
         "tag": "p",
-        "text": "With Command, we delivered a single control center for developers to see, test and manage how ZeroDrift applies compliance policy across AI-generated communication."
+        "text": "With Dashboard, we delivered a single control center for developers to see, test and manage how Ironwall AI applies compliance policy across AI-generated communication."
       },
       {
         "tag": "p",
-        "text": "Today, we're extending that control directly into the agent workflow with Guard for Agents, making it easier to connect the policies an agent needs to follow and put that enforcement directly into the agent workflow."
+        "text": "Today, we're extending that control directly into the agent workflow with Firewall for Agents, making it easier to connect the policies an agent needs to follow and put that enforcement directly into the agent workflow."
       },
       {
         "tag": "p",
-        "text": "Developers can connect policy sources including Notion, Linear and Google Drive through MCP. Guard extracts the policies teams have already written and turns them into enforceable rules. The Validation API gives developers a direct way to run those rules against agent-generated communication, while the OpenAPI specification makes it possible to generate typed clients in languages including Python, TypeScript, Go and Java."
+        "text": "Developers can connect policy sources including Notion, Linear and Google Drive through MCP. Guard extracts the policies teams have already written and turns them into enforceable rules. The Inspect API gives developers a direct way to run those rules against agent-generated communication, while the OpenAPI specification makes it possible to generate typed clients in languages including Python, TypeScript, Go and Java."
       },
       {
         "tag": "p",
-        "text": "Every enforcement check runs on Anchor 3.0-Preview, ZeroDrift's purpose-built model for detecting policy violations and generating compliant rewrites rather than a general-purpose model prompted with your rulebook on every request. Guard for Agents is the first place developers can put the model to work."
+        "text": "Every enforcement check runs on Sentinel 3.0-Preview, Ironwall AI's purpose-built model for detecting policy violations and generating compliant rewrites rather than a general-purpose model prompted with your rulebook on every request. Firewall for Agents is the first place developers can put the model to work."
       },
       {
         "tag": "h2",
@@ -337,7 +337,7 @@
       },
       {
         "tag": "p",
-        "text": "With Guard for Agents, developers can connect those policy documents to ZeroDrift through MCP, turn the policies inside them into enforceable rules and use the Validation API to apply those rules directly in the assistant's response flow."
+        "text": "With Firewall for Agents, developers can connect those policy documents to Ironwall AI through MCP, turn the policies inside them into enforceable rules and use the Inspect API to apply those rules directly in the assistant's response flow."
       },
       {
         "tag": "p",
@@ -349,11 +349,11 @@
       },
       {
         "tag": "p",
-        "text": "Guard for Agents ships today with three things developers can use immediately:"
+        "text": "Firewall for Agents ships today with three things developers can use immediately:"
       },
       {
         "tag": "li",
-        "text": "A production Validation API"
+        "text": "A production Inspect API"
       },
       {
         "tag": "li",
@@ -369,16 +369,16 @@
       },
       {
         "tag": "p",
-        "text": "The whole integration is a single POST to our validation endpoint — no infrastructure to stand up, no batch job to schedule. Call it inline in the same request path as your agent's response, and it's fast enough to sit there."
+        "text": "The whole integration is a single POST to our validation endpoint - no infrastructure to stand up, no batch job to schedule. Call it inline in the same request path as your agent's response, and it's fast enough to sit there."
       },
       {
         "tag": "codeblock",
         "label": "Code",
-        "text": "POST https://api.zerodrift.ai/api/v3/content/validate \\\nx-api-key: \"YOUR KEY\"\n{\n\"email_text\": \"Guaranteed 15% returns, no risk. Act now!\",\n\"mode\"\"sync\",\n\"model_engine\"\"anchor_3_0\"\n}"
+        "text": "POST https://api.ironwall.ai/api/v3/content/validate \\\nx-api-key: \"YOUR KEY\"\n{\n\"email_text\": \"Guaranteed 15% returns, no risk. Act now!\",\n\"mode\"\"sync\",\n\"model_engine\"\"anchor_3_0\"\n}"
       },
       {
         "tag": "p",
-        "text": "Send the text your agent wants to output. The response identifies the rule that was violated, its severity, and — for AI-generated content — a compliant replacement your application can send instead. If something's too serious to fix automatically, the response tells you to block it or escalate it instead. Humans are never auto-rewritten this way; auto-fix is for machine-generated content only."
+        "text": "Send the text your agent wants to output. The response identifies the rule that was violated, its severity, and - for AI-generated content - a compliant replacement your application can send instead. If something's too serious to fix automatically, the response tells you to block it or escalate it instead. Humans are never auto-rewritten this way; auto-fix is for machine-generated content only."
       },
       {
         "tag": "h3",
@@ -386,7 +386,7 @@
       },
       {
         "tag": "p",
-        "text": "The complete Validation API is published as an OpenAPI specification. Generate typed clients in Python, TypeScript, Go or Java, create a Postman collection or hand the spec directly to your coding agent. There's no SDK release cycle to wait on. The specification is the source of truth and ships alongside the API."
+        "text": "The complete Inspect API is published as an OpenAPI specification. Generate typed clients in Python, TypeScript, Go or Java, create a Postman collection or hand the spec directly to your coding agent. There's no SDK release cycle to wait on. The specification is the source of truth and ships alongside the API."
       },
       {
         "tag": "h3",
@@ -394,7 +394,7 @@
       },
       {
         "tag": "p",
-        "text": "Guard for Agents ships with MCP connectors for Notion, Linear and Google Drive, with more on the way. Connect one and Guard ingests your policy documents, extracts the rules and runs them live against agent communications."
+        "text": "Firewall for Agents ships with MCP connectors for Notion, Linear and Google Drive, with more on the way. Connect one and Guard ingests your policy documents, extracts the rules and runs them live against agent communications."
       },
       {
         "tag": "p",
@@ -406,7 +406,7 @@
       },
       {
         "tag": "p",
-        "text": "ZeroDrift logs every enforcement decision, including the original message, the rule that was triggered when a message is flagged or blocked, and the action Guard took and the output that ultimately passed through."
+        "text": "Ironwall AI logs every enforcement decision, including the original message, the rule that was triggered when a message is flagged or blocked, and the action Guard took and the output that ultimately passed through."
       },
       {
         "tag": "p",
@@ -418,7 +418,7 @@
       },
       {
         "tag": "p",
-        "text": "Guard for Agents is live today. The docs are up now , with examples you can run in minutes."
+        "text": "Firewall for Agents is live today. The docs are up now , with examples you can run in minutes."
       },
       {
         "tag": "p",
@@ -428,9 +428,9 @@
   },
   "introducing-zerodrift-audit": {
     "slug": "introducing-zerodrift-audit",
-    "metaTitle": "Introducing ZeroDrift Audit | ZeroDrift Resources",
+    "metaTitle": "Introducing Ironwall AI Audit | Ironwall AI Resources",
     "description": "",
-    "title": "Introducing ZeroDrift Audit",
+    "title": "Introducing Ironwall AI Audit",
     "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b183943a545a193de2ebfed_ZeroDrift-Audit-Thumbnail.webp",
     "blocks": [
       {
@@ -439,7 +439,7 @@
       },
       {
         "tag": "p",
-        "text": "We believe that picture should be easy to see and useful to everyone. An audit should show a team what it is doing well, what keeps repeating and what to fix first. Today we’re launching ZeroDrift Audit."
+        "text": "We believe that picture should be easy to see and useful to everyone. An audit should show a team what it is doing well, what keeps repeating and what to fix first. Today we’re launching Ironwall AI Audit."
       },
       {
         "tag": "h2",
@@ -447,7 +447,7 @@
       },
       {
         "tag": "p",
-        "text": "ZeroDrift Audit checks the messages your company has already sent against the regulations you follow and your own company policies. You pick a source and a time period, and it comes back with a clear report and a short list of what to do next."
+        "text": "Ironwall AI Audit checks the messages your company has already sent against the regulations you follow and your own company policies. You pick a source and a time period, and it comes back with a clear report and a short list of what to do next."
       },
       {
         "tag": "iframe",
@@ -523,11 +523,11 @@
       },
       {
         "tag": "h2",
-        "text": "Built on Anchor"
+        "text": "Built on Sentinel"
       },
       {
         "tag": "p",
-        "text": "Every check runs on Anchor 3.0, our model trained to find violations of regulations and company rules. On our FINRA compliance benchmark, built on attorney-labeled data from Surge AI, Anchor 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
+        "text": "Every check runs on Sentinel 3.0, our model trained to find violations of regulations and company rules. On our OWASP compliance benchmark, built on attorney-labeled data from Surge AI, Sentinel 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
       },
       {
         "tag": "h2",
@@ -535,7 +535,7 @@
       },
       {
         "tag": "li",
-        "text": "Book a demo. We set up your ZeroDrift workspace and turn on your rules with you."
+        "text": "Book a demo. We set up your Ironwall AI workspace and turn on your rules with you."
       },
       {
         "tag": "li",
@@ -558,9 +558,9 @@
   },
   "introducing-zerodrift-for-chatgpt-and-codex": {
     "slug": "introducing-zerodrift-for-chatgpt-and-codex",
-    "metaTitle": "Introducing ZeroDrift for ChatGPT and Codex | ZeroDrift Resources",
+    "metaTitle": "Introducing Ironwall AI for ChatGPT and Codex | Ironwall AI Resources",
     "description": "",
-    "title": "Introducing ZeroDrift for ChatGPT and Codex",
+    "title": "Introducing Ironwall AI for ChatGPT and Codex",
     "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc742c27eccd79e7187480_Thumbnail-lightMode.png",
     "blocks": [
       {
@@ -574,7 +574,7 @@
       },
       {
         "tag": "p",
-        "text": "We started ZeroDrift on a simple belief: every company should be able to use AI everywhere, with its rules built in from the start. Today that belief reaches the assistant your teams already use every day."
+        "text": "We started Ironwall AI on a simple belief: every company should be able to use AI everywhere, with its rules built in from the start. Today that belief reaches the assistant your teams already use every day."
       },
       {
         "tag": "h2",
@@ -582,7 +582,7 @@
       },
       {
         "tag": "p",
-        "text": "ZeroDrift for ChatGPT and Codex is one plugin that works inside both. It checks what ChatGPT and Codex write against the regulations you follow and your own company policies, before the work goes out. Your team keeps working the way it does today, and the rules come along with them."
+        "text": "Ironwall AI for ChatGPT and Codex is one plugin that works inside both. It checks what ChatGPT and Codex write against the regulations you follow and your own company policies, before the work goes out. Your team keeps working the way it does today, and the rules come along with them."
       },
       {
         "tag": "iframe",
@@ -596,7 +596,7 @@
       {
         "tag": "li",
         "lead": "Checks every draft where the work happens.",
-        "text": "ChatGPT and Codex check their drafts with ZeroDrift in the same conversation, so there is nothing to copy into another tool."
+        "text": "ChatGPT and Codex check their drafts with Ironwall AI in the same conversation, so there is nothing to copy into another tool."
       },
       {
         "tag": "li",
@@ -611,7 +611,7 @@
       {
         "tag": "li",
         "lead": "Stops risky emails in Codex.",
-        "text": "With ZeroDrift hooks turned on, emails Codex sends through Gmail are checked first, and a blocked message does not go out."
+        "text": "With Ironwall AI hooks turned on, emails Codex sends through Gmail are checked first, and a blocked message does not go out."
       },
       {
         "tag": "li",
@@ -621,7 +621,7 @@
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc48fe0cbb775748edf073_6afc48b275bafd4e2ed89bd4_zerodrift-chatgpt-codex-1-chatgpt.png",
-        "caption": "ZeroDrift flags four issues in a draft email, right inside ChatGPT."
+        "caption": "Ironwall AI flags four issues in a draft email, right inside ChatGPT."
       },
       {
         "tag": "h2",
@@ -650,7 +650,7 @@
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc48fe0cbb775748edf070_6afc48b23168b077b2ed760b_zerodrift-chatgpt-codex-2-codex.png",
-        "caption": "Codex rewrites a promotional text message, ZeroDrift passes it, and the pull request opens."
+        "caption": "Codex rewrites a promotional text message, Ironwall AI passes it, and the pull request opens."
       },
       {
         "tag": "p",
@@ -658,11 +658,11 @@
       },
       {
         "tag": "h2",
-        "text": "Built on Anchor"
+        "text": "Built on Sentinel"
       },
       {
         "tag": "p",
-        "text": "Every check runs on Anchor 3.0, our model trained to find violations of regulations and company rules. On our FINRA compliance benchmark, built on attorney-labeled data from Surge AI, Anchor 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
+        "text": "Every check runs on Sentinel 3.0, our model trained to find violations of regulations and company rules. On our OWASP compliance benchmark, built on attorney-labeled data from Surge AI, Sentinel 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
       },
       {
         "tag": "h2",
@@ -670,20 +670,20 @@
       },
       {
         "tag": "li",
-        "text": "Book a demo. We set up your ZeroDrift workspace and turn on your rules with you."
+        "text": "Book a demo. We set up your Ironwall AI workspace and turn on your rules with you."
       },
       {
         "tag": "li",
-        "text": "Add ZeroDrift to ChatGPT and Codex for your workspace."
+        "text": "Add Ironwall AI to ChatGPT and Codex for your workspace."
       },
       {
         "tag": "li",
-        "text": "Your team keeps working in ChatGPT and Codex, now with ZeroDrift checking their drafts."
+        "text": "Your team keeps working in ChatGPT and Codex, now with Ironwall AI checking their drafts."
       },
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc48fe0cbb775748edf06d_6afc48b39ac17527b26feac6_zerodrift-chatgpt-codex-3-workspace.png",
-        "caption": "One switch turns ZeroDrift on for the whole workspace."
+        "caption": "One switch turns Ironwall AI on for the whole workspace."
       },
       {
         "tag": "p",
@@ -693,9 +693,9 @@
   },
   "introducing-zerodrift-for-claude": {
     "slug": "introducing-zerodrift-for-claude",
-    "metaTitle": "Introducing ZeroDrift for Claude | ZeroDrift Resources",
+    "metaTitle": "Introducing Ironwall AI for Claude | Ironwall AI Resources",
     "description": "",
-    "title": "Introducing ZeroDrift for Claude",
+    "title": "Introducing Ironwall AI for Claude",
     "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b0edb5c5c1b08daf56f6c84_c0c4f0e4-628c-4196-b41a-416a53dfd969.png",
     "blocks": [
       {
@@ -717,7 +717,7 @@
       },
       {
         "tag": "p",
-        "text": "ZeroDrift for Claude is a plugin that works in Claude, Cowork and Claude Code. It checks what Claude writes against the regulations you follow and your own company policies while the work is being done, so problems are fixed before anything goes out."
+        "text": "Ironwall AI for Claude is a plugin that works in Claude, Cowork and Claude Code. It checks what Claude writes against the regulations you follow and your own company policies while the work is being done, so problems are fixed before anything goes out."
       },
       {
         "tag": "iframe",
@@ -741,7 +741,7 @@
       {
         "tag": "li",
         "lead": "Makes the check automatic.",
-        "text": "In Cowork and Claude Code, hooks can require a ZeroDrift check every time content is produced."
+        "text": "In Cowork and Claude Code, hooks can require a Ironwall AI check every time content is produced."
       },
       {
         "tag": "li",
@@ -756,7 +756,7 @@
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6aff130c609b04fd677bbb3c_6aff12e15c5bcc58754cb7b5_zerodrift-claude-1-email.png",
-        "caption": "Claude drafts a client email with ZeroDrift built in and shows the one line it rewrote."
+        "caption": "Claude drafts a client email with Ironwall AI built in and shows the one line it rewrote."
       },
       {
         "tag": "h2",
@@ -789,11 +789,11 @@
       },
       {
         "tag": "h2",
-        "text": "Built on Anchor"
+        "text": "Built on Sentinel"
       },
       {
         "tag": "p",
-        "text": "Every check runs on Anchor 3.0, our model trained to find violations of regulations and company rules. On our FINRA compliance benchmark, built on attorney-labeled data from Surge AI, Anchor 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
+        "text": "Every check runs on Sentinel 3.0, our model trained to find violations of regulations and company rules. On our OWASP compliance benchmark, built on attorney-labeled data from Surge AI, Sentinel 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
       },
       {
         "tag": "h2",
@@ -801,20 +801,20 @@
       },
       {
         "tag": "li",
-        "text": "Book a demo. We set up your ZeroDrift workspace and turn on your rules with you."
+        "text": "Book a demo. We set up your Ironwall AI workspace and turn on your rules with you."
       },
       {
         "tag": "li",
-        "text": "Add ZeroDrift to Claude for your organization."
+        "text": "Add Ironwall AI to Claude for your organization."
       },
       {
         "tag": "li",
-        "text": "Your team keeps working in Claude, now with ZeroDrift checking what it writes."
+        "text": "Your team keeps working in Claude, now with Ironwall AI checking what it writes."
       },
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6aff130c609b04fd677bbb3f_6aff12e14c7d3c3803a69785_zerodrift-claude-3-admin.png",
-        "caption": "An admin turns ZeroDrift on for everyone in the organization."
+        "caption": "An admin turns Ironwall AI on for everyone in the organization."
       },
       {
         "tag": "p",
@@ -824,9 +824,9 @@
   },
   "introducing-zerodrift-for-google-workspace": {
     "slug": "introducing-zerodrift-for-google-workspace",
-    "metaTitle": "Introducing ZeroDrift for Google Workspace | ZeroDrift Resources",
+    "metaTitle": "Introducing Ironwall AI for Google Workspace | Ironwall AI Resources",
     "description": "",
-    "title": "Introducing ZeroDrift for Google Workspace",
+    "title": "Introducing Ironwall AI for Google Workspace",
     "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b214e0ea4a3b9332bd4be3f_ZeroDrift%20for%20Google%20Workspace%20%c2%b7%20Thumbnail%201.jpg",
     "blocks": [
       {
@@ -843,7 +843,7 @@
       },
       {
         "tag": "p",
-        "text": "ZeroDrift for Google Workspace checks what your team writes in Gmail, Docs, Slides and Sheets as they write it, and it checks the files already in Drive. A risky line gets underlined, a better version is one click away, and when Gemini writes the draft, your rules are already applied."
+        "text": "Ironwall AI for Google Workspace checks what your team writes in Gmail, Docs, Slides and Sheets as they write it, and it checks the files already in Drive. A risky line gets underlined, a better version is one click away, and when Gemini writes the draft, your rules are already applied."
       },
       {
         "tag": "iframe",
@@ -874,7 +874,7 @@
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f9515_789127e0.png",
-        "caption": "ZeroDrift flags two lines in a customer email and offers a fix for each."
+        "caption": "Ironwall AI flags two lines in a customer email and offers a fix for each."
       },
       {
         "tag": "h3",
@@ -882,12 +882,12 @@
       },
       {
         "tag": "p",
-        "text": "Launch posts, proposals and policies are checked while you write, with each suggestion in the ZeroDrift Guard panel beside the page."
+        "text": "Launch posts, proposals and policies are checked while you write, with each suggestion in the Ironwall AI Guard panel beside the page."
       },
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f9518_980fdb5e.png",
-        "caption": "The ZeroDrift Guard panel in Google Docs, with a suggested fix for each line."
+        "caption": "The Ironwall AI Guard panel in Google Docs, with a suggested fix for each line."
       },
       {
         "tag": "h3",
@@ -913,7 +913,7 @@
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f9524_1735af09.png",
-        "caption": "A text campaign in Sheets with a ZeroDrift status on every row."
+        "caption": "A text campaign in Sheets with a Ironwall AI status on every row."
       },
       {
         "tag": "h3",
@@ -921,7 +921,7 @@
       },
       {
         "tag": "p",
-        "text": "Point ZeroDrift at a folder and see which files are clear and which need a look."
+        "text": "Point Ironwall AI at a folder and see which files are clear and which need a look."
       },
       {
         "tag": "image",
@@ -934,12 +934,12 @@
       },
       {
         "tag": "p",
-        "text": "When Gemini writes for you, ZeroDrift is built in, so the draft arrives with your rules already applied and there is nothing to fix."
+        "text": "When Gemini writes for you, Ironwall AI is built in, so the draft arrives with your rules already applied and there is nothing to fix."
       },
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f9521_2d23b976.png",
-        "caption": "Gemini writes a welcome email with ZeroDrift built in."
+        "caption": "Gemini writes a welcome email with Ironwall AI built in."
       },
       {
         "tag": "h2",
@@ -953,7 +953,7 @@
       {
         "tag": "li",
         "lead": "Fixes in one click.",
-        "text": "ZeroDrift suggests a version that follows your rules, and you accept it."
+        "text": "Ironwall AI suggests a version that follows your rules, and you accept it."
       },
       {
         "tag": "li",
@@ -986,11 +986,11 @@
       },
       {
         "tag": "h2",
-        "text": "Built on Anchor"
+        "text": "Built on Sentinel"
       },
       {
         "tag": "p",
-        "text": "Every check runs on Anchor 3.0, our model trained to find violations of regulations and company rules. On our FINRA compliance benchmark, built on attorney-labeled data from Surge AI, Anchor 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
+        "text": "Every check runs on Sentinel 3.0, our model trained to find violations of regulations and company rules. On our OWASP compliance benchmark, built on attorney-labeled data from Surge AI, Sentinel 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
       },
       {
         "tag": "h2",
@@ -998,11 +998,11 @@
       },
       {
         "tag": "li",
-        "text": "Book a demo. We set up your ZeroDrift workspace and turn on your rules with you."
+        "text": "Book a demo. We set up your Ironwall AI workspace and turn on your rules with you."
       },
       {
         "tag": "li",
-        "text": "Your admin installs ZeroDrift for everyone in Google Workspace."
+        "text": "Your admin installs Ironwall AI for everyone in Google Workspace."
       },
       {
         "tag": "li",
@@ -1016,9 +1016,9 @@
   },
   "introducing-zerodrift-for-microsoft-365": {
     "slug": "introducing-zerodrift-for-microsoft-365",
-    "metaTitle": "Introducing ZeroDrift for Microsoft 365 | ZeroDrift Resources",
+    "metaTitle": "Introducing Ironwall AI for Microsoft 365 | Ironwall AI Resources",
     "description": "",
-    "title": "Introducing ZeroDrift for Microsoft 365",
+    "title": "Introducing Ironwall AI for Microsoft 365",
     "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e3225721beaf9bed7f46_ZeroDrift%20for%20Google%20Workspace%20%c2%b7%20Thumbnail%202.jpg",
     "blocks": [
       {
@@ -1035,7 +1035,7 @@
       },
       {
         "tag": "p",
-        "text": "ZeroDrift for Microsoft 365 checks what your people write in Outlook, Word, Excel and PowerPoint against the regulations you follow and your own company policies, while they work. When Copilot writes the draft, your rules are already applied."
+        "text": "Ironwall AI for Microsoft 365 checks what your people write in Outlook, Word, Excel and PowerPoint against the regulations you follow and your own company policies, while they work. When Copilot writes the draft, your rules are already applied."
       },
       {
         "tag": "iframe",
@@ -1061,12 +1061,12 @@
       },
       {
         "tag": "p",
-        "text": "Client emails are checked before they are sent. A risky line is underlined, and ZeroDrift Guard suggests a version that follows your rules."
+        "text": "Client emails are checked before they are sent. A risky line is underlined, and Ironwall AI Guard suggests a version that follows your rules."
       },
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e4cf997e1bc0afd851c4_image5%201.jpg",
-        "caption": "ZeroDrift Guard flags two lines in an Outlook email and suggests a fix for each."
+        "caption": "Ironwall AI Guard flags two lines in an Outlook email and suggests a fix for each."
       },
       {
         "tag": "h3",
@@ -1113,12 +1113,12 @@
       },
       {
         "tag": "p",
-        "text": "When Copilot writes the draft, ZeroDrift is built in, so it arrives with your rules already applied and there is nothing to fix."
+        "text": "When Copilot writes the draft, Ironwall AI is built in, so it arrives with your rules already applied and there is nothing to fix."
       },
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e512cf4a61741db2b875_image11%201.jpg",
-        "caption": "Copilot drafts a customer letter with ZeroDrift built in."
+        "caption": "Copilot drafts a customer letter with Ironwall AI built in."
       },
       {
         "tag": "h2",
@@ -1170,11 +1170,11 @@
       },
       {
         "tag": "h2",
-        "text": "Built on Anchor"
+        "text": "Built on Sentinel"
       },
       {
         "tag": "p",
-        "text": "Every check runs on Anchor 3.0, our model trained to find violations of regulations and company rules. On our FINRA compliance benchmark, built on attorney-labeled data from Surge AI, Anchor 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
+        "text": "Every check runs on Sentinel 3.0, our model trained to find violations of regulations and company rules. On our OWASP compliance benchmark, built on attorney-labeled data from Surge AI, Sentinel 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
       },
       {
         "tag": "h2",
@@ -1182,11 +1182,11 @@
       },
       {
         "tag": "li",
-        "text": "Book a demo. We set up your ZeroDrift workspace and turn on your rules with you."
+        "text": "Book a demo. We set up your Ironwall AI workspace and turn on your rules with you."
       },
       {
         "tag": "li",
-        "text": "Your IT admin deploys ZeroDrift to the organization."
+        "text": "Your IT admin deploys Ironwall AI to the organization."
       },
       {
         "tag": "li",
@@ -1195,7 +1195,7 @@
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e525f3e34f5fb709a897_image3%201.jpg",
-        "caption": "IT deploys ZeroDrift to the entire organization in one step."
+        "caption": "IT deploys Ironwall AI to the entire organization in one step."
       },
       {
         "tag": "p",
@@ -1213,9 +1213,9 @@
   },
   "introducing-zerodrift-for-slack": {
     "slug": "introducing-zerodrift-for-slack",
-    "metaTitle": "Introducing ZeroDrift for Slack | ZeroDrift Resources",
+    "metaTitle": "Introducing Ironwall AI for Slack | Ironwall AI Resources",
     "description": "",
-    "title": "Introducing ZeroDrift for Slack",
+    "title": "Introducing Ironwall AI for Slack",
     "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6aff175a8652c1375ba1bb32_Thumbnail-lightMode.png",
     "blocks": [
       {
@@ -1229,7 +1229,7 @@
       },
       {
         "tag": "p",
-        "text": "We believe protection should live where the conversation happens, so a mistake is caught early and fixed in minutes while everyone keeps moving. Today we’re bringing ZeroDrift to Slack."
+        "text": "We believe protection should live where the conversation happens, so a mistake is caught early and fixed in minutes while everyone keeps moving. Today we’re bringing Ironwall AI to Slack."
       },
       {
         "tag": "h2",
@@ -1237,7 +1237,7 @@
       },
       {
         "tag": "p",
-        "text": "ZeroDrift for Slack is an app you add to your workspace. It checks the messages in the channels you choose against the regulations you follow and your own company policies, and it shows the right people what needs a second look. It works quietly in the background and never interrupts a conversation."
+        "text": "Ironwall AI for Slack is an app you add to your workspace. It checks the messages in the channels you choose against the regulations you follow and your own company policies, and it shows the right people what needs a second look. It works quietly in the background and never interrupts a conversation."
       },
       {
         "tag": "iframe",
@@ -1266,7 +1266,7 @@
       {
         "tag": "li",
         "lead": "One dashboard.",
-        "text": "Slack sits next to email and your AI agents in ZeroDrift, with the rule behind every flag."
+        "text": "Slack sits next to email and your AI agents in Ironwall AI, with the rule behind every flag."
       },
       {
         "tag": "li",
@@ -1276,7 +1276,7 @@
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afd76ea683a8508714af15a_6afd76a88d23431ae7ed055f_zerodrift-slack-1-channels.png",
-        "caption": "Choose the channels ZeroDrift covers from its Home tab in Slack."
+        "caption": "Choose the channels Ironwall AI covers from its Home tab in Slack."
       },
       {
         "tag": "h2",
@@ -1305,15 +1305,15 @@
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afd76ea683a8508714af160_6afd76a9606cf082f3858552_zerodrift-slack-2-activity.png",
-        "caption": "A Slack message appears in ZeroDrift’s Activity view with the rule it touched."
+        "caption": "A Slack message appears in Ironwall AI’s Activity view with the rule it touched."
       },
       {
         "tag": "h2",
-        "text": "Built on Anchor"
+        "text": "Built on Sentinel"
       },
       {
         "tag": "p",
-        "text": "Every check runs on Anchor 3.0, our model trained to find violations of regulations and company rules. On our FINRA compliance benchmark, built on attorney-labeled data from Surge AI, Anchor 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
+        "text": "Every check runs on Sentinel 3.0, our model trained to find violations of regulations and company rules. On our OWASP compliance benchmark, built on attorney-labeled data from Surge AI, Sentinel 3.0 caught 95.5% of violations, more than any of the seven frontier models tested on the same rules and test set. Read the benchmark report."
       },
       {
         "tag": "h2",
@@ -1321,11 +1321,11 @@
       },
       {
         "tag": "li",
-        "text": "Book a demo. We set up your ZeroDrift workspace and turn on your rules with you."
+        "text": "Book a demo. We set up your Ironwall AI workspace and turn on your rules with you."
       },
       {
         "tag": "li",
-        "text": "Add ZeroDrift to Slack and choose your channels."
+        "text": "Add Ironwall AI to Slack and choose your channels."
       },
       {
         "tag": "li",
@@ -1334,7 +1334,7 @@
       {
         "tag": "image",
         "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afd76ea683a8508714af15d_6afd76a933b4d0a14e98cb68_zerodrift-slack-3-home-audit.png",
-        "caption": "ZeroDrift’s Home tab in Slack shows the latest audit and what is scheduled."
+        "caption": "Ironwall AI’s Home tab in Slack shows the latest audit and what is scheduled."
       },
       {
         "tag": "p",
@@ -1344,7 +1344,7 @@
   },
   "soc-2-type-ii-iso-27001-hipaa-and-gdpr-what-this-means-for-you": {
     "slug": "soc-2-type-ii-iso-27001-hipaa-and-gdpr-what-this-means-for-you",
-    "metaTitle": "SOC 2 Type II, ISO 27001, HIPAA, and GDPR: what this means for you | ZeroDrift Resources",
+    "metaTitle": "SOC 2 Type II, ISO 27001, HIPAA, and GDPR: what this means for you | Ironwall AI Resources",
     "description": "",
     "title": "SOC 2 Type II, ISO 27001, HIPAA, and GDPR: what this means for you",
     "coverImage": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a7ad04d4c4c59e9c5248759_Visual_GFX.png",
@@ -1420,15 +1420,15 @@
       },
       {
         "tag": "p",
-        "text": "Customers and prospects can request our SOC 2 report, ISO certificate, and full security documentation under NDA. Reach out to your ZeroDrift contact, or talk to our team."
+        "text": "Customers and prospects can request our SOC 2 report, ISO certificate, and full security documentation under NDA. Reach out to your Ironwall AI contact, or talk to our team."
       }
     ]
   },
   "why-zerodrift-built-a-specialized-slm-for-ai-enforcement": {
     "slug": "why-zerodrift-built-a-specialized-slm-for-ai-enforcement",
-    "metaTitle": "Why ZeroDrift Built a Specialized SLM for AI Enforcement | ZeroDrift Resources",
+    "metaTitle": "Why Ironwall AI Built a Specialized SLM for AI security | Ironwall AI Resources",
     "description": "",
-    "title": "Why ZeroDrift Built a Specialized SLM for AI Enforcement",
+    "title": "Why Ironwall AI Built a Specialized SLM for AI security",
     "coverImage": "/images/slm-cover.jpg",
     "blocks": [
       {
@@ -1438,7 +1438,7 @@
       },
       {
         "tag": "p",
-        "text": "When we started building Anchor , one of our first decisions was picking the right kind of model for AI enforcement."
+        "text": "When we started building Sentinel , one of our first decisions was picking the right kind of model for AI security."
       },
       {
         "tag": "p",
@@ -1454,15 +1454,15 @@
       },
       {
         "tag": "p",
-        "text": "At ZeroDrift, that means every message ultimately receives one of four verdicts: Pass, Fix, Block, or Escalate."
+        "text": "At Ironwall AI, that means every message ultimately receives one of four verdicts: Pass, Fix, Block, or Escalate."
       },
       {
         "tag": "p",
-        "text": "The combination of language understanding and a tightly defined output shaped how we built Anchor. Rather than use a general-purpose model for every enforcement call, we built a small language model, or SLM, that could be post-trained specifically for compliance enforcement."
+        "text": "The combination of language understanding and a tightly defined output shaped how we built Sentinel. Rather than use a general-purpose model for every enforcement call, we built a small language model, or SLM, that could be post-trained specifically for AI security defense."
       },
       {
         "tag": "h2",
-        "text": "Why We Chose an SLM for AI Enforcement"
+        "text": "Why We Chose an SLM for AI security"
       },
       {
         "tag": "p",
@@ -1474,11 +1474,11 @@
       },
       {
         "tag": "p",
-        "text": "That scale makes sense for systems designed to handle a broad range of subjects and tasks. Anchor, however, operates in a much more defined environment. Communications and requirements can vary widely, but the underlying task remains the same: understanding how written rules apply to a communication, and determining what should happen next."
+        "text": "That scale makes sense for systems designed to handle a broad range of subjects and tasks. Sentinel, however, operates in a much more defined environment. Communications and requirements can vary widely, but the underlying task remains the same: understanding how written rules apply to a communication, and determining what should happen next."
       },
       {
         "tag": "p",
-        "text": "Consider a financial promotion generated by an AI system. Anchor may need to identify what the message is claiming, whether the claim is permitted, whether a required disclosure is present, and whether language elsewhere in the message changes the meaning of the claim. You can’t answer any of those questions by looking for a particular word or phrase. The meaning depends on the language and context of the entire message."
+        "text": "Consider a financial promotion generated by an AI system. Sentinel may need to identify what the message is claiming, whether the claim is permitted, whether a required disclosure is present, and whether language elsewhere in the message changes the meaning of the claim. You can’t answer any of those questions by looking for a particular word or phrase. The meaning depends on the language and context of the entire message."
       },
       {
         "tag": "p",
@@ -1486,19 +1486,19 @@
       },
       {
         "tag": "p",
-        "text": "There’s also an architectural reason for that specialization. Anchor is built for the send path , which means the enforcement check happens after a message is generated but before it is sent. AI systems may call a model like this every time they communicate, so compute, latency, and cost become key considerations. An SLM requires a fraction of the compute of a general-purpose model and is easier to adapt around a specific task."
+        "text": "There’s also an architectural reason for that specialization. Sentinel is built for the send path , which means the enforcement check happens after a message is generated but before it is sent. AI systems may call a model like this every time they communicate, so compute, latency, and cost become key considerations. An SLM requires a fraction of the compute of a general-purpose model and is easier to adapt around a specific task."
       },
       {
         "tag": "h2",
-        "text": "How Anchor Is Trained"
+        "text": "How Sentinel Is Trained"
       },
       {
         "tag": "p",
-        "text": "An SLM’s size makes it more efficient to run, but that’s only part of why it's well-suited for enforcement. We can also develop its language capabilities around the specific demands that Anchor needs to handle."
+        "text": "An SLM’s size makes it more efficient to run, but that’s only part of why it's well-suited for enforcement. We can also develop its language capabilities around the specific demands that Sentinel needs to handle."
       },
       {
         "tag": "p",
-        "text": "Specialization starts with a base model that already understands language, context, and the relationships between ideas. We post-train Anchor from that foundation, allowing us to develop deeper expertise in the kinds of problems it will encounter in regulated communications."
+        "text": "Specialization starts with a base model that already understands language, context, and the relationships between ideas. We post-train Sentinel from that foundation, allowing us to develop deeper expertise in the kinds of problems it will encounter in regulated communications."
       },
       {
         "tag": "image",
@@ -1507,7 +1507,7 @@
       },
       {
         "tag": "p",
-        "text": "In the current Anchor family, 3.0 Mini and our flagship model are post-trained from Gemma E4B, a 9-billion-parameter model with 4 billion active parameters. Anchor 3.0 Max is post-trained from Qwen3.8-27B, a 27-billion-parameter model."
+        "text": "In the current Sentinel family, 3.0 Mini and our flagship model are post-trained from Gemma E4B, a 9-billion-parameter model with 4 billion active parameters. Sentinel 3.0-max is post-trained from Qwen3.8-27B, a 27-billion-parameter model."
       },
       {
         "tag": "p",
@@ -1515,27 +1515,27 @@
       },
       {
         "tag": "p",
-        "text": "For Anchor, post-training concentrates on the distinctions that shape compliance decisions . A subtle change in wording can alter a claim. Context elsewhere in a message can change how a requirement applies. Different violations can also call for different outcomes. By learning these patterns across regulated communications, Anchor develops the domain expertise needed to interpret written requirements and turn that understanding into an enforcement decision."
+        "text": "For Sentinel, post-training concentrates on the distinctions that shape compliance decisions . A subtle change in wording can alter a claim. Context elsewhere in a message can change how a requirement applies. Different violations can also call for different outcomes. By learning these patterns across regulated communications, Sentinel develops the domain expertise needed to interpret written requirements and turn that understanding into an enforcement decision."
       },
       {
         "tag": "h2",
-        "text": "How Anchor Learns to Generalize"
+        "text": "How Sentinel Learns to Generalize"
       },
       {
         "tag": "p",
-        "text": "Post-training depends heavily on the quality of the examples behind it. Anchor needs to learn the patterns that separate compliant communications from violations, including cases where the difference is subtle."
+        "text": "Post-training depends heavily on the quality of the examples behind it. Sentinel needs to learn the patterns that separate compliant communications from violations, including cases where the difference is subtle."
       },
       {
         "tag": "p",
-        "text": "We build domain-specific datasets of communications paired with the appropriate compliance decisions. Each example is annotated and labeled, giving Anchor concrete cases from which to learn how differences in a message can affect the outcome."
+        "text": "We build domain-specific datasets of communications paired with the appropriate compliance decisions. Each example is annotated and labeled, giving Sentinel concrete cases from which to learn how differences in a message can affect the outcome."
       },
       {
         "tag": "p",
-        "text": "Consider two messages making similar claims about the same financial product. One may satisfy the applicable requirements while the other does not. The difference could be a missing disclosure, the strength of the claim, a qualification elsewhere in the message, or a few words that change its meaning. Seeing many variations helps Anchor actually learn the relationships behind those decisions instead of simply memorizing particular phrases."
+        "text": "Consider two messages making similar claims about the same financial product. One may satisfy the applicable requirements while the other does not. The difference could be a missing disclosure, the strength of the claim, a qualification elsewhere in the message, or a few words that change its meaning. Seeing many variations helps Sentinel actually learn the relationships behind those decisions instead of simply memorizing particular phrases."
       },
       {
         "tag": "p",
-        "text": "However, training examples only tell us what Anchor has learned before. To see how well that knowledge carries over, we evaluate it against a separate dataset it did not encounter during training. A new message may express a familiar compliance issue in a completely different way. Anchor still needs to recognize what is happening and reach the appropriate decision."
+        "text": "However, training examples only tell us what Sentinel has learned before. To see how well that knowledge carries over, we evaluate it against a separate dataset it did not encounter during training. A new message may express a familiar compliance issue in a completely different way. Sentinel still needs to recognize what is happening and reach the appropriate decision."
       },
       {
         "tag": "p",
@@ -1559,7 +1559,7 @@
       },
       {
         "tag": "p",
-        "text": "The goal is generalization. Real communications will not follow a fixed script, and the same compliance issue can appear in countless forms. Anchor needs to apply what it has learned when the words are new, but the underlying issue is familiar."
+        "text": "The goal is generalization. Real communications will not follow a fixed script, and the same compliance issue can appear in countless forms. Sentinel needs to apply what it has learned when the words are new, but the underlying issue is familiar."
       },
       {
         "tag": "h2",
@@ -1567,11 +1567,11 @@
       },
       {
         "tag": "p",
-        "text": "Understanding a compliance problem is only part of Anchor’s job. It also has to decide what should happen to the message."
+        "text": "Understanding a compliance problem is only part of Sentinel’s job. It also has to decide what should happen to the message."
       },
       {
         "tag": "p",
-        "text": "The need for a decision changes what we ask of the model. A general-purpose LLM can analyze a communication and explain its findings at length. Anchor has to go further and resolve its analysis into one of four verdicts:"
+        "text": "The need for a decision changes what we ask of the model. A general-purpose LLM can analyze a communication and explain its findings at length. Sentinel has to go further and resolve its analysis into one of four verdicts:"
       },
       {
         "tag": "li",
@@ -1595,23 +1595,23 @@
       },
       {
         "tag": "p",
-        "text": "Reaching the right verdict can still require substantial reasoning. A violation is not always obvious, and neither is the appropriate response. Anchor may need to interpret what a claim means in context, identify the requirement that governs it, and determine whether the problem can be corrected or requires human judgment."
+        "text": "Reaching the right verdict can still require substantial reasoning. A violation is not always obvious, and neither is the appropriate response. Sentinel may need to interpret what a claim means in context, identify the requirement that governs it, and determine whether the problem can be corrected or requires human judgment."
       },
       {
         "tag": "p",
-        "text": "This is where classification comes in. Anchor’s reasoning is directed toward a defined set of outcomes. It evaluates the communication, works through the relevant compliance questions, and ultimately classifies the result as Pass, Fix, Block, or Escalate."
+        "text": "This is where classification comes in. Sentinel’s reasoning is directed toward a defined set of outcomes. It evaluates the communication, works through the relevant compliance questions, and ultimately classifies the result as Pass, Fix, Block, or Escalate."
       },
       {
         "tag": "p",
-        "text": "A defined verdict gives the reasoning a practical endpoint. Instead of returning an open-ended analysis that another system still has to interpret, Anchor produces a verdict that can determine what happens to the message next."
+        "text": "A defined verdict gives the reasoning a practical endpoint. Instead of returning an open-ended analysis that another system still has to interpret, Sentinel produces a verdict that can determine what happens to the message next."
       },
       {
         "tag": "h2",
-        "text": "Why Anchor Combines Language Reasoning With Deterministic Rules"
+        "text": "Why Sentinel Combines Language Reasoning With Deterministic Rules"
       },
       {
         "tag": "p",
-        "text": "Building Anchor also meant thinking carefully about how compliance decisions are made."
+        "text": "Building Sentinel also meant thinking carefully about how compliance decisions are made."
       },
       {
         "tag": "p",
@@ -1619,7 +1619,7 @@
       },
       {
         "tag": "p",
-        "text": "We wanted Anchor to account for both parts of that problem. Its enforcement SLM and deterministic rules engine run in parallel, and their results are reconciled into a single verdict."
+        "text": "We wanted Sentinel to account for both parts of that problem. Its enforcement SLM and deterministic rules engine run in parallel, and their results are reconciled into a single verdict."
       },
       {
         "tag": "image",
@@ -1632,7 +1632,7 @@
       },
       {
         "tag": "p",
-        "text": "Together, they let Anchor apply each requirement in the way it calls for. Clear conditions can be checked directly, while questions of meaning can be interpreted in context."
+        "text": "Together, they let Sentinel apply each requirement in the way it calls for. Clear conditions can be checked directly, while questions of meaning can be interpreted in context."
       },
       {
         "tag": "h2",
@@ -1640,7 +1640,7 @@
       },
       {
         "tag": "p",
-        "text": "Anchor does its work at a specific moment: after an AI system generates a message, but before that message reaches a person or another system. We call this the send path."
+        "text": "Sentinel does its work at a specific moment: after an AI system generates a message, but before that message reaches a person or another system. We call this the send path."
       },
       {
         "tag": "image",
@@ -1649,7 +1649,7 @@
       },
       {
         "tag": "p",
-        "text": "Through the Enforcement API, an application sends the message to the ZeroDrift Enforcement Runtime and gets back a verdict, the rule cited, a suggested fix when applicable, and an evidence ID. The decision arrives while the application can still act on it."
+        "text": "Through the Inspect API, an application sends the message to the Ironwall AI Firewall Runtime and gets back a verdict, the rule cited, a suggested fix when applicable, and an evidence ID. The decision arrives while the application can still act on it."
       },
       {
         "tag": "p",
@@ -1692,7 +1692,7 @@
       },
       {
         "tag": "p",
-        "text": "For us, Anchor shows what that focus can look like in practice . Building an SLM around one demanding job gave us the freedom to optimize every part of it for enforcement. Its training, reasoning, architecture, and deployment all follow from that choice. As AI becomes more capable, we expect to see more models developed with the same degree of specialization. Anchor is one example of where that can lead: a system with clearly defined responsibilities, and deep expertise in the work it performs."
+        "text": "For us, Sentinel shows what that focus can look like in practice . Building an SLM around one demanding job gave us the freedom to optimize every part of it for enforcement. Its training, reasoning, architecture, and deployment all follow from that choice. As AI becomes more capable, we expect to see more models developed with the same degree of specialization. Sentinel is one example of where that can lead: a system with clearly defined responsibilities, and deep expertise in the work it performs."
       }
     ]
   }

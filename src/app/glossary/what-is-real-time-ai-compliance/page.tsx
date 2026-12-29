@@ -4,97 +4,97 @@ import GlossaryArticlePage, {
 } from "@/components/GlossaryArticlePage";
 
 export const metadata: Metadata = {
-  title: "What is Real-Time AI Compliance? | ZeroDrift",
+  title: "What is Real-Time Prompt Defense? | Ironwall AI",
   description:
-    "Real-time AI compliance is the practice of applying compliance requirements while an AI system is operating, rather than only before deployment or after the fact.",
+    "Real-time prompt defense intercepts direct and indirect prompt injections, jailbreaks, and secret leaks inside live LLM workflows before they execute.",
 };
 
 const DATA: GlossaryArticleData = {
-  breadcrumb: "Real-Time AI Compliance",
-  heroTitle: "What is Real-Time AI Compliance?",
-  defTitle: "What is Real-Time AI Compliance?",
+  breadcrumb: "Prompt Defense",
+  heroTitle: "What is Real-Time Prompt Defense?",
+  heroSubtitle:
+    "Stopping direct overrides, poisoned RAG chunks, and encoded jailbreaks while your AI runs.",
+  defTitle: "What is Real-Time Prompt Defense?",
   defBody:
-    "Real-time AI compliance is the practice of applying compliance requirements while an AI system is operating, rather than relying only on reviews before deployment or after the fact. It allows organizations to check AI activity against applicable rules as that activity occurs and respond when a requirement is not met. Those requirements can come from regulations, company policies, and security controls. How they are applied depends on the AI system and the rules involved. For AI-generated communications, real-time compliance can include checking a message while it is still in the send path, so an issue can be addressed before the message reaches its recipient.",
+    "Real-time prompt defense is the practice of inspecting every user prompt, retrieved document, and conversation turn as it flows into an LLM. It separates trusted instructions from untrusted data, detects manipulation attempts in milliseconds, and blocks or redacts payloads before the model can be hijacked or tricked into leaking sensitive data.",
   howEyebrow: "How it works",
-  howHeading:
-    "Compliance requirements become controls that operate alongside the AI system.",
+  howHeading: "Every input inspected before the model sees it.",
   howSteps: [
     {
       code: "//A",
-      title: "Requirement",
-      desc: "Define the regulation, company policy, or security control that applies.",
+      title: "Normalize",
+      desc: "Decode Base64, hex, Unicode homoglyphs, and obfuscated text before scanning.",
     },
     {
       code: "//B",
-      title: "Check",
-      desc: "Apply the requirement to the relevant AI content or behavior as it occurs.",
+      title: "Inspect",
+      desc: "Run Sentinel 3.0 across user prompts, system context, and retrieved RAG documents.",
     },
     {
       code: "//C",
-      title: "Action",
-      desc: "Determine what should happen when the requirement is or is not met.",
+      title: "Enforce",
+      desc: "Allow clean traffic, redact sensitive secrets, block attacks, or quarantine edge cases.",
     },
     {
       code: "//D",
-      title: "Evidence",
-      desc: "Record the decision, the requirement that applied, and the action taken.",
+      title: "Trace",
+      desc: "Emit structured security logs with rule IDs, latency, and risk scores to your SIEM.",
     },
   ],
   howNote:
-    "Real-time compliance applies requirements while an AI system is operating, rather than relying only on pre-deployment checks or later reviews. This gives organizations a chance to address a compliance issue when it occurs, before AI-generated content is sent or an action is completed.",
+    "Real-time prompt defense runs continuously on live traffic, closing the gap between periodic red-team tests and day-to-day attacks.",
   notEyebrow: "What it is not",
-  notHeading: "Related approaches, and where they stop.",
+  notHeading: "Where other defenses fall short.",
   notItems: [
     {
       code: "//A",
-      title: "AI governance sets the broader framework",
-      desc: "Real-time compliance applies requirements during operation.",
+      title: "Prompt engineering",
+      desc: "Telling an LLM to ignore bad inputs is not a security boundary.",
     },
     {
       code: "//B",
-      title: "Pre-deployment testing checks the system before use",
-      desc: "Real-time compliance continues while it is running.",
+      title: "One-time pen tests",
+      desc: "A test before launch cannot block new jailbreaks discovered tomorrow.",
     },
     {
       code: "//C",
-      title: "Monitoring provides visibility",
-      desc: "Real-time compliance can also trigger action.",
+      title: "Blocklists alone",
+      desc: "Attackers easily bypass exact-string filters with synonyms or encoding.",
     },
     {
       code: "//D",
-      title: "Auditing examines evidence",
-      desc: "Real-time compliance can produce evidence as activity occurs.",
+      title: "Delayed alerts",
+      desc: "Finding out an hour later does not stop an agent from running a bad command.",
     },
   ],
   whyLabel: "Why now",
-  whyHeading:
-    "AI systems operate continuously. Compliance needs to operate at the same pace.",
+  whyHeading: "Models cannot reliably separate instructions from data.",
   whyBody:
-    "As organizations use AI to generate content and carry out a wider range of tasks, the volume of activity subject to compliance requirements can grow quickly. Traditional reviews remain important, but they often happen before or after an AI system is used. Real-time compliance adds checks while the system is operating. This allows compliance issues to be addressed as they happen, rather than discovered later.",
+    "Modern LLMs process system instructions, user messages, emails, PDFs, and web pages inside a single token stream. That makes indirect prompt injection one of the hardest open vulnerabilities in AI. Real-time defense adds an independent security layer outside the model so untrusted content never gains control.",
   faqs: [
     {
-      q: "What does real-time AI compliance mean?",
-      a: "Real-time AI compliance means applying compliance requirements while an AI system is operating. Instead of checking compliance only before deployment or reviewing activity afterward, relevant requirements can be applied when the AI produces content or performs an action. This allows an organization to identify an issue and determine what should happen while the activity is still taking place.",
+      q: "What is the difference between direct and indirect prompt injection?",
+      a: "Direct injection comes straight from a user typing adversarial instructions into chat. Indirect injection hides malicious instructions inside external data like PDFs, resumes, emails, or web pages retrieved by a RAG system.",
     },
     {
-      q: "How does real-time AI compliance work?",
-      a: "Real-time AI compliance turns applicable requirements into controls that can operate alongside an AI system. A control checks the relevant content or behavior when it occurs and determines what should happen based on the requirement. Depending on the use case, that could mean allowing the activity to proceed, correcting an issue, stopping it, or sending it for human review.",
+      q: "Can Sentinel 3.0 catch encoded or multilingual attacks?",
+      a: "Yes. Inputs are normalized for common obfuscation patterns and evaluated semantically, catching Base64, hex, translation, and roleplay-based bypasses.",
     },
     {
-      q: "What is the difference between real-time AI compliance and AI governance?",
-      a: "AI governance is the broader framework an organization uses to manage how AI is developed, deployed, and used. It can define policies, assign responsibilities, establish review processes, and set expectations for how AI should operate. Real-time AI compliance focuses on making sure relevant requirements are followed while an AI system is actually in use.",
+      q: "Does prompt defense require changing our base LLM?",
+      a: "No. Ironwall AI works in front of OpenAI, Anthropic, Gemini, Bedrock, Azure, and self-hosted open-weight models with a single API or proxy swap.",
     },
     {
-      q: "Is real-time AI compliance the same as monitoring?",
-      a: "No. Monitoring observes an AI system and provides visibility into its activity, performance, or behavior. It can help an organization identify problems, investigate unusual activity, and understand how a system is operating over time. Real-time AI compliance serves a different purpose by applying specific requirements while the system is in use.",
+      q: "How does it handle false positives?",
+      a: "Teams can tune sensitivity thresholds per rule, use Quarantine mode for review, and run shadow mode before flipping rules to Block.",
     },
     {
-      q: "What is the difference between real-time AI compliance and runtime enforcement?",
-      a: "Real-time AI compliance is the broader practice of applying compliance requirements while AI systems are operating. Runtime enforcement is a way to put that approach into practice. It applies written rules to AI behavior while the system is operating and determines what should happen when those rules are not met.",
+      q: "Can we scan RAG documents before indexing?",
+      a: "Yes. Use our /v1/rag/scan endpoint to inspect documents at ingestion time as well as query time.",
     },
     {
-      q: "Why is real-time compliance important for AI-generated communications?",
-      a: "AI systems can generate customer-facing communications continuously and at a volume that makes reviewing every message manually difficult. Real-time compliance allows those requirements to be applied while a message is still in the send path, checking for prohibited claims, missing disclosures, or sensitive information before it reaches the recipient.",
+      q: "Is redaction reversible inside our own app?",
+      a: "Ironwall AI returns tokenized placeholders for sensitive entities so your app can safely call an external LLM without exposing raw keys or PII.",
     },
   ],
 };

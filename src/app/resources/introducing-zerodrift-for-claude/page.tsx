@@ -5,8 +5,8 @@ import articlesData from "@/data/articlesData.json";
 const article = (articlesData as Record<string, ResourceArticle>)["introducing-zerodrift-for-claude"];
 
 export const metadata: Metadata = {
-  title: "Introducing ZeroDrift for Claude | ZeroDrift Resources",
-  description: "Introducing ZeroDrift for Claude",
+  title: "Introducing Ironwall AI for Claude | Ironwall AI Blog",
+  description: "Introducing Ironwall AI for Claude",
 };
 
 export default function Page() {

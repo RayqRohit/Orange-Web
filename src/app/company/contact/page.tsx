@@ -4,36 +4,36 @@ import Navbar from "@/components/Navbar";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Contact | ZeroDrift",
+  title: "Contact | Ironwall AI",
   description:
-    "Talk to ZeroDrift. Request a demo, reach support, or contact press. 4 World Trade Center, 150 Greenwich Street, 29th Floor, New York, NY 10007.",
+    "Talk to Ironwall AI. Request access, reach security support, or contact press. 4 World Trade Center, 150 Greenwich Street, 29th Floor, New York, NY 10007.",
 };
 
 const CONTACT_CHANNELS = [
   {
     code: "//01",
-    title: "Demo",
-    desc: "See ZeroDrift on your own use case.",
-    actionLabel: "Get a Demo",
-    href: "https://42bcr7.share-na2.hsforms.com/2udmHEftsSQGe_ChUMpHhAQ",
-    external: true,
+    title: "Access",
+    desc: "See Ironwall AI block attacks on your own models.",
+    actionLabel: "Get Access",
+    href: "/demo",
+    external: false,
     isPrimary: true,
   },
   {
     code: "//02",
     title: "Support",
-    desc: "Already building? We answer fast.",
-    actionLabel: "support@zerodrift.ai",
-    href: "mailto:support@zerodrift.ai",
+    desc: "Integrating the API? Our engineers respond fast.",
+    actionLabel: "support@ironwall.ai",
+    href: "mailto:support@ironwall.ai",
     external: false,
     isPrimary: false,
   },
   {
     code: "//03",
     title: "Press",
-    desc: "Covering ZeroDrift or the category?",
-    actionLabel: "Contact us",
-    href: "mailto:press@zerodrift.ai",
+    desc: "Writing about AI security or Ironwall AI?",
+    actionLabel: "Email Press",
+    href: "mailto:press@ironwall.ai",
     external: false,
     isPrimary: false,
   },
@@ -72,13 +72,13 @@ export default function ContactPage() {
                     href="/company/company"
                     className="text-white/55 hover:text-white transition-colors"
                   >
-                    Company
+                    About
                   </Link>
                   <span className="text-white/35">/</span>
                   <span className="text-[#ff7114]">Contact</span>
                 </div>
                 <h1 className="font-heading text-[52px] sm:text-[64px] md:text-[74px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[960px]">
-                  Talk to ZeroDrift.
+                  Talk to Ironwall AI.
                 </h1>
               </div>
             </div>
@@ -226,7 +226,7 @@ export default function ContactPage() {
               <div className="relative min-h-[280px] sm:min-h-[360px] lg:min-h-[420px] bg-[#141414] overflow-hidden">
                 <img
                   src="/images/office.png"
-                  alt="ZeroDrift Headquarters at 4 World Trade Center, New York"
+                  alt="Ironwall AI Headquarters at 4 World Trade Center, New York"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -255,16 +255,16 @@ export default function ContactPage() {
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Autonomous doesn&apos;t mean unaccountable.
+                Ship AI faster with security built in.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/#contact"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                href="/demo"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium whitespace-nowrap transition-colors"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>

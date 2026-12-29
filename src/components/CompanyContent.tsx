@@ -96,25 +96,25 @@ const OPEN_ROLES = [
     title: "Senior Enterprise Account Executive",
     location: "New York",
     summary:
-      "You are our first dedicated closer, focused on enterprise deals and large accounts. This is a 0 to 1 role. You sell side by side with the Founder & CEO, who drives these deals with you, and with a GTM Engineer who builds the tooling behind the motion. The product is live, early enterprise customers are in production, and there are doors open that need closing. Your job is to turn those early wins into a repeatable process, then scale it.",
+      "You are our first dedicated closer, focused on enterprise security deals and Fortune 500 accounts. This is a 0 to 1 role. You sell side by side with the Founder & CEO and a GTM Engineer who builds the outbound engine behind the motion. Ironwall AI is live in production, early enterprise teams rely on our firewall, and your job is to turn those wins into a repeatable sales motion and scale it.",
   },
   {
     title: "Principal Product Marketing Manager",
     location: "New York",
     summary:
-      "You own how the market understands ZeroDrift and the enforcement category we created. Our buyers are technical and senior: Heads of AI, AI governance and risk leaders, CISOs, CTOs, and engineering leaders, alongside compliance teams and the C-suite at the most regulated firms in the world. Your job is to turn a deeply technical product into a story those buyers trust and repeat. You are ZeroDrift's cheerleader, the person who carries the narrative everywhere it needs to go. This is a hands-on, individual-contributor role. You will be our first marketing hire, working directly with the founder, with the ownership and equity upside that come with defining a category from day one.",
+      "You own how developers and CISOs understand Ironwall AI and the runtime AI firewall category we are building. Our buyers are technical and senior: CISOs, Heads of AI, AppSec leads, CTOs, and platform engineering teams. Your job is to turn deep prompt-injection defense and red-team research into a sharp narrative those buyers trust and share. You will be our first marketing hire working directly with the founder.",
   },
   {
     title: "Senior Backend Engineer",
     location: "New York",
     summary:
-      "You build the systems that let any app or AI agent ask ZeroDrift, in milliseconds, whether a message is allowed. You own how agents and developers connect to us, and the backend that keeps every rule current. This is a hands-on, individual-contributor role with real say over the architecture. You will be one of our first engineers, shaping the architecture of a new category, with the ownership and equity upside to match.",
+      "You build the low-latency proxy and API systems that let any app or AI agent ask Ironwall AI, in milliseconds, whether a prompt, document, or tool call is safe. You own gateway routing, VPC deployments, and the rule engine that keeps every detection pack current. This is a hands-on role with real ownership over architecture and scale.",
   },
   {
     title: "Operations & Workplace Intern",
     location: "New York",
     summary:
-      "You'll work side-by-side with our Head of Operations, helping keep the heartbeat of the company running. Your home base is making our in-office days run smoothly, but this is much more than office management: you'll take on rotating projects across sales, marketing, product, and research, and see how the whole company fits together. No two weeks will look the same. If you're highly organized, love solving problems, and are excited by the idea of wearing multiple hats, you'll make a real impact from day one, learn directly from experienced leaders, and grow alongside a fast-moving AI company.",
+      "You will work side by side with our Head of Operations to keep our New York headquarters running smoothly. Beyond in-office logistics, you will take on rotating projects across sales, marketing, product, and security research so you see how an early-stage AI security startup actually ships and grows.",
   },
 ];
 
@@ -213,28 +213,27 @@ export default function CompanyContent() {
           {/* ===== //01 STORY ===== */}
           <div id="story" className="scroll-mt-28">
             <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
-              Firewalls Block. ZeroDrift Enforces.
+              Logs Catch Breaches. Ironwall Stops Them.
             </div>
             <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-6">
-              Compliance was built to record violations. We built ZeroDrift to
-              prevent them.
+              Traditional security logged AI failures after the fact. We built
+              Ironwall AI to block them live.
             </h2>
             <div className="space-y-4 text-[16.5px] leading-[1.62] text-white/60 mb-10">
               <p>
-                Every regulated firm that got fined had a supervision system.
-                Those systems record the violation after the message has already
-                been sent.
+                Every team that leaked an API key or shipped a jailbroken agent
+                already had monitoring in place. Those tools record the incident
+                after the damage is done.
               </p>
               <p>
-                AI changes the speed and surface area of the problem. Agents,
-                copilots, chatbots, and content systems generate thousands of
-                regulated communications across every business surface, in real
-                time.
+                LLMs and autonomous agents dramatically expand the attack
+                surface. Indirect prompt injections inside PDFs, poisoned RAG
+                chunks, and unsafe tool calls happen at machine speed.
               </p>
               <p>
-                Every regulated enterprise will need a way to govern what AI
-                says before it reaches the outside world. ZeroDrift is the
-                runtime that makes that possible.
+                Every company shipping AI needs a fast, deterministic firewall
+                between models, data, and users. Ironwall AI is the security
+                layer built for that job.
               </p>
             </div>
 
@@ -264,17 +263,17 @@ export default function CompanyContent() {
                 </svg>
                 <div className="relative z-10">
                   <div className="font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                    We Enforce
+                    Runtime Defense
                   </div>
                   <h3 className="font-heading text-[28px] md:text-[34px] text-white font-normal mb-4">
-                    Firewalls block. ZeroDrift enforces.
+                    Inspect, redact, or block in milliseconds.
                   </h3>
                   <p className="text-[15.5px] leading-[1.65] text-white/65 max-w-[760px]">
-                    You know what a firewall does: traffic in, traffic out, block
-                    or allow. ZeroDrift is that, for AI. Except we don&apos;t just
-                    block. We read every AI message against your policies and pass
-                    it, rewrite it, block it, or escalate it. Before it&apos;s
-                    sent. That&apos;s why we call it the Enforcement Runtime.
+                    A network firewall guards ports and packets. Ironwall AI
+                    guards prompts, retrieved context, model outputs, and agent
+                    tool calls. Sentinel 3.0 evaluates every request against
+                    your rules and returns Allow, Redact, Block, or Quarantine
+                    before anything risky executes.
                   </p>
                 </div>
               </div>
@@ -317,11 +316,11 @@ export default function CompanyContent() {
               Team
             </div>
             <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-4">
-              The team building ZeroDrift.
+              The team building Ironwall AI.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[600px] mb-10">
-              A focused team working at the intersection of AI, compliance,
-              security, and enterprise infrastructure.
+              A focused team working at the intersection of AI security,
+              adversarial red-teaming, and low-latency infrastructure.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -332,7 +331,7 @@ export default function CompanyContent() {
                 >
                   <div className="w-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden flex flex-col">
                     <div className="px-4 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                      ZeroDrift Team
+                      Ironwall AI Team
                     </div>
                     <div className="aspect-[4/3.6] w-full bg-[#151515] overflow-hidden border-b border-[#2e2e2e]">
                       <img
@@ -359,7 +358,7 @@ export default function CompanyContent() {
                         rel="noreferrer"
                         className="group inline-flex items-center gap-2.5 text-[13.5px] font-medium text-white hover:opacity-90 transition-opacity w-fit"
                       >
-                        <span>LinkedIn</span>
+                        <span>Connect</span>
                         <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
                           <svg
                             viewBox="0 0 12 12"
@@ -480,10 +479,10 @@ export default function CompanyContent() {
 
                           <div className="px-5 py-3.5 flex items-center justify-between md:justify-center gap-3">
                             <a
-                              href="mailto:careers@zerodrift.com"
-                              className="group inline-flex items-center gap-2 text-[13.5px] font-medium text-white hover:opacity-90 transition-opacity"
+                              href="mailto:careers@ironwall.ai"
+                              className="group inline-flex items-center gap-2 text-[13.5px] font-medium text-white hover:opacity-90 transition-opacity whitespace-nowrap"
                             >
-                              <span>Apply</span>
+                              <span>Apply Now</span>
                               <span className="inline-flex items-center justify-center w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
                                 <svg
                                   viewBox="0 0 12 12"

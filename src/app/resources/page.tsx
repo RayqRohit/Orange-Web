@@ -5,9 +5,9 @@ import ResourcesContent from "@/components/ResourcesContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Resources | ZeroDrift AI Compliance & Enforcement Library",
+  title: "Blog & Resources | Ironwall AI",
   description:
-    "The library for enterprise AI enforcement. Product launches, security & trust updates, regulatory guides, and engineering deep-dives.",
+    "The Ironwall AI security blog and research hub. Product launches, prompt-injection defense guides, red-team research, and engineering deep-dives.",
 };
 
 export default function ResourcesPage() {
@@ -39,10 +39,10 @@ export default function ResourcesPage() {
               <div className="hidden lg:block border-x border-white/[0.08]" />
               <div className="flex flex-col justify-end px-6 md:px-10 pb-12 md:pb-14 pt-36 md:pt-48">
                 <span className="font-label text-[11px] font-medium uppercase tracking-[0.06em] text-[#ff7114] block mb-2">
-                  Resources
+                  Blog &amp; Research
                 </span>
                 <h1 className="font-heading text-[50px] sm:text-[62px] md:text-[72px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[680px]">
-                  The library for enterprise AI enforcement.
+                  The field guide to modern AI security.
                 </h1>
               </div>
             </div>
@@ -82,16 +82,16 @@ export default function ResourcesPage() {
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Autonomous doesn&apos;t mean unaccountable.
+                Ship AI faster with security built in.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/#contact"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                href="/demo"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium whitespace-nowrap transition-colors"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>

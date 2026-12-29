@@ -4,95 +4,109 @@ import GlossaryArticlePage, {
 } from "@/components/GlossaryArticlePage";
 
 export const metadata: Metadata = {
-  title: "What is an Enforcement Runtime? | ZeroDrift",
+  title: "What is an AI Firewall Runtime? | Ironwall AI",
   description:
-    "An enforcement runtime is infrastructure that sits in the send path of AI systems and enforces written rules on every output before delivery.",
+    "An AI firewall runtime sits inline between your applications and LLMs to block prompt injections, redact secrets, and govern tool calls before execution.",
 };
 
 const DATA: GlossaryArticleData = {
-  breadcrumb: "Enforcement Runtime",
-  heroTitle: "What is an Enforcement Runtime?",
-  defTitle: "What is an Enforcement Runtime?",
+  breadcrumb: "AI Firewall Runtime",
+  heroTitle: "What is an AI Firewall Runtime?",
+  heroSubtitle:
+    "How inline runtime security inspects every prompt, RAG chunk, and tool call before execution.",
+  defTitle: "What is an AI Firewall Runtime?",
   defBody:
-    'An enforcement runtime is infrastructure that sits in the send path of AI systems and enforces written rules on every output: it passes, fixes, blocks, or escalates each message before delivery, and logs the decision as evidence. "Written rules" means regulations, company policies, and security controls. "Send path" means the runtime sits between the model and the recipient, so nothing reaches a customer, a counterparty, or another system until it has been enforced. The verdict is the unit of work. Every verdict is logged.',
+    "An AI firewall runtime is low-latency infrastructure that sits directly in the request path of LLMs and agents, inspecting every prompt, retrieved document, model output, and tool call in real time. Rather than logging incidents after a leak or hijack happens, it returns one deterministic verdict - Allow, Redact, Block, or Quarantine - and records a full trace before anything risky reaches a user or internal system.",
   howEyebrow: "How it works",
-  howHeading: "Four verdicts. One of them, every time.",
+  howHeading: "Four verdicts. Every request, in milliseconds.",
   howSteps: [
-    { code: "//A", title: "Pass", desc: "Clean output goes through." },
+    {
+      code: "//A",
+      title: "Allow",
+      desc: "Clean prompts, safe outputs, and valid tool calls pass straight through with minimal latency.",
+    },
     {
       code: "//B",
-      title: "Fix",
-      desc: "Violations are fixed, then revalidated.",
+      title: "Redact",
+      desc: "API keys, tokens, SSNs, and PII are stripped automatically before hitting external models.",
     },
-    { code: "//C", title: "Block", desc: "Prohibited output never leaves." },
+    {
+      code: "//C",
+      title: "Block",
+      desc: "Prompt injections, jailbreaks, and data exfiltration attempts are stopped immediately.",
+    },
     {
       code: "//D",
-      title: "Escalate",
-      desc: "A person decides the edge cases.",
+      title: "Quarantine",
+      desc: "Suspicious edge cases and high-risk tool calls are held for security team review.",
     },
   ],
   howNote:
-    "Every message gets exactly one verdict before delivery. The verdict, the rule it cited, and any fix are written to the log as evidence.",
+    "Sentinel 3.0 evaluates every request against your active OWASP and DLP rules in under 15 ms inside your VPC or 85 ms over our hosted API.",
   notEyebrow: "What it is not",
   notHeading: "Adjacent tools, and where they stop.",
   notItems: [
     {
       code: "//A",
-      title: "Guardrails flag",
-      desc: "They tell you. They don't fix.",
+      title: "Static regex filters",
+      desc: "Simple keyword lists miss paraphrased, multi-turn, and Base64-encoded attacks.",
     },
-    { code: "//B", title: "Gateways mask", desc: "Patterns, not rules." },
+    {
+      code: "//B",
+      title: "Post-hoc logging",
+      desc: "Observability tells you a secret leaked after the fact, not before.",
+    },
     {
       code: "//C",
-      title: "Archiving records",
-      desc: "After the fact, not before.",
+      title: "Rate limiters",
+      desc: "Throttling slows abuse volume, but does not inspect prompt intent.",
     },
     {
       code: "//D",
-      title: "DLP matches patterns",
-      desc: "It can't read a regulation.",
+      title: "System prompts alone",
+      desc: "Instructions inside a prompt can always be overridden by untrusted user or RAG input.",
     },
   ],
   whyLabel: "Why now",
-  whyHeading: "The volume moved. The rules didn't.",
+  whyHeading: "Attack surfaces grew faster than manual review.",
   whyStats: [
     {
-      value: "$2.8B+",
-      desc: "Off-channel communications penalties levied by the SEC and CFTC since 2021.",
-      source: "SEC and CFTC enforcement actions, 2021 to 2024",
+      value: "96.4%",
+      desc: "Detection rate achieved by Sentinel 3.0 across 40+ prompt-injection, jailbreak, and exfiltration attack families.",
+      source: "Ironwall AI Benchmark Suite, 2026",
     },
     {
-      value: "24-09",
-      desc: "FINRA's 2024 notice to members: existing rules apply to AI-generated communications, including 2210 and 3110. No exemption for a message a model wrote.",
-      source: "FINRA Regulatory Notice 24-09, June 2024",
+      value: "14 ms",
+      desc: "Median inline latency when deployed inside your own VPC or Kubernetes cluster.",
+      source: "Ironwall AI VPC Production Telemetry",
     },
   ],
   whyBody:
-    "Every company fined for off-channel communications had an archive. The archive proved what went wrong after it went wrong. AI changed the math: a single assistant can draft a compliance team's entire year of review work in a day, and none of it can wait in a queue. The rules are the same. The only place left to enforce them is the send path, at the moment of delivery. That is what an enforcement runtime is for.",
+    "Every team shipping AI agents, copilots, or RAG chatbots exposes its models to untrusted input. PDFs hide instructions, users probe for system prompts, and engineers accidentally paste production secrets. An AI firewall runtime puts a fast, verifiable security layer directly in the path so teams can ship faster without leaving models exposed.",
   faqs: [
     {
-      q: "Is an enforcement runtime the same as AI guardrails?",
-      a: "No. AI guardrails detect and flag unsafe or off-policy content. An enforcement runtime goes further by checking each message against written rules and deciding what happens next. It can pass the message, fix a violation, block it, or escalate it for human review. Every decision is logged as evidence.",
+      q: "Is an AI firewall runtime the same as a WAF?",
+      a: "A traditional WAF inspects HTTP syntax for SQLi and XSS. An AI firewall runtime understands natural language, indirect prompt injections inside RAG documents, secret leaks, and semantic tool-call abuse.",
     },
     {
-      q: "How is an enforcement runtime different from an LLM gateway?",
-      a: "A gateway routes traffic between an application and its model providers and can mask patterns like phone numbers or card numbers. An enforcement runtime checks each output against regulations, company policies, and security controls, then returns a verdict that determines what happens to the message. The two can work together, with the gateway handling traffic and the runtime enforcing the rules.",
+      q: "Does Ironwall AI slow down my LLM responses?",
+      a: "No. Sentinel 3.0 is a specialized small language model built strictly for security classification, running in roughly 14 ms inline inside your VPC or 85 ms via our hosted API.",
     },
     {
-      q: "Does an enforcement runtime replace archiving and surveillance?",
-      a: "No. Archiving and surveillance provide a record of communications after they are sent. An enforcement runtime acts before delivery, stopping violations and recording the enforcement decision as evidence. It adds enforcement before the message is sent, while existing systems continue to record communications afterward.",
+      q: "Do my raw prompts get stored or used for training?",
+      a: "Never. Ironwall AI operates with zero data retention by default. Raw prompts, secrets, and retrieved documents are inspected in memory only.",
     },
     {
-      q: 'Within the context of an enforcement runtime, what does "Fix" mean?',
-      a: "When an output violates a rule, the runtime fixes the violation, then checks the updated message again before it is delivered. That could mean replacing a promissory phrase with compliant language or adding a missing disclosure. If the message passes the second check, it can be sent. The log records the original message, the fix, and the rule that triggered it.",
+      q: "What happens when an attack is blocked?",
+      a: "The request stops before reaching your LLM or executing a tool. Ironwall AI returns a structured JSON verdict with the matched rule ID, threat category, and severity so your app can handle it gracefully.",
     },
     {
-      q: "Where does an enforcement runtime sit in the stack?",
-      a: "An enforcement runtime sits in the send path, after the model produces an output and before that output reaches a person, customer, or another system. An application can send the content to the runtime through an API and receive a verdict, or enforcement can happen at the surface where the AI communicates. The model itself does not need to change.",
+      q: "Can it protect autonomous agents with MCP tools?",
+      a: "Yes. Every tool invocation and parameter payload can be verified against allowlists and injection checks before shell, SQL, email, or API calls run.",
     },
     {
-      q: "What kinds of rules can an enforcement runtime apply?",
-      a: "An enforcement runtime can apply regulations, company policies, and security controls. ZeroDrift provides pre-built rulepacks for specific regulation areas, and companies can add their own policies and controls. The runtime enforces all of these rules on AI outputs before they are sent.",
+      q: "Can we deploy it in our own cloud?",
+      a: "Yes. Enterprise plans support self-hosted Kubernetes, private VPC, and air-gapped deployments with BYOK encryption.",
     },
   ],
 };

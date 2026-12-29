@@ -5,9 +5,9 @@ import CompanySecurityContent from "@/components/CompanySecurityContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Security | ZeroDrift",
+  title: "Security | Ironwall AI",
   description:
-    "Security built for regulated enterprises. Data protection, access control, infrastructure security, and compliance operations.",
+    "Zero-retention AI security built for production teams. Encryption, VPC isolation, access control, and continuous threat monitoring.",
 };
 
 export default function CompanySecurityPage() {
@@ -52,16 +52,16 @@ export default function CompanySecurityPage() {
                     // Security Posture
                   </div>
                   <div className="font-heading text-[26px] leading-[1.15] text-white font-normal mb-5">
-                    Enterprise-grade trust by default.
+                    Zero-retention defense by default.
                   </div>
                   <div className="space-y-3 border-t border-white/[0.08] pt-5 font-label text-[12px]">
                     <div className="flex items-start gap-2.5 text-white/80">
                       <span className="text-[#f3b23a]">→</span>
-                      <span>End-to-end encryption &amp; tenant isolation</span>
+                      <span>BYOK encryption &amp; strict tenant isolation</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-white/80">
                       <span className="text-[#f3b23a]">→</span>
-                      <span>Continuous monitoring &amp; audit readiness</span>
+                      <span>Real-time telemetry &amp; VPC deployment</span>
                     </div>
                   </div>
                 </div>
@@ -94,7 +94,7 @@ export default function CompanySecurityPage() {
                   href="/company/company"
                   className="text-white/55 hover:text-white transition-colors"
                 >
-                  Company
+                  About
                 </Link>
                 <span className="text-white/35">/</span>
                 <span className="text-[#ff7114]">Security</span>
@@ -102,7 +102,7 @@ export default function CompanySecurityPage() {
               <h1 className="font-heading text-[46px] sm:text-[60px] md:text-[72px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[820px]">
                 Security built for
                 <br />
-                regulated enterprises.
+                mission-critical AI.
               </h1>
             </div>
 
@@ -112,9 +112,9 @@ export default function CompanySecurityPage() {
             {/* Row 5 Middle: Description */}
             <div className="px-6 md:px-10 py-8 lg:py-10 flex items-center">
               <p className="text-[16px] leading-[1.6] text-white/70 max-w-[540px]">
-                ZeroDrift is built for companies that need enterprise-grade
-                security, compliance, and privacy controls to deploy AI across
-                regulated communication workflows.
+                Ironwall AI is engineered for teams that require zero data
+                retention, VPC isolation, and verifiable security controls to
+                protect live LLM apps and autonomous agents.
               </p>
             </div>
 
@@ -127,16 +127,16 @@ export default function CompanySecurityPage() {
                 href="#trust-center"
                 className="group w-full max-w-[208px] inline-flex items-center justify-center gap-2.5 h-[50px] px-5 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors whitespace-nowrap"
               >
-                <span>Visit Trust Center</span>
+                <span>Open Trust Hub</span>
                 <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-[#ff7114] text-[11px] transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
                   →
                 </span>
               </a>
               <a
-                href="mailto:security@zerodrift.com"
-                className="w-full max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium transition-colors"
+                href="mailto:security@ironwall.ai"
+                className="w-full max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium whitespace-nowrap transition-colors"
               >
-                Contact Security
+                Email Security
               </a>
             </div>
           </div>
@@ -165,16 +165,16 @@ export default function CompanySecurityPage() {
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Autonomous doesn&apos;t mean unaccountable.
+                Ship AI faster with security built in.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/#contact"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                href="/demo"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium whitespace-nowrap transition-colors"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>

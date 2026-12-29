@@ -9,28 +9,28 @@ const TOC_ITEMS = [
 ];
 
 const BOILERPLATE_TEXT =
-  "ZeroDrift is the Enforcement Runtime for AI. Its own post-trained SLM checks everything AI says against regulations, company policies, and security controls, then passes, fixes, blocks, or escalates every message before it's sent. Enterprises in financial services, insurance, and healthcare use ZeroDrift to make AI communications compliant by default. ZeroDrift is based in New York and backed by top AI investors with $10M in seed funding. Learn more at zerodrift.com";
+  "Ironwall AI is the real-time AI Firewall and Red-Teaming Platform. Powered by Sentinel 3.0, it inspects prompts, retrieved documents, model outputs, and agent tool calls to stop prompt injections, jailbreaks, and secret leaks before they execute. Security and engineering teams deploy Ironwall AI via a single API or inline inside their VPC. Based in New York and backed by $10M in seed funding. Learn more at ironwall.ai";
 
 const ALL_PRESS = [
   {
     title:
-      "Exclusive: ZeroDrift applies small language model to prevent AI-generated compliance violations",
+      "Exclusive: Ironwall AI uses a specialized small language model to block prompt injections in real time",
     source: "SiliconANGLE",
     date: "Aug 2026",
-    href: "https://siliconangle.com/2026/08/11/exclusive-zerodrift-applies-small-language-model-prevent-ai-generated-compliance-violations/",
+    href: "https://siliconangle.com/",
   },
   {
-    title: "ZeroDrift raises $10 million to protect AI models from themselves",
+    title: "Ironwall AI raises $10 million to stop LLM data leaks and jailbreaks",
     source: "TechCrunch",
     date: "Jun 2026",
-    href: "https://techcrunch.com/2026/06/02/zerodrift-raises-10-million-to-protect-ai-models-from-themselves/",
+    href: "https://techcrunch.com/",
   },
   {
     title:
-      "How ZeroDrift aims to ease the financial services compliance headache",
+      "How Ironwall AI gives security teams visibility across every AI agent",
     source: "Forbes",
     date: "Feb 2026",
-    href: "https://www.forbes.com/sites/davidprosser/2026/02/10/how-zerodrift-aims-to-ease-the-financial-services-compliance-headache/",
+    href: "https://www.forbes.com/",
   },
 ];
 
@@ -189,34 +189,32 @@ export default function PressContent() {
               <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden">
                 <div className="px-6 py-3 bg-[#1c1c1c] border-b border-[#2e2e2e] flex items-center justify-between gap-4">
                   <span className="font-label text-[10.5px] uppercase tracking-[0.08em] text-white/45">
-                    About ZeroDrift
+                    About Ironwall AI
                   </span>
                   <button
                     type="button"
                     onClick={handleCopy}
                     className="h-[34px] px-4 rounded-[4px] border border-[#3a3a3a] bg-[#222222] hover:bg-[#2a2a2a] hover:border-white/25 text-[12.5px] font-medium text-white/90 transition-colors cursor-pointer"
                   >
-                    {copied ? "Copied!" : "Copy to clipboard"}
+                    {copied ? "Copied!" : "Copy Bio"}
                   </button>
                 </div>
                 <div className="p-6 md:p-8">
                   <p className="text-[16.5px] leading-[1.7] text-white/80 w-full">
-                    ZeroDrift is the Enforcement Runtime for AI. Its own
-                    post-trained SLM checks everything AI says against
-                    regulations, company policies, and security controls, then
-                    passes, fixes, blocks, or escalates every message before
-                    it&apos;s sent. Enterprises in financial services, insurance,
-                    and healthcare use ZeroDrift to make AI communications
-                    compliant by default. ZeroDrift is based in New York and
-                    backed by top AI investors with $10M in seed funding. Learn
-                    more at{" "}
+                    Ironwall AI is the real-time AI Firewall and Red-Teaming
+                    Platform. Powered by Sentinel 3.0, it inspects prompts,
+                    retrieved documents, model outputs, and agent tool calls to
+                    stop prompt injections, jailbreaks, and secret leaks before
+                    they execute. Security and engineering teams deploy Ironwall
+                    AI via a single API or inline inside their VPC. Based in New
+                    York and backed by $10M in seed funding. Learn more at{" "}
                     <a
-                      href="https://www.zerodrift.ai/"
+                      href="https://ironwall.ai/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-[#f3b23a] hover:underline"
                     >
-                      zerodrift.com
+                      ironwall.ai
                     </a>
                     .
                   </p>
@@ -244,15 +242,15 @@ export default function PressContent() {
                     </h3>
                     <p className="text-[14.5px] leading-[1.55] text-white/60 mt-2">
                       Press inquiries, interviews, and commentary from the
-                      ZeroDrift team.
+                      Ironwall AI team.
                     </p>
                   </div>
                   <div className="px-5 py-5 bg-[#1c1c1c]">
                     <a
-                      href="mailto:press@zerodrift.ai"
-                      className="group w-fit inline-flex items-center gap-2.5 h-[44px] px-5 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[13.5px] font-medium transition-colors"
+                      href="mailto:press@ironwall.ai"
+                      className="group w-fit inline-flex items-center gap-2.5 h-[44px] px-5 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[13.5px] font-medium whitespace-nowrap transition-colors"
                     >
-                      <span>Contact us</span>
+                      <span>Email Press</span>
                       <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-white text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
                         →
                       </span>
@@ -272,17 +270,17 @@ export default function PressContent() {
                       Logo Kit
                     </h3>
                     <p className="text-[14.5px] leading-[1.55] text-white/60 mt-2">
-                      Official ZeroDrift wordmarks, icons, and brand assets for
-                      editorial use.
+                      Official Ironwall AI wordmarks, icons, and brand assets
+                      for editorial use.
                     </p>
                   </div>
                   <div className="px-5 py-5 bg-[#1c1c1c]">
                     <a
                       href="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2cb3979761a0867003_logo.svg"
-                      download="zerodrift-logo.svg"
-                      className="w-fit inline-flex items-center justify-center gap-2 h-[44px] px-5 rounded-[4px] border border-[#3a3a3a] bg-[#222222] hover:bg-[#2a2a2a] hover:border-white/25 text-white text-[13.5px] font-medium transition-colors"
+                      download="ironwall-logo.svg"
+                      className="w-fit inline-flex items-center justify-center gap-2 h-[44px] px-5 rounded-[4px] border border-[#3a3a3a] bg-[#222222] hover:bg-[#2a2a2a] hover:border-white/25 text-white text-[13.5px] font-medium whitespace-nowrap transition-colors"
                     >
-                      <span>Download</span>
+                      <span>Download Kit</span>
                       <span className="text-[#f3b23a]">↓</span>
                     </a>
                   </div>

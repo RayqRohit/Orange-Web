@@ -5,8 +5,8 @@ import articlesData from "@/data/articlesData.json";
 const article = (articlesData as Record<string, ResourceArticle>)["introducing-zerodrift-for-slack"];
 
 export const metadata: Metadata = {
-  title: "Introducing ZeroDrift for Slack | ZeroDrift Resources",
-  description: "Introducing ZeroDrift for Slack",
+  title: "Introducing Ironwall AI for Slack | Ironwall AI Blog",
+  description: "Introducing Ironwall AI for Slack",
 };
 
 export default function Page() {

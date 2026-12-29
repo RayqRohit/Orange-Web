@@ -21,9 +21,9 @@ const ARTICLES: Article[] = [
     category: "Product Launch",
     date: "December 17, 2026",
     readTime: "3 min",
-    title: "Introducing ZeroDrift for Microsoft 365",
+    title: "Introducing Ironwall AI for Microsoft 365",
     excerpt:
-      "One standard for everything your company writes, in every app it works in.",
+      "Block prompt injections and secret leaks across Copilot, Teams, and Outlook from a single security layer.",
     thumbnail:
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e3225721beaf9bed7f46_ZeroDrift%20for%20Google%20Workspace%20%c2%b7%20Thumbnail%202.jpg",
   },
@@ -32,9 +32,9 @@ const ARTICLES: Article[] = [
     category: "Product Launch",
     date: "December 17, 2026",
     readTime: "3 min",
-    title: "Introducing ZeroDrift for Google Workspace",
+    title: "Introducing Ironwall AI for Google Workspace",
     excerpt:
-      "Spell check for compliance, in the apps your team already works in.",
+      "Real-time PII redaction and prompt defense directly inside Gemini, Gmail, and Google Docs.",
     thumbnail:
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b214e0ea4a3b9332bd4be3f_ZeroDrift%20for%20Google%20Workspace%20%c2%b7%20Thumbnail%201.jpg",
   },
@@ -43,9 +43,9 @@ const ARTICLES: Article[] = [
     category: "Product Launch",
     date: "December 10, 2026",
     readTime: "3 min",
-    title: "Introducing ZeroDrift Audit",
+    title: "Introducing Ironwall AI Audit",
     excerpt:
-      "See how your company really communicates, and use what you learn to get better.",
+      "Continuously trace every prompt, RAG chunk, and tool call to spot shadow AI and hidden vulnerabilities.",
     thumbnail:
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b183943a545a193de2ebfed_ZeroDrift-Audit-Thumbnail.webp",
   },
@@ -54,9 +54,9 @@ const ARTICLES: Article[] = [
     category: "Product Launch",
     date: "December 3, 2026",
     readTime: "3 min",
-    title: "Introducing Anchor Redact",
+    title: "Introducing Sentinel Redact",
     excerpt:
-      "Remove personal and sensitive data from text before it reaches an AI model or leaves your company.",
+      "Strip API keys, tokens, SSNs, and sensitive customer records before they ever reach an external LLM.",
     thumbnail:
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b116a6203d73091fb9f8fe6_Anchor-Redact-Thumbnail.jpg",
   },
@@ -65,8 +65,8 @@ const ARTICLES: Article[] = [
     category: "Product Launch",
     date: "December 1, 2026",
     readTime: "3 min",
-    title: "Introducing ZeroDrift for Claude",
-    excerpt: "Your company's rules on everything Claude writes.",
+    title: "Introducing Ironwall AI for Claude",
+    excerpt: "Enforce your security rules and secret redaction on every Claude prompt and agent session.",
     thumbnail:
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b0edb5c5c1b08daf56f6c84_c0c4f0e4-628c-4196-b41a-416a53dfd969.png",
   },
@@ -75,8 +75,8 @@ const ARTICLES: Article[] = [
     category: "Product Launch",
     date: "December 1, 2026",
     readTime: "3 min",
-    title: "Introducing ZeroDrift for Slack",
-    excerpt: "Protection for your whole team, in the place they talk all day.",
+    title: "Introducing Ironwall AI for Slack",
+    excerpt: "Catch leaked keys, internal links, and risky prompts across every Slack bot and channel.",
     thumbnail:
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6aff175a8652c1375ba1bb32_Thumbnail-lightMode.png",
   },
@@ -85,9 +85,9 @@ const ARTICLES: Article[] = [
     category: "Product Launch",
     date: "November 29, 2026",
     readTime: "3 min",
-    title: "Introducing ZeroDrift for ChatGPT and Codex",
+    title: "Introducing Ironwall AI for ChatGPT and Codex",
     excerpt:
-      "Every team can now put ChatGPT and Codex to work, with your company's rules built in.",
+      "Let engineers ship with ChatGPT and Codex while blocking unsafe shell commands and secret leaks.",
     thumbnail:
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc742c27eccd79e7187480_Thumbnail-lightMode.png",
   },
@@ -96,9 +96,9 @@ const ARTICLES: Article[] = [
     category: "Product Launch",
     date: "November 18, 2026",
     readTime: "8 min",
-    title: "Why ZeroDrift Built a Specialized SLM for AI Enforcement",
+    title: "Why Ironwall AI Built a Specialized SLM for AI Security",
     excerpt:
-      "Anchor is ZeroDrift's small language model for compliance enforcement. Here's why we chose an SLM, and how post-training shapes the model.",
+      "Sentinel 3.0 is our dedicated small language model for prompt-injection defense. Here is why it runs 34x faster and catches 96.4% of attacks.",
     thumbnail: "/images/slm-cover.jpg",
   },
   {
@@ -106,9 +106,9 @@ const ARTICLES: Article[] = [
     category: "Product Launch",
     date: "November 18, 2026",
     readTime: "5 min",
-    title: "Introducing Guard for Agents",
+    title: "Introducing Firewall for Agents",
     excerpt:
-      "Guard puts your policies in the path of every AI agent. A production Validation API, a full OpenAPI spec, and MCP connectors. Live today.",
+      "Put Ironwall AI directly in front of autonomous agents with our low-latency Inspect API, OpenAPI spec, and MCP guardrails.",
     thumbnail:
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a98461299d7e9b7a60b0ee5_zerodrift-blog-guard-final2_opt.jpg",
   },
@@ -117,9 +117,9 @@ const ARTICLES: Article[] = [
     category: "Product Launch",
     date: "September 3, 2026",
     readTime: "8 min",
-    title: "Introducing Command: ZeroDrift's console for AI compliance.",
+    title: "Introducing Dashboard: Ironwall AI's console for live AI security.",
     excerpt:
-      "Command is the console where compliance teams enforce and tune the runtime to their standards. Every decision explained, every check in milliseconds.",
+      "Monitor blocked injections, tune custom rules, and inspect full request traces in milliseconds from one console.",
     thumbnail:
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a797f623e97bb5bd4eb2cd1_fb920e8754948c4c8db24384fd7b1d5e35e4c393.png",
   },
@@ -129,9 +129,9 @@ const ARTICLES: Article[] = [
     date: "August 11, 2026",
     readTime: "5 min",
     title:
-      "Four certifications sound like paperwork. What they actually buy you is trust you don't have to take on faith.",
+      "Four security certifications earned in a single audit cycle - zero exceptions.",
     excerpt:
-      "SOC 2 Type II, ISO 27001, HIPAA, and GDPR — earned in a single run, with zero non-conformities and zero exceptions.",
+      "SOC 2 Type II, ISO 27001, HIPAA, and GDPR - verified end to end for zero-retention AI security.",
     thumbnail:
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a7ad04d4c4c59e9c5248759_Visual_GFX.png",
   },
@@ -205,7 +205,7 @@ export default function ResourcesContent() {
                 href={`/resources/${featured.slug}`}
                 className="group inline-flex items-center gap-3 h-[48px] px-6 rounded-[6px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14.5px] font-medium transition-colors"
               >
-                <span>Read more</span>
+                <span>Read Article</span>
                 <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-white text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>
@@ -218,13 +218,13 @@ export default function ResourcesContent() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {[
             {
-              title: "The AI Enforcement Glossary",
-              desc: "The terms behind the Enforcement Runtime, and what they mean.",
+              title: "The AI Security Glossary",
+              desc: "Key concepts behind runtime firewalls, red-teaming, and prompt defense.",
               href: "/glossary/ai-enforcement-glossary",
             },
             {
-              title: "Regulatory Library",
-              desc: "13 rulepacks, built and maintained by ZeroDrift. Activate one in Policy.",
+              title: "Threat Library",
+              desc: "13 OWASP & DLP detection packs maintained by Ironwall AI. Enable in Rules.",
               href: "/regulatory-library/overview",
             },
           ].map((card) => (
@@ -370,8 +370,8 @@ export default function ResourcesContent() {
                   // Newsletter
                 </div>
                 <h2 className="font-heading text-[30px] sm:text-[36px] leading-[1.1] text-white font-normal">
-                  Regulatory changes, enforcement patterns, and what we&apos;re
-                  shipping. No filler.
+                  New LLM attack vectors, firewall benchmarks, and release
+                  notes. Zero fluff.
                 </h2>
               </div>
 
@@ -390,14 +390,14 @@ export default function ResourcesContent() {
                       required
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      placeholder="Work Email"
+                      placeholder="Your work email"
                       className="flex-1 h-[48px] px-4 rounded-[5px] border border-white/[0.12] bg-[#121212] text-[14px] text-white placeholder:text-white/35 focus:outline-none focus:border-[#f3b23a]/50"
                     />
                     <button
                       type="submit"
-                      className="h-[48px] px-6 rounded-[5px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors shrink-0 cursor-pointer"
+                      className="h-[48px] px-6 rounded-[5px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors shrink-0 cursor-pointer whitespace-nowrap"
                     >
-                      Subscribe
+                      Join List
                     </button>
                   </form>
                 )}

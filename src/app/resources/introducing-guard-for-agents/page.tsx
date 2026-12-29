@@ -5,8 +5,8 @@ import articlesData from "@/data/articlesData.json";
 const article = (articlesData as Record<string, ResourceArticle>)["introducing-guard-for-agents"];
 
 export const metadata: Metadata = {
-  title: "Introducing Guard for Agents | ZeroDrift Resources",
-  description: "Introducing Guard for Agents",
+  title: "Introducing Firewall for Agents | Ironwall AI Blog",
+  description: "Introducing Firewall for Agents",
 };
 
 export default function Page() {

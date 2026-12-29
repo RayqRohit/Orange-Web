@@ -11,32 +11,32 @@ const TOC_ITEMS = [
 const PILLARS = [
   {
     code: "//A",
-    title: "Data Protection",
-    desc: "Encryption, isolation, and privacy controls designed to protect customer data across regulated workflows.",
+    title: "Zero Data Retention",
+    desc: "Raw prompts, secrets, and retrieved documents are inspected in memory and never stored or used for training.",
   },
   {
     code: "//B",
     title: "Access Control",
-    desc: "Identity, permissions, and enterprise access management across teams, environments, and integrations.",
+    desc: "SSO/SAML, granular RBAC, and scoped API keys across engineering teams, environments, and model gateways.",
   },
   {
     code: "//C",
     title: "Infrastructure Security",
-    desc: "Secure cloud infrastructure with monitoring, logging, and operational controls.",
+    desc: "Hardened Kubernetes and VPC deployment options with TLS 1.3, BYOK encryption, and immutable security logs.",
   },
   {
     code: "//D",
-    title: "Compliance Operations",
-    desc: "Continuous review, documentation, and audit readiness aligned to SOC 2, ISO 27001, GDPR, and HIPAA.",
+    title: "Independent Audits",
+    desc: "Continuous pen-testing, vulnerability scanning, and compliance readiness aligned to SOC 2, ISO 27001, GDPR, and HIPAA.",
   },
 ];
 
 const TRUST_ITEMS = [
-  "Compliance reports (SOC 2, ISO 27001)",
-  "Security policies",
-  "Privacy documentation",
-  "Vendor questionnaires",
-  "Supporting security materials",
+  "Audit reports (SOC 2 Type II, ISO 27001)",
+  "Zero-retention data architecture",
+  "Encryption and BYOK whitepaper",
+  "Security questionnaires (CAIQ, SIG)",
+  "Pen-test summaries and SLAs",
 ];
 
 export default function CompanySecurityContent() {
@@ -138,11 +138,11 @@ export default function CompanySecurityContent() {
               Security Pillars
             </div>
             <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
-              Security controls for enterprise deployment.
+              Security controls for production AI.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[680px] mb-10">
-              ZeroDrift&apos;s security program is built to support enterprise AI
-              deployment, vendor review, and regulated customer requirements.
+              Ironwall AI&apos;s architecture is built from the ground up to
+              pass strict AppSec, CISO, and enterprise vendor reviews.
             </p>
 
             <div className="p-[8px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
@@ -181,12 +181,12 @@ export default function CompanySecurityContent() {
               Trust Center
             </div>
             <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
-              Review ZeroDrift&apos;s security posture.
+              Inspect Ironwall AI&apos;s security posture.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[680px] mb-10">
-              Security, legal, and procurement teams can access compliance
-              reports, policies, and supporting documentation through the
-              ZeroDrift Trust Center.
+              Security, legal, and procurement teams can request audit reports,
+              architecture docs, and pen-test summaries directly from the
+              Ironwall Trust Hub.
             </p>
 
             <div className="p-[8px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
@@ -208,7 +208,7 @@ export default function CompanySecurityContent() {
                       className="w-[16px] h-[16px] object-contain shrink-0"
                     />
                     <h3 className="font-heading text-[24px] text-white font-normal">
-                      ZeroDrift Trust Center
+                      Ironwall Trust Hub
                     </h3>
                   </div>
                   <div className="h-[14px] w-full border-b border-[#2e2e2e] bg-[#191919]" />
@@ -225,10 +225,10 @@ export default function CompanySecurityContent() {
                   </div>
                   <div className="p-6 border-t border-[#2e2e2e]">
                     <Link
-                      href="/#contact"
-                      className="group inline-flex items-center gap-3 h-[46px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors"
+                      href="/demo"
+                      className="group inline-flex items-center gap-3 h-[46px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium whitespace-nowrap transition-colors"
                     >
-                      <span>Get a Demo</span>
+                      <span>Request Docs</span>
                       <span className="transition-transform group-hover:translate-x-0.5">
                         →
                       </span>

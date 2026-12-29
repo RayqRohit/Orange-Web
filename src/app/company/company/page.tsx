@@ -5,9 +5,9 @@ import CompanyContent from "@/components/CompanyContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Company | ZeroDrift",
+  title: "About | Ironwall AI",
   description:
-    "We are building the Enforcement Runtime for AI. Meet the team, investors, and open roles in New York.",
+    "We are building the AI Firewall & Red-Teaming Platform. Meet the team, investors, and open roles in New York.",
 };
 
 export default function CompanyPage() {
@@ -49,19 +49,19 @@ export default function CompanyPage() {
               <div className="w-full rounded-[10px] border border-white/[0.12] bg-[#161616]/85 backdrop-blur-md p-6 flex flex-col justify-between gap-6">
                 <div>
                   <div className="font-label text-[10px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
-                    // ZeroDrift
+                    // Ironwall AI
                   </div>
                   <div className="font-heading text-[26px] leading-[1.15] text-white font-normal mb-5">
-                    Enforcement before delivery.
+                    Security before execution.
                   </div>
                   <div className="space-y-3 border-t border-white/[0.08] pt-5 font-label text-[12px]">
                     <div className="flex items-start gap-2.5 text-white/80">
                       <span className="text-[#f3b23a]">→</span>
-                      <span>Enforcement before delivery.</span>
+                      <span>Security before execution.</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-white/80">
                       <span className="text-[#f3b23a]">→</span>
-                      <span>Trust at enterprise scale.</span>
+                      <span>Defense at production scale.</span>
                     </div>
                   </div>
                 </div>
@@ -91,12 +91,12 @@ export default function CompanyPage() {
             {/* Row 3 Right: Eyebrow + H1 Title */}
             <div className="lg:col-span-3 px-6 md:px-10 py-10 lg:py-14 flex flex-col justify-center border-b border-white/[0.08]">
               <div className="font-label text-[11px] font-medium uppercase tracking-[0.08em] text-[#ff7114] mb-3">
-                Company
+                About
               </div>
               <h1 className="font-heading text-[46px] sm:text-[60px] md:text-[72px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[820px]">
                 We are building the
                 <br />
-                Enforcement Runtime for AI.
+                Firewall for Modern AI.
               </h1>
             </div>
 
@@ -106,10 +106,9 @@ export default function CompanyPage() {
             {/* Row 5 Middle: Description */}
             <div className="px-6 md:px-10 py-8 lg:py-10 flex items-center">
               <p className="text-[16px] leading-[1.6] text-white/70 max-w-[540px]">
-                AI is becoming the voice of every regulated enterprise.
-                ZeroDrift is the enforcement runtime that decides what AI says
-                before it reaches customers, employees, regulators, and the
-                public.
+                AI models and agents now touch sensitive data, internal tools,
+                and live customers. Ironwall AI inspects every prompt, document,
+                and tool call before an attack or leak can happen.
               </p>
             </div>
 
@@ -119,19 +118,19 @@ export default function CompanyPage() {
             {/* Row 5 Right: CTA Buttons */}
             <div className="px-6 pb-10 lg:px-6 lg:py-10 flex flex-col items-start lg:items-center justify-center gap-3">
               <Link
-                href="/#contact"
-                className="group w-full max-w-[200px] inline-flex items-center justify-center gap-3 h-[50px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14.5px] font-medium transition-colors"
+                href="/demo"
+                className="group w-full max-w-[200px] inline-flex items-center justify-center gap-3 h-[50px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14.5px] font-medium whitespace-nowrap transition-colors"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-[#ff7114] text-[11px] transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>
               </Link>
               <a
                 href="#open-roles"
-                className="w-full max-w-[200px] inline-flex items-center justify-center h-[44px] px-6 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium transition-colors"
+                className="w-full max-w-[200px] inline-flex items-center justify-center h-[44px] px-6 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium whitespace-nowrap transition-colors"
               >
-                View Open Roles
+                See Open Roles
               </a>
             </div>
           </div>
@@ -154,9 +153,9 @@ export default function CompanyPage() {
                   →
                 </span>
                 <div className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal">
-                  Enforcement
+                  Security
                   <br />
-                  before delivery.
+                  before execution.
                 </div>
               </div>
 
@@ -167,7 +166,7 @@ export default function CompanyPage() {
                   →
                 </span>
                 <div className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal">
-                  Trust at enterprise scale.
+                  Defense at production scale.
                 </div>
               </div>
             </div>
@@ -182,7 +181,7 @@ export default function CompanyPage() {
                     className="w-[16px] h-[16px] object-contain shrink-0"
                   />
                   <span className="font-label text-[13.5px] font-medium text-white/85">
-                    ZeroDrift
+                    Ironwall AI
                   </span>
                 </div>
 
@@ -242,16 +241,16 @@ export default function CompanyPage() {
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Autonomous doesn&apos;t mean unaccountable.
+                Ship AI faster with security built in.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/#contact"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                href="/demo"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium whitespace-nowrap transition-colors"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>

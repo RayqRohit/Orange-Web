@@ -100,7 +100,7 @@ export default function ResourceArticlePage({
             href="/resources"
             className="inline-block font-label text-[11px] font-medium uppercase tracking-[0.06em] text-[#ff7114] hover:text-[#ff8e42] transition-colors"
           >
-            Resources
+            Blog
           </Link>
           <h1 className="font-heading text-[44px] sm:text-[58px] md:text-[68px] leading-[1.03] tracking-[-0.025em] text-white font-normal max-w-[920px]">
             {article.title}
@@ -309,7 +309,7 @@ export default function ResourceArticlePage({
               className="group inline-flex items-center gap-2.5 h-[44px] px-5 rounded-[4px] border border-[#3a3a3a] bg-[#1c1c1c] hover:bg-[#262626] text-white text-[13.5px] font-medium transition-colors"
             >
               <span className="text-[#f3b23a]">←</span>
-              <span>All Resources</span>
+              <span>Back to Blog</span>
             </Link>
           </div>
         </div>
@@ -335,16 +335,16 @@ export default function ResourceArticlePage({
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Autonomous doesn&apos;t mean unaccountable.
+                Ship AI faster with security built in.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
                 href="/demo"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium whitespace-nowrap transition-colors"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>

@@ -120,7 +120,7 @@ export default function GlossaryArticlePage({
                     // Reference Guide
                   </div>
                   <div className="font-heading text-[26px] leading-[1.15] text-white font-normal mb-5">
-                    Every concept behind AI enforcement.
+                    Every concept behind AI security.
                   </div>
                   <div className="space-y-3 border-t border-white/[0.08] pt-5 font-label text-[12px]">
                     {tocItems.map((item) => (
@@ -141,7 +141,7 @@ export default function GlossaryArticlePage({
                     Categories
                   </span>
                   <div className="flex flex-wrap items-center gap-2 font-label text-[10.5px] text-white/80">
-                    {["ZeroDrift", "Regulations", "AI Runtime"].map((badge) => (
+                    {["Ironwall AI", "Threats", "AI Firewall"].map((badge) => (
                       <span
                         key={badge}
                         className="px-2.5 py-1 rounded-[4px] border border-white/[0.1] bg-white/[0.04]"
@@ -188,7 +188,7 @@ export default function GlossaryArticlePage({
             <div className="px-6 md:px-10 py-8 lg:py-10 flex items-center">
               <p className="text-[16px] leading-[1.6] text-white/70 max-w-[540px]">
                 {data.heroSubtitle ||
-                  "The terms behind the Enforcement Runtime, and what they mean."}
+                  "Clear definitions behind prompt-injection defense, red-teaming, and the Ironwall AI firewall runtime."}
               </p>
             </div>
 
@@ -201,16 +201,16 @@ export default function GlossaryArticlePage({
                 href="/demo"
                 className="group w-full max-w-[208px] inline-flex items-center justify-center gap-2.5 h-[50px] px-5 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors whitespace-nowrap"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-[#ff7114] text-[11px] transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
                   →
                 </span>
               </Link>
               <Link
                 href="/resources"
-                className="w-full max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium transition-colors"
+                className="w-full max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium whitespace-nowrap transition-colors"
               >
-                View Resources
+                Read Blog
               </Link>
             </div>
           </div>
@@ -576,13 +576,13 @@ export default function GlossaryArticlePage({
         {/* Full-width Learn more strip */}
         <div className="max-w-[1380px] mx-auto pt-24 md:pt-32 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-center">
           <span className="font-heading text-[18px] text-white/40 font-normal">
-            Learn more:
+            Explore more:
           </span>
           <Link
             href="/platform/overview"
             className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
           >
-            <span>Platform Overview</span>
+            <span>Product Overview</span>
             <span className="w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
               →
             </span>
@@ -591,7 +591,7 @@ export default function GlossaryArticlePage({
             href="/model/anchor"
             className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
           >
-            <span>Anchor</span>
+            <span>Sentinel 3.0</span>
             <span className="w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
               →
             </span>
@@ -600,7 +600,7 @@ export default function GlossaryArticlePage({
             href="/platform/guard"
             className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
           >
-            <span>Guard</span>
+            <span>Firewall</span>
             <span className="w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
               →
             </span>
@@ -628,16 +628,16 @@ export default function GlossaryArticlePage({
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                The Enforcement Runtime for AI.
+                Runtime security for modern AI.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
                 href="/demo"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium whitespace-nowrap transition-colors"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>

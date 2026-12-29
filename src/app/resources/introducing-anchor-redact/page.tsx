@@ -5,8 +5,8 @@ import articlesData from "@/data/articlesData.json";
 const article = (articlesData as Record<string, ResourceArticle>)["introducing-anchor-redact"];
 
 export const metadata: Metadata = {
-  title: "Introducing Anchor Redact | ZeroDrift Resources",
-  description: "Introducing Anchor Redact",
+  title: "Introducing Sentinel Redact | Ironwall AI Blog",
+  description: "Introducing Sentinel Redact",
 };
 
 export default function Page() {
