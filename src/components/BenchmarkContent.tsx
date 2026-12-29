@@ -1038,23 +1038,20 @@ export default function BenchmarkContent() {
                 return (
                   <div
                     key={m.name}
-                    className={`rounded-[8px] border p-7 md:p-8 flex flex-col justify-between ${
-                      isFlagship
+                    className={`rounded-[8px] border p-7 md:p-8 flex flex-col justify-between ${isFlagship
                         ? "border-[#ff7114]/45 bg-gradient-to-b from-[#2b2015]/80 to-[#1a1a1a]/65"
                         : "border-white/[0.08] bg-[#1a1a1a]/45"
-                    }`}
+                      }`}
                   >
                     <div className="flex flex-col flex-1">
                       <div className="flex items-center gap-2 mb-5">
                         <span
-                          className={`w-[6px] h-[6px] rounded-[1px] ${
-                            isFlagship ? "bg-[#ff7114]" : "bg-white/30"
-                          }`}
+                          className={`w-[6px] h-[6px] rounded-[1px] ${isFlagship ? "bg-[#ff7114]" : "bg-white/30"
+                            }`}
                         />
                         <span
-                          className={`font-label text-[10.5px] uppercase tracking-[0.08em] ${
-                            isFlagship ? "text-white/90" : "text-white/60"
-                          }`}
+                          className={`font-label text-[10.5px] uppercase tracking-[0.08em] ${isFlagship ? "text-white/90" : "text-white/60"
+                            }`}
                         >
                           {m.badge}
                         </span>
