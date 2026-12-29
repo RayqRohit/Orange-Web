@@ -5,7 +5,7 @@ import PolicyContent from "@/components/PolicyContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Rules - Security Policies & Detection Packs | Ironwall AI",
+  title: "Rules | Product",
   description:
     "Enable pre-built rule packs for OWASP LLM Top 10, NIST AI RMF, and secret scanning. Add custom company rules on top and enforce them on every model call.",
 };

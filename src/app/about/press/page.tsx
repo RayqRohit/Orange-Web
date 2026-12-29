@@ -5,7 +5,7 @@ import PressContent from "@/components/PressContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Press | Ironwall AI",
+  title: "Press",
   description:
     "Ironwall AI in the press. Featured coverage from TechCrunch, Forbes, and SiliconANGLE, boilerplate, and brand kit.",
 };

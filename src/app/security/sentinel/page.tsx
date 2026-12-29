@@ -6,7 +6,7 @@ import { FooterSection } from "@/components/DevXTrustFooter";
 import { ZeroDriftLogo } from "@/components/Icons";
 
 export const metadata: Metadata = {
-  title: "Sentinel 3.0: The AI Security Model | Ironwall AI",
+  title: "Sentinel AI | Security",
   description:
     "Sentinel 3.0 is a specialized small language model trained on live AI attacks. It detects prompt injections, jailbreaks, and secret leaks in milliseconds for $0.002 per scan.",
 };

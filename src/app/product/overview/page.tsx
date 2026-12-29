@@ -7,7 +7,7 @@ import { FooterSection } from "@/components/DevXTrustFooter";
 import { ZeroDriftLogo } from "@/components/Icons";
 
 export const metadata: Metadata = {
-  title: "Product Overview | Ironwall AI",
+  title: "Overview | Product",
   description:
     "Ironwall AI is the real-time AI firewall and red-teaming platform. One inline layer across every LLM, agent, and tool call returning Allow, Redact, Block, or Quarantine.",
 };

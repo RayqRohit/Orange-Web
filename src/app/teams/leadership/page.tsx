@@ -5,7 +5,7 @@ import AiLeadershipContent from "@/components/AiLeadershipContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "For Leadership & CISOs | Ironwall AI",
+  title: "Leadership | Teams",
   description:
     "Unified visibility across every LLM, copilot, and autonomous agent running in your organization.",
 };

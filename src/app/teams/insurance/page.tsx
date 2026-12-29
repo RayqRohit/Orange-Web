@@ -6,7 +6,7 @@ import { FooterSection } from "@/components/DevXTrustFooter";
 import { ZeroDriftMark } from "@/components/Icons";
 
 export const metadata: Metadata = {
-  title: "AI Firewall for Insurance Teams | Ironwall AI",
+  title: "Insurance | Teams",
   description:
     "Protect claims bots, underwriting copilots, and policyholder chats from prompt injection, social engineering, and PII leakage.",
 };

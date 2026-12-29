@@ -4,7 +4,7 @@ import DemoForm from "@/components/DemoForm";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Get Access | Ironwall AI",
+  title: "Get Access",
   description:
     "Tell us about your AI stack and pick a time. We walk you through Ironwall AI, connect your first model in minutes, and your first 30 days are free.",
 };

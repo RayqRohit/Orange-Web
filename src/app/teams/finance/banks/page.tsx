@@ -4,7 +4,7 @@ import FinancialServicesSubpage, {
 } from "@/components/FinancialServicesSubpage";
 
 export const metadata: Metadata = {
-  title: "Banks | Ironwall AI",
+  title: "Banks | Finance",
   description:
     "AI firewall and secret redaction for banking teams. Stop prompt injections, account-data leaks, and risky agent actions in milliseconds.",
 };

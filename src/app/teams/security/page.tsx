@@ -6,7 +6,7 @@ import { FooterSection } from "@/components/DevXTrustFooter";
 import { ZeroDriftMark } from "@/components/Icons";
 
 export const metadata: Metadata = {
-  title: "For Security & AppSec Teams | Ironwall AI",
+  title: "Security | Teams",
   description:
     "Stop prompt injections, jailbreaks, and secret exfiltration across every LLM and agent in production in 14 ms inline.",
 };

@@ -12,7 +12,7 @@ const OVERVIEW_TOC = [
 ];
 
 export const metadata: Metadata = {
-  title: "Threat Library | Ironwall AI",
+  title: "Threat Library",
   description:
     "13 OWASP, DLP, and agent-security detection packs built and maintained by Ironwall AI. Enable them in Rules to stop attacks live.",
 };

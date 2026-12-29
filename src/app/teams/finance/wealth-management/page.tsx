@@ -4,7 +4,7 @@ import FinancialServicesSubpage, {
 } from "@/components/FinancialServicesSubpage";
 
 export const metadata: Metadata = {
-  title: "Wealth Management | Ironwall AI",
+  title: "Wealth Management | Finance",
   description:
     "Protect client PII, advisor copilots, and portfolio portals from prompt injections and accidental secret leaks.",
 };

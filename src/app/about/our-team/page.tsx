@@ -5,7 +5,7 @@ import CompanyContent from "@/components/CompanyContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "About | Ironwall AI",
+  title: "Our Team",
   description:
     "We are building the AI Firewall & Red-Teaming Platform. Meet the team, investors, and open roles in New York.",
 };

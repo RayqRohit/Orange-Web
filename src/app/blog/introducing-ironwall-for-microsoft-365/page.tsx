@@ -5,7 +5,7 @@ import articlesData from "@/data/articlesData.json";
 const article = (articlesData as Record<string, ResourceArticle>)["introducing-ironwall-for-microsoft-365"];
 
 export const metadata: Metadata = {
-  title: "Introducing Ironwall AI for Microsoft 365 | Ironwall AI Blog",
+  title: "Microsoft 365 | Blog",
   description: "Introducing Ironwall AI for Microsoft 365",
 };
 

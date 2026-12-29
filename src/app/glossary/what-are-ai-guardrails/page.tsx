@@ -4,7 +4,7 @@ import GlossaryArticlePage, {
 } from "@/components/GlossaryArticlePage";
 
 export const metadata: Metadata = {
-  title: "What Are AI Guardrails? | Ironwall AI",
+  title: "AI Guardrails | Glossary",
   description:
     "AI guardrails are runtime filters and checks wrapped around model inputs and outputs to reduce unsafe content, prompt attacks, and data leaks.",
 };

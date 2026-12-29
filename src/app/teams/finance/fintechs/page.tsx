@@ -4,7 +4,7 @@ import FinancialServicesSubpage, {
 } from "@/components/FinancialServicesSubpage";
 
 export const metadata: Metadata = {
-  title: "Fintechs | Ironwall AI",
+  title: "Fintechs | Finance",
   description:
     "Ship secure LLM features and autonomous agents faster with one low-latency firewall API and automated red-teaming.",
 };

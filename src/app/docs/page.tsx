@@ -5,7 +5,7 @@ import DevelopersContent from "@/components/DevelopersContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Docs & API Hub | Ironwall AI",
+  title: "Docs",
   description:
     "Drop prompt-injection defense, secret redaction, and agent sandboxing into any LLM stack with one API call.",
 };

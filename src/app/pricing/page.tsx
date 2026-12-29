@@ -5,7 +5,7 @@ import PricingContent from "@/components/PricingContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Pricing | Ironwall AI",
+  title: "Pricing",
   description:
     "Choose a plan by monthly or annual scan volume. Every plan starts with a free 30-day trial and includes all AI surfaces and OWASP detection packs.",
 };

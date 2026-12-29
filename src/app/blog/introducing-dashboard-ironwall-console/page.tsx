@@ -5,7 +5,7 @@ import articlesData from "@/data/articlesData.json";
 const article = (articlesData as Record<string, ResourceArticle>)["introducing-dashboard-ironwall-console"];
 
 export const metadata: Metadata = {
-  title: "Introducing Dashboard: Ironwall AI's console for AI compliance. | Ironwall AI Blog",
+  title: "Dashboard Launch | Blog",
   description: "Introducing Dashboard: Ironwall AI's console for AI security.",
 };
 

@@ -4,7 +4,7 @@ import RegulatoryAreaPage, {
 } from "@/components/RegulatoryAreaPage";
 
 export const metadata: Metadata = {
-  title: "Agent Tool Abuse & Sandboxing | Ironwall AI",
+  title: "Agent Tool Abuse | Threats",
   description:
     "Verify every autonomous agent tool call, MCP parameter, SQL query, and shell command before execution.",
 };

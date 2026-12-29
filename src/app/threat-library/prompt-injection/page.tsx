@@ -4,7 +4,7 @@ import RegulatoryAreaPage, {
 } from "@/components/RegulatoryAreaPage";
 
 export const metadata: Metadata = {
-  title: "OWASP LLM01: Prompt Injection Defense | Ironwall AI",
+  title: "Prompt Injection | Threats",
   description:
     "Direct overrides, multi-turn jailbreaks, and hidden instructions. One security verdict on every prompt before it hits your model.",
 };

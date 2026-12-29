@@ -5,7 +5,7 @@ import ComplianceContent from "@/components/ComplianceContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "For Red Teams & Offensive AI | Ironwall AI",
+  title: "Red Teams | Teams",
   description:
     "Automated adversarial testing across 40+ prompt injection, jailbreak, and secret leak families before every deploy.",
 };

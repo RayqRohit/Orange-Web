@@ -4,7 +4,7 @@ import GlossaryArticlePage, {
 } from "@/components/GlossaryArticlePage";
 
 export const metadata: Metadata = {
-  title: "What is AI Red-Teaming? | Ironwall AI",
+  title: "AI Red Teaming | Glossary",
   description:
     "Automated AI red-teaming continuously probes LLMs, RAG pipelines, and agents with adversarial attacks to catch vulnerabilities before attackers do.",
 };

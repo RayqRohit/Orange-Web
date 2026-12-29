@@ -5,7 +5,7 @@ import SolutionsContent from "@/components/SolutionsContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Teams & Use Cases | Ironwall AI",
+  title: "Teams",
   description:
     "AI firewall and red-teaming built for every team shipping LLMs. Pick your industry, role, or runtime surface - every path runs on Sentinel 3.0.",
 };

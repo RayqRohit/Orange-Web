@@ -4,7 +4,7 @@ import RegulatoryAreaPage, {
 } from "@/components/RegulatoryAreaPage";
 
 export const metadata: Metadata = {
-  title: "Secret & PII Redaction (DLP) | Ironwall AI",
+  title: "DLP & Secrets | Threats",
   description:
     "Strip API keys, tokens, SSNs, and sensitive customer records before they leave your environment or reach an external LLM.",
 };

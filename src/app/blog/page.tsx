@@ -5,7 +5,7 @@ import ResourcesContent from "@/components/ResourcesContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Blog & Resources | Ironwall AI",
+  title: "Blog",
   description:
     "The Ironwall AI security blog and research hub. Product launches, prompt-injection defense guides, red-team research, and engineering deep-dives.",
 };

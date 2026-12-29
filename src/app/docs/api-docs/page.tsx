@@ -5,7 +5,7 @@ import ApiReferenceContent from "@/components/ApiReferenceContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "API Docs | Ironwall AI Firewall Reference",
+  title: "API Docs | Docs",
   description:
     "Every endpoint, auth header, prompt inspection route, redaction route, rule API, response schema, and error code.",
 };

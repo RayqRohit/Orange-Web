@@ -4,7 +4,7 @@ import GlossaryArticlePage, {
 } from "@/components/GlossaryArticlePage";
 
 export const metadata: Metadata = {
-  title: "What is an AI Firewall Runtime? | Ironwall AI",
+  title: "AI Firewall Runtime | Glossary",
   description:
     "An AI firewall runtime sits inline between your applications and LLMs to block prompt injections, redact secrets, and govern tool calls before execution.",
 };

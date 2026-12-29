@@ -6,7 +6,7 @@ import EngineeringHeroVisual from "@/components/EngineeringHeroVisual";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "For Engineers & Platform Teams | Ironwall AI",
+  title: "Engineers | Teams",
   description:
     "Drop an inline AI firewall in front of OpenAI, Anthropic, or Gemini with one base URL swap. Sub-20ms VPC latency.",
 };

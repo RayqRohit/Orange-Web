@@ -3,7 +3,10 @@ import "./globals.css";
 import ScrollIndicator from "@/components/ScrollIndicator";
 
 export const metadata: Metadata = {
-  title: "Ironwall AI | The AI Firewall & Red-Teaming Platform",
+  title: {
+    default: "Ironwall AI | AI Security",
+    template: "%s | Ironwall AI",
+  },
   description:
     "Ironwall AI inspects every prompt, tool call, and LLM output in real time - blocking prompt injections, data leaks, and jailbreaks before they reach production.",
   icons: {
@@ -11,7 +14,7 @@ export const metadata: Metadata = {
     apple: "/assets/favicon.jpg",
   },
   openGraph: {
-    title: "Ironwall AI | The AI Firewall & Red-Teaming Platform",
+    title: "Ironwall AI | AI Security",
     description:
       "Ironwall AI inspects every prompt, tool call, and LLM output in real time - blocking prompt injections, data leaks, and jailbreaks before they reach production.",
     type: "website",

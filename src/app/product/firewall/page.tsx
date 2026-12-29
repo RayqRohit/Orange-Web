@@ -6,7 +6,7 @@ import GuardContent from "@/components/GuardContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Firewall - Live Defense for AI Agents | Ironwall AI",
+  title: "Firewall | Product",
   description:
     "Put Ironwall AI in front of any LLM or autonomous agent with one API call. Every prompt and tool call is scanned and protected in real time.",
 };

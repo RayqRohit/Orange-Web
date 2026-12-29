@@ -6,7 +6,7 @@ import CommandContent from "@/components/CommandContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Dashboard - Live AI Threat Monitoring | Ironwall AI",
+  title: "Dashboard | Product",
   description:
     "Dashboard is your live security hub: track every blocked injection, redacted secret, alert, and audit trace across all AI models and agents.",
 };

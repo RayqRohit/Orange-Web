@@ -4,7 +4,7 @@ import SignInCard from "@/components/SignInCard";
 import { ZeroDriftLogo } from "@/components/Icons";
 
 export const metadata: Metadata = {
-  title: "Log In | Ironwall AI",
+  title: "Log In",
   description:
     "Log in to the Ironwall AI console to configure firewall rules, inspect live alerts, and manage red-team scans.",
 };

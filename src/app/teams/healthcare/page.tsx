@@ -6,7 +6,7 @@ import { FooterSection } from "@/components/DevXTrustFooter";
 import { ZeroDriftMark } from "@/components/Icons";
 
 export const metadata: Metadata = {
-  title: "AI Firewall for Healthcare & Clinical AI | Ironwall AI",
+  title: "Healthcare | Teams",
   description:
     "Prevent PHI exfiltration, prompt injections, and unsafe autonomous tool calls across clinical copilots and patient portals.",
 };

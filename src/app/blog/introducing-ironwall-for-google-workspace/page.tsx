@@ -5,7 +5,7 @@ import articlesData from "@/data/articlesData.json";
 const article = (articlesData as Record<string, ResourceArticle>)["introducing-ironwall-for-google-workspace"];
 
 export const metadata: Metadata = {
-  title: "Introducing Ironwall AI for Google Workspace | Ironwall AI Blog",
+  title: "Google Workspace | Blog",
   description: "Introducing Ironwall AI for Google Workspace",
 };
 

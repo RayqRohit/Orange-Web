@@ -5,7 +5,7 @@ import articlesData from "@/data/articlesData.json";
 const article = (articlesData as Record<string, ResourceArticle>)["introducing-ironwall-for-slack"];
 
 export const metadata: Metadata = {
-  title: "Introducing Ironwall AI for Slack | Ironwall AI Blog",
+  title: "Slack Integration | Blog",
   description: "Introducing Ironwall AI for Slack",
 };
 

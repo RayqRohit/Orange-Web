@@ -6,7 +6,7 @@ import AnchorStreamCanvas from "@/components/AnchorStreamCanvas";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Sentinel 3.0 Red-Team Benchmark Report | Ironwall AI",
+  title: "Benchmarks | Security",
   description:
     "Sentinel 3.0 blocked more prompt injections and jailbreaks than seven frontier models on the Ironwall Red-Team Suite: 96.4% catch rate, up to 34x faster, and 12x cheaper.",
 };

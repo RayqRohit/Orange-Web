@@ -6,7 +6,7 @@ import { FooterSection } from "@/components/DevXTrustFooter";
 import { ZeroDriftMark } from "@/components/Icons";
 
 export const metadata: Metadata = {
-  title: "AI Agent Sandboxing & Guardrails | Ironwall AI",
+  title: "AI Agents | Teams",
   description:
     "Keep autonomous agents and copilots inside safe limits. Inspect tool calls, block injections, and isolate sessions live.",
 };

@@ -4,7 +4,7 @@ import GlossaryArticlePage, {
 } from "@/components/GlossaryArticlePage";
 
 export const metadata: Metadata = {
-  title: "What is Real-Time Prompt Defense? | Ironwall AI",
+  title: "Prompt Defense | Glossary",
   description:
     "Real-time prompt defense intercepts direct and indirect prompt injections, jailbreaks, and secret leaks inside live LLM workflows before they execute.",
 };

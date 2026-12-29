@@ -5,7 +5,7 @@ import legalData from "@/data/legalData.json";
 const doc = (legalData as Record<string, LegalDoc>)["gdpr"];
 
 export const metadata: Metadata = {
-  title: "General Data Protection Regulation (GDPR) | Ironwall AI",
+  title: "GDPR | Legal",
   description: "General Data Protection Regulation (GDPR) - Ironwall AI",
 };
 

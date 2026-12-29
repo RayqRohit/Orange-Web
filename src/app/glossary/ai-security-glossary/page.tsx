@@ -5,7 +5,7 @@ import GlossaryContent from "@/components/GlossaryContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "AI Security Glossary | Ironwall AI",
+  title: "Glossary",
   description:
     "Clear definitions behind runtime AI firewalls, prompt injection, red-teaming, and Ironwall AI platform terms.",
 };

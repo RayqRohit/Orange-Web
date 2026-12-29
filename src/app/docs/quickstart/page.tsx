@@ -5,7 +5,7 @@ import QuickstartContent from "@/components/QuickstartContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Quickstart | Ironwall AI Firewall API Docs",
+  title: "Quickstart | Docs",
   description:
     "Protect your first LLM prompt in minutes. Set IRONWALL_API_KEY, call /v1/firewall/inspect, and act on threat verdicts.",
 };

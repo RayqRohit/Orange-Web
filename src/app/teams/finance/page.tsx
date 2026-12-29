@@ -6,7 +6,7 @@ import { FooterSection } from "@/components/DevXTrustFooter";
 import { ZeroDriftMark } from "@/components/Icons";
 
 export const metadata: Metadata = {
-  title: "AI Firewall for Finance & Banking | Ironwall AI",
+  title: "Finance | Teams",
   description:
     "Inline prompt-injection defense, secret redaction, and agent sandboxing for banks, broker-dealers, hedge funds, and fintech teams.",
 };

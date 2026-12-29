@@ -5,7 +5,7 @@ import legalData from "@/data/legalData.json";
 const doc = (legalData as Record<string, LegalDoc>)["cookie-notice"];
 
 export const metadata: Metadata = {
-  title: "Cookie Notice | Ironwall AI",
+  title: "Cookie Notice | Legal",
   description: "Cookie Notice - Ironwall AI",
 };
 

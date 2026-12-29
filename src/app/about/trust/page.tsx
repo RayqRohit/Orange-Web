@@ -5,7 +5,7 @@ import CompanySecurityContent from "@/components/CompanySecurityContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Security | Ironwall AI",
+  title: "Trust",
   description:
     "Zero-retention AI security built for production teams. Encryption, VPC isolation, access control, and continuous threat monitoring.",
 };

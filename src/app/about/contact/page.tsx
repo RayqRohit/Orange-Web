@@ -4,7 +4,7 @@ import Navbar from "@/components/Navbar";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Contact | Ironwall AI",
+  title: "Contact",
   description:
     "Talk to Ironwall AI. Request access, reach security support, or contact press. 4 World Trade Center, 150 Greenwich Street, 29th Floor, New York, NY 10007.",
 };

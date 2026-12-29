@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Finra2210Content from "@/components/Finra2210Content";
 
 export const metadata: Metadata = {
-  title: "Indirect RAG Poisoning Defense | Ironwall AI",
+  title: "RAG Poisoning | Threats",
   description:
     "Hidden instructions inside PDFs, emails, tickets, and web pages can hijack your RAG pipeline. See how Ironwall AI stops them before retrieval.",
 };

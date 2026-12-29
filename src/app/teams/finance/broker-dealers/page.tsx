@@ -4,7 +4,7 @@ import FinancialServicesSubpage, {
 } from "@/components/FinancialServicesSubpage";
 
 export const metadata: Metadata = {
-  title: "Broker-Dealers | Ironwall AI",
+  title: "Broker Dealers | Finance",
   description:
     "Stop prompt injections, trade-desk secret leaks, and unauthorized tool calls across broker-dealer AI workflows.",
 };
