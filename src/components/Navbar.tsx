@@ -194,6 +194,7 @@ export default function Navbar() {
   const showBanner = pathname === "/";
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [mobileSubmenu, setMobileSubmenu] = useState<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -201,6 +202,18 @@ export default function Navbar() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const prevBodyOverflow = document.body.style.overflow;
+    const prevHtmlOverflow = document.documentElement.style.overflow;
+    document.body.style.overflow = "hidden";
+    document.documentElement.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = prevBodyOverflow;
+      document.documentElement.style.overflow = prevHtmlOverflow;
+    };
+  }, [mobileOpen]);
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
@@ -507,34 +520,84 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="lg:hidden mt-2 mx-4 bg-[#0e0e0e]/98 backdrop-blur-xl border border-white/15 rounded-[8px] p-4 shadow-2xl">
-          <div className="flex flex-col divide-y divide-white/10">
-            {NAV_ITEMS.map((item) => (
-              <a
-                key={item.label}
-                href={item.hasDropdown ? DROPDOWNS[item.label]?.[0]?.href ?? "#" : item.href}
-                onClick={() => setMobileOpen(false)}
-                className="py-3 flex items-center justify-between text-white text-[15px] font-medium"
-              >
-                <span className="flex items-center gap-2">
-                  <span className="text-[#ff7114]">↳</span>
-                  {item.label}
-                </span>
-              </a>
-            ))}
+        <div className="lg:hidden mt-2 mx-2 sm:mx-4 bg-[#111111]/98 backdrop-blur-xl border border-white/[0.08] rounded-[12px] px-5 pt-2 pb-6 shadow-2xl max-h-[calc(100svh-90px)] overflow-y-auto overscroll-contain">
+          <div className="flex flex-col">
+            {NAV_ITEMS.map((item) => {
+              const isExpanded = mobileSubmenu === item.label;
+              const subItems = item.hasDropdown ? DROPDOWNS[item.label] ?? [] : [];
+              return (
+                <div key={item.label} className="border-b border-white/[0.08]">
+                  {item.hasDropdown ? (
+                    <>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setMobileSubmenu(isExpanded ? null : item.label)
+                        }
+                        className="w-full py-4 flex items-center gap-2 text-left text-white/90 cursor-pointer"
+                      >
+                        <NavPrefixArrow />
+                        <span className="text-[22px] font-medium leading-tight tracking-[-0.02em]">
+                          {item.label}
+                        </span>
+                        <NavChevron open={isExpanded} />
+                      </button>
+                      {isExpanded && subItems.length > 0 && (
+                        <div className="mb-4 rounded-[4px] border border-[#2c2c2c] bg-[#1e1e1e] divide-y divide-[#2c2c2c] overflow-hidden">
+                          {subItems.map((sub) => (
+                            <a
+                              key={sub.label}
+                              href={sub.href}
+                              onClick={() => {
+                                setMobileOpen(false);
+                                setMobileSubmenu(null);
+                              }}
+                              className="block px-4 py-3.5 hover:bg-[#262626] transition-colors"
+                            >
+                              <div className="flex items-start gap-2">
+                                <span className="font-mono-zd text-[9px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
+                                  {sub.code}
+                                </span>
+                                <span className="font-label text-[12.5px] font-medium uppercase tracking-[0.03em] leading-[1.2] text-white">
+                                  {sub.label}
+                                </span>
+                              </div>
+                              <p className="font-label text-[12px] leading-[1.35] text-white/55 mt-1 pl-[30px]">
+                                {sub.desc}
+                              </p>
+                            </a>
+                          ))}
+                        </div>
+                      )}
+                    </>
+                  ) : (
+                    <a
+                      href={item.href}
+                      onClick={() => setMobileOpen(false)}
+                      className="w-full py-4 flex items-center gap-2 text-white/90"
+                    >
+                      <NavPrefixArrow />
+                      <span className="text-[22px] font-medium leading-tight tracking-[-0.02em]">
+                        {item.label}
+                      </span>
+                    </a>
+                  )}
+                </div>
+              );
+            })}
           </div>
-          <div className="grid grid-cols-2 gap-2 mt-4">
+          <div className="flex flex-col gap-2.5 mt-6">
             <a
               href="/get-access"
               onClick={() => setMobileOpen(false)}
-              className="h-10 rounded-[4px] bg-white text-black text-[13.5px] font-semibold flex items-center justify-center"
+              className="w-full h-[48px] rounded-[6px] bg-white text-black text-[15px] font-medium flex items-center justify-center hover:bg-white/90 transition-colors"
             >
               Get Access
             </a>
             <a
               href="/login"
               onClick={() => setMobileOpen(false)}
-              className="h-10 rounded-[4px] bg-[#1a1a1a] border border-white/15 text-white text-[13.5px] font-medium flex items-center justify-center"
+              className="w-full h-[48px] rounded-[6px] bg-[#2a2a2a] text-white text-[15px] font-medium flex items-center justify-center hover:bg-[#343434] transition-colors"
             >
               Log in
             </a>
