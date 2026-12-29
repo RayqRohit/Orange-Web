@@ -58,7 +58,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b1133ae73ddcf37c6427eec_a4789080.png",
+        "src": "/images/blog/inline/redact-before-after.webp",
         "caption": "The same message before and after Sentinel Redact."
       },
       {
@@ -87,7 +87,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b1133ae73ddcf37c6427ee9_3603d62c.png",
+        "src": "/images/blog/inline/redact-categories.webp",
         "caption": "The five kinds of data Sentinel Redact removes."
       },
       {
@@ -489,7 +489,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b1838fd63c4789e4f121ce6_a14e09d1.png",
+        "src": "/images/blog/inline/audit-setup.webp",
         "caption": "Setting up an audit: pick a source, a time period and the rules to check against."
       },
       {
@@ -518,7 +518,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b1838fd63c4789e4f121ce9_f9e0b70b.png",
+        "src": "/images/blog/inline/audit-summary.webp",
         "caption": "The audit summary shows what was cleared first, then the key findings."
       },
       {
@@ -547,7 +547,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b1838fd63c4789e4f121cec_705cd2fd.png",
+        "src": "/images/blog/inline/audit-action-plan.webp",
         "caption": "Every audit ends with a short action plan."
       },
       {
@@ -620,7 +620,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc48fe0cbb775748edf073_6afc48b275bafd4e2ed89bd4_zerodrift-chatgpt-codex-1-chatgpt.png",
+        "src": "/images/blog/inline/chatgpt-flags.webp",
         "caption": "Ironwall AI flags four issues in a draft email, right inside ChatGPT."
       },
       {
@@ -649,7 +649,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc48fe0cbb775748edf070_6afc48b23168b077b2ed760b_zerodrift-chatgpt-codex-2-codex.png",
+        "src": "/images/blog/inline/codex-pr.webp",
         "caption": "Codex rewrites a promotional text message, Ironwall AI passes it, and the pull request opens."
       },
       {
@@ -682,7 +682,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc48fe0cbb775748edf06d_6afc48b39ac17527b26feac6_zerodrift-chatgpt-codex-3-workspace.png",
+        "src": "/images/blog/inline/chatgpt-workspace.webp",
         "caption": "One switch turns Ironwall AI on for the whole workspace."
       },
       {
@@ -755,7 +755,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6aff130c609b04fd677bbb3c_6aff12e15c5bcc58754cb7b5_zerodrift-claude-1-email.png",
+        "src": "/images/blog/inline/claude-email.webp",
         "caption": "Claude drafts a client email with Ironwall AI built in and shows the one line it rewrote."
       },
       {
@@ -784,7 +784,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6aff130c609b04fd677bbb42_6aff12e1f7425a1fdd4b6bd7_zerodrift-claude-2-claude-code.png",
+        "src": "/images/blog/inline/claude-code.webp",
         "caption": "Claude Code adds a fee note to a checkout page, with the customer-facing line checked first."
       },
       {
@@ -813,7 +813,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6aff130c609b04fd677bbb3f_6aff12e14c7d3c3803a69785_zerodrift-claude-3-admin.png",
+        "src": "/images/blog/inline/claude-admin.webp",
         "caption": "An admin turns Ironwall AI on for everyone in the organization."
       },
       {
@@ -856,7 +856,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b211b4c3e38dda983d0ce9f_team-google-.png",
+        "src": "/images/blog/gw/gw-apps.webp",
         "caption": "Gmail · Docs · Slides · Sheets · Drive · Gemini"
       },
       {
@@ -873,7 +873,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f9515_789127e0.png",
+        "src": "/images/blog/gw/gw-gmail.webp",
         "caption": "Ironwall AI flags two lines in a customer email and offers a fix for each."
       },
       {
@@ -886,7 +886,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f9518_980fdb5e.png",
+        "src": "/images/blog/gw/gw-docs.webp",
         "caption": "The Ironwall AI Guard panel in Google Docs, with a suggested fix for each line."
       },
       {
@@ -899,7 +899,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f951b_b66ef328.png",
+        "src": "/images/blog/gw/gw-slides.webp",
         "caption": "A sales slide with two claims flagged against the company’s own policies."
       },
       {
@@ -912,8 +912,8 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f9524_1735af09.png",
-        "caption": "A text campaign in Sheets with a Ironwall AI status on every row."
+        "src": "/images/blog/gw/gw-sheets.webp",
+        "caption": "A text campaign in Sheets with an Ironwall AI status on every row."
       },
       {
         "tag": "h3",
@@ -925,7 +925,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f951e_fa44caa9.png",
+        "src": "/images/blog/gw/gw-drive.webp",
         "caption": "A shared drive after a folder check, with the clear files and the few to review."
       },
       {
@@ -938,7 +938,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b210b481f9319ddb85f9521_2d23b976.png",
+        "src": "/images/blog/gw/gw-gemini.webp",
         "caption": "Gemini writes a welcome email with Ironwall AI built in."
       },
       {
@@ -1048,7 +1048,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e3cd18c4d0434342dbca_microsoft-apps.png",
+        "src": "/images/blog/m365/m365-apps.webp",
         "caption": "Outlook · Word · Excel · PowerPoint · Copilot"
       },
       {
@@ -1065,7 +1065,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e4cf997e1bc0afd851c4_image5%201.jpg",
+        "src": "/images/blog/m365/m365-outlook.webp",
         "caption": "Ironwall AI Guard flags two lines in an Outlook email and suggests a fix for each."
       },
       {
@@ -1078,7 +1078,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e4e6e516130b99bfd61d_image7%201.jpg",
+        "src": "/images/blog/m365/m365-word.webp",
         "caption": "A job posting in Word with two phrases flagged against the company’s fair hiring policy."
       },
       {
@@ -1091,7 +1091,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e4f67af8a10ba9f97ab2_image8%201.jpg",
+        "src": "/images/blog/m365/m365-excel.webp",
         "caption": "Two columns of personal data flagged in a file that is about to go to a vendor."
       },
       {
@@ -1104,7 +1104,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e502997e1bc0afd86520_image2%201.jpg",
+        "src": "/images/blog/m365/m365-ppt.webp",
         "caption": "A forward-looking line on an earnings slide, with a suggested fix."
       },
       {
@@ -1117,7 +1117,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e512cf4a61741db2b875_image11%201.jpg",
+        "src": "/images/blog/m365/m365-copilot.webp",
         "caption": "Copilot drafts a customer letter with Ironwall AI built in."
       },
       {
@@ -1165,7 +1165,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e51dd1d7293c18ea2ba7_image1%203.jpg",
+        "src": "/images/blog/m365/m365-activity.webp",
         "caption": "One Activity view shows every check across Outlook, Word, Excel, PowerPoint and Copilot."
       },
       {
@@ -1194,7 +1194,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e525f3e34f5fb709a897_image3%201.jpg",
+        "src": "/images/blog/m365/m365-deploy.webp",
         "caption": "IT deploys Ironwall AI to the entire organization in one step."
       },
       {
@@ -1275,7 +1275,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afd76ea683a8508714af15a_6afd76a88d23431ae7ed055f_zerodrift-slack-1-channels.png",
+        "src": "/images/blog/inline/slack-channels.webp",
         "caption": "Choose the channels Ironwall AI covers from its Home tab in Slack."
       },
       {
@@ -1304,7 +1304,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afd76ea683a8508714af160_6afd76a9606cf082f3858552_zerodrift-slack-2-activity.png",
+        "src": "/images/blog/inline/slack-activity.webp",
         "caption": "A Slack message appears in Ironwall AI’s Activity view with the rule it touched."
       },
       {
@@ -1333,7 +1333,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afd76ea683a8508714af15d_6afd76a933b4d0a14e98cb68_zerodrift-slack-3-home-audit.png",
+        "src": "/images/blog/inline/slack-home-audit.webp",
         "caption": "Ironwall AI’s Home tab in Slack shows the latest audit and what is scheduled."
       },
       {
@@ -1502,7 +1502,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6acd52e7a44f525f940af2ad_zerodrift-blog-anchor-1.png",
+        "src": "/images/blog/inline/slm-vs-llm.webp",
         "caption": ""
       },
       {
@@ -1623,7 +1623,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6acd1f09b40eb4003970a995_zerodrift-blog-anchor-2.png",
+        "src": "/images/blog/inline/slm-post-training.webp",
         "caption": ""
       },
       {
@@ -1644,7 +1644,7 @@
       },
       {
         "tag": "image",
-        "src": "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6acfc3f498d98c269f4537b2_zerodrift-blog-anchor-3a.png",
+        "src": "/images/blog/inline/slm-benchmark.webp",
         "caption": ""
       },
       {

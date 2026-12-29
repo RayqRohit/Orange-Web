@@ -290,7 +290,7 @@ export default function Navbar() {
                       onClick={() =>
                         setOpenDropdown(openDropdown === item.label ? null : item.label)
                       }
-                      className="group flex items-center gap-[4px] px-[12px] py-[8px] text-[16px] font-medium leading-[16px] tracking-[-0.02rem] text-white/80 hover:text-white rounded-[4px] transition-colors cursor-pointer"
+                      className="group flex items-center gap-[4px] px-[12px] py-[8px] text-[17.5px] font-medium leading-[18px] tracking-[-0.02rem] text-white/80 hover:text-white rounded-[4px] transition-colors cursor-pointer"
                     >
                       <NavPrefixArrow />
                       <span className="whitespace-nowrap">{item.label}</span>
@@ -445,7 +445,7 @@ export default function Navbar() {
                   <a
                     key={item.label}
                     href={item.href}
-                    className="group flex items-center gap-[4px] px-[12px] py-[8px] text-[16px] font-medium leading-[16px] tracking-[-0.02rem] text-white/80 hover:text-white rounded-[4px] transition-colors"
+                    className="group flex items-center gap-[4px] px-[12px] py-[8px] text-[17.5px] font-medium leading-[18px] tracking-[-0.02rem] text-white/80 hover:text-white rounded-[4px] transition-colors"
                   >
                     <NavPrefixArrow />
                     <span className="whitespace-nowrap">{item.label}</span>
@@ -457,13 +457,13 @@ export default function Navbar() {
             <div className="flex items-center gap-1 pl-2 h-full">
               <a
                 href="/get-access"
-                className="h-full px-7 rounded-[6px] bg-white text-black text-[15px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-white/90 transition-colors"
+                className="h-full px-7 rounded-[6px] bg-white text-black text-[16.5px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-white/90 transition-colors"
               >
                 Get Access
               </a>
               <a
                 href="/login"
-                className="h-full px-7 rounded-[6px] bg-[#2a2a2a] text-white text-[15px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-[#343434] transition-colors"
+                className="h-full px-7 rounded-[6px] bg-[#2a2a2a] text-white text-[16.5px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-[#343434] transition-colors"
               >
                 Log in
               </a>
