@@ -599,7 +599,7 @@ export default function RegulatoryAreaPage({
             autoPlay
             className="absolute inset-0 w-full h-full object-cover pointer-events-none"
           >
-            <source src="https://soulmates-mdb.b-cdn.net/gradient_shape.mp4" type="video/mp4" />
+            <source src="/videos/gradient-shape.mp4" type="video/mp4" />
           </video>
 
           <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">

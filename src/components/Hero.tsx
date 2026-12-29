@@ -4,10 +4,8 @@ import React, { useState, useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ArrowRightCircle, PlayIcon } from "./Icons";
 
-const HERO_THUMBNAIL =
-  "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6ab3dac1e7d1535571e3f426_zerodrift-front_page-ezgif.com-video-to-avif-converter.avif";
-const VIDEO_HLS_URL =
-  "https://vz-9e21b0f0-4b9.b-cdn.net/a665b981-044e-402c-8e59-282c467e02d8/playlist.m3u8";
+const HERO_THUMBNAIL = "/images/hero-overview-cover.webp";
+const VIDEO_HLS_URL = "/videos/hero-overview.mp4";
 
 interface HeroProps {
   eyebrow?: string;
@@ -102,9 +100,15 @@ export default function Hero({
                 }}
                 aria-label="Play Ironwall AI introduction video"
               >
-                <img
-                  src={videoCover}
-                  alt={`${titleLine1} ${titleLine2}`}
+                <video
+                  src={videoUrl}
+                  poster={videoCover}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="auto"
+                  aria-label={`${titleLine1} ${titleLine2}`}
                   className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03] ${
                     wideTitle ? "object-center" : "object-top"
                   }`}

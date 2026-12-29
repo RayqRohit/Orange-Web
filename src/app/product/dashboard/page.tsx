@@ -22,8 +22,8 @@ export default function CommandPage() {
         titleLine1="Every AI threat event,"
         titleLine2="in one control room."
         description="Dashboard gives security, DevOps, and leadership teams a live feed of every prompt scan, blocked attack, and red-team finding across your entire AI stack."
-        videoCover="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a7b237e4e4e8e39ead58512_CommandLaunch-cover-ezgif.com-video-to-avif-converter.avif"
-        videoUrl="https://vz-9e21b0f0-4b9.b-cdn.net/08b4c252-de73-4319-b489-e68bd32d29c9/playlist.m3u8"
+        videoCover="/images/product-dashboard-cover.webp"
+        videoUrl="/videos/product-dashboard.mp4"
         ctaHref="/get-access"
         hasBanner={false}
         wideTitle
@@ -220,7 +220,7 @@ export default function CommandPage() {
             className="absolute inset-0 w-full h-full object-cover pointer-events-none"
           >
             <source
-              src="https://soulmates-mdb.b-cdn.net/gradient_shape.mp4"
+              src="/videos/gradient-shape.mp4"
               type="video/mp4"
             />
           </video>

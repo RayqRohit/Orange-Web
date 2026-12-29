@@ -22,8 +22,8 @@ export default function GuardPage() {
         titleLine1="Live defense for"
         titleLine2="AI agents."
         description="Route every prompt and tool call through Ironwall AI before it hits your model or API. Clean traffic passes in milliseconds. Injections, jailbreaks, and secret leaks are blocked cold."
-        videoCover="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a9826f64515fe2ae8673a3f_ZeroDrife-Guard-Cover-ezgif.com-video-to-avif-converter.avif"
-        videoUrl="https://vz-9e21b0f0-4b9.b-cdn.net/9d91ced7-1e4d-4d33-9111-4adf5fe19281/playlist.m3u8"
+        videoCover="/images/product-firewall-cover.webp"
+        videoUrl="/videos/product-firewall.mp4"
         ctaHref="/get-access"
         hasBanner={false}
         wideTitle
@@ -43,7 +43,7 @@ export default function GuardPage() {
             className="absolute inset-0 w-full h-full object-cover pointer-events-none"
           >
             <source
-              src="https://soulmates-mdb.b-cdn.net/gradient_shape.mp4"
+              src="/videos/gradient-shape.mp4"
               type="video/mp4"
             />
           </video>

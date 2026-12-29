@@ -266,7 +266,7 @@ export default function AnchorPage() {
             className="absolute inset-0 w-full h-full object-cover pointer-events-none"
           >
             <source
-              src="https://soulmates-mdb.b-cdn.net/gradient_shape.mp4"
+              src="/videos/gradient-shape.mp4"
               type="video/mp4"
             />
           </video>
