@@ -241,7 +241,7 @@ export default function OverviewContent() {
                   <div>
                     <div className="px-6 py-4 border-b border-white/[0.07] bg-[#242424] flex items-center gap-2.5">
                       <img
-                        src="/icon.png"
+                        src="/images/ironwall-mark.png"
                         alt=""
                         aria-hidden="true"
                         className="w-4 h-4 object-contain shrink-0"
@@ -271,7 +271,7 @@ export default function OverviewContent() {
                 <div>
                   <div className="px-6 py-4 border-b border-white/[0.07] bg-[#242424] flex items-center gap-2.5">
                     <img
-                      src="/icon.png"
+                      src="/images/ironwall-mark.png"
                       alt=""
                       aria-hidden="true"
                       className="w-4 h-4 object-contain shrink-0"
@@ -372,7 +372,7 @@ export default function OverviewContent() {
                 >
                   <div className="flex items-start gap-2.5 px-6 sm:pl-7 sm:pr-5 py-5 sm:border-r border-[#343434] transition-colors group-hover:bg-white/[0.02]">
                     <img
-                      src="/icon.png"
+                      src="/images/ironwall-mark.png"
                       alt=""
                       aria-hidden="true"
                       className="w-3 h-3 object-contain shrink-0 mt-[6px]"
@@ -416,7 +416,7 @@ export default function OverviewContent() {
                 >
                   <div className="flex items-start gap-2.5 px-6 sm:pl-7 sm:pr-5 py-5 sm:border-r border-[#343434] transition-colors group-hover:bg-white/[0.02]">
                     <img
-                      src="/icon.png"
+                      src="/images/ironwall-mark.png"
                       alt=""
                       aria-hidden="true"
                       className="w-3 h-3 object-contain shrink-0 mt-[6px]"

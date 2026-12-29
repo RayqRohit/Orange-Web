@@ -443,7 +443,7 @@ export default function CompanyContent() {
                 {/* Table Header */}
                 <div className="px-6 py-4 bg-[#1f1f1f] border-b border-[#2e2e2e] flex items-center gap-2.5">
                   <img
-                    src="/icon.png"
+                    src="/images/ironwall-mark.png"
                     alt=""
                     className="w-[16px] h-[16px] object-contain shrink-0"
                   />

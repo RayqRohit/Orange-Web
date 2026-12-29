@@ -329,7 +329,7 @@ export default function RegulatoryAreaPage({
                   <div className="grid grid-cols-[auto_1fr] items-stretch">
                     <div className="px-6 py-4 flex items-center gap-3 border-r border-[#2e2e2e]">
                       <img
-                        src="/icon.png"
+                        src="/images/ironwall-mark.png"
                         alt=""
                         className="w-[16px] h-[16px] object-contain shrink-0"
                       />
@@ -483,7 +483,7 @@ export default function RegulatoryAreaPage({
                         </div>
                         <div className="px-4 py-2.5 border-b border-[#2e2e2e] flex items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] text-white/85">
                           <img
-                            src="/icon.png"
+                            src="/images/ironwall-mark.png"
                             alt=""
                             className="w-[13px] h-[13px] object-contain brightness-0 invert shrink-0"
                           />

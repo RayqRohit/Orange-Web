@@ -733,7 +733,7 @@ export default function AiAgentsCopilotsContent() {
                   >
                     <div className="px-6 py-4 bg-[#222222] group-hover:bg-[#262626] border-b border-[#343434] flex items-center gap-2.5 transition-colors">
                       <img
-                        src="/icon.png"
+                        src="/images/ironwall-mark.png"
                         alt=""
                         className="w-[15px] h-[15px] object-contain shrink-0"
                       />

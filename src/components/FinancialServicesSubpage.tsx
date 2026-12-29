@@ -320,7 +320,7 @@ export default function FinancialServicesSubpage({
                   <div className="rounded-[6px] border border-[#343434] bg-[#181818] overflow-hidden">
                     <div className="h-[34px] px-3.5 border-b border-[#2e2e2e] flex items-center gap-2">
                       <img
-                        src="/icon.png"
+                        src="/images/ironwall-mark.png"
                         alt=""
                         className="w-[14px] h-[14px] object-contain shrink-0"
                       />

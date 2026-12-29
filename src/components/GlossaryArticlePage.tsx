@@ -243,7 +243,7 @@ export default function GlossaryArticlePage({
                   <div className="grid grid-cols-[auto_1fr] items-stretch">
                     <div className="px-6 py-4 flex items-center gap-3 border-r border-[#2e2e2e]">
                       <img
-                        src="/icon.png"
+                        src="/images/ironwall-mark.png"
                         alt=""
                         className="w-[18px] h-[18px] object-contain shrink-0"
                       />
@@ -373,7 +373,7 @@ export default function GlossaryArticlePage({
                         <div className="grid grid-cols-[auto_1fr] items-stretch">
                           <div className="px-5 py-3.5 flex items-center gap-2.5 border-r border-[#2e2e2e]">
                             <img
-                              src="/icon.png"
+                              src="/images/ironwall-mark.png"
                               alt=""
                               className="w-[14px] h-[14px] object-contain shrink-0"
                             />
@@ -430,7 +430,7 @@ export default function GlossaryArticlePage({
                         <div className="grid grid-cols-[auto_1fr] items-stretch">
                           <div className="px-5 py-3.5 flex items-center gap-2.5 border-r border-[#2e2e2e]">
                             <img
-                              src="/icon.png"
+                              src="/images/ironwall-mark.png"
                               alt=""
                               className="w-[14px] h-[14px] object-contain shrink-0"
                             />
@@ -482,7 +482,7 @@ export default function GlossaryArticlePage({
                           <div className="grid grid-cols-[auto_1fr] items-stretch">
                             <div className="px-5 py-3.5 flex items-center gap-2.5 border-r border-[#2e2e2e]">
                               <img
-                                src="/icon.png"
+                                src="/images/ironwall-mark.png"
                                 alt=""
                                 className="w-[14px] h-[14px] object-contain shrink-0"
                               />

@@ -176,7 +176,7 @@ export default function CompanyPage() {
               <div className="w-full rounded-[8px] border border-[#343434] bg-[#191919] overflow-hidden flex flex-col">
                 <div className="px-5 py-4 border-b border-[#2e2e2e] flex items-center gap-2.5 bg-[#1e1e1e]">
                   <img
-                    src="/icon.png"
+                    src="/images/ironwall-mark.png"
                     alt=""
                     className="w-[16px] h-[16px] object-contain shrink-0"
                   />

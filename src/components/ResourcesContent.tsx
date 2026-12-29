@@ -238,7 +238,7 @@ export default function ResourcesContent() {
                 <div className="grid grid-cols-[auto_1fr] items-stretch">
                   <div className="px-5 py-4 flex items-center gap-2.5 border-r border-[#2e2e2e]">
                     <img
-                      src="/icon.png"
+                      src="/images/ironwall-mark.png"
                       alt=""
                       className="w-[15px] h-[15px] object-contain shrink-0"
                     />

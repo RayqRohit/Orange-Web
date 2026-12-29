@@ -245,7 +245,7 @@ function GlossaryCallout({ text, href }: { text: string; href: string }) {
         >
           <div className="flex items-start gap-2.5 px-6 sm:pl-7 sm:pr-5 py-5 sm:border-r border-[#343434] transition-colors group-hover:bg-white/[0.02]">
             <img
-              src="/icon.png"
+              src="/images/ironwall-mark.png"
               alt=""
               aria-hidden="true"
               className="w-3 h-3 object-contain shrink-0 mt-[6px]"
