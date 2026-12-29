@@ -406,7 +406,7 @@ export default function BenchmarkContent() {
 
   return (
     <section
-      className="relative w-full bg-[#161616] border-t border-white/[0.08] text-white py-20 md:py-28 px-5 md:px-10"
+      className="relative w-full bg-[#161616] border-t border-white/[0.08] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10"
       style={{
         backgroundImage:
           "linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px)",
@@ -451,7 +451,7 @@ export default function BenchmarkContent() {
 
       {/* Main Content Container (Full-width centered, matching Image 2) */}
       <div className="max-w-[1440px] mx-auto w-full">
-        <div className="min-w-0 w-full space-y-28 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36">
           {/* //00 Intro */}
           <div id="overview">
             <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
@@ -564,7 +564,7 @@ export default function BenchmarkContent() {
                 <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
                   {"//01 · Benchmark"}
                 </span>
-                <h2 className="font-heading text-[40px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
+                <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
                   Sentinel 3.0 against
                   <br />
                   seven frontier models.
@@ -586,7 +586,63 @@ export default function BenchmarkContent() {
 
             {/* Full Leaderboard Table (single clean rounded card matching Image 2) */}
             <div className="rounded-[8px] overflow-hidden border border-white/[0.08] bg-[#1a1a1a]/45 mb-3">
-              <div className="overflow-x-auto">
+              {/* Mobile Stacked Bar-Chart Rows (< md) */}
+              <div className="md:hidden divide-y divide-white/[0.06]">
+                {LEADERBOARD.map((row) => {
+                  const isAnchor = row.kind === "anchor";
+                  const isRef = row.kind === "ref";
+                  return (
+                    <div key={row.model} className="px-4 py-4">
+                      <div
+                        className={`text-[14.5px] leading-snug ${
+                          isAnchor
+                            ? "font-semibold text-white"
+                            : isRef
+                            ? "italic text-white/60"
+                            : "text-white/90"
+                        }`}
+                      >
+                        {row.model}
+                      </div>
+                      <div
+                        className={`text-[11px] mt-0.5 ${
+                          isRef ? "italic text-white/35" : "text-white/40"
+                        }`}
+                      >
+                        {row.sub}
+                      </div>
+                      <div className="flex items-center gap-4 mt-3">
+                        <div className="h-[8px] flex-1 rounded-[2px] bg-white/[0.06] overflow-hidden">
+                          <div
+                            className={`h-full rounded-[2px] ${
+                              isAnchor
+                                ? "bg-[#f3b23a]"
+                                : isRef
+                                ? "bg-white/25"
+                                : "bg-white/35"
+                            }`}
+                            style={{ width: `${row.recallVal}%` }}
+                          />
+                        </div>
+                        <span
+                          className={`font-label text-[13px] tabular-nums shrink-0 ${
+                            isAnchor
+                              ? "text-[#f3b23a] font-semibold"
+                              : isRef
+                              ? "text-white/45"
+                              : "text-white/75"
+                          }`}
+                        >
+                          {row.recall}
+                        </span>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+
+              {/* Desktop Multi-Column Table (>= md) */}
+              <div className="hidden md:block overflow-x-auto">
                 <table className="w-full text-left border-collapse">
                   <thead>
                     <tr className="border-b border-white/[0.08] font-label text-[10px] uppercase tracking-[0.08em] text-white/45">
@@ -851,7 +907,7 @@ export default function BenchmarkContent() {
                 <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
                   {"//02 · Why Sentinel"}
                 </span>
-                <h2 className="font-heading text-[40px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
+                <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
                   Why enforcement
                   <br />
                   needs its own model.
@@ -958,8 +1014,46 @@ export default function BenchmarkContent() {
               </span>
             </div>
 
-            {/* Side-by-Side Comparison Table */}
-            <div className="rounded-[8px] overflow-hidden border border-white/[0.08] bg-[#1a1a1a]/60 overflow-x-auto">
+            {/* Mobile Stacked Side-by-Side Cards (< md) */}
+            <div className="md:hidden space-y-2.5">
+              {SIDE_BY_SIDE.map((row) => (
+                <div
+                  key={row.dim}
+                  className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/60 overflow-hidden"
+                >
+                  <div className="px-4 py-2.5 bg-[#1a1a1a] border-b border-white/[0.08] font-label text-[10px] uppercase tracking-[0.07em] text-white/50">
+                    {row.dim}
+                  </div>
+                  <div className="grid grid-cols-2 divide-x divide-white/[0.08]">
+                    <div className="p-3.5 bg-[#29251c]">
+                      <div className="font-label text-[9.5px] uppercase tracking-[0.06em] text-[#f3b23a] mb-1">
+                        Sentinel 3.0
+                      </div>
+                      <div className="font-heading text-[18px] leading-[1.15] text-white mb-1">
+                        {row.anchor}
+                      </div>
+                      <div className="text-[12px] text-white/55 leading-[1.4]">
+                        {row.anchorDesc}
+                      </div>
+                    </div>
+                    <div className="p-3.5 bg-[#1d1d1d]">
+                      <div className="font-label text-[9.5px] uppercase tracking-[0.06em] text-white/45 mb-1">
+                        Frontier model
+                      </div>
+                      <div className="font-heading text-[18px] leading-[1.15] text-white/80 mb-1">
+                        {row.frontier}
+                      </div>
+                      <div className="text-[12px] text-white/45 leading-[1.4]">
+                        {row.frontierDesc}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            {/* Desktop Side-by-Side Comparison Table (>= md) */}
+            <div className="hidden md:block rounded-[8px] overflow-hidden border border-white/[0.08] bg-[#1a1a1a]/60 overflow-x-auto">
               <table className="w-full text-left border-collapse min-w-[640px]">
                 <thead>
                   <tr className="border-b border-white/[0.08]">
@@ -1017,7 +1111,7 @@ export default function BenchmarkContent() {
                 <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
                   {"//03 · Models"}
                 </span>
-                <h2 className="font-heading text-[40px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
+                <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
                   One rulebook,
                   <br />
                   three sizes.
@@ -1248,7 +1342,7 @@ export default function BenchmarkContent() {
                 <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
                   {"//04 · Method"}
                 </span>
-                <h2 className="font-heading text-[40px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
+                <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
                   How this was run.
                 </h2>
               </div>
@@ -1435,7 +1529,7 @@ export default function BenchmarkContent() {
                 <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
                   {"//05 · Use cases"}
                 </span>
-                <h2 className="font-heading text-[40px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
+                <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
                   The decision layer
                   <br />
                   under every agent.
@@ -1564,7 +1658,7 @@ export default function BenchmarkContent() {
                 <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
                   {"//06 · Get started"}
                 </span>
-                <h2 className="font-heading text-[40px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
+                <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
                   Same endpoint.
                   <br />
                   New model.
@@ -1642,7 +1736,7 @@ export default function BenchmarkContent() {
                   </div>
 
                   {/* 3 Compact KPI Stats */}
-                  <div className="grid grid-cols-3 gap-5 pt-7 mb-9 border-t border-white/[0.08]">
+                  <div className="grid grid-cols-3 gap-2.5 sm:gap-5 pt-7 mb-9 border-t border-white/[0.08]">
                     <div>
                       <div className="font-heading text-[28px] md:text-[32px] leading-none text-white font-normal mb-2">
                         $0.01

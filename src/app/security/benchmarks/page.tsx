@@ -54,9 +54,15 @@ export default function BenchmarkPage() {
           {/* Live Animated Message Stream + Glowing Vertical Sentinel Beam */}
           <SentinelStreamCanvas />
 
-          <div className="relative z-10 max-w-[1460px] mx-auto px-6 md:px-10 pt-36 md:pt-44 pb-16 md:pb-20">
+          {/* Subtle mobile-only dark overlay for crisp text readability */}
+          <div
+            aria-hidden="true"
+            className="md:hidden pointer-events-none absolute inset-0 z-[5] bg-gradient-to-r from-[#181818]/85 via-[#181818]/65 to-[#181818]/35"
+          />
+
+          <div className="relative z-10 max-w-[1460px] mx-auto px-4 sm:px-6 md:px-10 pt-28 md:pt-44 pb-12 md:pb-20">
             {/* Breadcrumb */}
-            <div className="flex items-center gap-2 font-label text-[12px] uppercase tracking-[0.08em] text-white/50 mb-8">
+            <div className="flex flex-wrap items-center gap-2 font-label text-[11px] sm:text-[12px] uppercase tracking-[0.08em] text-white/50 mb-6 sm:mb-8">
               <Link href="/security/sentinel" className="text-[#f3b23a] hover:text-white transition-colors">
                 Security
               </Link>
@@ -68,12 +74,12 @@ export default function BenchmarkPage() {
               <span>Benchmark report</span>
             </div>
 
-            <h1 className="font-heading text-[62px] sm:text-[80px] md:text-[94px] leading-[0.98] tracking-[-0.03em] text-white font-normal mb-7">
+            <h1 className="font-heading text-[42px] sm:text-[80px] md:text-[94px] leading-[0.98] tracking-[-0.03em] text-white font-normal mb-5 sm:mb-7">
               Introducing
               <br />
               Sentinel 3.0
             </h1>
-            <p className="text-[19px] sm:text-[21px] leading-[1.52] text-white/60 max-w-[640px] mb-10">
+            <p className="text-[16px] sm:text-[21px] leading-[1.52] text-white/60 max-w-[640px] mb-8 sm:mb-10">
               Our purpose-built AI firewall model. It blocked more prompt
               injections and jailbreaks than seven frontier models on 40+ attack
               families, up to 34x faster and 12x cheaper.
@@ -121,23 +127,23 @@ export default function BenchmarkPage() {
 
         {/* ===== FULL-WIDTH 4-COLUMN KPI STATS BAND ===== */}
         <section className="w-full bg-[#161616] border-b border-white/[0.08]">
-          <div className="max-w-[1520px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="max-w-[1520px] mx-auto grid grid-cols-2 lg:grid-cols-4">
             {HERO_STATS.map((s, idx) => (
               <div
                 key={s.label}
-                className={`px-5 md:px-6 pt-8 md:pt-9 pb-6 md:pb-7 border-white/[0.08] ${
-                  idx < 3 ? "border-b lg:border-b-0 lg:border-r" : ""
-                } ${idx === 0 || idx === 2 ? "sm:border-r" : ""} ${
-                  idx === 2 ? "sm:border-b-0" : ""
+                className={`px-3.5 sm:px-5 md:px-6 pt-6 sm:pt-8 md:pt-9 pb-5 sm:pb-6 md:pb-7 border-white/[0.08] ${
+                  idx < 2 ? "border-b lg:border-b-0" : ""
+                } ${idx % 2 === 0 ? "border-r" : ""} ${
+                  idx < 3 ? "lg:border-r" : ""
                 }`}
               >
-                <div className="font-label text-[11px] uppercase tracking-[0.08em] text-white/50 mb-3">
+                <div className="font-label text-[10px] sm:text-[11px] uppercase tracking-[0.08em] text-white/50 mb-2 sm:mb-3">
                   {s.label}
                 </div>
-                <div className="font-heading text-[52px] sm:text-[60px] md:text-[64px] leading-none text-white font-normal mb-5">
+                <div className="font-heading text-[36px] sm:text-[60px] md:text-[64px] leading-none text-white font-normal mb-3 sm:mb-5">
                   {s.value}
                 </div>
-                <p className="text-[13.5px] leading-[1.5] text-white/55">
+                <p className="text-[12px] sm:text-[13.5px] leading-[1.45] sm:leading-[1.5] text-white/55">
                   {s.desc}
                 </p>
               </div>
@@ -196,7 +202,7 @@ export default function BenchmarkPage() {
 
       {/* ===== FINAL CTA ===== */}
       <section className="relative w-full bg-[#222222] px-2 pt-4 pb-8">
-        <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
+        <div className="relative z-10 w-full min-h-[420px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
           <video
             muted
             loop
@@ -207,18 +213,18 @@ export default function BenchmarkPage() {
             <source src="/videos/cta-wave.mp4" type="video/mp4" />
           </video>
 
-          <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
+          <div className="relative z-10 w-full min-h-[420px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
             <div className="hidden md:block md:col-span-7 border-b border-white/25" />
             <div className="hidden md:block md:col-span-7 z-20 border-b border-white/25" />
             <div className="hidden md:block" />
             <div className="hidden md:block border-x border-white/25" />
-            <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
-              <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
+            <div className="flex items-center px-6 sm:px-10 md:px-12 pt-12 pb-8 md:py-10">
+              <h2 className="font-heading text-[34px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
                 Ship AI agents without fear of prompt injection.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
-            <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
+            <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-12 md:py-10">
               <Link
                 href="/get-access"
                 className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors whitespace-nowrap"

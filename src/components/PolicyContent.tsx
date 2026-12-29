@@ -167,7 +167,7 @@ export default function PolicyContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-6 md:px-10">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-6 md:px-10">
       <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[260px_1fr] gap-12 lg:gap-16 items-start">
         {/* ===== LEFT STICKY TOC RAIL (live scroll progress fill) ===== */}
         <aside className="hidden lg:block sticky top-32 pt-2">
@@ -223,13 +223,13 @@ export default function PolicyContent() {
         </aside>
 
         {/* ===== RIGHT CONTINUOUS CONTENT COLUMN ===== */}
-        <div className="min-w-0 w-full space-y-28 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36">
           {/* //01 Pre-Built Rulepacks */}
           <div id="pre-built-rulepacks" className="scroll-mt-32">
-            <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
               Turn on battle-tested detections in one click.
             </h2>
-            <p className="text-[17px] sm:text-[18px] leading-[1.5] text-white/55 max-w-[540px] mb-10">
+            <p className="text-[16px] sm:text-[18.5px] leading-[1.5] text-white/55 max-w-[540px] mb-8 sm:mb-10">
               Ironwall maintains the attack signatures. You toggle them on.
               <br />
               Protection stays updated as new jailbreaks emerge.
@@ -334,17 +334,17 @@ export default function PolicyContent() {
 
           {/* //02 Your Policies, On Top */}
           <div id="your-policies-on-top" className="scroll-mt-32">
-            <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
               Layer your own security rules over the baseline.
             </h2>
-            <p className="text-[17px] sm:text-[18px] leading-[1.55] text-white/55 max-w-[540px] mb-10">
+            <p className="text-[16px] sm:text-[18.5px] leading-[1.55] text-white/55 max-w-[540px] mb-8 sm:mb-10">
               Define custom regex patterns, secret formats, and allowed tool
               schemas. Everything you add stacks cleanly on top of the active
               detection packs so org-specific defenses run automatically.
             </p>
 
             {/* Double-Bordered 5-Row Ruled Policy Table (exact match to Image 2) */}
-            <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
+            <div className="p-[4px] sm:p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
               <div className="rounded-[8px] overflow-hidden border border-white/[0.07] bg-[#212121] divide-y divide-white/[0.07]">
                 {FIRM_POLICIES.map((pol) => (
                   <div
@@ -372,7 +372,7 @@ export default function PolicyContent() {
 
           {/* //03 From Policy to Enforcement */}
           <div id="from-policy-to-enforcement" className="scroll-mt-32">
-            <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-8 sm:mb-10">
               From security rule
               <br />
               to live blocking.
@@ -382,7 +382,7 @@ export default function PolicyContent() {
             <div className="flex flex-col max-w-[900px]">
               {POLICY_STEPS.map((step, idx) => (
                 <React.Fragment key={step.num}>
-                  <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
+                  <div className="p-[4px] sm:p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
                     <div className="grid grid-cols-1 md:grid-cols-[280px_1fr] items-stretch rounded-[8px] overflow-hidden border border-white/[0.07] bg-[#212121]">
                       {/* Left cell: Number badge + Title */}
                       <div className="px-6 py-5 md:border-r border-white/[0.07] flex items-center gap-4 bg-[#222222]">
@@ -446,18 +446,40 @@ export default function PolicyContent() {
 
           {/* //04 Example Controls */}
           <div id="example-controls" className="scroll-mt-32">
-            <h2 className="font-heading text-[38px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5">
               Every rule maps to an action.
             </h2>
-            <p className="text-[17px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[600px] mb-12">
+            <p className="text-[16px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[600px] mb-8 sm:mb-12">
               Every rule returns a deterministic action: Allow, Redact, Block,
               or Quarantine. Here is how common threats are handled.
             </p>
 
             {/* Double-Bordered Controls Mapping Table */}
-            <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
+            <div className="p-[4px] sm:p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
               <div className="rounded-[8px] overflow-hidden border border-[#2b2b2b] bg-[#1b1b1b]">
-                <div className="overflow-x-auto">
+                {/* Mobile Stacked Column View (< md) */}
+                <div className="md:hidden divide-y divide-[#2b2b2b] font-label text-[13px]">
+                  {[
+                    { heading: "Rule", values: EXAMPLE_CONTROLS.map((r) => r.rule), cls: "text-white/90" },
+                    { heading: "Risk", values: EXAMPLE_CONTROLS.map((r) => r.risk), cls: "text-white/70" },
+                    { heading: "Action", values: EXAMPLE_CONTROLS.map((r) => r.enforcement), cls: "text-white/85" },
+                  ].map((col) => (
+                    <div key={col.heading} className="divide-y divide-[#2b2b2b]">
+                      <div className="px-5 py-4 bg-[#222222] font-heading text-[20px] leading-tight text-white/85 font-normal">
+                        {col.heading}
+                      </div>
+                      {col.values.map((val, idx) => (
+                        <div key={`${col.heading}-${idx}`} className={`px-5 py-3.5 flex items-start gap-2.5 ${col.cls}`}>
+                          <span className="text-[#f3b23a] shrink-0">→</span>
+                          <span>{val}</span>
+                        </div>
+                      ))}
+                    </div>
+                  ))}
+                </div>
+
+                {/* Desktop 3-Column Table (>= md) */}
+                <div className="hidden md:block overflow-x-auto">
                   <table className="w-full text-left border-collapse">
                     <thead>
                       <tr className="border-b border-[#2b2b2b] bg-[#222222] divide-x divide-[#2b2b2b]">

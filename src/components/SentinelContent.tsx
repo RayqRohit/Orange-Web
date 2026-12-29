@@ -171,7 +171,7 @@ export default function SentinelContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-6 md:px-10">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-6 md:px-10">
       <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[260px_1fr] gap-12 lg:gap-16 items-start">
         {/* ===== LEFT STICKY TOC RAIL ===== */}
         <aside className="hidden lg:block sticky top-32 pt-2">
@@ -227,10 +227,10 @@ export default function SentinelContent() {
         </aside>
 
         {/* ===== RIGHT CONTINUOUS CONTENT COLUMN ===== */}
-        <div className="min-w-0 w-full space-y-28 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36">
           {/* //01 Inspection */}
           <div id="enforcement" className="scroll-mt-32">
-            <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
               Every prompt in.
               <br />
               Every request out, verified.
@@ -290,7 +290,7 @@ export default function SentinelContent() {
 
           {/* //02 What comes back */}
           <div id="what-comes-back" className="scroll-mt-32">
-            <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
               The action, the framework,
               <br />
               the span and the trace.
@@ -461,7 +461,7 @@ export default function SentinelContent() {
 
           {/* //03 Why its own model */}
           <div id="why-its-own-model" className="scroll-mt-32">
-            <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
               General models reason.
               <br />
               Security models stop attacks.
@@ -500,7 +500,7 @@ export default function SentinelContent() {
 
           {/* //04 Benchmark */}
           <div id="benchmark" className="scroll-mt-32">
-            <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
               Measured against seven
               <br />
               frontier models.
@@ -560,7 +560,7 @@ export default function SentinelContent() {
 
           {/* //05 Models */}
           <div id="models" className="scroll-mt-32">
-            <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
               One defense engine,
               <br />
               three sizes.
@@ -632,7 +632,7 @@ export default function SentinelContent() {
 
           {/* //06 Threat coverage */}
           <div id="regulations" className="scroll-mt-32">
-            <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
               Every attack family,
               <br />
               built into the weights.
