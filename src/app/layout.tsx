@@ -10,8 +10,10 @@ export const metadata: Metadata = {
   description:
     "Ironwall AI inspects every prompt, tool call, and LLM output in real time - blocking prompt injections, data leaks, and jailbreaks before they reach production.",
   icons: {
-    icon: "/assets/favicon.jpg",
-    apple: "/assets/favicon.jpg",
+    icon: [
+      { url: "/assets/favicon.png?v=2", type: "image/png" },
+    ],
+    apple: "/assets/favicon.png?v=2",
   },
   openGraph: {
     title: "Ironwall AI | AI Security",
