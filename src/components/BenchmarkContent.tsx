@@ -1039,8 +1039,8 @@ export default function BenchmarkContent() {
                   <div
                     key={m.name}
                     className={`rounded-[8px] border p-7 md:p-8 flex flex-col justify-between ${isFlagship
-                        ? "border-[#ff7114]/45 bg-gradient-to-b from-[#2b2015]/80 to-[#1a1a1a]/65"
-                        : "border-white/[0.08] bg-[#1a1a1a]/45"
+                      ? "border-[#ff7114]/45 bg-gradient-to-b from-[#2b2015]/80 to-[#1a1a1a]/65"
+                      : "border-white/[0.08] bg-[#1a1a1a]/45"
                       }`}
                   >
                     <div className="flex flex-col flex-1">
