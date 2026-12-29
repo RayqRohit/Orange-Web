@@ -292,11 +292,11 @@ const BUILT_FOR_YOU = [
 ];
 
 const PRODUCTS_USED = [
-  { code: "//A", title: "Sentinel", role: "Enforcement model", href: "/model/anchor" },
-  { code: "//B", title: "Policy", role: "Rules & rulepacks", href: "/platform/policy" },
-  { code: "//C", title: "Guard", role: "Runtime gateway", href: "/platform/guard" },
-  { code: "//D", title: "Command", role: "Live oversight", href: "/platform/command" },
-  { code: "//E", title: "General", role: "Platform overview", href: "/platform/overview" },
+  { code: "//A", title: "Sentinel", role: "Enforcement model", href: "/security/sentinel" },
+  { code: "//B", title: "Policy", role: "Rules & rulepacks", href: "/product/rules" },
+  { code: "//C", title: "Guard", role: "Runtime gateway", href: "/product/firewall" },
+  { code: "//D", title: "Command", role: "Live oversight", href: "/product/dashboard" },
+  { code: "//E", title: "General", role: "Platform overview", href: "/product/overview" },
 ];
 
 const CURL_SNIPPET = `curl -X POST https://api.ironwall.ai/v1/firewall/inspect \\
@@ -572,7 +572,7 @@ export default function AiPlatformsVendorsContent() {
               Add enforcement without rebuilding your AI stack.
             </h2>
             <Link
-              href="/#contact"
+              href="/get-access"
               className="group inline-flex items-center gap-3 h-[52px] px-6 rounded-[4px] border border-white/[0.16] bg-[#1a1a1a] hover:border-[#f3b23a]/50 text-white text-[15px] font-medium transition-colors mb-12"
             >
               <span>Talk to an Engineer</span>

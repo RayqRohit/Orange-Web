@@ -149,28 +149,28 @@ const PRODUCTS_USED = [
     name: "Sentinel",
     role: "Compliance Model",
     desc: "The AI security defense model.",
-    href: "/model/anchor",
+    href: "/security/sentinel",
   },
   {
     code: "//B",
     name: "Policy",
     role: "Rule Layer",
     desc: "Company policies, security controls, approved language, and restricted data rules.",
-    href: "/platform/policy",
+    href: "/product/rules",
   },
   {
     code: "//C",
     name: "Guard",
     role: "Runtime Shield",
     desc: "Enforcement for AI agents, APIs, and developer workflows.",
-    href: "/platform/guard",
+    href: "/product/firewall",
   },
   {
     code: "//D",
     name: "Command",
     role: "Control Plane",
     desc: "Oversight, audit logs, evidence, and controls for teams governing AI.",
-    href: "/platform/command",
+    href: "/product/dashboard",
   },
 ];
 
@@ -179,25 +179,25 @@ const BUILT_FOR_TEAMS = [
     code: "//A",
     title: "AI Leadership",
     desc: "Visibility and control across agents, copilots, chatbots, and LLM outputs.",
-    href: "/solutions/ai-leadership",
+    href: "/teams/leadership",
   },
   {
     code: "//B",
     title: "Engineering",
     desc: "A simple enforcement layer for APIs, models, providers, and production workflows.",
-    href: "/solutions/engineering",
+    href: "/teams/engineers",
   },
   {
     code: "//C",
     title: "Compliance",
     desc: "Policy enforcement, explainable verdicts, and evidence for review.",
-    href: "/solutions/compliance",
+    href: "/teams/red-teams",
   },
   {
     code: "//D",
     title: "Security",
     desc: "Restricted data controls and high-risk AI output blocking before delivery.",
-    href: "/solutions/security",
+    href: "/teams/security",
   },
 ];
 
@@ -541,7 +541,7 @@ export default function AiAgentsCopilotsContent() {
             </p>
 
             <Link
-              href="/company/contact"
+              href="/about/contact"
               className="inline-flex items-center gap-3 px-4 py-2.5 rounded-[6px] border border-white/[0.14] bg-[#1a1a1a] hover:bg-white/[0.06] text-[13.5px] font-medium text-white transition-colors mb-12"
             >
               <span>Talk to an Engineer</span>

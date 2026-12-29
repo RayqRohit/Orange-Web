@@ -1675,7 +1675,7 @@ export default function BenchmarkContent() {
                   {/* 2 CTAs */}
                   <div className="flex flex-wrap items-center gap-6">
                     <Link
-                      href="/#contact"
+                      href="/get-access"
                       className="group inline-flex items-center gap-3 h-[50px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[15px] font-medium transition-colors"
                     >
                       <span>Get Access</span>
@@ -1684,7 +1684,7 @@ export default function BenchmarkContent() {
                       </span>
                     </Link>
                     <Link
-                      href="/#contact"
+                      href="/get-access"
                       className="group inline-flex items-center gap-2.5 text-white text-[15px] font-medium hover:text-[#f3b23a] transition-colors"
                     >
                       <span>Talk to us</span>

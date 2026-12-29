@@ -534,7 +534,7 @@ export default function DevelopersContent() {
                   </div>
                   <div className="p-5 border-t border-[#343434]">
                     <Link
-                      href="/developers/api-reference"
+                      href="/docs/api-docs"
                       className="inline-flex items-center gap-2.5 px-4 py-2 rounded-[5px] border border-white/[0.14] bg-[#181818] hover:bg-white/[0.06] font-label text-[12px] text-white transition-colors"
                     >
                       <span>Explore API Docs</span>
@@ -573,7 +573,7 @@ export default function DevelopersContent() {
                   </div>
                   <div className="p-5 border-t border-[#343434]">
                     <Link
-                      href="/developers/quickstart"
+                      href="/docs/quickstart"
                       className="inline-flex items-center gap-2.5 px-4 py-2 rounded-[5px] border border-white/[0.14] bg-[#181818] hover:bg-white/[0.06] font-label text-[12px] text-white transition-colors"
                     >
                       <span>Run Quickstart</span>

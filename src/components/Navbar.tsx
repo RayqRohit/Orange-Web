@@ -23,25 +23,25 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//00",
       label: "Overview",
       desc: "See how Ironwall AI protects your models.",
-      href: "/platform/overview",
+      href: "/product/overview",
     },
     {
       code: "//01",
       label: "Rules",
       desc: "Set custom safety and data rules.",
-      href: "/platform/policy",
+      href: "/product/rules",
     },
     {
       code: "//02",
       label: "Firewall",
       desc: "Block risky prompts and leaks live.",
-      href: "/platform/guard",
+      href: "/product/firewall",
     },
     {
       code: "//03",
       label: "Dashboard",
       desc: "Track every alert, log, and block.",
-      href: "/platform/command",
+      href: "/product/dashboard",
     },
   ],
   Security: [
@@ -49,13 +49,13 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//00",
       label: "Sentinel AI",
       desc: "Our fast security model built for LLMs.",
-      href: "/model/anchor",
+      href: "/security/sentinel",
     },
     {
       code: "//01",
       label: "Benchmarks",
       desc: "Real test results against 40+ attacks.",
-      href: "/model/anchor-3-benchmark",
+      href: "/security/benchmarks",
     },
   ],
   Teams: [
@@ -63,61 +63,61 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//00",
       label: "All Teams",
       desc: "Ironwall AI blocks prompt attacks, data leaks, and unsafe actions across every industry and team.",
-      href: "/solutions",
+      href: "/teams",
     },
     {
       code: "//01",
       label: "Finance",
       desc: "Safe AI workflows for banks and funds.",
-      href: "/solutions/financial-services",
+      href: "/teams/finance",
     },
     {
       code: "//02",
       label: "Insurance",
       desc: "Protect claims and underwriting AI.",
-      href: "/solutions/insurance",
+      href: "/teams/insurance",
     },
     {
       code: "//03",
       label: "Healthcare",
       desc: "Keep patient data safe inside AI.",
-      href: "/solutions/healthcare",
+      href: "/teams/healthcare",
     },
     {
       code: "//04",
       label: "AI Startups",
       desc: "Ship LLM features safely from day one.",
-      href: "/solutions/ai-platforms-vendors",
+      href: "/teams/ai-startups",
     },
     {
       code: "//05",
       label: "Security",
       desc: "Stop jailbreaks and leaks in real time.",
-      href: "/solutions/security",
+      href: "/teams/security",
     },
     {
       code: "//06",
       label: "Leadership",
       desc: "Clear visibility across all AI usage.",
-      href: "/solutions/ai-leadership",
+      href: "/teams/leadership",
     },
     {
       code: "//07",
       label: "Engineers",
       desc: "One simple API in front of any model.",
-      href: "/solutions/engineering",
+      href: "/teams/engineers",
     },
     {
       code: "//08",
       label: "Red Teams",
       desc: "Automated stress testing for your AI.",
-      href: "/solutions/compliance",
+      href: "/teams/red-teams",
     },
     {
       code: "//09",
       label: "AI Agents",
       desc: "Keep agent actions inside safe limits.",
-      href: "/solutions/ai-agents-copilots",
+      href: "/teams/ai-agents",
     },
   ],
   Docs: [
@@ -125,19 +125,19 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//00",
       label: "Overview",
       desc: "Start building with the Ironwall API.",
-      href: "/developers",
+      href: "/docs",
     },
     {
       code: "//01",
       label: "Quickstart",
       desc: "Protect your first prompt in minutes.",
-      href: "/developers/quickstart",
+      href: "/docs/quickstart",
     },
     {
       code: "//02",
       label: "API Docs",
       desc: "Complete endpoints and examples.",
-      href: "/developers/api-reference",
+      href: "/docs/api-docs",
     },
   ],
   About: [
@@ -145,37 +145,37 @@ const DROPDOWNS: Record<string, DropdownItem[]> = {
       code: "//00",
       label: "Our Team",
       desc: "The people building Ironwall AI.",
-      href: "/company/company",
+      href: "/about/our-team",
     },
     {
       code: "//01",
       label: "Trust",
       desc: "How we keep your data private.",
-      href: "/company/security",
+      href: "/about/trust",
     },
     {
       code: "//02",
       label: "Careers",
       desc: "See open roles and join us.",
-      href: "/company/company#open-roles",
+      href: "/about/our-team#open-roles",
     },
     {
       code: "//03",
       label: "Blog",
       desc: "Guides, research, and updates.",
-      href: "/resources",
+      href: "/blog",
     },
     {
       code: "//04",
       label: "Glossary",
       desc: "Simple definitions of AI security.",
-      href: "/glossary/ai-enforcement-glossary",
+      href: "/glossary/ai-security-glossary",
     },
     {
       code: "//05",
       label: "Contact",
       desc: "Reach sales, support, or press.",
-      href: "/company/contact",
+      href: "/about/contact",
     },
   ],
 };
@@ -219,7 +219,7 @@ export default function Navbar() {
           >
             <div className="w-full px-2 bg-[#1a1a1a] rounded-b-[16px] flex items-center justify-center">
               <a
-                href="/company/press"
+                href="/about/press"
                 className="group inline-flex items-center justify-center gap-3 px-3 py-4 text-white text-[13.5px] hover:opacity-95 transition-opacity"
               >
                 <TechCrunchIcon className="w-[22px] h-[14px] shrink-0" />
@@ -311,7 +311,7 @@ export default function Navbar() {
                           <div className="bg-[#222222] border-t border-l border-[#2c2c2c] rounded-[4px] overflow-hidden shadow-2xl">
                             {/* //00 Full-width header */}
                             <Link
-                              href="/solutions"
+                              href="/teams"
                               onClick={() => setOpenDropdown(null)}
                               className="flex flex-col gap-[2px] px-[16px] py-[16px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
                             >
@@ -456,13 +456,13 @@ export default function Navbar() {
 
             <div className="flex items-center gap-1 pl-2 h-full">
               <a
-                href="/demo"
+                href="/get-access"
                 className="h-full px-7 rounded-[6px] bg-white text-black text-[15px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-white/90 transition-colors"
               >
                 Get Access
               </a>
               <a
-                href="/signin"
+                href="/login"
                 className="h-full px-7 rounded-[6px] bg-[#2a2a2a] text-white text-[15px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-[#343434] transition-colors"
               >
                 Log in
@@ -514,14 +514,14 @@ export default function Navbar() {
           </div>
           <div className="grid grid-cols-2 gap-2 mt-4">
             <a
-              href="/demo"
+              href="/get-access"
               onClick={() => setMobileOpen(false)}
               className="h-10 rounded-[4px] bg-white text-black text-[13.5px] font-semibold flex items-center justify-center"
             >
               Get Access
             </a>
             <a
-              href="/signin"
+              href="/login"
               onClick={() => setMobileOpen(false)}
               className="h-10 rounded-[4px] bg-[#1a1a1a] border border-white/15 text-white text-[13.5px] font-medium flex items-center justify-center"
             >

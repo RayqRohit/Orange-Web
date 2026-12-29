@@ -20,37 +20,37 @@ const ZERODRIFT_TERMS: Term[] = [
   {
     term: "Sentinel 3.0",
     def: "Ironwall AI's purpose-built security model family for prompt-injection and leak detection.",
-    href: "/model/anchor",
+    href: "/security/sentinel",
   },
   {
     term: "Dashboard",
     def: "Live visibility across every alert, trace, redaction, and blocked request.",
-    href: "/platform/command",
+    href: "/product/dashboard",
   },
   {
     term: "Inspect API",
     def: "Send any prompt, RAG document, or output and get a security verdict in milliseconds.",
-    href: "/developers",
+    href: "/docs",
   },
   {
     term: "Firewall",
     def: "The inline runtime proxy that blocks attacks before they hit your LLM or tools.",
-    href: "/platform/guard",
+    href: "/product/firewall",
   },
   {
     term: "Rules",
     def: "Where your custom security, DLP, and tool-safety policies live.",
-    href: "/platform/policy",
+    href: "/product/rules",
   },
   {
     term: "Detection Pack",
     def: "A maintained bundle of rules covering one threat category like OWASP LLM01 or secret leaks.",
-    href: "/platform/policy",
+    href: "/product/rules",
   },
   {
     term: "Verdict",
     def: "The firewall's decision on a request: Allow, Redact, Block, or Quarantine.",
-    href: "/platform/overview",
+    href: "/product/overview",
   },
 ];
 
@@ -58,42 +58,42 @@ const REGULATION_TERMS: Term[] = [
   {
     term: "OWASP LLM01",
     def: "Prompt Injection: when untrusted input overrides a model's instructions or hijacks an agent's behavior.",
-    href: "/solutions/security",
+    href: "/teams/security",
   },
   {
     term: "Indirect RAG Poisoning",
     def: "Hidden instructions embedded inside PDFs, emails, tickets, or web pages retrieved by a RAG pipeline.",
-    href: "/solutions/ai-agents-copilots",
+    href: "/teams/ai-agents",
   },
   {
     term: "Data Exfiltration",
     def: "Attacks that trick a model into leaking secrets, system prompts, or user records via URLs, Markdown, or tool calls.",
-    href: "/solutions/security",
+    href: "/teams/security",
   },
   {
     term: "System Prompt Leakage",
     def: "OWASP LLM07: extracting hidden developer prompts, business logic, or internal tool schemas from a live app.",
-    href: "/solutions/ai-platforms-vendors",
+    href: "/teams/ai-startups",
   },
   {
     term: "Tool Call Abuse",
     def: "When an agent invokes shell, SQL, email, or payment tools with attacker-controlled parameters.",
-    href: "/solutions/ai-agents-copilots",
+    href: "/teams/ai-agents",
   },
   {
     term: "NIST AI RMF",
     def: "A risk-management framework for mapping, measuring, and managing AI security and reliability risks.",
-    href: "/solutions/ai-leadership",
+    href: "/teams/leadership",
   },
   {
     term: "MITRE ATLAS",
     def: "A knowledge base of adversary tactics and techniques specifically targeting machine learning and LLM systems.",
-    href: "/solutions/compliance",
+    href: "/teams/red-teams",
   },
   {
     term: "DLP Redaction",
     def: "Automatically masking API keys, tokens, SSNs, card numbers, and PHI before data leaves your environment.",
-    href: "/solutions/healthcare",
+    href: "/teams/healthcare",
   },
 ];
 
@@ -101,37 +101,37 @@ const AI_TERMS: Term[] = [
   {
     term: "AI Firewall",
     def: "A real-time security layer that inspects prompts, context, outputs, and tool calls to block attacks and leaks.",
-    href: "/platform/overview",
+    href: "/product/overview",
   },
   {
     term: "Red-Teaming",
     def: "Automated adversarial testing that probes your LLMs and agents with thousands of jailbreaks and injections.",
-    href: "/solutions/compliance",
+    href: "/teams/red-teams",
   },
   {
     term: "LLM Gateway",
     def: "A proxy between your app and model providers handling routing, keys, rate limits, and inline firewall checks.",
-    href: "/developers",
+    href: "/docs",
   },
   {
     term: "Zero Retention",
     def: "Security architecture where raw prompts and secrets are inspected in memory and never stored or trained on.",
-    href: "/company/security",
+    href: "/about/trust",
   },
   {
     term: "Encoded Jailbreak",
     def: "Attacks disguised using Base64, hex, homoglyphs, or translation tricks to slip past basic keyword filters.",
-    href: "/model/anchor-3-benchmark",
+    href: "/security/benchmarks",
   },
   {
     term: "Runtime Defense",
     def: "Stopping attacks in the live request path in milliseconds instead of waiting for post-hoc log alerts.",
-    href: "/glossary/what-is-an-enforcement-runtime",
+    href: "/glossary/what-is-an-ai-firewall-runtime",
   },
   {
     term: "Small Language Model (SLM)",
     def: "A fast, compact model trained for a single task. Sentinel 3.0 is an SLM built strictly for AI security.",
-    href: "/model/anchor",
+    href: "/security/sentinel",
   },
 ];
 
@@ -139,17 +139,17 @@ const EXPLORE_MORE = [
   {
     title: "What is an AI Firewall Runtime?",
     code: "//01",
-    href: "/glossary/what-is-an-enforcement-runtime",
+    href: "/glossary/what-is-an-ai-firewall-runtime",
   },
   {
     title: "What is Real-Time Prompt Defense?",
     code: "//02",
-    href: "/glossary/what-is-real-time-ai-compliance",
+    href: "/glossary/what-is-real-time-prompt-defense",
   },
   {
     title: "What is AI Red-Teaming?",
     code: "//03",
-    href: "/glossary/what-is-ai-enforcement",
+    href: "/glossary/what-is-ai-red-teaming",
   },
   {
     title: "What Are AI Guardrails?",
@@ -278,7 +278,7 @@ export default function GlossaryContent() {
           <div className="space-y-6">
             <div className="relative p-6 md:p-7 rounded-[16px] bg-[#191919]/95 border border-white/[0.06]">
               <Link
-                href="/glossary/what-is-an-enforcement-runtime"
+                href="/glossary/what-is-an-ai-firewall-runtime"
                 className="relative z-10 group w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col"
               >
                 {/* Top row: icon+title | empty #242424 cell */}
@@ -318,7 +318,7 @@ export default function GlossaryContent() {
                   </div>
                 </div>
               </Link>
-              {/* Bottom fade overlay matching /developers hero card */}
+              {/* Bottom fade overlay matching /docs hero card */}
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute -inset-x-[1px] -bottom-[1px] h-[110px] z-30"

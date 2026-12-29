@@ -139,7 +139,7 @@ function IndustryCard({
       {/* Footer CTA Row */}
       <div className="px-7 py-5 bg-[#1d1d1d]">
         <a
-          href="#contact"
+          href="/get-access"
           className="group inline-flex items-center gap-2.5 text-[15.5px] font-medium text-white hover:text-[#ff7114] transition-colors"
         >
           <span>View Defenses</span>
@@ -319,7 +319,7 @@ export default function AnchorAndIndustries() {
           {/* Bottom Centered CTA (exact match to Image 2: dark bordered button + orange rounded-square arrow) */}
           <div className="mt-12 flex justify-center">
             <a
-              href="#contact"
+              href="/get-access"
               className="group inline-flex items-center gap-3.5 h-[58px] px-9 rounded-[6px] bg-[#1f1f1f] hover:bg-[#282828] border border-white/[0.12] text-white text-[15.5px] font-semibold tracking-[-0.01em] transition-colors"
             >
               <span>Inspect Sentinel Specs</span>

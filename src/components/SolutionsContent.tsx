@@ -133,7 +133,7 @@ const BY_INDUSTRY = [
       "For banks, broker-dealers, hedge funds, fintechs, and trading platforms.",
       "Stop prompt injections, credential leaks, and unauthorized agent tool calls before execution.",
     ],
-    href: "/solutions/financial-services",
+    href: "/teams/finance",
     cta: "View Finance",
   },
   {
@@ -143,7 +143,7 @@ const BY_INDUSTRY = [
       "For carriers, brokers, MGAs, and insurtech teams.",
       "Defend claims, underwriting, and policyholder AI bots from social engineering and data theft.",
     ],
-    href: "/solutions/insurance",
+    href: "/teams/insurance",
     cta: "View Insurance",
   },
   {
@@ -153,7 +153,7 @@ const BY_INDUSTRY = [
       "For hospitals, payers, digital health apps, and medical AI teams.",
       "Prevent PHI leakage and unsafe autonomous actions across clinical copilots and RAG pipelines.",
     ],
-    href: "/solutions/healthcare",
+    href: "/teams/healthcare",
     cta: "View Healthcare",
   },
   {
@@ -163,7 +163,7 @@ const BY_INDUSTRY = [
       "For teams building LLM SaaS products and customer-facing copilots.",
       "Drop inline firewall defense and automated red-teaming straight into your API in minutes.",
     ],
-    href: "/solutions/ai-platforms-vendors",
+    href: "/teams/ai-startups",
     cta: "View AI Startups",
   },
 ];
@@ -176,7 +176,7 @@ const BY_ROLE = [
       "For AppSec engineers, SOC analysts, and CISOs.",
       "Block jailbreaks, indirect injections, and exfiltration payloads in 14 ms inline.",
     ],
-    href: "/solutions/security",
+    href: "/teams/security",
     cta: "For Security",
   },
   {
@@ -186,7 +186,7 @@ const BY_ROLE = [
       "For Heads of AI, VPs of Engineering, and founders.",
       "See every model, agent, and blocked threat across your entire org from one console.",
     ],
-    href: "/solutions/ai-leadership",
+    href: "/teams/leadership",
     cta: "For Leadership",
   },
   {
@@ -196,7 +196,7 @@ const BY_ROLE = [
       "For backend, ML, and platform engineering teams.",
       "Swap one base URL in front of OpenAI, Anthropic, or Gemini. Zero architecture rewrites.",
     ],
-    href: "/solutions/engineering",
+    href: "/teams/engineers",
     cta: "For Engineers",
   },
   {
@@ -206,7 +206,7 @@ const BY_ROLE = [
       "For offensive security and AI evaluation teams.",
       "Run continuous adversarial probes across 40+ attack families before every model deploy.",
     ],
-    href: "/solutions/compliance",
+    href: "/teams/red-teams",
     cta: "For Red Teams",
   },
 ];
@@ -506,7 +506,7 @@ export default function SolutionsContent() {
                       <div className="p-5 md:p-6 flex flex-col items-start gap-7 flex-1">
                         <SurfaceGlitchTyping text={SURFACE_LINE} />
                         <Link
-                          href="/platform/overview"
+                          href="/product/overview"
                           className="group inline-flex items-center justify-between gap-5 h-[56px] px-7 rounded-[4px] border border-white/[0.16] bg-[#141414] hover:border-[#f3b23a]/50 text-white text-[15.5px] font-semibold transition-colors"
                         >
                           <span>Explore Firewall</span>
@@ -537,7 +537,7 @@ export default function SolutionsContent() {
                 milliseconds before damage happens.
               </p>
               <Link
-                href="/platform/overview"
+                href="/product/overview"
                 className="group inline-flex items-center gap-2.5 text-[15px] font-medium text-white hover:text-[#f3b23a] transition-colors"
               >
                 <span>Explore Firewall</span>

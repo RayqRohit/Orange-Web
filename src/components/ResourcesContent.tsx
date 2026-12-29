@@ -17,7 +17,7 @@ type Article = {
 
 const ARTICLES: Article[] = [
   {
-    slug: "introducing-zerodrift-for-microsoft-365",
+    slug: "introducing-ironwall-for-microsoft-365",
     category: "Product Launch",
     date: "December 17, 2026",
     readTime: "3 min",
@@ -28,7 +28,7 @@ const ARTICLES: Article[] = [
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e3225721beaf9bed7f46_ZeroDrift%20for%20Google%20Workspace%20%c2%b7%20Thumbnail%202.jpg",
   },
   {
-    slug: "introducing-zerodrift-for-google-workspace",
+    slug: "introducing-ironwall-for-google-workspace",
     category: "Product Launch",
     date: "December 17, 2026",
     readTime: "3 min",
@@ -39,7 +39,7 @@ const ARTICLES: Article[] = [
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b214e0ea4a3b9332bd4be3f_ZeroDrift%20for%20Google%20Workspace%20%c2%b7%20Thumbnail%201.jpg",
   },
   {
-    slug: "introducing-zerodrift-audit",
+    slug: "introducing-ironwall-audit",
     category: "Product Launch",
     date: "December 10, 2026",
     readTime: "3 min",
@@ -50,7 +50,7 @@ const ARTICLES: Article[] = [
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b183943a545a193de2ebfed_ZeroDrift-Audit-Thumbnail.webp",
   },
   {
-    slug: "introducing-anchor-redact",
+    slug: "introducing-sentinel-redact",
     category: "Product Launch",
     date: "December 3, 2026",
     readTime: "3 min",
@@ -61,7 +61,7 @@ const ARTICLES: Article[] = [
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b116a6203d73091fb9f8fe6_Anchor-Redact-Thumbnail.jpg",
   },
   {
-    slug: "introducing-zerodrift-for-claude",
+    slug: "introducing-ironwall-for-claude",
     category: "Product Launch",
     date: "December 1, 2026",
     readTime: "3 min",
@@ -71,7 +71,7 @@ const ARTICLES: Article[] = [
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b0edb5c5c1b08daf56f6c84_c0c4f0e4-628c-4196-b41a-416a53dfd969.png",
   },
   {
-    slug: "introducing-zerodrift-for-slack",
+    slug: "introducing-ironwall-for-slack",
     category: "Product Launch",
     date: "December 1, 2026",
     readTime: "3 min",
@@ -81,7 +81,7 @@ const ARTICLES: Article[] = [
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6aff175a8652c1375ba1bb32_Thumbnail-lightMode.png",
   },
   {
-    slug: "introducing-zerodrift-for-chatgpt-and-codex",
+    slug: "introducing-ironwall-for-chatgpt-and-codex",
     category: "Product Launch",
     date: "November 29, 2026",
     readTime: "3 min",
@@ -92,7 +92,7 @@ const ARTICLES: Article[] = [
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc742c27eccd79e7187480_Thumbnail-lightMode.png",
   },
   {
-    slug: "why-zerodrift-built-a-specialized-slm-for-ai-enforcement",
+    slug: "why-ironwall-built-a-specialized-slm-for-ai-security",
     category: "Product Launch",
     date: "November 18, 2026",
     readTime: "8 min",
@@ -102,7 +102,7 @@ const ARTICLES: Article[] = [
     thumbnail: "/images/slm-cover.jpg",
   },
   {
-    slug: "introducing-guard-for-agents",
+    slug: "introducing-firewall-for-agents",
     category: "Product Launch",
     date: "November 18, 2026",
     readTime: "5 min",
@@ -113,7 +113,7 @@ const ARTICLES: Article[] = [
       "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a98461299d7e9b7a60b0ee5_zerodrift-blog-guard-final2_opt.jpg",
   },
   {
-    slug: "introducing-command-zerodrifts-console-for-ai-compliance",
+    slug: "introducing-dashboard-ironwall-console",
     category: "Product Launch",
     date: "September 3, 2026",
     readTime: "8 min",
@@ -171,7 +171,7 @@ export default function ResourcesContent() {
         {/* ===== FEATURED ARTICLE (Exact borderless split reference) ===== */}
         <div className="grid grid-cols-1 lg:grid-cols-[1.02fr_1fr] gap-8 lg:gap-14 items-center">
           <Link
-            href={`/resources/${featured.slug}`}
+            href={`/blog/${featured.slug}`}
             className="group p-[6px] rounded-[16px] border border-white/[0.08] bg-white/[0.02] block"
           >
             <div className="aspect-[16/10.5] w-full rounded-[11px] overflow-hidden border border-white/[0.08] bg-[#141414]">
@@ -191,7 +191,7 @@ export default function ResourcesContent() {
             </div>
             <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[46px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[520px]">
               <Link
-                href={`/resources/${featured.slug}`}
+                href={`/blog/${featured.slug}`}
                 className="hover:text-[#f3b23a] transition-colors"
               >
                 {featured.title}
@@ -202,7 +202,7 @@ export default function ResourcesContent() {
             </p>
             <div>
               <Link
-                href={`/resources/${featured.slug}`}
+                href={`/blog/${featured.slug}`}
                 className="group inline-flex items-center gap-3 h-[48px] px-6 rounded-[6px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14.5px] font-medium transition-colors"
               >
                 <span>Read Article</span>
@@ -220,12 +220,12 @@ export default function ResourcesContent() {
             {
               title: "The AI Security Glossary",
               desc: "Key concepts behind runtime firewalls, red-teaming, and prompt defense.",
-              href: "/glossary/ai-enforcement-glossary",
+              href: "/glossary/ai-security-glossary",
             },
             {
               title: "Threat Library",
               desc: "13 OWASP & DLP detection packs maintained by Ironwall AI. Enable in Rules.",
-              href: "/regulatory-library/overview",
+              href: "/threat-library/overview",
             },
           ].map((card) => (
             <Link
@@ -318,7 +318,7 @@ export default function ResourcesContent() {
             {filtered.map((art) => (
               <Link
                 key={art.slug}
-                href={`/resources/${art.slug}`}
+                href={`/blog/${art.slug}`}
                 className="group p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex cursor-pointer"
               >
                 <article className="w-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] group-hover:border-[#f3b23a]/40 transition-colors overflow-hidden flex flex-col">

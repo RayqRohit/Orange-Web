@@ -10,7 +10,7 @@ const PRESS_ITEMS = [
       "\"AI security is quickly becoming the gatekeeper for production agents, and Ironwall AI is building the inline firewall every engineering team needs.\"",
     authorLine1: "Elena Vance, General Partner,",
     authorLine2: "Sequoia Arc",
-    href: "/company/press",
+    href: "/about/press",
   },
   {
     name: "Forbes",
@@ -19,7 +19,7 @@ const PRESS_ITEMS = [
       "\"As enterprises connect LLMs directly to internal tools and databases, stopping prompt injection in milliseconds is no longer optional.\"",
     authorLine1: "Marcus Reid, Senior Editor,",
     authorLine2: "Forbes Security",
-    href: "/company/press",
+    href: "/about/press",
   },
   {
     name: "SiliconANGLE",
@@ -28,7 +28,7 @@ const PRESS_ITEMS = [
       "\"Traditional WAFs were never built for natural-language attacks. Ironwall AI's specialized Sentinel model closes that gap at runtime.\"",
     authorLine1: "Priya Nair, Principal Analyst,",
     authorLine2: "SiliconANGLE",
-    href: "/company/press",
+    href: "/about/press",
   },
 ];
 
@@ -58,32 +58,47 @@ const FOOTER_BADGES = [
 
 const FOOTER_STRIP_BADGES = ["SOC 2 Type II", "ISO 27001", "OWASP LLM", "Zero Retention"];
 
-const FOOTER_PLATFORM = ["Overview", "Rules", "Firewall", "Console"];
-const FOOTER_MODELS = ["Sentinel 3.0", "Benchmark Report"];
+const FOOTER_PLATFORM = [
+  { label: "Overview", href: "/product/overview" },
+  { label: "Rules", href: "/product/rules" },
+  { label: "Firewall", href: "/product/firewall" },
+  { label: "Dashboard", href: "/product/dashboard" },
+];
+const FOOTER_MODELS = [
+  { label: "Sentinel 3.0", href: "/security/sentinel" },
+  { label: "Benchmarks", href: "/security/benchmarks" },
+];
 const FOOTER_SOL_INDUSTRY = [
-  "Financial Services",
-  "Insurance",
-  "Healthcare",
-  "AI Platforms & Vendors",
+  { label: "Finance", href: "/teams/finance" },
+  { label: "Insurance", href: "/teams/insurance" },
+  { label: "Healthcare", href: "/teams/healthcare" },
+  { label: "AI Startups", href: "/teams/ai-startups" },
 ];
 const FOOTER_SOL_ROLE = [
-  "Security",
-  "AI Leadership",
-  "Red Teams",
-  "Engineering",
+  { label: "Security", href: "/teams/security" },
+  { label: "Leadership", href: "/teams/leadership" },
+  { label: "Red Teams", href: "/teams/red-teams" },
+  { label: "Engineers", href: "/teams/engineers" },
 ];
-const FOOTER_SOL_SURFACE = ["AI Agents"];
-const FOOTER_DEVELOPERS = ["Quickstart", "API Reference", "SDKs", "MCP"];
-const FOOTER_PRICING = ["Pricing"];
+const FOOTER_SOL_SURFACE = [
+  { label: "AI Agents", href: "/teams/ai-agents" },
+];
+const FOOTER_DEVELOPERS = [
+  { label: "Overview", href: "/docs" },
+  { label: "Quickstart", href: "/docs/quickstart" },
+  { label: "API Docs", href: "/docs/api-docs" },
+  { label: "Threat Library", href: "/threat-library/overview" },
+];
+const FOOTER_PRICING = [{ label: "Pricing", href: "/pricing" }];
 const FOOTER_COMPANY = [
-  "About",
-  "Security",
-  "Careers",
-  "Resources",
-  "Glossary",
-  "Trust Center",
-  "Press",
-  "Contact",
+  { label: "Our Team", href: "/about/our-team" },
+  { label: "Trust", href: "/about/trust" },
+  { label: "Careers", href: "/about/our-team#open-roles" },
+  { label: "Blog", href: "/blog" },
+  { label: "Glossary", href: "/glossary/ai-security-glossary" },
+  { label: "Trust Hub", href: "/about/trust#trust-center" },
+  { label: "Press", href: "/about/press" },
+  { label: "Contact", href: "/about/contact" },
 ];
 
 export default function DevXTrustFooter() {
@@ -213,7 +228,7 @@ export default function DevXTrustFooter() {
           {/* Centered CTA Button */}
           <div className="mt-14 flex justify-center">
             <a
-              href="#contact"
+              href="/get-access"
               className="group inline-flex items-center gap-3 h-[50px] px-7 rounded-[6px] bg-[#1a1a1a] hover:bg-[#282828] border border-white/[0.12] text-white text-[14.5px] font-semibold transition-colors"
             >
               <span>Start Integration</span>
@@ -417,7 +432,7 @@ export default function DevXTrustFooter() {
           <div className="flex justify-center">
             <div className="w-full max-w-[30rem] py-8 px-6 border-x border-b border-[#2b2b2b] rounded-b-[12px] bg-[#222222] flex items-center justify-center">
               <a
-                href="/company/security"
+                href="/about/trust"
                 className="group inline-flex items-center justify-center gap-3 h-[52px] px-7 rounded-[6px] bg-[#1f1f1f] hover:bg-[#2a2a2a] border border-white/[0.12] text-white text-[15px] font-semibold tracking-[-0.01em] transition-colors"
               >
                 <span>Open Security Hub</span>
@@ -513,41 +528,31 @@ export function FooterSection() {
                     //01
                 </span>
                 <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
-                  Platform
+                  Product
                 </h3>
               </div>
               <ul className="space-y-1.5 pl-[31px]">
-                {FOOTER_PLATFORM.map((label) => (
-                  <li key={label}>
+                {FOOTER_PLATFORM.map((item) => (
+                  <li key={item.label}>
                     <Link
-                      href={
-                        label === "Overview"
-                          ? "/platform/overview"
-                          : label === "Rules"
-                          ? "/platform/policy"
-                          : label === "Firewall"
-                          ? "/platform/guard"
-                          : label === "Console"
-                          ? "/platform/command"
-                          : "/#platform"
-                      }
+                      href={item.href}
                       className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                     >
-                      {label}
+                      {item.label}
                     </Link>
                   </li>
                 ))}
               </ul>
             </div>
 
-            {/* Row 1, Cols 2–4: //03 Solutions */}
+            {/* Row 1, Cols 2–4: //03 Teams */}
             <div className="col-span-2 lg:col-span-3">
               <div className="flex items-start gap-2 mb-3">
                 <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
                     //03
                 </span>
                 <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
-                  Solutions
+                  Teams
                 </h3>
               </div>
 
@@ -557,14 +562,14 @@ export function FooterSection() {
                     By Industry
                   </div>
                   <ul className="space-y-1.5">
-                    {FOOTER_SOL_INDUSTRY.map((label) => (
-                      <li key={label}>
-                        <a
-                          href="#industries"
+                    {FOOTER_SOL_INDUSTRY.map((item) => (
+                      <li key={item.label}>
+                        <Link
+                          href={item.href}
                           className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                         >
-                          {label}
-                        </a>
+                          {item.label}
+                        </Link>
                       </li>
                     ))}
                   </ul>
@@ -575,14 +580,14 @@ export function FooterSection() {
                     By Role
                   </div>
                   <ul className="space-y-1.5">
-                    {FOOTER_SOL_ROLE.map((label) => (
-                      <li key={label}>
-                        <a
-                          href="#industries"
+                    {FOOTER_SOL_ROLE.map((item) => (
+                      <li key={item.label}>
+                        <Link
+                          href={item.href}
                           className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                         >
-                          {label}
-                        </a>
+                          {item.label}
+                        </Link>
                       </li>
                     ))}
                   </ul>
@@ -590,17 +595,17 @@ export function FooterSection() {
 
                 <div>
                   <div className="font-mono-zd text-[8.5px] uppercase tracking-[0.08em] text-white/40 mb-2.5">
-                    By AI Surface
+                    By Tool
                   </div>
                   <ul className="space-y-1.5">
-                    {FOOTER_SOL_SURFACE.map((label) => (
-                      <li key={label}>
-                        <a
-                          href="#runtime"
+                    {FOOTER_SOL_SURFACE.map((item) => (
+                      <li key={item.label}>
+                        <Link
+                          href={item.href}
                           className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                         >
-                          {label}
-                        </a>
+                          {item.label}
+                        </Link>
                       </li>
                     ))}
                   </ul>
@@ -608,55 +613,49 @@ export function FooterSection() {
               </div>
             </div>
 
-            {/* Row 2, Col 1: //02 Models */}
+            {/* Row 2, Col 1: //02 Security */}
             <div>
               <div className="flex items-start gap-2 mb-4">
                 <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
                     //02
                 </span>
                 <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
-                  Models
+                  Security
                 </h3>
               </div>
               <ul className="space-y-1.5 pl-[31px]">
-                {FOOTER_MODELS.map((label) => (
-                  <li key={label}>
+                {FOOTER_MODELS.map((item) => (
+                  <li key={item.label}>
                     <Link
-                      href={
-                        label === "Sentinel 3.0"
-                          ? "/model/anchor"
-                          : label === "Benchmark Report"
-                          ? "/model/anchor-3-benchmark"
-                          : "/#anchor"
-                      }
+                      href={item.href}
                       className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                     >
-                      {label}
+                      {item.label}
                     </Link>
                   </li>
                 ))}
               </ul>
             </div>
 
-            {/* Row 2, Col 2: //04 Developers */}
+            {/* Row 2, Col 2: //04 Docs */}
             <div>
               <div className="flex items-start gap-2 mb-4">
                 <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
                     //04
                 </span>
                 <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
-                  Developers
+                  Docs
                 </h3>
               </div>
               <ul className="space-y-1.5 pl-[31px]">
-                {FOOTER_DEVELOPERS.map((label) => (
-                  <li key={label}>
-                    <a
-                      href="#developers"
+                {FOOTER_DEVELOPERS.map((item) => (
+                  <li key={item.label}>
+                    <Link
+                      href={item.href}
                       className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                     >
-                      {label}
-                    </a>
+                      {item.label}
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -673,38 +672,38 @@ export function FooterSection() {
                 </h3>
               </div>
               <ul className="space-y-1.5 pl-[31px]">
-                {FOOTER_PRICING.map((label) => (
-                  <li key={label}>
-                    <a
-                      href="#contact"
+                {FOOTER_PRICING.map((item) => (
+                  <li key={item.label}>
+                    <Link
+                      href={item.href}
                       className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                     >
-                      {label}
-                    </a>
+                      {item.label}
+                    </Link>
                   </li>
                 ))}
               </ul>
             </div>
 
-            {/* Row 2, Col 4: //06 Company */}
+            {/* Row 2, Col 4: //06 About */}
             <div>
               <div className="flex items-start gap-2 mb-4">
                 <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
                     //06
                 </span>
                 <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
-                  Company
+                  About
                 </h3>
               </div>
               <ul className="space-y-1.5 pl-[31px]">
-                {FOOTER_COMPANY.map((label) => (
-                  <li key={label}>
-                    <a
-                      href="#contact"
+                {FOOTER_COMPANY.map((item) => (
+                  <li key={item.label}>
+                    <Link
+                      href={item.href}
                       className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                     >
-                      {label}
-                    </a>
+                      {item.label}
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -746,18 +745,18 @@ export function FooterSection() {
         <div className="relative z-10 w-full px-6 sm:px-10 lg:px-12 pt-12 pb-6">
           {/* Legal Links (4 equal columns) */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 pb-8 border-b border-white/[0.08] font-label text-[13.5px] text-white/75">
-            <a href="#contact" className="hover:text-white transition-colors">
+            <Link href="/legal/privacy-statement" className="hover:text-white transition-colors">
               Privacy Statement
-            </a>
-            <a href="#contact" className="hover:text-white transition-colors">
+            </Link>
+            <Link href="/legal/cookie-notice" className="hover:text-white transition-colors">
               Cookie Notice
-            </a>
-            <a href="#contact" className="hover:text-white transition-colors">
+            </Link>
+            <Link href="/legal/data-processing-practices" className="hover:text-white transition-colors">
               Data Processing Practices
-            </a>
-            <a href="#contact" className="hover:text-white transition-colors">
+            </Link>
+            <Link href="/legal/terms-of-use" className="hover:text-white transition-colors">
               Terms of Use
-            </a>
+            </Link>
           </div>
 
           {/* Copyright & Address Row */}

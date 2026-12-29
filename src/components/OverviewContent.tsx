@@ -20,25 +20,25 @@ const PRODUCTS = [
     code: "//01",
     title: "Sentinel",
     desc: "Our specialized AI security model built to detect injections, jailbreaks, and leaks.",
-    href: "/model/anchor",
+    href: "/security/sentinel",
   },
   {
     code: "//02",
     title: "Rules",
     desc: "OWASP LLM Top 10, secret patterns, blocked domains, and custom security rules in one place.",
-    href: "/platform/policy",
+    href: "/product/rules",
   },
   {
     code: "//03",
     title: "Dashboard",
     desc: "Live alerts, attack traces, audit logs, and SIEM exports. Every event in one place.",
-    href: "/platform/command",
+    href: "/product/dashboard",
   },
   {
     code: "//04",
     title: "Firewall",
     desc: "Low-latency inline proxy for AI agents, tool calls, and production APIs.",
-    href: "/platform/guard",
+    href: "/product/firewall",
   },
 ];
 
@@ -367,7 +367,7 @@ export default function OverviewContent() {
 
                 {/* Row 1 */}
                 <Link
-                  href="/model/anchor"
+                  href="/security/sentinel"
                   className="group grid grid-cols-1 sm:grid-cols-[1fr_8px_auto] items-stretch"
                 >
                   <div className="flex items-start gap-2.5 px-6 sm:pl-7 sm:pr-5 py-5 sm:border-r border-[#343434] transition-colors group-hover:bg-white/[0.02]">

@@ -23,7 +23,7 @@ const PLANS = [
       "Email and Slack support",
     ],
     cta: "Start Free Trial",
-    href: "/demo",
+    href: "/get-access",
   },
   {
     name: "Business",
@@ -44,7 +44,7 @@ const PLANS = [
       "Dedicated Security Success Lead",
     ],
     cta: "Get Access",
-    href: "/demo",
+    href: "/get-access",
   },
   {
     name: "Enterprise",
@@ -64,7 +64,7 @@ const PLANS = [
       "Unused scan volume rolls over",
     ],
     cta: "Talk to Sales",
-    href: "/company/contact",
+    href: "/about/contact",
   },
 ];
 

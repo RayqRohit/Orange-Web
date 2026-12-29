@@ -1,6 +1,6 @@
 {
-  "introducing-anchor-redact": {
-    "slug": "introducing-anchor-redact",
+  "introducing-sentinel-redact": {
+    "slug": "introducing-sentinel-redact",
     "metaTitle": "Introducing Sentinel Redact | Ironwall AI Resources",
     "description": "",
     "title": "Introducing Sentinel Redact",
@@ -124,8 +124,8 @@
       }
     ]
   },
-  "introducing-command-zerodrifts-console-for-ai-compliance": {
-    "slug": "introducing-command-zerodrifts-console-for-ai-compliance",
+  "introducing-dashboard-ironwall-console": {
+    "slug": "introducing-dashboard-ironwall-console",
     "metaTitle": "Introducing Dashboard: Ironwall AI's console for AI compliance. | Ironwall AI Resources",
     "description": "",
     "title": "Introducing Dashboard: Ironwall AI's console for AI security.",
@@ -288,8 +288,8 @@
       }
     ]
   },
-  "introducing-guard-for-agents": {
-    "slug": "introducing-guard-for-agents",
+  "introducing-firewall-for-agents": {
+    "slug": "introducing-firewall-for-agents",
     "metaTitle": "Introducing Firewall for Agents | Ironwall AI Resources",
     "description": "",
     "title": "Introducing Firewall for Agents",
@@ -426,8 +426,8 @@
       }
     ]
   },
-  "introducing-zerodrift-audit": {
-    "slug": "introducing-zerodrift-audit",
+  "introducing-ironwall-audit": {
+    "slug": "introducing-ironwall-audit",
     "metaTitle": "Introducing Ironwall AI Audit | Ironwall AI Resources",
     "description": "",
     "title": "Introducing Ironwall AI Audit",
@@ -556,8 +556,8 @@
       }
     ]
   },
-  "introducing-zerodrift-for-chatgpt-and-codex": {
-    "slug": "introducing-zerodrift-for-chatgpt-and-codex",
+  "introducing-ironwall-for-chatgpt-and-codex": {
+    "slug": "introducing-ironwall-for-chatgpt-and-codex",
     "metaTitle": "Introducing Ironwall AI for ChatGPT and Codex | Ironwall AI Resources",
     "description": "",
     "title": "Introducing Ironwall AI for ChatGPT and Codex",
@@ -691,8 +691,8 @@
       }
     ]
   },
-  "introducing-zerodrift-for-claude": {
-    "slug": "introducing-zerodrift-for-claude",
+  "introducing-ironwall-for-claude": {
+    "slug": "introducing-ironwall-for-claude",
     "metaTitle": "Introducing Ironwall AI for Claude | Ironwall AI Resources",
     "description": "",
     "title": "Introducing Ironwall AI for Claude",
@@ -822,8 +822,8 @@
       }
     ]
   },
-  "introducing-zerodrift-for-google-workspace": {
-    "slug": "introducing-zerodrift-for-google-workspace",
+  "introducing-ironwall-for-google-workspace": {
+    "slug": "introducing-ironwall-for-google-workspace",
     "metaTitle": "Introducing Ironwall AI for Google Workspace | Ironwall AI Resources",
     "description": "",
     "title": "Introducing Ironwall AI for Google Workspace",
@@ -1014,8 +1014,8 @@
       }
     ]
   },
-  "introducing-zerodrift-for-microsoft-365": {
-    "slug": "introducing-zerodrift-for-microsoft-365",
+  "introducing-ironwall-for-microsoft-365": {
+    "slug": "introducing-ironwall-for-microsoft-365",
     "metaTitle": "Introducing Ironwall AI for Microsoft 365 | Ironwall AI Resources",
     "description": "",
     "title": "Introducing Ironwall AI for Microsoft 365",
@@ -1211,8 +1211,8 @@
       }
     ]
   },
-  "introducing-zerodrift-for-slack": {
-    "slug": "introducing-zerodrift-for-slack",
+  "introducing-ironwall-for-slack": {
+    "slug": "introducing-ironwall-for-slack",
     "metaTitle": "Introducing Ironwall AI for Slack | Ironwall AI Resources",
     "description": "",
     "title": "Introducing Ironwall AI for Slack",
@@ -1424,8 +1424,8 @@
       }
     ]
   },
-  "why-zerodrift-built-a-specialized-slm-for-ai-enforcement": {
-    "slug": "why-zerodrift-built-a-specialized-slm-for-ai-enforcement",
+  "why-ironwall-built-a-specialized-slm-for-ai-security": {
+    "slug": "why-ironwall-built-a-specialized-slm-for-ai-security",
     "metaTitle": "Why Ironwall AI Built a Specialized SLM for AI security | Ironwall AI Resources",
     "description": "",
     "title": "Why Ironwall AI Built a Specialized SLM for AI security",

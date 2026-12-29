@@ -83,7 +83,7 @@ export default function GlossaryArticlePage({
     <main className="min-h-screen w-full bg-[#222222] text-white overflow-x-clip">
       <Navbar />
 
-      {/* ===== HERO (Exact /glossary/ai-enforcement-glossary 5-track hairline grid) ===== */}
+      {/* ===== HERO (Exact /glossary/ai-security-glossary 5-track hairline grid) ===== */}
       <div className="relative z-20 w-full bg-[#222222] px-2 pt-2">
         <section className="relative w-full min-h-[calc(100vh-16px)] rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] flex flex-col">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
@@ -151,7 +151,7 @@ export default function GlossaryArticlePage({
                     ))}
                   </div>
                   <Link
-                    href="/glossary/ai-enforcement-glossary"
+                    href="/glossary/ai-security-glossary"
                     className="mt-1 inline-flex items-center gap-2 font-label text-[11px] uppercase tracking-[0.06em] text-white/55 hover:text-[#f3b23a] transition-colors w-fit"
                   >
                     <span>←</span>
@@ -168,7 +168,7 @@ export default function GlossaryArticlePage({
             <div className="lg:col-span-3 px-6 md:px-10 py-10 lg:py-14 flex flex-col justify-center border-b border-white/[0.08]">
               <div className="flex flex-wrap items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-3">
                 <Link
-                  href="/glossary/ai-enforcement-glossary"
+                  href="/glossary/ai-security-glossary"
                   className="text-white/55 hover:text-white transition-colors"
                 >
                   Glossary
@@ -198,7 +198,7 @@ export default function GlossaryArticlePage({
             {/* Row 5 Right: CTA Buttons */}
             <div className="px-6 pb-10 lg:px-6 lg:py-10 flex flex-col items-start lg:items-center justify-center gap-3">
               <Link
-                href="/demo"
+                href="/get-access"
                 className="group w-full max-w-[208px] inline-flex items-center justify-center gap-2.5 h-[50px] px-5 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors whitespace-nowrap"
               >
                 <span>Get Access</span>
@@ -207,7 +207,7 @@ export default function GlossaryArticlePage({
                 </span>
               </Link>
               <Link
-                href="/resources"
+                href="/blog"
                 className="w-full max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium whitespace-nowrap transition-colors"
               >
                 Read Blog
@@ -219,7 +219,7 @@ export default function GlossaryArticlePage({
 
       {/* ===== MAIN CONTENT ===== */}
       <section className="relative w-full bg-[#222222] text-white py-16 md:py-24 px-5 md:px-10 overflow-x-clip">
-        {/* Exact /glossary/ai-enforcement-glossary background image (.glossary-bg) */}
+        {/* Exact /glossary/ai-security-glossary background image (.glossary-bg) */}
         <div
           aria-hidden="true"
           className="pointer-events-none fixed inset-0 z-0 flex items-start justify-center w-full"
@@ -579,7 +579,7 @@ export default function GlossaryArticlePage({
             Explore more:
           </span>
           <Link
-            href="/platform/overview"
+            href="/product/overview"
             className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
           >
             <span>Product Overview</span>
@@ -588,7 +588,7 @@ export default function GlossaryArticlePage({
             </span>
           </Link>
           <Link
-            href="/model/anchor"
+            href="/security/sentinel"
             className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
           >
             <span>Sentinel 3.0</span>
@@ -597,7 +597,7 @@ export default function GlossaryArticlePage({
             </span>
           </Link>
           <Link
-            href="/platform/guard"
+            href="/product/firewall"
             className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
           >
             <span>Firewall</span>
@@ -634,7 +634,7 @@ export default function GlossaryArticlePage({
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/demo"
+                href="/get-access"
                 className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium whitespace-nowrap transition-colors"
               >
                 <span>Get Access</span>

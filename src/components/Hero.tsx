@@ -28,7 +28,7 @@ export default function Hero({
   description = "Prompt-injection defense, secret scanning, and automated red-teaming. Sitting inline on every model call. Before an exploit hits.",
   videoCover = HERO_THUMBNAIL,
   videoUrl = VIDEO_HLS_URL,
-  ctaHref = "/demo",
+  ctaHref = "/get-access",
   hasBanner = true,
   wideTitle = false,
 }: HeroProps = {}) {

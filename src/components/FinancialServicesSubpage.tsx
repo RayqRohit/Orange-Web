@@ -147,7 +147,7 @@ export default function FinancialServicesSubpage({
     <main className="min-h-screen w-full bg-[#222222] text-white overflow-x-clip">
       <Navbar />
 
-      {/* ===== HERO SECTION (Exact /solutions/financial-services architecture) ===== */}
+      {/* ===== HERO SECTION (Exact /teams/finance architecture) ===== */}
       <div className="relative w-full bg-[#222222] px-2 pt-2">
         <section className="relative w-full rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06]">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
@@ -172,14 +172,14 @@ export default function FinancialServicesSubpage({
               <div className="flex flex-col justify-end px-6 md:px-10 pb-10 md:pb-12 pt-36 md:pt-44">
                 <div className="flex flex-wrap items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-2">
                   <Link
-                    href="/solutions"
+                    href="/teams"
                     className="text-white/55 hover:text-white transition-colors"
                   >
                     Teams
                   </Link>
                   <span className="text-white/35">/</span>
                   <Link
-                    href="/solutions/financial-services"
+                    href="/teams/finance"
                     className="text-white/55 hover:text-white transition-colors"
                   >
                     Finance
@@ -503,7 +503,7 @@ export default function FinancialServicesSubpage({
             Explore more:
           </span>
           <Link
-            href="/solutions/financial-services"
+            href="/teams/finance"
             className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
           >
             <span>Finance Overview</span>
@@ -512,7 +512,7 @@ export default function FinancialServicesSubpage({
             </span>
           </Link>
           <Link
-            href="/solutions"
+            href="/teams"
             className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
           >
             <span>All Teams</span>
@@ -521,7 +521,7 @@ export default function FinancialServicesSubpage({
             </span>
           </Link>
           <Link
-            href="/platform/overview"
+            href="/product/overview"
             className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
           >
             <span>Product Overview</span>
@@ -558,7 +558,7 @@ export default function FinancialServicesSubpage({
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/demo"
+                href="/get-access"
                 className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
               >
                 <span>Get Access</span>

@@ -225,7 +225,7 @@ export default function CompanySecurityContent() {
                   </div>
                   <div className="p-6 border-t border-[#2e2e2e]">
                     <Link
-                      href="/demo"
+                      href="/get-access"
                       className="group inline-flex items-center gap-3 h-[46px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium whitespace-nowrap transition-colors"
                     >
                       <span>Request Docs</span>

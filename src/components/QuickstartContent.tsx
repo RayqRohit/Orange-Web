@@ -651,19 +651,19 @@ export default function QuickstartContent() {
                   code: "//01",
                   title: "API Reference",
                   desc: "Every endpoint, schema, parameter, and error code.",
-                  href: "/developers/api-reference",
+                  href: "/docs/api-docs",
                 },
                 {
                   code: "//02",
                   title: "Developer Overview",
                   desc: "Architecture, surfaces, and runtime gateway examples.",
-                  href: "/developers",
+                  href: "/docs",
                 },
                 {
                   code: "//03",
                   title: "Sentinel 3.0 Benchmark",
                   desc: "Catch rate, latency, and cost against seven frontier models.",
-                  href: "/model/anchor-3-benchmark",
+                  href: "/security/benchmarks",
                 },
               ].map((card) => (
                 <Link

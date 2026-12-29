@@ -506,7 +506,7 @@ export default function GuardContent() {
 
             <GlossaryCallout
               text="Explore how Ironwall sandboxes AI agents and tool calls."
-              href="/solutions/ai-agents-copilots"
+              href="/teams/ai-agents"
             />
           </div>
 
@@ -686,7 +686,7 @@ export default function GuardContent() {
 
             <GlossaryCallout
               text="Read the Firewall API docs for integration examples."
-              href="/developers/api-reference"
+              href="/docs/api-docs"
             />
           </div>
 

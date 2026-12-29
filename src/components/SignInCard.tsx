@@ -230,7 +230,7 @@ export default function SignInCard() {
         <div className="px-6 py-4 bg-[#1c1c1c] border-t border-[#2e2e2e] flex items-center justify-between gap-3 text-[13px]">
           <span className="text-white/50">New to Ironwall AI?</span>
           <Link
-            href="/demo"
+            href="/get-access"
             className="font-medium text-[#ff7114] hover:text-[#ff8f42] transition-colors whitespace-nowrap"
           >
             Get Access →

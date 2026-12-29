@@ -79,7 +79,7 @@ export default function ResourceArticlePage({
 }) {
   return (
     <main className="relative min-h-screen w-full bg-[#222222] text-white overflow-x-clip">
-      {/* Exact /glossary/ai-enforcement-glossary background lines (.glossary-bg) */}
+      {/* Exact /glossary/ai-security-glossary background lines (.glossary-bg) */}
       <div
         aria-hidden="true"
         className="pointer-events-none fixed inset-0 z-0 flex items-start justify-center w-full"
@@ -97,7 +97,7 @@ export default function ResourceArticlePage({
       <section className="relative z-10 w-full pt-36 md:pt-44 pb-10 md:pb-12 px-5 md:px-10">
         <div className="max-w-[1060px] mx-auto space-y-3">
           <Link
-            href="/resources"
+            href="/blog"
             className="inline-block font-label text-[11px] font-medium uppercase tracking-[0.06em] text-[#ff7114] hover:text-[#ff8e42] transition-colors"
           >
             Blog
@@ -305,7 +305,7 @@ export default function ResourceArticlePage({
 
           <div className="pt-6 border-t border-white/[0.08]">
             <Link
-              href="/resources"
+              href="/blog"
               className="group inline-flex items-center gap-2.5 h-[44px] px-5 rounded-[4px] border border-[#3a3a3a] bg-[#1c1c1c] hover:bg-[#262626] text-white text-[13.5px] font-medium transition-colors"
             >
               <span className="text-[#f3b23a]">←</span>
@@ -341,7 +341,7 @@ export default function ResourceArticlePage({
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/demo"
+                href="/get-access"
                 className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium whitespace-nowrap transition-colors"
               >
                 <span>Get Access</span>

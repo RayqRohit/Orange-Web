@@ -425,7 +425,7 @@ export default function ApiReferenceContent() {
                 <span>↓</span>
               </a>
               <Link
-                href="/developers/quickstart"
+                href="/docs/quickstart"
                 className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-[6px] border border-[#343434] bg-[#1a1a1a] hover:bg-white/[0.05] font-label text-[13.5px] text-white/85 transition-colors"
               >
                 <span>Open Quickstart</span>

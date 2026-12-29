@@ -138,7 +138,7 @@ export default function PlatformTabs() {
                   </p>
 
                   <a
-                    href="#contact"
+                    href="/get-access"
                     className="group inline-flex items-center gap-2.5 mt-7 text-[15px] font-medium text-white hover:text-[#ff7114] transition-colors"
                   >
                     <span>{active.cta}</span>

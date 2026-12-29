@@ -541,7 +541,7 @@ export default function AnchorContent() {
 
             <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
               <Link
-                href="/model/anchor-3-benchmark"
+                href="/security/benchmarks"
                 className="group inline-flex items-center gap-3 h-[48px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[14px] font-semibold transition-colors"
               >
                 <span>Read the benchmark report</span>

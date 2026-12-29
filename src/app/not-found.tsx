@@ -9,12 +9,12 @@ export const metadata: Metadata = {
 };
 
 const QUICK_LINKS = [
-  { label: "Platform", href: "/platform/overview" },
-  { label: "Solutions", href: "/solutions" },
-  { label: "Developers", href: "/developers" },
-  { label: "Resources", href: "/resources" },
+  { label: "Platform", href: "/product/overview" },
+  { label: "Solutions", href: "/teams" },
+  { label: "Developers", href: "/docs" },
+  { label: "Resources", href: "/blog" },
   { label: "Pricing", href: "/pricing" },
-  { label: "Contact", href: "/company/contact" },
+  { label: "Contact", href: "/about/contact" },
 ];
 
 export default function NotFound() {
@@ -83,7 +83,7 @@ export default function NotFound() {
                 </Link>
 
                 <Link
-                  href="/company/contact"
+                  href="/about/contact"
                   className="inline-flex items-center gap-2 h-[42px] px-5 rounded-[4px] border border-[#3d3d3d] bg-[#1c1c1c] hover:bg-[#2a2a2a] text-white text-[13.5px] font-medium transition-colors"
                 >
                   Contact Support

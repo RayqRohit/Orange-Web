@@ -58,31 +58,31 @@ const SEGMENTS = [
     code: "//A",
     title: "Wealth Management & RIAs",
     desc: "Advisor emails, client portals, and marketing enforced under the OWASP LLM02 and DLP Policy.",
-    href: "/solutions/financial-services/wealth-management",
+    href: "/teams/finance/wealth-management",
   },
   {
     code: "//B",
     title: "Broker-Dealers",
     desc: "OWASP LLM01 communications, supervision requirements, and exam-ready evidence.",
-    href: "/solutions/financial-services/broker-dealers",
+    href: "/teams/finance/broker-dealers",
   },
   {
     code: "//C",
     title: "Banks",
     desc: "Customer communications, disclosures, and internal AI tools under prudential and consumer rules.",
-    href: "/solutions/financial-services/banks",
+    href: "/teams/finance/banks",
   },
   {
     code: "//D",
     title: "Asset Managers & Hedge Funds",
     desc: "Fund language, performance claims, and investor communications checked before they go out.",
-    href: "/solutions/financial-services/asset-managers",
+    href: "/teams/finance/asset-managers",
   },
   {
     code: "//E",
     title: "Fintechs and AI Vendors",
     desc: "Ship AI features to regulated financial customers with enforcement built in.",
-    href: "/solutions/financial-services/fintechs",
+    href: "/teams/finance/fintechs",
   },
 ];
 
