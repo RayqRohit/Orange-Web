@@ -6,7 +6,7 @@ import { ZeroDriftMark } from "@/components/Icons";
 
 const TOC_ITEMS = [
   { id: "why-it-matters", code: "//01", label: "Why It Matters" },
-  { id: "where-zerodrift-sits", code: "//02", label: "Where Ironwall AI Sits" },
+  { id: "where-ironwall-sits", code: "//02", label: "Where Ironwall AI Sits" },
   { id: "controls", code: "//03", label: "Controls" },
   { id: "developer-implementation", code: "//04", label: "Developer API" },
   { id: "workflows", code: "//05", label: "Workflows" },
@@ -423,7 +423,7 @@ export default function AiAgentsCopilotsContent() {
           </div>
 
           {/* ===== //02 WHERE ZERODRIFT SITS (3 stacked horizontal cards with 9 amber arrows) ===== */}
-          <div id="where-zerodrift-sits" className="scroll-mt-28">
+          <div id="where-ironwall-sits" className="scroll-mt-28">
             <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
               One enforcement layer between AI output and delivery.
             </h2>
@@ -662,7 +662,7 @@ export default function AiAgentsCopilotsContent() {
                   <div className="text-[#f3b23a] mb-2">// After</div>
                   <div className="text-white/85">
                     <span className="text-[#f3b23a]">curl</span>{" "}
-                    https://gateway.zerodrift.ai/v1/chat/completions
+                    https://gateway.ironwall.ai/v1/chat/completions
                   </div>
                 </div>
               </div>

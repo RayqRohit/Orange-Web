@@ -5,7 +5,7 @@ import Link from "next/link";
 
 const TOC_ITEMS = [
   { id: "benchmark", code: "01", label: "Benchmark" },
-  { id: "why-anchor", code: "02", label: "Why Sentinel" },
+  { id: "why-sentinel", code: "02", label: "Why Sentinel" },
   { id: "models", code: "03", label: "Models" },
   { id: "method", code: "04", label: "Method" },
   { id: "use-cases", code: "05", label: "Use cases" },
@@ -844,7 +844,7 @@ export default function BenchmarkContent() {
           </div>
 
           {/* //02 Why Sentinel */}
-          <div id="why-anchor" className="scroll-mt-32">
+          <div id="why-sentinel" className="scroll-mt-32">
             {/* Two-column header split matching Image 2 */}
             <div className="grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-8 lg:gap-16 items-start mb-12">
               <div>

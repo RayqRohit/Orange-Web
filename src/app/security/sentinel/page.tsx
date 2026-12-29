@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 const AT_A_GLANCE = [
-  { label: "Model:", value: "Anchor 3.0, in mini, flagship and max sizes" },
+  { label: "Model:", value: "Sentinel 3.0, in mini, flagship and max sizes" },
   {
     label: "Design:",
     value:

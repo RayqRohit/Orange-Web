@@ -707,7 +707,7 @@ export default function DevelopersContent() {
               Put the AI Security Firewall in front of AI outputs.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[660px] mb-10">
-              Route generated responses through ZeroDrift before they reach
+              Route generated responses through Ironwall AI before they reach
               customers, employees, or downstream systems.
             </p>
 
@@ -806,7 +806,7 @@ export default function DevelopersContent() {
                   <div className="text-[#f3b23a] mb-2">// After</div>
                   <div className="text-white/90">
                     <span className="text-[#f3b23a]">curl</span>{" "}
-                    https://gateway.zerodrift.com/v1/chat/completions
+                    https://gateway.ironwall.ai/v1/chat/completions
                   </div>
                 </div>
               </div>
@@ -817,7 +817,7 @@ export default function DevelopersContent() {
               {[
                 { code: "//A", label: "User Prompt" },
                 { code: "//B", label: "LLM Generation" },
-                { code: "//C", label: "ZeroDrift Enforcement" },
+                { code: "//C", label: "Ironwall AI Firewall" },
                 { code: "//D", label: "Safe Output or Block" },
               ].map((st, idx) => (
                 <React.Fragment key={st.code}>

@@ -36,7 +36,7 @@ const HERO_STATS = [
 
 const SUB_NAV_LINKS = [
   { num: "01", label: "BENCHMARK", href: "#benchmark" },
-  { num: "02", label: "WHY SENTINEL", href: "#why-anchor" },
+  { num: "02", label: "WHY SENTINEL", href: "#why-sentinel" },
   { num: "03", label: "MODELS", href: "#models" },
   { num: "04", label: "METHOD", href: "#method" },
   { num: "05", label: "USE CASES", href: "#use-cases" },

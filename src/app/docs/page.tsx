@@ -143,7 +143,7 @@ export default function DevelopersPage() {
                   <div className="p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02]">
                     <div className="rounded-[6px] border border-[#343434] bg-[#1c1c1c] overflow-hidden">
                       <div className="px-5 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                        ZeroDrift Developer Platform
+                        Ironwall AI Developer Platform
                       </div>
                       <div className="px-5 py-5 flex items-baseline gap-2.5">
                         <span className="font-label text-[10.5px] text-[#f3b23a]">//A</span>
@@ -168,7 +168,7 @@ export default function DevelopersPage() {
                   <div className="p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02]">
                     <div className="rounded-[6px] border border-[#343434] bg-[#1c1c1c] overflow-hidden">
                       <div className="px-5 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                        ZeroDrift Developer Platform
+                        Ironwall AI Developer Platform
                       </div>
                       <div className="overflow-x-auto">
                         <table className="w-full text-left border-collapse font-label text-[12px]">
