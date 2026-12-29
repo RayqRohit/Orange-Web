@@ -594,44 +594,40 @@ export default function BenchmarkContent() {
                   return (
                     <div key={row.model} className="px-4 py-4">
                       <div
-                        className={`text-[14.5px] leading-snug ${
-                          isAnchor
+                        className={`text-[14.5px] leading-snug ${isAnchor
                             ? "font-semibold text-white"
                             : isRef
-                            ? "italic text-white/60"
-                            : "text-white/90"
-                        }`}
+                              ? "italic text-white/60"
+                              : "text-white/90"
+                          }`}
                       >
                         {row.model}
                       </div>
                       <div
-                        className={`text-[11px] mt-0.5 ${
-                          isRef ? "italic text-white/35" : "text-white/40"
-                        }`}
+                        className={`text-[11px] mt-0.5 ${isRef ? "italic text-white/35" : "text-white/40"
+                          }`}
                       >
                         {row.sub}
                       </div>
                       <div className="flex items-center gap-4 mt-3">
                         <div className="h-[8px] flex-1 rounded-[2px] bg-white/[0.06] overflow-hidden">
                           <div
-                            className={`h-full rounded-[2px] ${
-                              isAnchor
+                            className={`h-full rounded-[2px] ${isAnchor
                                 ? "bg-[#f3b23a]"
                                 : isRef
-                                ? "bg-white/25"
-                                : "bg-white/35"
-                            }`}
+                                  ? "bg-white/25"
+                                  : "bg-white/35"
+                              }`}
                             style={{ width: `${row.recallVal}%` }}
                           />
                         </div>
                         <span
-                          className={`font-label text-[13px] tabular-nums shrink-0 ${
-                            isAnchor
+                          className={`font-label text-[13px] tabular-nums shrink-0 ${isAnchor
                               ? "text-[#f3b23a] font-semibold"
                               : isRef
-                              ? "text-white/45"
-                              : "text-white/75"
-                          }`}
+                                ? "text-white/45"
+                                : "text-white/75"
+                            }`}
                         >
                           {row.recall}
                         </span>
