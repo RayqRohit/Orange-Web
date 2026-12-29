@@ -771,8 +771,8 @@ export function FooterSection() {
           {/* Giant Outlined Footer Wordmark */}
           <div className="relative pt-14 pb-4 flex items-end justify-between">
             <img
-              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19ca51e90e7b3973c3f688_zerodrifr-footer.svg"
-              alt="ZERODRIFT"
+              src="/images/ironwall-footer.webp"
+              alt="IRONWALL"
               className="w-full h-auto opacity-85 brightness-125 select-none pointer-events-none"
             />
           </div>
