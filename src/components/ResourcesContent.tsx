@@ -25,7 +25,7 @@ const ARTICLES: Article[] = [
     excerpt:
       "Block prompt injections and secret leaks across Copilot, Teams, and Outlook from a single security layer.",
     thumbnail:
-      "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b23e3225721beaf9bed7f46_ZeroDrift%20for%20Google%20Workspace%20%c2%b7%20Thumbnail%202.jpg",
+      "/images/blog/blog-m365.webp",
   },
   {
     slug: "introducing-ironwall-for-google-workspace",
@@ -36,7 +36,7 @@ const ARTICLES: Article[] = [
     excerpt:
       "Real-time PII redaction and prompt defense directly inside Gemini, Gmail, and Google Docs.",
     thumbnail:
-      "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b214e0ea4a3b9332bd4be3f_ZeroDrift%20for%20Google%20Workspace%20%c2%b7%20Thumbnail%201.jpg",
+      "/images/blog/blog-workspace.webp",
   },
   {
     slug: "introducing-ironwall-audit",
@@ -47,7 +47,7 @@ const ARTICLES: Article[] = [
     excerpt:
       "Continuously trace every prompt, RAG chunk, and tool call to spot shadow AI and hidden vulnerabilities.",
     thumbnail:
-      "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b183943a545a193de2ebfed_ZeroDrift-Audit-Thumbnail.webp",
+      "/images/blog/blog-audit.webp",
   },
   {
     slug: "introducing-sentinel-redact",
@@ -58,7 +58,7 @@ const ARTICLES: Article[] = [
     excerpt:
       "Strip API keys, tokens, SSNs, and sensitive customer records before they ever reach an external LLM.",
     thumbnail:
-      "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b116a6203d73091fb9f8fe6_Anchor-Redact-Thumbnail.jpg",
+      "/images/blog/blog-redact.webp",
   },
   {
     slug: "introducing-ironwall-for-claude",
@@ -68,7 +68,7 @@ const ARTICLES: Article[] = [
     title: "Introducing Ironwall AI for Claude",
     excerpt: "Enforce your security rules and secret redaction on every Claude prompt and agent session.",
     thumbnail:
-      "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6b0edb5c5c1b08daf56f6c84_c0c4f0e4-628c-4196-b41a-416a53dfd969.png",
+      "/images/blog/blog-claude.webp",
   },
   {
     slug: "introducing-ironwall-for-slack",
@@ -78,7 +78,7 @@ const ARTICLES: Article[] = [
     title: "Introducing Ironwall AI for Slack",
     excerpt: "Catch leaked keys, internal links, and risky prompts across every Slack bot and channel.",
     thumbnail:
-      "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6aff175a8652c1375ba1bb32_Thumbnail-lightMode.png",
+      "/images/blog/blog-slack.webp",
   },
   {
     slug: "introducing-ironwall-for-chatgpt-and-codex",
@@ -89,7 +89,7 @@ const ARTICLES: Article[] = [
     excerpt:
       "Let engineers ship with ChatGPT and Codex while blocking unsafe shell commands and secret leaks.",
     thumbnail:
-      "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6afc742c27eccd79e7187480_Thumbnail-lightMode.png",
+      "/images/blog/blog-chatgpt.webp",
   },
   {
     slug: "why-ironwall-built-a-specialized-slm-for-ai-security",
@@ -99,7 +99,7 @@ const ARTICLES: Article[] = [
     title: "Why Ironwall AI Built a Specialized SLM for AI Security",
     excerpt:
       "Sentinel 3.0 is our dedicated small language model for prompt-injection defense. Here is why it runs 34x faster and catches 96.4% of attacks.",
-    thumbnail: "/images/slm-cover.jpg",
+    thumbnail: "/images/blog/blog-slm.webp",
   },
   {
     slug: "introducing-firewall-for-agents",
@@ -110,7 +110,7 @@ const ARTICLES: Article[] = [
     excerpt:
       "Put Ironwall AI directly in front of autonomous agents with our low-latency Inspect API, OpenAPI spec, and MCP guardrails.",
     thumbnail:
-      "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a98461299d7e9b7a60b0ee5_zerodrift-blog-guard-final2_opt.jpg",
+      "/images/blog/blog-agents.webp",
   },
   {
     slug: "introducing-dashboard-ironwall-console",
@@ -121,7 +121,7 @@ const ARTICLES: Article[] = [
     excerpt:
       "Monitor blocked injections, tune custom rules, and inspect full request traces in milliseconds from one console.",
     thumbnail:
-      "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a797f623e97bb5bd4eb2cd1_fb920e8754948c4c8db24384fd7b1d5e35e4c393.png",
+      "/images/blog/blog-dashboard.webp",
   },
   {
     slug: "soc-2-type-ii-iso-27001-hipaa-and-gdpr-what-this-means-for-you",
@@ -133,7 +133,7 @@ const ARTICLES: Article[] = [
     excerpt:
       "SOC 2 Type II, ISO 27001, HIPAA, and GDPR - verified end to end for zero-retention AI security.",
     thumbnail:
-      "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a7ad04d4c4c59e9c5248759_Visual_GFX.png",
+      "/images/blog/blog-trust.webp",
   },
 ];
 
