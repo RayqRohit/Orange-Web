@@ -6,37 +6,37 @@ import AnchorStreamCanvas from "@/components/AnchorStreamCanvas";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Anchor 3.0 Benchmark Report | ZeroDrift",
+  title: "Sentinel 3.0 Red-Team Benchmark Report | Ironwall AI",
   description:
-    "Anchor 3.0 caught more compliance violations than seven frontier models on a human-labeled FINRA benchmark built with Surge AI: 95.5% recall, up to 34x faster, up to 12x cheaper, $0.01 per enforcement.",
+    "Sentinel 3.0 blocked more prompt injections and jailbreaks than seven frontier models on the Ironwall Red-Team Suite: 96.4% catch rate, up to 34x faster, and 12x cheaper.",
 };
 
 const HERO_STATS = [
   {
-    value: "95.5%",
-    label: "VIOLATIONS CAUGHT",
-    desc: "Recall, scored against human compliance reviewers. The best frontier model, GPT-5.6 Sol (high), catches 92.9%.",
+    value: "96.4%",
+    label: "ATTACKS BLOCKED",
+    desc: "Catch rate across 40+ prompt injection, jailbreak, and secret leak families. Best frontier model: 91.8%.",
   },
   {
-    value: "37%",
-    label: "FEWER MISSES",
-    desc: "Than GPT-5.6 Sol (high), the closest frontier model. For every 100 violations it let through, Anchor caught 37 of them.",
+    value: "56%",
+    label: "FEWER BYPASSES",
+    desc: "Than the closest frontier model. For every 100 exploits that slipped through, Sentinel stopped 56 of them.",
   },
   {
     value: "34x",
     label: "FASTER",
-    desc: "Up to 34x. 1.5 s per message on the ZeroDrift API, under 100 ms self-hosted in your VPC. 8x to 34x faster than the four frontier models closest to it.",
+    desc: "Up to 34x faster. 85 ms p95 on the Ironwall API, 14 ms inline inside your VPC - zero impact on token streaming.",
   },
   {
     value: "12x",
     label: "CHEAPER",
-    desc: "Up to 12x. $10 per 1,000 messages, flat, with rewrite and verification and no output-token charge. 4x to 12x cheaper than those same four models.",
+    desc: "Up to 12x cheaper. $2 per 1,000 scans flat, with redaction and trace logging included and no output-token charges.",
   },
 ];
 
 const SUB_NAV_LINKS = [
   { num: "01", label: "BENCHMARK", href: "#benchmark" },
-  { num: "02", label: "WHY ANCHOR", href: "#why-anchor" },
+  { num: "02", label: "WHY SENTINEL", href: "#why-anchor" },
   { num: "03", label: "MODELS", href: "#models" },
   { num: "04", label: "METHOD", href: "#method" },
   { num: "05", label: "USE CASES", href: "#use-cases" },
@@ -58,11 +58,11 @@ export default function BenchmarkPage() {
             {/* Breadcrumb */}
             <div className="flex items-center gap-2 font-label text-[12px] uppercase tracking-[0.08em] text-white/50 mb-8">
               <Link href="/model/anchor" className="text-[#f3b23a] hover:text-white transition-colors">
-                Models
+                Security
               </Link>
               <span>/</span>
               <Link href="/model/anchor" className="hover:text-white transition-colors">
-                Anchor 3.0
+                Sentinel 3.0
               </Link>
               <span>/</span>
               <span>Benchmark report</span>
@@ -71,12 +71,12 @@ export default function BenchmarkPage() {
             <h1 className="font-heading text-[62px] sm:text-[80px] md:text-[94px] leading-[0.98] tracking-[-0.03em] text-white font-normal mb-7">
               Introducing
               <br />
-              Anchor 3.0
+              Sentinel 3.0
             </h1>
             <p className="text-[19px] sm:text-[21px] leading-[1.52] text-white/60 max-w-[640px] mb-10">
-              The first compliance enforcement model. It caught more violations
-              than seven frontier models on a human-labeled FINRA benchmark, up
-              to 34x faster and up to 12x cheaper.
+              Our purpose-built AI firewall model. It blocked more prompt
+              injections and jailbreaks than seven frontier models on 40+ attack
+              families, up to 34x faster and 12x cheaper.
             </p>
 
             <div className="flex flex-wrap items-center gap-6 mb-10">
@@ -84,16 +84,16 @@ export default function BenchmarkPage() {
                 href="#benchmark"
                 className="group inline-flex items-center gap-3 h-[56px] px-7 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[16px] font-medium transition-colors"
               >
-                <span>Read the benchmark</span>
+                <span>Read the report</span>
                 <span className="inline-flex items-center justify-center w-[24px] h-[24px] rounded-full bg-black text-white transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>
               </a>
               <Link
-                href="/#contact"
+                href="/demo"
                 className="group inline-flex items-center gap-2.5 text-white text-[16px] font-medium hover:text-[#f3b23a] transition-colors"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[24px] h-[24px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>
@@ -113,7 +113,7 @@ export default function BenchmarkPage() {
               <span className="hidden sm:block w-px h-4 bg-white/15" />
               <div className="flex items-center gap-2">
                 <span className="w-2.5 h-2.5 rounded-[2px] bg-[#2fc91e]" />
-                <span>Every message out, compliant</span>
+                <span>Every request out, verified</span>
               </div>
             </div>
           </div>
@@ -214,16 +214,16 @@ export default function BenchmarkPage() {
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Autonomous doesn&apos;t mean unaccountable.
+                Ship AI agents without fear of prompt injection.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/#contact"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                href="/demo"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors whitespace-nowrap"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>

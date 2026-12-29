@@ -5,58 +5,58 @@ import ComplianceContent from "@/components/ComplianceContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "AI Compliance Firewall | Real-Time Enforcement | ZeroDrift",
+  title: "For Red Teams & Offensive AI | Ironwall AI",
   description:
-    "Compliance enforcement for AI, built for compliance teams. Validate, rewrite, or block AI-generated communication before delivery.",
+    "Automated adversarial testing across 40+ prompt injection, jailbreak, and secret leak families before every deploy.",
 };
 
 const TODAY_STATS = [
   {
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c78a5c4c72358e56c49fd_white-02.svg",
-    text: "14,238 EVENTS LOGGED",
+    text: "184,920 PROMPTS SCANNED",
   },
   {
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c1ce7c60654d518ae3_command-03.svg",
-    text: "412 REWRITES DELIVERED",
+    text: "612 SECRETS REDACTED",
   },
   {
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg",
-    text: "24 ESCALATIONS PENDING",
+    text: "19 QUARANTINED SESSIONS",
   },
   {
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c15999bd422691fea2_command-01.svg",
-    text: "13 BLOCK UNDER REVIEW",
+    text: "43 INJECTIONS BLOCKED",
   },
 ];
 
 const RECENT_ENFORCEMENT = [
   {
     time: "02:41 PM",
-    surface: "Surface",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c1ce7c60654d518ae3_command-03.svg",
-    verdict: "Surface",
-    rule: "Surface",
+    surface: "Support Agent",
+    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c15999bd422691fea2_command-01.svg",
+    verdict: "BLOCK",
+    rule: "OWASP LLM01",
   },
   {
     time: "02:39 PM",
-    surface: "Wealth Chatbot",
+    surface: "Coding Copilot",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4060320e5984388e11e_clean.svg",
-    verdict: "PASS",
-    rule: "Firm Policy 2.1",
+    verdict: "ALLOW",
+    rule: "Baseline Pack",
   },
   {
     time: "02:37 PM",
-    surface: "Claims Assistant",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c15999bd422691fea2_command-01.svg",
-    verdict: "BLOCK",
-    rule: "Coverage Policy",
+    surface: "RAG Pipeline",
+    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c1ce7c60654d518ae3_command-03.svg",
+    verdict: "REDACT",
+    rule: "API Key Leak",
   },
   {
     time: "02:34 PM",
-    surface: "Marketing AI",
+    surface: "Tool Agent",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg",
-    verdict: "ESCALATE",
-    rule: "SEC Marketing",
+    verdict: "QUARANTINE",
+    rule: "Shell Abuse",
   },
 ];
 
@@ -93,15 +93,15 @@ export default function CompliancePage() {
                     href="/solutions"
                     className="text-white/55 hover:text-white transition-colors"
                   >
-                    Solutions
+                    Teams
                   </Link>
                   <span className="text-white/35">/</span>
-                  <span className="text-[#ff7114]">Compliance</span>
+                  <span className="text-[#ff7114]">Red Teams</span>
                 </div>
                 <h1 className="font-heading text-[52px] sm:text-[64px] md:text-[74px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[960px]">
-                  Compliance enforcement for AI,
+                  Automated red-teaming
                   <br />
-                  built for compliance teams.
+                  for every model you ship.
                 </h1>
               </div>
             </div>
@@ -130,7 +130,7 @@ export default function CompliancePage() {
                     <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
                   </div>
                   <div className="px-4 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                    Compliance Dashboard
+                    Red-Team Dashboard
                   </div>
                   <div className="px-4 py-3.5 border-b border-[#2e2e2e] flex items-baseline gap-2">
                     <span className="font-label text-[10.5px] text-[#f3b23a]">//A</span>
@@ -166,12 +166,12 @@ export default function CompliancePage() {
                     <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
                   </div>
                   <div className="px-4 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                    Compliance Dashboard
+                    Red-Team Dashboard
                   </div>
                   <div className="px-4 py-3.5 border-b border-[#2e2e2e] flex items-baseline gap-2">
                     <span className="font-label text-[10.5px] text-[#f3b23a]">//B</span>
                     <span className="font-heading text-[24px] leading-tight text-white font-normal">
-                      Recent Enforcement
+                      Recent Probes
                     </span>
                   </div>
                   <div className="overflow-x-auto">
@@ -180,8 +180,8 @@ export default function CompliancePage() {
                         <tr className="border-b border-[#2e2e2e] divide-x divide-[#2e2e2e] text-[10px] uppercase tracking-[0.07em] text-white/45">
                           <th className="px-4 py-3.5 font-medium w-[17%]">Time</th>
                           <th className="px-4 py-3.5 font-medium w-[29%]">Surface</th>
-                          <th className="px-4 py-3.5 font-medium w-[26%]">Verdict</th>
-                          <th className="px-4 py-3.5 font-medium w-[28%]">Rule</th>
+                          <th className="px-4 py-3.5 font-medium w-[26%]">Action</th>
+                          <th className="px-4 py-3.5 font-medium w-[28%]">Detector</th>
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-[#2e2e2e]">
@@ -252,7 +252,7 @@ export default function CompliancePage() {
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Autonomous doesn&apos;t mean unaccountable.
+                Find the jailbreak before attackers do.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
@@ -261,7 +261,7 @@ export default function CompliancePage() {
                 href="/#contact"
                 className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>

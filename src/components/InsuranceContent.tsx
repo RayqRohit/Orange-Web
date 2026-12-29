@@ -37,7 +37,7 @@ const RISK_CARDS = [
 ];
 
 const REGULATORY_AREAS = [
-  { code: "//01", label: "NAIC Model Acts" },
+  { code: "//01", label: "MITRE ATLAS Model Acts" },
   { code: "//02", label: "State Insurance Regulations" },
   { code: "//03", label: "Unfair Claims Practices" },
   { code: "//04", label: "TCPA" },
@@ -202,7 +202,7 @@ export default function InsuranceContent() {
                       <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
                     </div>
                     <div className="px-4 py-2 border-b border-white/[0.07] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                      ZeroDrift Developer Platform
+                      Ironwall AI Developer Platform
                     </div>
                     <div className="px-4 py-3.5 border-b border-white/[0.07] flex items-baseline gap-2">
                       <span className="font-label text-[11px] text-[#f3b23a] shrink-0">
@@ -236,7 +236,7 @@ export default function InsuranceContent() {
               Built for the standards that govern insurance communication.
             </h2>
             <p className="text-[17px] leading-[1.6] text-white/60 max-w-[600px] mb-10">
-              ZeroDrift maintains rulepacks across the regulations, model
+              Ironwall AI maintains rulepacks across the regulations, model
               standards, and company-level requirements that govern insurance
               communication, sales, claims, and disclosure.
             </p>

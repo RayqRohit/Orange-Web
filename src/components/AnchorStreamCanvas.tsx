@@ -230,7 +230,7 @@ export default function AnchorStreamCanvas() {
 
       // Frameless "■ ANCHOR 3.0" label centered directly across the beam (exact match to Image 2)
       if (width >= 768) {
-        const label = "ANCHOR 3.0";
+        const label = "SENTINEL 3.0";
         ctx.globalAlpha = 1;
         ctx.font = "500 11px 'Martian Mono', monospace";
         const textW = ctx.measureText(label).width;

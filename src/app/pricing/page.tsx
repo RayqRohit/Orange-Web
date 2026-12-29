@@ -5,9 +5,9 @@ import PricingContent from "@/components/PricingContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Pricing | ZeroDrift",
+  title: "Pricing | Ironwall AI",
   description:
-    "Pick a plan by messages a year. Every plan starts with a free 30-day trial and includes all surfaces and regulatory rulepacks.",
+    "Choose a plan by monthly or annual scan volume. Every plan starts with a free 30-day trial and includes all AI surfaces and OWASP detection packs.",
 };
 
 export default function PricingPage() {
@@ -41,9 +41,9 @@ export default function PricingPage() {
                 <span className="text-[#ff7114]">Pricing</span>
               </div>
               <h1 className="font-heading text-[48px] sm:text-[62px] md:text-[74px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[920px]">
-                Everything your firm writes,
+                Every prompt your team sends,
                 <br />
-                checked against the rules.
+                defended in real time.
               </h1>
             </div>
           </div>
@@ -72,16 +72,16 @@ export default function PricingPage() {
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Autonomous doesn&apos;t mean unaccountable.
+                Scale AI safely without slowing engineers down.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/#contact"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                href="/demo"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium whitespace-nowrap transition-colors"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>

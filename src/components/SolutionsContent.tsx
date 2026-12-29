@@ -5,7 +5,7 @@ import Link from "next/link";
 
 const GLYPHS = "!@#$%^&*<>?/\\|[]{}=+-_~01";
 const SURFACE_LINE =
-  "ZeroDrift enforces compliance across every surface where your AI sends, drafts, or generates communication.";
+  "Ironwall AI stops prompt injections, secret leaks, and unsafe tool calls across every surface where your models run.";
 
 function SurfaceGlitchTyping({ text }: { text: string }) {
   const ref = useRef<HTMLParagraphElement | null>(null);
@@ -121,46 +121,50 @@ function SurfaceGlitchTyping({ text }: { text: string }) {
 }
 
 const TOC_ITEMS = [
-  { id: "choose-your-path", code: "//01", label: "Choose Your Path" },
-  { id: "one-runtime", code: "//02", label: "One Runtime Underneath" },
+  { id: "choose-your-path", code: "//01", label: "Pick Your Path" },
+  { id: "one-runtime", code: "//02", label: "One Firewall Underneath" },
 ];
 
 const BY_INDUSTRY = [
   {
     code: "//01",
-    title: "Financial services",
+    title: "Finance",
     bullets: [
-      "For broker-dealers, RIAs, asset managers, hedge funds, banks, and wealth platforms.",
-      "Enforce regulations, company policies, disclosures, and client communication before delivery.",
+      "For banks, broker-dealers, hedge funds, fintechs, and trading platforms.",
+      "Stop prompt injections, credential leaks, and unauthorized agent tool calls before execution.",
     ],
     href: "/solutions/financial-services",
+    cta: "View Finance",
   },
   {
     code: "//02",
     title: "Insurance",
     bullets: [
-      "For carriers, brokers, MGAs, and insurance platforms.",
-      "Control AI-generated responses, customer messaging, and regulated content across insurance workflows.",
+      "For carriers, brokers, MGAs, and insurtech teams.",
+      "Defend claims, underwriting, and policyholder AI bots from social engineering and data theft.",
     ],
     href: "/solutions/insurance",
+    cta: "View Insurance",
   },
   {
     code: "//03",
     title: "Healthcare",
     bullets: [
-      "For providers, payers, digital health, and pharma.",
-      "Govern AI-generated patient, member, provider, and clinical communication before delivery.",
+      "For hospitals, payers, digital health apps, and medical AI teams.",
+      "Prevent PHI leakage and unsafe autonomous actions across clinical copilots and RAG pipelines.",
     ],
     href: "/solutions/healthcare",
+    cta: "View Healthcare",
   },
   {
     code: "//04",
-    title: "AI Platforms & Vendors",
+    title: "AI Startups",
     bullets: [
-      "Ship AI products with enforcement built in.",
-      "Answer with enforcement inside the product: every output checked against their rules with one API call, with evidence they can hand their examiner.",
+      "For teams building LLM SaaS products and customer-facing copilots.",
+      "Drop inline firewall defense and automated red-teaming straight into your API in minutes.",
     ],
     href: "/solutions/ai-platforms-vendors",
+    cta: "View AI Startups",
   },
 ];
 
@@ -169,37 +173,41 @@ const BY_ROLE = [
     code: "//01",
     title: "Security",
     bullets: [
-      "For CISOs and security teams.",
-      "Controls for restricted data, high-risk outputs, and unsafe AI communication.",
+      "For AppSec engineers, SOC analysts, and CISOs.",
+      "Block jailbreaks, indirect injections, and exfiltration payloads in 14 ms inline.",
     ],
     href: "/solutions/security",
+    cta: "For Security",
   },
   {
     code: "//02",
-    title: "AI Leadership",
+    title: "Leadership",
     bullets: [
-      "For CAIOs and heads of AI.",
-      "Govern what every AI in the company communicates from one platform.",
+      "For Heads of AI, VPs of Engineering, and founders.",
+      "See every model, agent, and blocked threat across your entire org from one console.",
     ],
     href: "/solutions/ai-leadership",
+    cta: "For Leadership",
   },
   {
     code: "//03",
-    title: "Engineering",
+    title: "Engineers",
     bullets: [
-      "For CTOs, AI engineers, and platform teams.",
-      "Add compliance enforcement to any AI workflow with a single endpoint change. No rebuilds.",
+      "For backend, ML, and platform engineering teams.",
+      "Swap one base URL in front of OpenAI, Anthropic, or Gemini. Zero architecture rewrites.",
     ],
     href: "/solutions/engineering",
+    cta: "For Engineers",
   },
   {
     code: "//04",
-    title: "Compliance",
+    title: "Red Teams",
     bullets: [
-      "For CCOs and compliance teams.",
-      "Real-time enforcement of regulations, company policies, disclosures, and exam-ready evidence.",
+      "For offensive security and AI evaluation teams.",
+      "Run continuous adversarial probes across 40+ attack families before every model deploy.",
     ],
     href: "/solutions/compliance",
+    cta: "For Red Teams",
   },
 ];
 
@@ -209,33 +217,33 @@ const BY_SURFACE = [
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc28c89451e429ffff_Bot.svg",
   },
   {
-    label: "Email",
+    label: "Copilots",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc81c60eedf19c0f26_email.svg",
   },
   {
-    label: "Chat and Messaging",
+    label: "Chat Apps",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc29b58e74fa66c3dd_Chat.svg",
   },
   {
-    label: "Marketing",
+    label: "RAG Pipelines",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc321baeb989e77af5_Web%20page%204.svg",
   },
   {
-    label: "Documents",
+    label: "Tool Calls",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efcce7c60654d4038c0_Document%203%20lines.svg",
   },
   {
-    label: "APIs",
+    label: "Model APIs",
     icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc6b8fa6046c3091f4_Code.svg",
   },
 ];
 
 const RUNTIME_STEPS = [
-  { code: "//01", title: "Capture", desc: "AI message or output" },
-  { code: "//02", title: "Evaluate", desc: "Against rules and controls" },
-  { code: "//03", title: "Decide", desc: "Pass, rewrite, block, escalate" },
-  { code: "//04", title: "Deliver", desc: "Safe output or block" },
-  { code: "//05", title: "Log", desc: "Verdict, rule, evidence" },
+  { code: "//01", title: "Intercept", desc: "Inbound prompt or tool call" },
+  { code: "//02", title: "Inspect", desc: "Sentinel 3.0 + regex DLP" },
+  { code: "//03", title: "Decide", desc: "Allow, redact, block, quarantine" },
+  { code: "//04", title: "Protect", desc: "Safe traffic forwarded live" },
+  { code: "//05", title: "Trace", desc: "OWASP ID logged to SIEM" },
 ];
 
 export default function SolutionsContent() {
@@ -328,14 +336,14 @@ export default function SolutionsContent() {
           <div id="choose-your-path" className="scroll-mt-28 space-y-20 md:space-y-24">
             <div>
               <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
-                Choose Your Path
+                Pick Your Path
               </span>
               <h2 className="font-heading text-[40px] sm:text-[48px] md:text-[54px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[680px]">
-                Start where compliance risk is highest.
+                Start where your AI attack surface is widest.
               </h2>
               <p className="text-[17px] leading-[1.6] text-white/60 max-w-[600px]">
-                Choose your industry, your role, or your AI surface. Every path
-                runs on the same ZeroDrift enforcement runtime.
+                Pick your industry, your role, or the runtime surface you run.
+                Every path sits on the same Sentinel 3.0 firewall.
               </p>
             </div>
 
@@ -357,7 +365,7 @@ export default function SolutionsContent() {
                     <div className="w-full rounded-[8px] border border-[#343434] bg-[#1e1e1e] flex flex-col justify-between overflow-hidden">
                       <div>
                         <div className="px-6 py-3 border-b border-[#343434] bg-[#222222] flex items-center justify-between font-label text-[10px] uppercase tracking-[0.08em]">
-                          <span className="text-white/45">ZeroDrift Solutions</span>
+                          <span className="text-white/45">Ironwall AI</span>
                           <span className="text-[#f3b23a]">{item.code}</span>
                         </div>
                         <div className="p-6 md:p-7">
@@ -382,7 +390,7 @@ export default function SolutionsContent() {
                           href={item.href}
                           className="group inline-flex items-center gap-2 text-[14px] font-medium text-white/85 hover:text-[#f3b23a] transition-colors"
                         >
-                          <span>Read more</span>
+                          <span>{item.cta}</span>
                           <span className="transition-transform duration-200 group-hover:translate-x-1">
                             →
                           </span>
@@ -412,7 +420,7 @@ export default function SolutionsContent() {
                     <div className="w-full rounded-[8px] border border-[#343434] bg-[#1e1e1e] flex flex-col justify-between overflow-hidden">
                       <div>
                         <div className="px-6 py-3 border-b border-[#343434] bg-[#222222] flex items-center justify-between font-label text-[10px] uppercase tracking-[0.08em]">
-                          <span className="text-white/45">ZeroDrift Solutions</span>
+                          <span className="text-white/45">Ironwall AI</span>
                           <span className="text-[#f3b23a]">{item.code}</span>
                         </div>
                         <div className="p-6 md:p-7">
@@ -437,7 +445,7 @@ export default function SolutionsContent() {
                           href={item.href}
                           className="group inline-flex items-center gap-2 text-[14px] font-medium text-white/85 hover:text-[#f3b23a] transition-colors"
                         >
-                          <span>Read more</span>
+                          <span>{item.cta}</span>
                           <span className="transition-transform duration-200 group-hover:translate-x-1">
                             →
                           </span>
@@ -469,7 +477,7 @@ export default function SolutionsContent() {
                           } ${idx < 4 ? "border-b" : idx === 4 ? "border-b sm:border-b-0" : ""}`}
                       >
                         <div className="px-4 py-2 border-b border-[#343434] bg-[#212121] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                          ZeroDrift Solutions
+                          Ironwall AI
                         </div>
                         <div className="px-5 py-7 md:py-8 flex items-center gap-3.5 flex-1">
                           <div className="w-[30px] h-[30px] rounded-[4px] border border-[#f3b23a]/20 bg-[#f3b23a]/[0.08] flex items-center justify-center flex-none">
@@ -501,7 +509,7 @@ export default function SolutionsContent() {
                           href="/platform/overview"
                           className="group inline-flex items-center justify-between gap-5 h-[56px] px-7 rounded-[4px] border border-white/[0.16] bg-[#141414] hover:border-[#f3b23a]/50 text-white text-[15.5px] font-semibold transition-colors"
                         >
-                          <span>See the Platform</span>
+                          <span>Explore Firewall</span>
                           <span className="inline-flex items-center justify-center w-[24px] h-[24px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                             →
                           </span>
@@ -514,25 +522,25 @@ export default function SolutionsContent() {
             </div>
           </div>
 
-          {/* ===== //02 ONE RUNTIME UNDERNEATH ===== */}
+          {/* ===== //02 ONE FIREWALL UNDERNEATH ===== */}
           <div id="one-runtime" className="scroll-mt-28 pt-12 border-t border-white/[0.08]">
             <div className="mb-10">
               <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
-                One Runtime Underneath
+                One Firewall Underneath
               </span>
               <h2 className="font-heading text-[38px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[660px]">
-                Every path runs on the same enforcement runtime.
+                Every team runs on the same inline defense layer.
               </h2>
               <p className="text-[16.5px] md:text-[17.5px] leading-[1.6] text-white/60 max-w-[580px] mb-6">
-                ZeroDrift sits between AI-generated communication and delivery,
-                enforcing regulations, company policies, and security controls
-                before messages reach anyone.
+                Ironwall AI sits directly between your users, agents, and models
+                - stopping prompt injections, jailbreaks, and secret leaks in
+                milliseconds before damage happens.
               </p>
               <Link
                 href="/platform/overview"
                 className="group inline-flex items-center gap-2.5 text-[15px] font-medium text-white hover:text-[#f3b23a] transition-colors"
               >
-                <span>See the Platform</span>
+                <span>Explore Firewall</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>
@@ -544,10 +552,10 @@ export default function SolutionsContent() {
               <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] p-5 md:p-6">
                 <div className="flex items-center justify-between gap-3 pb-4 mb-5 border-b border-white/[0.07]">
                   <span className="font-label text-[10.5px] uppercase tracking-[0.08em] text-white/45">
-                    How enforcement works
+                    How inspection works
                   </span>
                   <span className="font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a]">
-                    5-stage runtime pipeline
+                    5-stage firewall pipeline
                   </span>
                 </div>
 

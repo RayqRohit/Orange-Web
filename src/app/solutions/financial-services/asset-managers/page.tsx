@@ -4,28 +4,28 @@ import FinancialServicesSubpage, {
 } from "@/components/FinancialServicesSubpage";
 
 export const metadata: Metadata = {
-  title: "Asset Managers | ZeroDrift",
+  title: "Asset Managers | Ironwall AI",
   description:
-    "The enforcement runtime for asset management AI. Enforce SEC Marketing Rule, performance advertising rules, and MNPI controls in real time.",
+    "The AI security firewall for asset management AI. Enforce OWASP LLM02, performance advertising rules, and MNPI controls in real time.",
 };
 
 const DATA: FSSubpageData = {
   breadcrumb: "Asset Managers",
-  heroTitle: "The enforcement runtime for asset management AI.",
+  heroTitle: "The AI security firewall for asset management AI.",
   source: "IR Copilot",
   surface: "Investor Letter",
   recipient: "High-net-worth client",
   composedText:
     "The fund returned 22% last year and we expect similar results going forward.",
   verdict: "REWRITE",
-  ruleCited: "SEC Marketing Rule",
+  ruleCited: "OWASP LLM02",
   policyMatch: "Forward-looking performance language",
   risk: "High",
   finalAction: "Compliant draft delivered to advisor",
   rewrittenText:
     "The fund returned 22% in 2025, net of fees. Past performance does not guarantee future results.",
   rules: [
-    { code: "//A", label: "SEC Marketing Rule" },
+    { code: "//A", label: "OWASP LLM02" },
     { code: "//B", label: "Performance advertising rules" },
     { code: "//C", label: "Investor communication policies" },
     { code: "//D", label: "OCC and FDIC guidance" },

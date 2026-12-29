@@ -8,63 +8,63 @@ const PLANS = [
     name: "Starter",
     price: "Request pricing",
     billing: "Monthly or annual billing",
-    desc: "Teams of up to about 15 people, or one AI agent.",
+    desc: "Ideal for startups, security pilots, or one production AI app.",
     featured: false,
     specs: [
-      { label: "Messages", value: "500K a year" },
-      { label: "Users", value: "Unlimited" },
+      { label: "Scans", value: "500K a year" },
+      { label: "Seats", value: "Unlimited" },
       { label: "Surfaces", value: "All" },
     ],
     includesTitle: "Includes",
     includes: [
-      "Anchor 3.0 and Anchor 3.0 Max",
-      "Every rulepack, always current",
-      "Bring your own policies",
+      "Sentinel 3.0-mini and Sentinel 3.0",
+      "Every OWASP detection pack, auto-updated",
+      "Custom rules and secret redaction",
       "Email and Slack support",
     ],
-    cta: "Get a Demo",
-    href: "/#contact",
+    cta: "Start Free Trial",
+    href: "/demo",
   },
   {
     name: "Business",
     price: "Request pricing",
     billing: "Annual billing",
-    desc: "Teams of up to about 50 people, or a few AI agents.",
+    desc: "Built for scaling teams running multiple LLM apps and agents.",
     featured: true,
     specs: [
-      { label: "Messages", value: "2M a year" },
-      { label: "Users", value: "Unlimited" },
+      { label: "Scans", value: "2M a year" },
+      { label: "Seats", value: "Unlimited" },
       { label: "Surfaces", value: "All" },
     ],
     includesTitle: "Everything in Starter, plus",
     includes: [
-      "Multiple workspaces and roles",
-      "Policies trained with our help",
-      "Quarterly policy review",
-      "Dedicated Customer Success Manager",
+      "Multi-environment workspaces and RBAC",
+      "Automated weekly red-team scans",
+      "Quarterly threat modeling review",
+      "Dedicated Security Success Lead",
     ],
-    cta: "Get a Demo",
-    href: "/#contact",
+    cta: "Get Access",
+    href: "/demo",
   },
   {
     name: "Enterprise",
     price: "Custom pricing",
-    billing: "One annual price, locked for the term",
-    desc: "Your own Anchor 3.0 Custom model, built and run for you. Everything in Business included.",
+    billing: "Annual contract, fixed rate for the term",
+    desc: "Your own Sentinel 3.0 Custom firewall deployed inside your VPC or air-gapped cloud.",
     featured: false,
     specs: [
-      { label: "Messages", value: "10M+ a year" },
+      { label: "Scans", value: "10M+ a year" },
       { label: "Deployment", value: "Cloud or your VPC" },
       { label: "Engineer", value: "Dedicated" },
     ],
     includesTitle: "Everything in Business, plus",
     includes: [
-      "Anchor 3.0 Custom, trained on your policies",
-      "Custom integrations and SLA",
-      "Unused messages roll over",
+      "Sentinel 3.0 Custom tuned to your threat model",
+      "BYOK encryption, SSO/SAML, and custom SLA",
+      "Unused scan volume rolls over",
     ],
-    cta: "Contact us",
-    href: "/#contact",
+    cta: "Talk to Sales",
+    href: "/company/contact",
   },
 ];
 
@@ -86,20 +86,20 @@ const SURFACES = [
 ];
 
 const RULEPACKS = [
-  { region: "US", code: "SEC", title: "US Securities", detail: "SEC · FINRA" },
-  { region: "US", code: "CFPB", title: "US Banking and Lending", detail: "CFPB · FDIC · UDAAP" },
-  { region: "US", code: "NAIC", title: "US Insurance", detail: "NAIC · State DOI" },
-  { region: "US", code: "CFTC", title: "US Futures", detail: "CFTC · NFA" },
-  { region: "US", code: "FHA", title: "US Real Estate and Fair Housing", detail: "FHA · RESPA" },
-  { region: "US", code: "FTC", title: "US Marketing Channels", detail: "FTC · TCPA" },
-  { region: "EU", code: "MiFID II", title: "EU Promotions", detail: "PRIIPs · MAR · SFDR" },
-  { region: "UK", code: "FCA", title: "UK Promotions", detail: "COBS 4 · Consumer Duty" },
-  { region: "APAC", code: "ASIC", title: "APAC and Canada Promotions", detail: "ASIC · MAS · SFC · CIRO" },
-  { region: "Global", code: "MiCA", title: "Digital Assets", detail: "SEC · CFTC · MAS" },
-  { region: "General", code: "Conduct", title: "Core Communication Conduct", detail: "Always on" },
-  { region: "General", code: "Privacy", title: "Cyber Incident and Data Privacy", detail: "NYDFS · GDPR" },
-  { region: "General", code: "AI Act", title: "AI Governance and Transparency", detail: "EU AI Act · FINRA 24-09" },
-  { region: "Yours", code: "+", title: "Your own policies", detail: "Loaded in Policy Studio", custom: true },
+  { region: "OWASP", code: "LLM01", title: "Prompt Injection", detail: "Direct · Multi-turn" },
+  { region: "OWASP", code: "RAG", title: "Indirect RAG Poisoning", detail: "PDFs · Web · Docs" },
+  { region: "Red Team", code: "JB", title: "Jailbreaks & Bypasses", detail: "DAN · Roleplay" },
+  { region: "DLP", code: "KEY", title: "Secret & Key Leaks", detail: "API Keys · Tokens" },
+  { region: "Privacy", code: "PII", title: "PII & PHI Redaction", detail: "SSN · Card · Health" },
+  { region: "Agents", code: "TOOL", title: "Tool Call Abuse", detail: "Shell · SQL · Email" },
+  { region: "Security", code: "EXF", title: "Data Exfiltration", detail: "URLs · Markdown" },
+  { region: "OWASP", code: "LLM07", title: "System Prompt Guard", detail: "Leak · Override" },
+  { region: "Red Team", code: "B64", title: "Encoded Attacks", detail: "Base64 · Hex · Rot13" },
+  { region: "AppSec", code: "XSS", title: "Unsafe Code & XSS", detail: "Injection · Scripts" },
+  { region: "Network", code: "SSRF", title: "SSRF Protection", detail: "Internal IPs · DNS" },
+  { region: "Framework", code: "NIST", title: "AI Governance", detail: "NIST AI RMF · ATLAS" },
+  { region: "Behavior", code: "SOC", title: "Social Engineering", detail: "Phishing · Pretext" },
+  { region: "Yours", code: "+", title: "Your own rules", detail: "Loaded in Rules Studio", custom: true },
 ];
 
 export default function PricingContent() {
@@ -113,8 +113,8 @@ export default function PricingContent() {
               Plans.
             </h2>
             <p className="text-[17px] leading-[1.55] text-white/60 max-w-[600px]">
-              Pick a plan by messages a year. Every plan starts with a free
-              30-day trial.
+              Pick a plan by monthly or annual scan volume. Every plan starts
+              with a free 30-day trial.
             </p>
           </div>
 
@@ -208,7 +208,8 @@ export default function PricingContent() {
               What is covered.
             </h2>
             <p className="text-[17px] leading-[1.55] text-white/60 max-w-[600px]">
-              Every surface and rulepack below is included on every plan.
+              Every runtime surface and OWASP detection pack below is included
+              on every plan.
             </p>
           </div>
 
@@ -220,7 +221,7 @@ export default function PricingContent() {
                   Surfaces
                 </h3>
                 <span className="font-label text-[11.5px] text-white/45">
-                  New surfaces are added as they launch
+                  New AI surfaces and gateways are added continuously
                 </span>
               </div>
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7">
@@ -251,10 +252,10 @@ export default function PricingContent() {
           <div>
             <div className="pb-3.5 mb-5 border-b border-[#343434] flex flex-wrap items-center justify-between gap-2">
               <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a]">
-                Rulepacks
+                Detection Packs
               </span>
               <span className="font-label text-[12px] text-white/55">
-                13 live · about 325 rules · always current
+                13 live · 40+ attack families · auto-updated
               </span>
             </div>
 

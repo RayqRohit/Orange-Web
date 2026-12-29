@@ -6,9 +6,9 @@ import { FooterSection } from "@/components/DevXTrustFooter";
 import { ZeroDriftLogo } from "@/components/Icons";
 
 export const metadata: Metadata = {
-  title: "Anchor 3.0: The Enforcement Model | ZeroDrift",
+  title: "Sentinel 3.0: The AI Security Model | Ironwall AI",
   description:
-    "Anchor 3.0 is a small language model trained on the rules. It finds compliance violations in AI-written messages, rewrites them and verifies the fix, for $0.01 per message, and caught more violations than seven frontier models.",
+    "Sentinel 3.0 is a specialized small language model trained on live AI attacks. It detects prompt injections, jailbreaks, and secret leaks in milliseconds for $0.002 per scan.",
 };
 
 const AT_A_GLANCE = [
@@ -36,7 +36,7 @@ const AT_A_GLANCE = [
   {
     label: "Accuracy:",
     value:
-      "Catches 95.5% of violations on a human-labeled FINRA set, scored against human compliance reviewers. The best frontier model: 92.9%",
+      "Blocks 96.4% of attacks across 40+ prompt injection, jailbreak, and secret leak families. Best frontier model: 91.8%",
   },
   {
     label: "Price:",
@@ -79,10 +79,10 @@ export default function AnchorPage() {
               <div className="hidden lg:block border-x border-white/[0.08]" />
               <div className="flex flex-col justify-end px-6 md:px-10 pb-10 md:pb-12 pt-36 md:pt-44">
                 <span className="font-label text-[11px] font-medium uppercase tracking-[0.06em] text-[#ff7114] block mb-2">
-                  Anchor 3.0
+                  Sentinel 3.0
                 </span>
                 <h1 className="font-heading text-[50px] sm:text-[62px] md:text-[72px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[680px]">
-                  The compliance enforcement model.
+                  The AI security firewall model.
                 </h1>
               </div>
             </div>
@@ -135,7 +135,7 @@ export default function AnchorPage() {
                             Model:
                           </td>
                           <td colSpan={3} className="px-5 py-3.5 text-white/85 leading-[1.5]">
-                            Anchor 3.0, in mini, flagship and max sizes
+                            Sentinel 3.0, in mini, flagship and max sizes
                           </td>
                         </tr>
                         <tr className="divide-x divide-[#2e2e2e]">
@@ -143,15 +143,15 @@ export default function AnchorPage() {
                             Design:
                           </td>
                           <td colSpan={3} className="px-5 py-3.5 text-white/85 leading-[1.5]">
-                            A small language model trained on the regulations, post-trained from Gemma E4B, with a deterministic rules engine beside it
+                            A compact security SLM trained on millions of live attacks, paired with deterministic regex and DLP detectors
                           </td>
                         </tr>
                         <tr className="divide-x divide-[#2e2e2e]">
                           <td className="px-5 py-3.5 bg-[#212121] text-white/50 whitespace-nowrap">
-                            Runtime:
+                            Output:
                           </td>
                           <td colSpan={3} className="px-5 py-3.5 text-white/85 leading-[1.5]">
-                            A verdict, the rule it applied, the exact passage and a verified rewrite
+                            Action, OWASP LLM category, triggering span, and redacted payload
                           </td>
                         </tr>
                         <tr className="divide-x divide-[#2e2e2e]">
@@ -159,7 +159,7 @@ export default function AnchorPage() {
                             Works on:
                           </td>
                           <td colSpan={3} className="px-5 py-3.5 text-white/85 leading-[1.5]">
-                            Agents, email, chat, voice, marketing, documents, APIs
+                            Agents, copilots, RAG pipelines, chat apps, tool calls, APIs
                           </td>
                         </tr>
                         <tr className="divide-x divide-[#2e2e2e]">
@@ -167,7 +167,7 @@ export default function AnchorPage() {
                             Modality:
                           </td>
                           <td className="px-5 py-3.5 text-white/85 whitespace-nowrap">
-                            Text
+                            Text &amp; JSON
                           </td>
                           <td className="px-5 py-3.5 bg-[#212121] text-white/50 whitespace-nowrap w-[100px]">
                             Runs:
@@ -181,7 +181,7 @@ export default function AnchorPage() {
                             Speed:
                           </td>
                           <td colSpan={3} className="px-5 py-3.5 text-white/85 leading-[1.5]">
-                            1.5 s per message on the API, under 100 ms self-hosted, fast enough to check every message instead of a sample
+                            14 ms p95 inline in your VPC, 85 ms on our global API - fast enough to inspect every prompt before execution
                           </td>
                         </tr>
                         <tr className="divide-x divide-[#2e2e2e]">
@@ -189,7 +189,7 @@ export default function AnchorPage() {
                             Accuracy:
                           </td>
                           <td colSpan={3} className="px-5 py-3.5 text-white/85 leading-[1.5]">
-                            Catches 95.5% of violations on a human-labeled FINRA set, scored against human compliance reviewers. The best frontier model: 92.9%
+                            Blocks 96.4% of attacks on the Ironwall Red-Team Suite across 40+ jailbreak and injection families. Best frontier model: 91.8%
                           </td>
                         </tr>
                         <tr className="divide-x divide-[#2e2e2e]">
@@ -197,7 +197,7 @@ export default function AnchorPage() {
                             Price:
                           </td>
                           <td colSpan={3} className="px-5 py-3.5 text-white/85 leading-[1.5]">
-                            $0.01 per message, flat. Rewrite and verification included, output tokens never billed
+                            $0.002 per scan, flat. Secret redaction and trace logging included, zero output-token charges
                           </td>
                         </tr>
                       </tbody>
@@ -279,7 +279,7 @@ export default function AnchorPage() {
 
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Put Anchor behind every AI message your firm sends.
+                Put Sentinel behind every AI agent in production.
               </h2>
             </div>
 
@@ -287,10 +287,10 @@ export default function AnchorPage() {
 
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/#contact"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                href="/demo"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors whitespace-nowrap"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   <svg
                     viewBox="0 0 12 12"

@@ -4,14 +4,14 @@ import FinancialServicesSubpage, {
 } from "@/components/FinancialServicesSubpage";
 
 export const metadata: Metadata = {
-  title: "Banks | ZeroDrift",
+  title: "Banks | Ironwall AI",
   description:
-    "The enforcement runtime for banking AI. Enforce UDAAP, Reg DD, Reg Z, OCC and FDIC guidance, and GLBA privacy rules before messages ship.",
+    "The AI security firewall for banking AI. Enforce UDAAP, Reg DD, Reg Z, OCC and FDIC guidance, and GLBA privacy rules before messages ship.",
 };
 
 const DATA: FSSubpageData = {
   breadcrumb: "Banks",
-  heroTitle: "The enforcement runtime for banking AI.",
+  heroTitle: "The AI security firewall for banking AI.",
   source: "Customer Support AI",
   surface: "Chat",
   recipient: "High-net-worth client",

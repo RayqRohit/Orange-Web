@@ -4,7 +4,7 @@ import FinancialServicesSubpage, {
 } from "@/components/FinancialServicesSubpage";
 
 export const metadata: Metadata = {
-  title: "Fintechs | ZeroDrift",
+  title: "Fintechs | Ironwall AI",
   description:
     "Ship compliant AI features to regulated customers. Per-tenant rulepacks, suitability language checks, and examiner-ready evidence.",
 };
@@ -25,7 +25,7 @@ const DATA: FSSubpageData = {
   rewrittenText:
     "Based on your profile, these three funds may be worth reviewing. Consider your goals and risk tolerance, or talk to an advisor before investing.",
   rules: [
-    { code: "//A", label: "Your customers' SEC and FINRA rules" },
+    { code: "//A", label: "Your customers' SEC and OWASP LLM rules" },
     { code: "//B", label: "Suitability language" },
     { code: "//C", label: "Disclosure requirements" },
     { code: "//D", label: "Per-tenant rulepacks" },

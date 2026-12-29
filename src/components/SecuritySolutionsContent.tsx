@@ -253,7 +253,7 @@ export default function SecuritySolutionsContent() {
               Real-time security controls for AI communication.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[600px] mb-10">
-              ZeroDrift gives security teams the enforcement layer they need to
+              Ironwall AI gives security teams the enforcement layer they need to
               deploy AI without expanding the attack surface.
             </p>
 

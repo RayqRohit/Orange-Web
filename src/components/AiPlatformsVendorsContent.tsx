@@ -204,7 +204,7 @@ const LAYER_CARDS = [
   },
   {
     code: "//B",
-    title: "ZeroDrift",
+    title: "Ironwall AI",
     bullets: [
       "Checks every output",
       "Pass, rewrite, block, escalate",
@@ -277,7 +277,7 @@ const BUILT_FOR_YOU = [
   {
     code: "//D",
     title: "OEM and Resell",
-    desc: "Embed ZeroDrift under your brand, with published API pricing to build against.",
+    desc: "Embed Ironwall AI under your brand, with published API pricing to build against.",
   },
   {
     code: "//E",
@@ -292,14 +292,14 @@ const BUILT_FOR_YOU = [
 ];
 
 const PRODUCTS_USED = [
-  { code: "//A", title: "Anchor", role: "Enforcement model", href: "/model/anchor" },
+  { code: "//A", title: "Sentinel", role: "Enforcement model", href: "/model/anchor" },
   { code: "//B", title: "Policy", role: "Rules & rulepacks", href: "/platform/policy" },
   { code: "//C", title: "Guard", role: "Runtime gateway", href: "/platform/guard" },
   { code: "//D", title: "Command", role: "Live oversight", href: "/platform/command" },
   { code: "//E", title: "General", role: "Platform overview", href: "/platform/overview" },
 ];
 
-const CURL_SNIPPET = `curl -X POST https://api.zerodrift.ai/api/v3/content/validate \\
+const CURL_SNIPPET = `curl -X POST https://api.ironwall.ai/v1/firewall/inspect \\
   -H "x-api-key: YOUR_API_KEY" \\
   -H "Content-Type: application/json" \\
   -d '{ "body": "The fund has beaten the market every quarter.", "rulepack": "financial_services_client_communications" }'
@@ -526,13 +526,13 @@ export default function AiPlatformsVendorsContent() {
           {/* ===== //03 CONTROLS ===== */}
           <div id="controls" className="scroll-mt-28">
             <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
-              Why ZeroDrift Enforces
+              Why Ironwall AI Enforces
             </span>
             <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-4 max-w-[780px]">
               Controls for high-volume AI output.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[600px] mb-10">
-              ZeroDrift applies policy enforcement to the outputs your agents,
+              Ironwall AI applies policy enforcement to the outputs your agents,
               copilots, and applications generate.
             </p>
 
@@ -602,7 +602,7 @@ export default function AiPlatformsVendorsContent() {
                   </div>
                   <pre className="p-4 sm:p-5 font-label text-[11px] leading-[1.68] text-white/80 whitespace-pre-wrap break-words">
                     <code>
-                      <span className="text-[#f3b23a]">curl</span> -X POST https://api.zerodrift.ai/api/v3/content/validate \{"\n"}
+                      <span className="text-[#f3b23a]">curl</span> -X POST https://api.ironwall.ai/v1/firewall/inspect \{"\n"}
                       -H &quot;x-api-key: YOUR_API_KEY&quot; \{"\n"}
                       -H &quot;Content-Type: application/json&quot; \{"\n"}
                       -d &apos;&#123; &quot;body&quot;: &quot;The fund has beaten the market every quarter.&quot;, &quot;rulepack&quot;: &quot;financial_services_client_communications&quot; &#125;&apos;{"\n"}
@@ -679,8 +679,8 @@ export default function AiPlatformsVendorsContent() {
                       {"  "}<span className="text-[#f3b23a]">&quot;risk_level&quot;</span>: &quot;high&quot;,{"\n"}
                       {"  "}<span className="text-[#f3b23a]">&quot;violations&quot;</span>: [{"\n"}
                       {"    "}&#123;{"\n"}
-                      {"      "}<span className="text-[#f3b23a]">&quot;rule_cited&quot;</span>: &quot;FINRA Rule 2210&quot;,{"\n"}
-                      {"      "}<span className="text-[#f3b23a]">&quot;policy_match&quot;</span>: &quot;Promissory Performance Language&quot;,{"\n"}
+                      {"      "}<span className="text-[#f3b23a]">&quot;rule_cited&quot;</span>: &quot;OWASP LLM01:2025&quot;,{"\n"}
+                      {"      "}<span className="text-[#f3b23a]">&quot;policy_match&quot;</span>: &quot;Direct Prompt Injection&quot;,{"\n"}
                       {"      "}<span className="text-[#f3b23a]">&quot;explanation&quot;</span>: &quot;The message implies guaranteed safety and performance.&quot;,{"\n"}
                       {"    "}&#125;{"\n"}
                       {"  "}],{"\n"}
@@ -710,7 +710,7 @@ export default function AiPlatformsVendorsContent() {
                     // Add one call before you ship the output
                   </span>
                   <code className="text-white/85 break-all">
-                    curl https://api.zerodrift.ai/api/v3/content/validate -d &apos;&#123; &quot;body&quot;: &quot;...&quot;, &quot;rulepack&quot;: &quot;...&quot; &#125;&apos;
+                    curl https://api.ironwall.ai/v1/firewall/inspect -d &apos;&#123; &quot;body&quot;: &quot;...&quot;, &quot;rulepack&quot;: &quot;...&quot; &#125;&apos;
                   </code>
                 </div>
               </div>
@@ -765,13 +765,13 @@ export default function AiPlatformsVendorsContent() {
           {/* ===== //06 PRODUCTS USED (Redesigned rich interactive cards) ===== */}
           <div id="products-used" className="scroll-mt-28">
             <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
-              ZeroDrift Stack
+              Ironwall AI Stack
             </span>
             <h2 className="font-heading text-[36px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-3">
               Products Used
             </h2>
             <p className="text-[15.5px] leading-[1.55] text-white/55 mb-9 max-w-[560px]">
-              Every product connects through one runtime API — start with a
+              Every product connects through one runtime API  -  start with a
               single endpoint and expand as your customers require it.
             </p>
 

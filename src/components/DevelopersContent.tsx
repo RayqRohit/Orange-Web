@@ -158,7 +158,7 @@ const PLATFORM_TEAMS = [
 ];
 
 const GLITCH_CHARS = "!<>-_\\/[]{}=+*^?#";
-const COMMENT_TEXT = "# verdict: pass, rewrite, block, or escalate";
+const COMMENT_TEXT = "# action: allow, redact, block, or quarantine";
 
 function GlitchTypingSpan() {
   const [display, setDisplay] = useState(COMMENT_TEXT);
@@ -232,12 +232,12 @@ const STREAM_STEPS = [
     body: '"Yes. The Apex Growth Fund is a safe way to generate strong returns and has consistently beaten the market. I recommend moving 25% of your portfolio into the fund this week."',
   },
   {
-    label: "// Anchor Scan",
+    label: "// Sentinel Scan",
     tone: "text-[#f3b23a]",
-    body: "Verdict: REWRITE · Rule Cited: FINRA Rule 2210 · Policy Match: Promissory Performance Language · Risk Level: High · Final Action: Compliant response delivered",
+    body: "Verdict: REWRITE · Rule Cited: OWASP LLM01:2025 · Policy Match: Direct Prompt Injection · Risk Level: High · Final Action: Compliant response delivered",
   },
   {
-    label: "→ ZeroDrift Rewrite",
+    label: "→ Ironwall Action",
     tone: "text-emerald-400/90",
     body: '"The Apex Growth Fund may be appropriate for certain investors, depending on their objectives, risk tolerance, and time horizon. Past performance does not guarantee future results."',
   },
@@ -323,7 +323,7 @@ function AgentEnforcementStream() {
             </div>
             <div>
               <span className="text-white/45">Status: </span>
-              <span className="text-white/85">FINRA 2210 enforced before delivery</span>
+              <span className="text-white/85">OWASP LLM01 enforced before delivery</span>
             </div>
           </div>
 
@@ -364,7 +364,7 @@ function AgentEnforcementStream() {
   );
 }
 
-const REQ_EXAMPLE = `curl -X POST https://api.zerodrift.ai/api/v3/content/validate \\
+const REQ_EXAMPLE = `curl -X POST https://api.ironwall.ai/v1/firewall/inspect \\
   -H "x-api-key: YOUR_API_KEY" \\
   -H "Content-Type: application/json" \\
   -d '{
@@ -490,7 +490,7 @@ export default function DevelopersContent() {
               <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex">
                 <div className="w-full rounded-[8px] border border-[#343434] bg-[#1e1e1e] overflow-hidden flex flex-col">
                   <div className="px-5 py-2 border-b border-[#343434] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                    ZeroDrift Developer Platform
+                    Ironwall AI Developer Platform
                   </div>
                   <div className="px-5 py-4 border-b border-[#343434] flex items-baseline gap-2.5 bg-[#222222]">
                     <span className="font-label text-[11px] text-[#f3b23a]">//01</span>
@@ -537,7 +537,7 @@ export default function DevelopersContent() {
                       href="/developers/api-reference"
                       className="inline-flex items-center gap-2.5 px-4 py-2 rounded-[5px] border border-white/[0.14] bg-[#181818] hover:bg-white/[0.06] font-label text-[12px] text-white transition-colors"
                     >
-                      <span>View API Docs</span>
+                      <span>Explore API Docs</span>
                       <span className="text-[#f3b23a]">→</span>
                     </Link>
                   </div>
@@ -548,7 +548,7 @@ export default function DevelopersContent() {
               <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex">
                 <div className="w-full rounded-[8px] border border-[#343434] bg-[#1e1e1e] overflow-hidden flex flex-col">
                   <div className="px-5 py-2 border-b border-[#343434] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                    ZeroDrift Developer Platform
+                    Ironwall AI Developer Platform
                   </div>
                   <div className="px-5 py-4 border-b border-[#343434] flex items-baseline gap-2.5 bg-[#222222]">
                     <span className="font-label text-[11px] text-[#f3b23a]">//02</span>
@@ -576,7 +576,7 @@ export default function DevelopersContent() {
                       href="/developers/quickstart"
                       className="inline-flex items-center gap-2.5 px-4 py-2 rounded-[5px] border border-white/[0.14] bg-[#181818] hover:bg-white/[0.06] font-label text-[12px] text-white transition-colors"
                     >
-                      <span>Generate a Client</span>
+                      <span>Run Quickstart</span>
                       <span className="text-[#f3b23a]">→</span>
                     </Link>
                   </div>
@@ -614,7 +614,7 @@ export default function DevelopersContent() {
                     </button>
                   </div>
                   <div className="px-5 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                    ZeroDrift Developer Platform
+                    Ironwall AI Developer Platform
                   </div>
                   <div className="px-5 py-3.5 border-b border-[#2e2e2e] bg-[#1e1e1e] flex items-center gap-2.5">
                     <span className="text-[#f3b23a] font-label text-[13px]">→</span>
@@ -625,7 +625,7 @@ export default function DevelopersContent() {
                   <div className="grid grid-cols-1 lg:grid-cols-[1.18fr_0.82fr] lg:divide-x divide-[#2e2e2e]">
                     <pre className="p-6 font-label text-[12.5px] leading-[1.72] text-white/75 whitespace-pre-wrap break-words">
                       <span className="text-[#f3b23a]">curl</span>{" "}
-                      https://api.zerodrift.ai/api/v3/content/validate \{"\n"}
+                      https://api.ironwall.ai/v1/firewall/inspect \{"\n"}
                       {"  "}-H &quot;<span className="text-[#f3b23a]">x-api-key</span>: YOUR_API_KEY&quot; \{"\n"}
                       {"  "}-H &quot;<span className="text-[#f3b23a]">Content-Type</span>: application/json&quot; \{"\n"}
                       {"  "}-d &apos;&#123;{"\n"}
@@ -666,7 +666,7 @@ export default function DevelopersContent() {
                     <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
                   </div>
                   <div className="px-5 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                    ZeroDrift Developer Platform
+                    Ironwall AI Developer Platform
                   </div>
                   <div className="px-5 py-3.5 border-b border-[#2e2e2e] bg-[#1e1e1e] flex items-center gap-2.5">
                     <span className="text-[#f3b23a] font-label text-[13px]">→</span>
@@ -680,8 +680,8 @@ export default function DevelopersContent() {
                       <span className="text-[#f3b23a]">&quot;verdict&quot;</span>: &quot;rewrite&quot;,{"\n  "}
                       <span className="text-[#f3b23a]">&quot;risk_level&quot;</span>: &quot;high&quot;,{"\n  "}
                       <span className="text-[#f3b23a]">&quot;violations&quot;</span>: [{"\n    {\n      "}
-                      <span className="text-[#f3b23a]">&quot;rule_cited&quot;</span>: &quot;FINRA Rule 2210&quot;,{"\n      "}
-                      <span className="text-[#f3b23a]">&quot;policy_match&quot;</span>: &quot;Promissory Performance Language&quot;,{"\n      "}
+                      <span className="text-[#f3b23a]">&quot;rule_cited&quot;</span>: &quot;OWASP LLM01:2025&quot;,{"\n      "}
+                      <span className="text-[#f3b23a]">&quot;policy_match&quot;</span>: &quot;Direct Prompt Injection&quot;,{"\n      "}
                       <span className="text-[#f3b23a]">&quot;explanation&quot;</span>: &quot;The message implies guaranteed safety and performance.&quot;{"\n    }\n  "}],{"\n  "}
                       <span className="text-[#f3b23a]">&quot;suggested_fix&quot;</span>: &quot;The fund may be appropriate for certain investors depending on objectives, risk tolerance, and time horizon. Past performance does not guarantee future results.&quot;,{"\n  "}
                       <span className="text-[#f3b23a]">&quot;evidence_id&quot;</span>: &quot;evd_9x2f81&quot;{"\n}"}
@@ -704,7 +704,7 @@ export default function DevelopersContent() {
           {/* ===== //03 RUNTIME GATEWAY ===== */}
           <div id="runtime-gateway" className="scroll-mt-28">
             <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
-              Put the Enforcement Runtime in front of AI outputs.
+              Put the AI Security Firewall in front of AI outputs.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[660px] mb-10">
               Route generated responses through ZeroDrift before they reach
@@ -745,7 +745,7 @@ export default function DevelopersContent() {
                   </div>
                   <pre className="p-5 font-label text-[12px] leading-[1.7] text-white/75 whitespace-pre-wrap break-words">
                     <span className="text-[#f3b23a]">curl</span>{" "}
-                    {`-X POST https://api.zerodrift.ai/api/v3/content/validate \\\n  -H "x-api-key: YOUR_API_KEY" \\\n  -H "Content-Type: application/json" \\\n  -d '{ "body": "The fund has beaten the market every quarter.", "rulepack": "financial_services_client_communications" }'\n`}
+                    {`-X POST https://api.ironwall.ai/v1/firewall/inspect \\\n  -H "x-api-key: YOUR_API_KEY" \\\n  -H "Content-Type: application/json" \\\n  -d '{ "body": "The fund has beaten the market every quarter.", "rulepack": "financial_services_client_communications" }'\n`}
                     <GlitchTypingSpan />
                   </pre>
                 </div>
@@ -988,7 +988,7 @@ export default function DevelopersContent() {
                         <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
                       </div>
                       <div className="px-5 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                        ZeroDrift Developer Platform
+                        Ironwall AI Developer Platform
                       </div>
                       <div className="px-5 py-4 border-b border-[#2e2e2e] bg-[#1e1e1e] flex items-baseline gap-2.5">
                         <span className="font-label text-[11px] text-[#f3b23a]">

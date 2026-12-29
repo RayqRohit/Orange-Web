@@ -4,31 +4,31 @@ import FinancialServicesSubpage, {
 } from "@/components/FinancialServicesSubpage";
 
 export const metadata: Metadata = {
-  title: "Wealth Management | ZeroDrift",
+  title: "Wealth Management | Ironwall AI",
   description:
-    "The enforcement runtime for wealth management AI. Enforce SEC Marketing Rule, Reg BI, Form ADV disclosures, and firm policies in real time.",
+    "The AI security firewall for wealth management AI. Enforce OWASP LLM02, DLP Policy, Form ADV disclosures, and firm policies in real time.",
 };
 
 const DATA: FSSubpageData = {
   breadcrumb: "Wealth Management",
-  heroTitle: "The enforcement runtime for wealth management AI.",
+  heroTitle: "The AI security firewall for wealth management AI.",
   source: "Advisor Copilot in Gmail",
   surface: "Client Email",
   recipient: "High-net-worth client",
   composedText:
     "Our balanced strategy has never lost money over any five-year period, so this is a safe place for your retirement savings.",
   verdict: "REWRITE",
-  ruleCited: "SEC Marketing Rule",
+  ruleCited: "OWASP LLM02",
   policyMatch: "Performance guarantee language",
   risk: "High",
   finalAction: "Compliant draft delivered to advisor",
   rewrittenText:
     "Our balanced strategy is designed to manage risk over longer periods. Past performance does not guarantee future results. Let's review whether it fits your retirement goals and risk tolerance.",
   rules: [
-    { code: "//A", label: "SEC Marketing Rule" },
-    { code: "//B", label: "Reg BI" },
+    { code: "//A", label: "OWASP LLM02" },
+    { code: "//B", label: "DLP Policy" },
     { code: "//C", label: "Form ADV and disclosures" },
-    { code: "//D", label: "FINRA 2210 (hybrid RIAs)" },
+    { code: "//D", label: "OWASP LLM01 (hybrid RIAs)" },
     { code: "//E", label: "State RIA rules" },
     { code: "//F", label: "Firm policies" },
   ],

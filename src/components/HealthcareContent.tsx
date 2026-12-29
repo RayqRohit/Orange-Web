@@ -204,7 +204,7 @@ export default function HealthcareContent() {
                       <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
                     </div>
                     <div className="px-4 py-2 border-b border-white/[0.07] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                      ZeroDrift Developer Platform
+                      Ironwall AI Developer Platform
                     </div>
                     <div className="px-4 py-3.5 border-b border-white/[0.07] flex items-baseline gap-2">
                       <span className="font-label text-[11px] text-[#f3b23a] shrink-0">
@@ -238,7 +238,7 @@ export default function HealthcareContent() {
               Built for the standards that govern healthcare communication.
             </h2>
             <p className="text-[17px] leading-[1.6] text-white/60 max-w-[760px] mb-10">
-              ZeroDrift maintains rulepacks across the regulations, clinical
+              Ironwall AI maintains rulepacks across the regulations, clinical
               standards, and organizational policies that govern healthcare
               communication, marketing, privacy, and patient interaction.
             </p>

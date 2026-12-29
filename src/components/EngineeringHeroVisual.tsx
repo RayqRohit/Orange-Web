@@ -206,12 +206,12 @@ export default function EngineeringHeroVisual() {
                 {"({\n  "}
                 <span className="text-[#f3b23a]">baseURL:</span>{" "}
                 <GlitchText
-                  text='"https://gateway.zerodrift.com/v1"'
+                  text='"https://gateway.ironwall.ai/v1"'
                   delay={1300}
                 />
                 {",\n  "}
                 <span className="text-[#f3b23a]">apiKey:</span>{" "}
-                process.env.ZERODRIFT_API_KEY,
+                process.env.IRONWALL_API_KEY,
                 {"\n});"}
               </pre>
               <img

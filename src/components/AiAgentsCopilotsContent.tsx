@@ -6,7 +6,7 @@ import { ZeroDriftMark } from "@/components/Icons";
 
 const TOC_ITEMS = [
   { id: "why-it-matters", code: "//01", label: "Why It Matters" },
-  { id: "where-zerodrift-sits", code: "//02", label: "Where ZeroDrift Sits" },
+  { id: "where-zerodrift-sits", code: "//02", label: "Where Ironwall AI Sits" },
   { id: "controls", code: "//03", label: "Controls" },
   { id: "developer-implementation", code: "//04", label: "Developer API" },
   { id: "workflows", code: "//05", label: "Workflows" },
@@ -55,10 +55,10 @@ const STACK_LAYERS = [
   },
   {
     code: "//B",
-    title: "ZeroDrift",
+    title: "Ironwall AI",
     items: [
       "Agent sends output to the Enforcement API",
-      "Anchor evaluates risk",
+      "Sentinel evaluates risk",
       "Policy applies controls",
       "Rewrite or block",
       "Workflow Command logs evidence",
@@ -146,9 +146,9 @@ const WORKFLOWS = [
 const PRODUCTS_USED = [
   {
     code: "//A",
-    name: "Anchor",
+    name: "Sentinel",
     role: "Compliance Model",
-    desc: "The compliance enforcement model.",
+    desc: "The AI security defense model.",
     href: "/model/anchor",
   },
   {
@@ -264,7 +264,7 @@ function GlitchTypingSpan() {
   return <span className="text-white/45">{display}</span>;
 }
 
-const CURL_SNIPPET = `curl -X POST https://api.zerodrift.ai/api/v3/content/validate \\
+const CURL_SNIPPET = `curl -X POST https://api.ironwall.ai/v1/firewall/inspect \\
   -H "x-api-key: YOUR_API_KEY" \\
   -H "Content-Type: application/json" \\
   -d '{ "body": "The fund has beaten the market every quarter.", "rulepack": "financial_services_client_communications" }'`;
@@ -376,7 +376,7 @@ export default function AiAgentsCopilotsContent() {
             </h2>
             <p className="text-[16.5px] leading-[1.58] text-white/55 max-w-[680px] mb-10">
               AI agents and copilots now draft, summarize, recommend, respond,
-              and generate content across enterprise workflows. ZeroDrift gives
+              and generate content across enterprise workflows. Ironwall AI gives
               teams a control layer before those outputs reach the business or the
               customer.
             </p>
@@ -394,7 +394,7 @@ export default function AiAgentsCopilotsContent() {
                       <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
                     </div>
                     <div className="px-4 py-2 border-b border-white/[0.07] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                      ZeroDrift Developer Platform
+                      Ironwall AI Developer Platform
                     </div>
                     <div className="px-4 py-3.5 border-b border-white/[0.07] flex items-baseline gap-2">
                       <span className="font-label text-[11px] text-[#f3b23a] shrink-0">
@@ -428,7 +428,7 @@ export default function AiAgentsCopilotsContent() {
               One enforcement layer between AI output and delivery.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[660px] mb-10">
-              Route AI-generated outputs through ZeroDrift before they reach
+              Route AI-generated outputs through Ironwall AI before they reach
               customers, employees, or enterprise systems.
             </p>
 
@@ -495,7 +495,7 @@ export default function AiAgentsCopilotsContent() {
               Controls for high-volume AI output.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[600px] mb-10">
-              ZeroDrift applies policy enforcement to the outputs your agents,
+              Ironwall AI applies policy enforcement to the outputs your agents,
               copilots, and applications generate.
             </p>
 
@@ -618,7 +618,7 @@ export default function AiAgentsCopilotsContent() {
                   </div>
                   <pre className="p-5 font-label text-[12px] leading-[1.7] text-white/75 whitespace-pre-wrap break-words">
                     <span className="text-[#f3b23a]">curl</span>{" "}
-                    {`-X POST https://api.zerodrift.ai/api/v3/content/validate \\\n  -H "x-api-key: YOUR_API_KEY" \\\n  -H "Content-Type: application/json" \\\n  -d '{ "body": "The fund has beaten the market every quarter.", "rulepack": "financial_services_client_communications" }'\n`}
+                    {`-X POST https://api.ironwall.ai/v1/firewall/inspect \\\n  -H "x-api-key: YOUR_API_KEY" \\\n  -H "Content-Type: application/json" \\\n  -d '{ "body": "The fund has beaten the market every quarter.", "rulepack": "financial_services_client_communications" }'\n`}
                     <GlitchTypingSpan />
                   </pre>
                 </div>
@@ -637,8 +637,8 @@ export default function AiAgentsCopilotsContent() {
                     <span className="text-[#f3b23a]">&quot;verdict&quot;</span>: &quot;rewrite&quot;,{"\n  "}
                     <span className="text-[#f3b23a]">&quot;risk_level&quot;</span>: &quot;high&quot;,{"\n  "}
                     <span className="text-[#f3b23a]">&quot;violations&quot;</span>: [{"\n    {\n      "}
-                    <span className="text-[#f3b23a]">&quot;rule_cited&quot;</span>: &quot;FINRA Rule 2210&quot;,{"\n      "}
-                    <span className="text-[#f3b23a]">&quot;policy_match&quot;</span>: &quot;Promissory Performance Language&quot;,{"\n      "}
+                    <span className="text-[#f3b23a]">&quot;rule_cited&quot;</span>: &quot;OWASP LLM01:2025&quot;,{"\n      "}
+                    <span className="text-[#f3b23a]">&quot;policy_match&quot;</span>: &quot;Direct Prompt Injection&quot;,{"\n      "}
                     <span className="text-[#f3b23a]">&quot;explanation&quot;</span>: &quot;The message implies guaranteed safety and performance.&quot;{"\n    }\n  "}],{"\n  "}
                     <span className="text-[#f3b23a]">&quot;suggested_fix&quot;</span>: &quot;The fund may be appropriate for certain investors depending on objectives, risk tolerance, and time horizon. Past performance does not guarantee future results.&quot;,{"\n  "}
                     <span className="text-[#f3b23a]">&quot;evidence_id&quot;</span>: &quot;evd_9x2f81&quot;{"\n}"}
@@ -716,7 +716,7 @@ export default function AiAgentsCopilotsContent() {
           {/* ===== //06 PRODUCTS USED (Unified 2x2 double-bordered table + compliance badges strip) ===== */}
           <div id="products-used" className="scroll-mt-28">
             <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
-              The ZeroDrift platform for AI agents and copilots.
+              The Ironwall AI platform for AI agents and copilots.
             </h2>
 
             <div className="p-[8px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">

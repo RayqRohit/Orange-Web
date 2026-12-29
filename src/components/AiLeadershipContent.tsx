@@ -254,7 +254,7 @@ export default function AiLeadershipContent() {
               A communication governance platform for every AI system in the firm.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[660px] mb-10">
-              ZeroDrift sits between every AI deployment and the people, partners,
+              Ironwall AI sits between every AI deployment and the people, partners,
               and systems it communicates with, giving AI leadership control over
               what AI says without slowing teams down.
             </p>

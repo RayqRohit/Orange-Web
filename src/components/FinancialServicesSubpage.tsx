@@ -264,11 +264,11 @@ export default function FinancialServicesSubpage({
                   </div>
                 </div>
 
-                {/* Col 2: Anchor Scan */}
+                {/* Col 2: Sentinel Scan */}
                 <div className="p-6 md:p-7 flex flex-col justify-center">
                   <div className="rounded-[6px] border border-[#343434] bg-[#181818] overflow-hidden">
                     <div className="px-4 py-2.5 bg-[#1c1c1c] border-b border-[#2e2e2e] font-label text-[10.5px] uppercase tracking-[0.07em] text-[#f3b23a]">
-                      Anchor Scan
+                      Sentinel Scan
                     </div>
                     <table className="w-full text-left border-collapse font-label text-[12px]">
                       <tbody className="divide-y divide-[#2e2e2e]">
@@ -417,7 +417,7 @@ export default function FinancialServicesSubpage({
             <div id="rules" className="scroll-mt-28 space-y-8">
               <div>
                 <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                  Why ZeroDrift Enforces
+                  Why Ironwall AI Enforces
                 </div>
                 <h2 className="font-heading text-[36px] sm:text-[46px] leading-[1.06] text-white font-normal">
                   Built for the rules you answer to.
@@ -460,7 +460,7 @@ export default function FinancialServicesSubpage({
             <div id="use-cases" className="scroll-mt-28 space-y-8">
               <div>
                 <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                  Why ZeroDrift Enforces
+                  Why Ironwall AI Enforces
                 </div>
                 <h2 className="font-heading text-[36px] sm:text-[46px] leading-[1.06] text-white font-normal">
                   Use Cases
@@ -561,7 +561,7 @@ export default function FinancialServicesSubpage({
                 href="/demo"
                 className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>

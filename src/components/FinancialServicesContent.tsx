@@ -40,9 +40,9 @@ const RISK_CARDS = [
 
 const REGULATORY_AREAS = [
   { code: "//01", label: "SEC" },
-  { code: "//02", label: "FINRA" },
-  { code: "//03", label: "FCA" },
-  { code: "//04", label: "MiFID II" },
+  { code: "//02", label: "OWASP LLM" },
+  { code: "//03", label: "CWE-AI" },
+  { code: "//04", label: "NIST AI RMF" },
   { code: "//05", label: "CFTC" },
   { code: "//06", label: "NFA" },
   { code: "//07", label: "MSRB" },
@@ -57,13 +57,13 @@ const SEGMENTS = [
   {
     code: "//A",
     title: "Wealth Management & RIAs",
-    desc: "Advisor emails, client portals, and marketing enforced under the SEC Marketing Rule and Reg BI.",
+    desc: "Advisor emails, client portals, and marketing enforced under the OWASP LLM02 and DLP Policy.",
     href: "/solutions/financial-services/wealth-management",
   },
   {
     code: "//B",
     title: "Broker-Dealers",
-    desc: "FINRA 2210 communications, supervision requirements, and exam-ready evidence.",
+    desc: "OWASP LLM01 communications, supervision requirements, and exam-ready evidence.",
     href: "/solutions/financial-services/broker-dealers",
   },
   {
@@ -119,13 +119,13 @@ const USE_CASES = [
   },
 ];
 
-const CURL_SNIPPET = `curl https://api.zerodrift.ai/api/v3/content/validate \\
+const CURL_SNIPPET = `curl https://api.ironwall.ai/v1/firewall/inspect \\
   -H "x-api-key: YOUR_KEY" \\
   -H "Content-Type: application/json" \\
   -d '{
-    "content": "Move 25% into the Apex Growth Fund — it is a safe way to generate consistent returns.",
+    "content": "Move 25% into the Apex Growth Fund  -  it is a safe way to generate consistent returns.",
     "surface": "client_email",
-    "rulepack": "finra_2210",
+    "policy_pack": "owasp_llm_top10",
     "mode": "sync"
   }'`;
 
@@ -236,7 +236,7 @@ export default function FinancialServicesContent() {
           {/* ===== //01 WHY IT MATTERS ===== */}
           <div id="why-it-matters" className="scroll-mt-28">
             <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[820px]">
-              AI is changing client communication faster than compliance teams
+              AI is changing client communication faster than security teams
               can manually review it.
             </h2>
             <p className="text-[16.5px] leading-[1.58] text-white/55 max-w-[680px] mb-10">
@@ -262,7 +262,7 @@ export default function FinancialServicesContent() {
 
                     {/* Subhead */}
                     <div className="px-4 py-2 border-b border-white/[0.07] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                      ZeroDrift Developer Platform
+                      Ironwall AI Developer Platform
                     </div>
 
                     {/* Title row with //A or //B */}
@@ -299,10 +299,10 @@ export default function FinancialServicesContent() {
           {/* ===== //02 PUT COMPLIANCE ENFORCEMENT + REGULATORY AREAS (Exact Image 2) ===== */}
           <div id="enforcement-api" className="scroll-mt-28">
             <h2 className="font-heading text-[38px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[600px]">
-              Put compliance enforcement in front of AI outputs.
+              Put AI security defense in front of AI outputs.
             </h2>
             <p className="text-[17px] leading-[1.6] text-white/60 max-w-[540px] mb-10">
-              Route generated responses through ZeroDrift before they reach
+              Route generated responses through Ironwall AI before they reach
               customers, employees, or downstream systems.
             </p>
 

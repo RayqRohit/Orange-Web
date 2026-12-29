@@ -5,18 +5,18 @@ import AiLeadershipContent from "@/components/AiLeadershipContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "AI Leadership Governance Platform | ZeroDrift",
+  title: "For Leadership & CISOs | Ironwall AI",
   description:
-    "Govern what every AI in the firm communicates. One platform to see what AI is saying, govern how it speaks, and prove compliance at scale.",
+    "Unified visibility across every LLM, copilot, and autonomous agent running in your organization.",
 };
 
 const AI_SYSTEMS = [
-  { name: "Wealth Chatbot (3rd party)", env: "Production", status: "Healthy" },
-  { name: "Advisor Copilot (internal)", env: "Production", status: "Healthy" },
-  { name: "Marketing Content AI (3rd party)", env: "Production", status: "Healthy" },
-  { name: "Research Summarization Agent (internal)", env: "Production", status: "Drift detected" },
-  { name: "Claims Assistant (3rd party)", env: "Production", status: "Healthy" },
-  { name: "Document Drafting Copilot (internal)", env: "Production", status: "Healthy" },
+  { name: "Support Agent (OpenAI)", env: "Production", status: "Protected" },
+  { name: "Internal Coding Copilot", env: "Production", status: "Protected" },
+  { name: "RAG Knowledge Search", env: "Production", status: "Protected" },
+  { name: "Research Scraper Agent", env: "Staging", status: "Attack blocked" },
+  { name: "Billing Assistant Bot", env: "Production", status: "Protected" },
+  { name: "Analytics SQL Copilot", env: "Production", status: "Protected" },
 ];
 
 export default function AiLeadershipPage() {
@@ -52,15 +52,15 @@ export default function AiLeadershipPage() {
                     href="/solutions"
                     className="text-white/55 hover:text-white transition-colors"
                   >
-                    Solutions
+                    Teams
                   </Link>
                   <span className="text-white/35">/</span>
-                  <span className="text-[#ff7114]">AI Leadership</span>
+                  <span className="text-[#ff7114]">Leadership</span>
                 </div>
                 <h1 className="font-heading text-[52px] sm:text-[64px] md:text-[74px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[960px]">
-                  Govern what every AI
+                  Clear visibility across
                   <br />
-                  in the firm communicates.
+                  every AI system you run.
                 </h1>
               </div>
             </div>
@@ -86,10 +86,10 @@ export default function AiLeadershipPage() {
                   <div className="p-6 md:p-7 flex-1 flex flex-col gap-5">
                     <div className="font-label">
                       <div className="text-[11px] uppercase tracking-[0.06em] text-[#f3b23a] mb-0.5">
-                        // Command
+                        // Dashboard
                       </div>
                       <div className="text-[14px] font-medium text-white/90">
-                        AI Communication Overview
+                        Org-Wide Security Posture
                       </div>
                     </div>
 
@@ -103,28 +103,28 @@ export default function AiLeadershipPage() {
                         <tbody className="divide-y divide-white/[0.07]">
                           <tr className="divide-x divide-white/[0.07]">
                             <td className="px-4 py-3.5 text-white/45 w-[44%]">
-                              Active Communicating AI:
+                              Protected AI Systems:
                             </td>
                             <td className="px-4 py-3.5 text-white/90">47</td>
                           </tr>
                           <tr className="divide-x divide-white/[0.07]">
                             <td className="px-4 py-3.5 text-white/45">
-                              Surfaces Covered:
+                              Protected Surfaces:
                             </td>
                             <td className="px-4 py-3.5 text-white/90 leading-[1.5]">
-                              Email · Chat · Marketing · Documents · Agents
+                              Agents · Copilots · RAG · Chat · Tool APIs
                             </td>
                           </tr>
                           <tr className="divide-x divide-white/[0.07]">
                             <td className="px-4 py-3.5 text-white/45">
-                              Messages Enforced Today:
+                              Prompts Scanned Today:
                             </td>
-                            <td className="px-4 py-3.5 text-white/90">14,238</td>
+                            <td className="px-4 py-3.5 text-white/90">184,920</td>
                           </tr>
                           <tr className="divide-x divide-white/[0.07]">
                             <td className="px-4 py-3.5 text-white/45">02:34 PM</td>
                             <td className="px-4 py-3.5 text-white/90">
-                              Marketing AI
+                              Attack Blocked
                             </td>
                           </tr>
                         </tbody>
@@ -154,12 +154,12 @@ export default function AiLeadershipPage() {
                         <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
                       </div>
                       <div className="px-4 py-2.5 border-b border-[#2e2e2e] font-label text-[10.5px] uppercase tracking-[0.07em] text-white/50">
-                        AI Systems Sending Messages
+                        Active AI Models &amp; Agents
                       </div>
                       <table className="w-full text-left border-collapse font-label text-[12px]">
                         <tbody className="divide-y divide-[#2e2e2e]">
                           {AI_SYSTEMS.map((sys) => {
-                            const isDrift = sys.status === "Drift detected";
+                            const isDrift = sys.status === "Attack blocked";
                             return (
                               <tr
                                 key={sys.name}
@@ -230,7 +230,7 @@ export default function AiLeadershipPage() {
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Autonomous doesn&apos;t mean unaccountable.
+                Move fast on AI with board-ready security.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
@@ -239,7 +239,7 @@ export default function AiLeadershipPage() {
                 href="/#contact"
                 className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>

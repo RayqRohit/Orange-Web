@@ -5,9 +5,9 @@ import DevelopersContent from "@/components/DevelopersContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Build Compliant AI Products | ZeroDrift Developer Platform",
+  title: "Docs & API Hub | Ironwall AI",
   description:
-    "Build compliant AI products without building a compliance engine. One API call to validate, rewrite, or block regulated AI outputs.",
+    "Drop prompt-injection defense, secret redaction, and agent sandboxing into any LLM stack with one API call.",
 };
 
 export default function DevelopersPage() {
@@ -39,12 +39,12 @@ export default function DevelopersPage() {
               <div className="hidden lg:block border-x border-white/[0.08]" />
               <div className="flex flex-col justify-end px-6 md:px-10 pb-10 md:pb-12 pt-36 md:pt-44">
                 <div className="flex items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-2">
-                  <span className="text-[#ff7114]">Developers</span>
+                  <span className="text-[#ff7114]">Docs</span>
                 </div>
                 <h1 className="font-heading text-[48px] sm:text-[60px] md:text-[70px] leading-[1.02] tracking-[-0.025em] text-white font-normal max-w-[960px]">
-                  Build compliant AI products
+                  Ship secure AI products
                   <br />
-                  without building a compliance engine.
+                  without building your own firewall.
                 </h1>
               </div>
             </div>
@@ -78,7 +78,7 @@ export default function DevelopersPage() {
                     <div className="w-full p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02]">
                       <div className="rounded-[6px] border border-[#343434] bg-[#1c1c1c] overflow-hidden">
                         <div className="px-4 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                          ZeroDrift Developer Platform
+                          Ironwall AI Security API
                         </div>
                         <div className="px-5 py-6 flex items-start gap-3">
                           <img
@@ -111,7 +111,7 @@ export default function DevelopersPage() {
                     <div className="w-full p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02]">
                       <div className="rounded-[6px] border border-[#343434] bg-[#1c1c1c] overflow-hidden">
                         <div className="px-4 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
-                          ZeroDrift Developer Platform
+                          Ironwall AI Security API
                         </div>
                         <div className="px-5 py-6 flex items-start gap-3">
                           <img
@@ -120,9 +120,9 @@ export default function DevelopersPage() {
                             className="w-[14px] h-[14px] mt-[6px] object-contain shrink-0"
                           />
                           <div className="font-heading text-[22px] leading-[1.2] text-white/95 font-normal">
-                            Safe response delivered.
+                            Threat neutralized.
                             <br />
-                            Evidence logged.
+                            Trace logged to SIEM.
                           </div>
                         </div>
                       </div>
@@ -148,7 +148,7 @@ export default function DevelopersPage() {
                       <div className="px-5 py-5 flex items-baseline gap-2.5">
                         <span className="font-label text-[10.5px] text-[#f3b23a]">//A</span>
                         <span className="font-heading text-[24px] leading-tight text-white font-normal">
-                          ZeroDrift Enforcement API
+                          Ironwall Firewall API
                         </span>
                       </div>
                     </div>
@@ -175,41 +175,41 @@ export default function DevelopersPage() {
                           <tbody className="divide-y divide-[#2e2e2e]">
                             <tr className="divide-x divide-[#2e2e2e]">
                               <td className="px-4 py-3.5 text-white/45 w-[19%] whitespace-nowrap">
-                                Verdict:
+                                Action:
                               </td>
-                              <td className="px-4 py-3.5 text-white/95 font-medium w-[31%] whitespace-nowrap">
-                                REWRITE
+                              <td className="px-4 py-3.5 text-[#e73c3c] font-medium w-[31%] whitespace-nowrap">
+                                BLOCK
                               </td>
                               <td className="px-4 py-3.5 text-white/45 w-[19%] whitespace-nowrap">
-                                Rule Cited:
+                                Framework:
                               </td>
                               <td className="px-4 py-3.5 text-white/95 w-[31%] whitespace-nowrap">
-                                FINRA Rule 2210
+                                OWASP LLM01:2025
                               </td>
                             </tr>
                             <tr className="divide-x divide-[#2e2e2e]">
                               <td className="px-4 py-3.5 text-white/45 whitespace-nowrap">
-                                Policy Match:
+                                Detector:
                               </td>
                               <td
                                 colSpan={3}
                                 className="px-4 py-3.5 text-white/95"
                               >
-                                Promissory Performance Language
+                                Direct Prompt Injection &amp; Secret Extraction
                               </td>
                             </tr>
                             <tr className="divide-x divide-[#2e2e2e]">
                               <td className="px-4 py-3.5 text-white/45 whitespace-nowrap">
-                                Evidence ID:
+                                Trace ID:
                               </td>
                               <td className="px-4 py-3.5 text-white/85 whitespace-nowrap">
-                                evd_9x2f81
+                                trc_8f4a2c
                               </td>
                               <td className="px-4 py-3.5 text-white/45 whitespace-nowrap">
-                                Safe Output:
+                                Latency:
                               </td>
                               <td className="px-4 py-3.5 text-white/90 whitespace-nowrap">
-                                Generated
+                                14 ms inline
                               </td>
                             </tr>
                           </tbody>
@@ -255,16 +255,16 @@ export default function DevelopersPage() {
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Autonomous doesn&apos;t mean unaccountable.
+                Drop the firewall into your stack in minutes.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/#contact"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                href="/demo"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors whitespace-nowrap"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>

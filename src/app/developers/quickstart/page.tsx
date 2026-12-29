@@ -5,9 +5,9 @@ import QuickstartContent from "@/components/QuickstartContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Quickstart | ZeroDrift Enforcement API Docs",
+  title: "Quickstart | Ironwall AI Firewall API Docs",
   description:
-    "Send your first enforced message in minutes. Configure your x-api-key, call /api/v3/content/validate, and interpret verdicts.",
+    "Protect your first LLM prompt in minutes. Set IRONWALL_API_KEY, call /v1/firewall/inspect, and act on threat verdicts.",
 };
 
 export default function QuickstartPage() {
@@ -42,7 +42,7 @@ export default function QuickstartPage() {
                   href="/developers"
                   className="text-white/55 hover:text-white transition-colors"
                 >
-                  Developers
+                  Docs
                 </Link>
                 <span className="text-white/35">/</span>
                 <span className="text-[#ff7114]">Quickstart</span>
@@ -51,7 +51,7 @@ export default function QuickstartPage() {
                 Quickstart Guide.
               </h1>
               <p className="text-[17px] leading-[1.55] text-white/70 max-w-[600px] mt-4">
-                Go from API key to your first enforced AI message in under five
+                Go from API key to your first protected prompt in under five
                 minutes.
               </p>
             </div>
@@ -81,16 +81,16 @@ export default function QuickstartPage() {
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Autonomous doesn&apos;t mean unaccountable.
+                Protect your first model endpoint today.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/#contact"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                href="/demo"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors whitespace-nowrap"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>

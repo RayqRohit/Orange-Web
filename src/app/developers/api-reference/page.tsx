@@ -5,9 +5,9 @@ import ApiReferenceContent from "@/components/ApiReferenceContent";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "API Reference | ZeroDrift Enforcement API Docs",
+  title: "API Docs | Ironwall AI Firewall Reference",
   description:
-    "Every endpoint, authentication header, validation route, rewrite route, custom policy API, response schema, and error code.",
+    "Every endpoint, auth header, prompt inspection route, redaction route, rule API, response schema, and error code.",
 };
 
 export default function ApiReferencePage() {
@@ -42,17 +42,17 @@ export default function ApiReferencePage() {
                   href="/developers"
                   className="text-white/55 hover:text-white transition-colors"
                 >
-                  Developers
+                  Docs
                 </Link>
                 <span className="text-white/35">/</span>
-                <span className="text-[#ff7114]">API Reference</span>
+                <span className="text-[#ff7114]">API Docs</span>
               </div>
               <h1 className="font-heading text-[52px] sm:text-[64px] md:text-[74px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[900px]">
-                API Reference.
+                API Docs.
               </h1>
               <p className="text-[17px] leading-[1.55] text-white/70 max-w-[620px] mt-4">
-                Every endpoint, authentication header, request payload, response
-                schema, and error code — OpenAPI spec included.
+                Every endpoint, auth header, request payload, response schema,
+                and error code - OpenAPI 3.1 spec included.
               </p>
             </div>
           </div>
@@ -81,16 +81,16 @@ export default function ApiReferencePage() {
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Autonomous doesn&apos;t mean unaccountable.
+                Ready to wire Ironwall into your API?
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
-                href="/#contact"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                href="/demo"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors whitespace-nowrap"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>

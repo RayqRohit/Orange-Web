@@ -204,7 +204,7 @@ export default function ComplianceContent() {
               Every AI deployment in the firm generates new regulated
               communication. Manual supervision and post-send archives can&apos;t
               keep up with the volume, the speed, or the number of new surfaces.
-              Compliance teams need enforcement before delivery, not just evidence
+              Security teams need enforcement before delivery, not just evidence
               after the fact.
             </p>
 
@@ -255,7 +255,7 @@ export default function ComplianceContent() {
               Enforcement, evidence, and oversight in one platform.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[600px] mb-10">
-              ZeroDrift gives compliance teams the controls and visibility they
+              Ironwall AI gives security teams the controls and visibility they
               need to govern AI communication across the firm.
             </p>
 
