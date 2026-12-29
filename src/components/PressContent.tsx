@@ -276,8 +276,8 @@ export default function PressContent() {
                   </div>
                   <div className="px-5 py-5 bg-[#1c1c1c]">
                     <a
-                      href="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2cb3979761a0867003_logo.svg"
-                      download="ironwall-logo.svg"
+                      href="/images/ironwall-logo.webp"
+                      download="ironwall-logo.webp"
                       className="w-fit inline-flex items-center justify-center gap-2 h-[44px] px-5 rounded-[4px] border border-[#3a3a3a] bg-[#222222] hover:bg-[#2a2a2a] hover:border-white/25 text-white text-[13.5px] font-medium whitespace-nowrap transition-colors"
                     >
                       <span>Download Kit</span>

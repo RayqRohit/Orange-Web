@@ -31,8 +31,8 @@ export function ZeroDriftMark({ className = "w-6 h-6" }: { className?: string })
 export function ZeroDriftLogo({ className = "" }: { className?: string }) {
   return (
     <img
-      src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2cb3979761a0867003_logo.svg"
-      alt="ZeroDrift"
+      src="/images/ironwall-logo.webp"
+      alt="Ironwall AI"
       className={`h-6 w-auto object-contain select-none ${className}`}
     />
   );

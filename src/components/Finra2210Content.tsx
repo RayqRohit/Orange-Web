@@ -248,7 +248,7 @@ export default function Finra2210Content() {
 
                   <div className="px-5 py-4 border-b border-[#2e2e2e]">
                     <img
-                      src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2cb3979761a0867003_logo.svg"
+                      src="/images/ironwall-logo.webp"
                       alt="Ironwall AI"
                       className="h-[22px] w-auto opacity-75"
                     />
