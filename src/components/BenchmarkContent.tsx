@@ -595,10 +595,10 @@ export default function BenchmarkContent() {
                     <div key={row.model} className="px-4 py-4">
                       <div
                         className={`text-[14.5px] leading-snug ${isAnchor
-                            ? "font-semibold text-white"
-                            : isRef
-                              ? "italic text-white/60"
-                              : "text-white/90"
+                          ? "font-semibold text-white"
+                          : isRef
+                            ? "italic text-white/60"
+                            : "text-white/90"
                           }`}
                       >
                         {row.model}
@@ -613,20 +613,20 @@ export default function BenchmarkContent() {
                         <div className="h-[8px] flex-1 rounded-[2px] bg-white/[0.06] overflow-hidden">
                           <div
                             className={`h-full rounded-[2px] ${isAnchor
-                                ? "bg-[#f3b23a]"
-                                : isRef
-                                  ? "bg-white/25"
-                                  : "bg-white/35"
+                              ? "bg-[#f3b23a]"
+                              : isRef
+                                ? "bg-white/25"
+                                : "bg-white/35"
                               }`}
                             style={{ width: `${row.recallVal}%` }}
                           />
                         </div>
                         <span
                           className={`font-label text-[13px] tabular-nums shrink-0 ${isAnchor
-                              ? "text-[#f3b23a] font-semibold"
-                              : isRef
-                                ? "text-white/45"
-                                : "text-white/75"
+                            ? "text-[#f3b23a] font-semibold"
+                            : isRef
+                              ? "text-white/45"
+                              : "text-white/75"
                             }`}
                         >
                           {row.recall}

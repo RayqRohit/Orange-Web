@@ -284,7 +284,7 @@ export default function SolutionsContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-5 md:px-10">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
       <div className="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-[260px_1fr] gap-12 lg:gap-16 items-start">
         {/* Sticky Left TOC Rail (exact live amber progress line) */}
         <aside className="hidden lg:block sticky top-32 pt-2">
@@ -331,17 +331,17 @@ export default function SolutionsContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-28 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36">
           {/* ===== //01 CHOOSE YOUR PATH ===== */}
-          <div id="choose-your-path" className="scroll-mt-28 space-y-20 md:space-y-24">
+          <div id="choose-your-path" className="scroll-mt-28 space-y-14 md:space-y-24">
             <div>
               <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
                 Pick Your Path
               </span>
-              <h2 className="font-heading text-[40px] sm:text-[48px] md:text-[54px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[680px]">
+              <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[680px]">
                 Start where your AI attack surface is widest.
               </h2>
-              <p className="text-[17px] leading-[1.6] text-white/60 max-w-[600px]">
+              <p className="text-[16px] sm:text-[18px] leading-[1.6] text-white/60 max-w-[600px]">
                 Pick your industry, your role, or the runtime surface you run.
                 Every path sits on the same Sentinel 3.0 firewall.
               </p>
@@ -528,7 +528,7 @@ export default function SolutionsContent() {
               <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
                 One Firewall Underneath
               </span>
-              <h2 className="font-heading text-[38px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[660px]">
+              <h2 className="font-heading text-[34px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[660px]">
                 Every team runs on the same inline defense layer.
               </h2>
               <p className="text-[16.5px] md:text-[17.5px] leading-[1.6] text-white/60 max-w-[580px] mb-6">

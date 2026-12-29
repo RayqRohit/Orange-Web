@@ -181,7 +181,7 @@ export default function FinancialServicesContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-5 md:px-10">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
       <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-12 lg:gap-16 items-start">
         {/* Sticky Left TOC Rail */}
         <aside className="hidden lg:block sticky top-32 pt-2">
@@ -298,7 +298,7 @@ export default function FinancialServicesContent() {
 
           {/* ===== //02 PUT COMPLIANCE ENFORCEMENT + REGULATORY AREAS (Exact Image 2) ===== */}
           <div id="enforcement-api" className="scroll-mt-28">
-            <h2 className="font-heading text-[38px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[600px]">
+            <h2 className="font-heading text-[34px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[600px]">
               Put AI security defense in front of AI outputs.
             </h2>
             <p className="text-[17px] leading-[1.6] text-white/60 max-w-[540px] mb-10">
@@ -375,7 +375,7 @@ export default function FinancialServicesContent() {
 
           {/* ===== //03 BUILT FOR YOUR SEGMENT (Exact unified 3-col ruled layout matching Image 2) ===== */}
           <div id="segments" className="scroll-mt-28">
-            <h2 className="font-heading text-[38px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10">
+            <h2 className="font-heading text-[34px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10">
               Built for how your firm is regulated.
             </h2>
 
@@ -463,7 +463,7 @@ export default function FinancialServicesContent() {
 
           {/* ===== //04 USE CASES (Exact unified 3x2 ruled grid matching Image 2) ===== */}
           <div id="use-cases" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
               One platform for every AI communication surface in financial
               services.
             </h2>
