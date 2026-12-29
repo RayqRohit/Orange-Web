@@ -183,9 +183,9 @@ export default function SentinelAndIndustries() {
         />
 
         <div className="relative z-10 max-w-[1160px] mx-auto">
-          {/* Centered Heading with Orange Selection Bounding Box around "Anchor." */}
-          <div className="text-center mb-14 md:mb-16">
-            <h2 className="font-heading text-[44px] sm:text-[62px] md:text-[72px] leading-[1.06] tracking-[-0.025em] text-white font-normal inline-flex flex-wrap items-center justify-center gap-x-3">
+          {/* Centered Heading with Orange Selection Bounding Box around "Sentinel." */}
+          <div className="text-center mb-10 md:mb-16">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.025em] text-white font-normal inline-flex flex-wrap items-center justify-center gap-x-3">
               <span>Introducing</span>
               <span className="relative inline-block px-2 border border-[#ff7114]/75">
                 Sentinel.
@@ -197,7 +197,7 @@ export default function SentinelAndIndustries() {
               </span>
             </h2>
 
-            <p className="text-[16px] sm:text-[19px] leading-[1.45] text-white/55 max-w-[540px] mx-auto mt-6">
+            <p className="text-[16px] sm:text-[18px] leading-[1.45] text-white/55 max-w-[540px] mx-auto mt-6">
               Meet Sentinel 3.0. A purpose-built security SLM engineered for one
               mission: stopping prompt injections, jailbreaks, and secret leaks
               across every AI agent in real time.
@@ -225,7 +225,7 @@ export default function SentinelAndIndustries() {
               }}
             />
             {/* Left Floating Card Stack (//01 & //02) */}
-            <div className="relative z-10 lg:justify-self-end lg:w-[270px] lg:mt-24 rounded-[8px] border border-white/[0.06] bg-[#141414]/92 divide-y divide-white/[0.06] overflow-hidden">
+            <div className="order-2 lg:order-none relative z-10 lg:justify-self-end lg:w-[270px] lg:mt-24 rounded-[8px] border border-white/[0.06] bg-[#141414]/92 divide-y divide-white/[0.06] overflow-hidden">
               {LEFT_PILLARS.map((item) => (
                 <div key={item.code} className="px-6 py-8">
                   <div className="flex items-start gap-2.5">
@@ -246,7 +246,7 @@ export default function SentinelAndIndustries() {
             </div>
 
             {/* Center Elevated macOS Spec Window (with subtle outer double-border frame) */}
-            <div className="relative z-20 p-[10px] rounded-[14px] border border-white/[0.07] bg-[#161616]">
+            <div className="order-1 lg:order-none relative z-20 p-[6px] sm:p-[10px] rounded-[14px] border border-white/[0.07] bg-[#161616]">
               <div className="rounded-[8px] border border-white/[0.1] bg-[#1c1c1c] overflow-hidden">
                 {/* Top Window Bar with 3 Hollow Dots */}
                 <div className="h-[36px] px-4 bg-[#202020] border-b border-white/[0.08] flex items-center gap-1.5">
@@ -295,7 +295,7 @@ export default function SentinelAndIndustries() {
             </div>
 
             {/* Right Floating Card Stack (//03 & //04) */}
-            <div className="relative z-10 lg:justify-self-start lg:w-[270px] lg:mt-24 rounded-[8px] border border-white/[0.06] bg-[#141414]/92 divide-y divide-white/[0.06] overflow-hidden">
+            <div className="order-3 lg:order-none relative z-10 lg:justify-self-start lg:w-[270px] lg:mt-24 rounded-[8px] border border-white/[0.06] bg-[#141414]/92 divide-y divide-white/[0.06] overflow-hidden">
               {RIGHT_PILLARS.map((item) => (
                 <div key={item.code} className="px-6 py-8">
                   <div className="flex items-start gap-2.5">
@@ -352,12 +352,12 @@ export default function SentinelAndIndustries() {
         <div className="max-w-[960px] mx-auto">
           {/* Centered Heading + Subtitle */}
           <div className="text-center mb-14 md:mb-16">
-            <h2 className="font-heading text-[38px] sm:text-[48px] md:text-[54px] leading-[1.04] tracking-[-0.02em] text-white font-normal">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.04] tracking-[-0.02em] text-white font-normal">
               Built for teams that
               <br />
               can&apos;t afford an AI breach.
             </h2>
-            <p className="text-[17.5px] sm:text-[19px] leading-[1.45] text-white/55 max-w-[490px] mx-auto mt-5">
+            <p className="text-[16px] sm:text-[18px] leading-[1.45] text-white/55 max-w-[490px] mx-auto mt-5">
               Hardened defenses for high-stakes industries deploying autonomous
               agents, copilots, and customer-facing LLMs at scale.
             </p>

@@ -98,8 +98,8 @@ function CharRevealText({
       const rect = el.getBoundingClientRect();
       const vh = window.innerHeight;
       // Progress 0 when top hits 85% viewport -> 1 when bottom hits 42% viewport
-      const start = vh * 0.85;
-      const end = vh * 0.42;
+      const start = vh * 0.92;
+      const end = vh * 0.48;
       const total = start - end + rect.height;
       const progress = Math.min(1, Math.max(0, (start - rect.top) / Math.max(total, 1)));
 
@@ -163,37 +163,27 @@ export default function InvestorsAndRuntime() {
   }, []);
 
   useEffect(() => {
-    const ctx = gsap.context(() => {
-      // Smooth fade-in (no blur!) for step 2 & step 3 as you scroll down (reversible on scroll up)
-      gsap.utils.toArray<HTMLElement>("[data-fw-fade]").forEach((el) => {
-        gsap.fromTo(
-          el,
-          { autoAlpha: 0, y: 22 },
-          {
-            autoAlpha: 1,
-            y: 0,
-            duration: 0.7,
-            ease: "power2.out",
-            scrollTrigger: {
-              trigger: el,
-              start: "top 86%",
-              toggleActions: "play none none reverse",
-            },
-          }
-        );
-      });
-    }, runtimeRef);
-
-    // Direct 60fps scroll-linked progress fill for both amber vertical lines (glued to scroll!)
     const section = runtimeRef.current;
-    const line1 = section?.querySelector<HTMLElement>("[data-fw-line-1]");
-    const line2 = section?.querySelector<HTMLElement>("[data-fw-line-fill]");
+    if (!section) return;
+
+    // Ensure step 2 & step 3 blocks are always visible (never stuck hidden by old/stale transforms)
+    const fadeEls = Array.from(
+      section.querySelectorAll<HTMLElement>("[data-fw-fade]")
+    );
+    for (const el of fadeEls) {
+      el.style.opacity = "1";
+      el.style.visibility = "visible";
+      el.style.transform = "none";
+    }
+
+    const line1 = section.querySelector<HTMLElement>("[data-fw-line-1]");
+    const line2 = section.querySelector<HTMLElement>("[data-fw-line-fill]");
     let rafId = 0;
 
     const updateLine = (el: HTMLElement | null | undefined) => {
       if (!el || !el.parentElement) return;
       const rect = el.parentElement.getBoundingClientRect();
-      const triggerY = window.innerHeight * 0.56;
+      const triggerY = window.innerHeight * 0.65;
       const progress = Math.min(
         1,
         Math.max(0, (triggerY - rect.top) / Math.max(rect.height, 1))
@@ -214,7 +204,6 @@ export default function InvestorsAndRuntime() {
     window.addEventListener("resize", onScroll, { passive: true });
 
     return () => {
-      ctx.revert();
       cancelAnimationFrame(rafId);
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
@@ -237,25 +226,25 @@ export default function InvestorsAndRuntime() {
             "linear-gradient(180deg, #222222 0%, #222222 72%, #1f1f1f 88%, #1c1c1c 100%)",
         }}
       >
-        <div className="max-w-[1600px] mx-auto px-6 md:px-14 py-24 md:py-32">
-          <div className="grid grid-cols-1 lg:grid-cols-[40%_60%] gap-12 lg:gap-10 items-center">
+        <div className="max-w-[1600px] mx-auto px-5 sm:px-6 md:px-14 py-16 sm:py-24 md:py-32">
+          <div className="grid grid-cols-1 lg:grid-cols-[40%_60%] gap-8 sm:gap-12 lg:gap-10 items-center">
             {/* Left Copy Column */}
             <div className="max-w-[400px]">
-              <h2 className="font-heading text-[40px] sm:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal">
+              <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal">
                 Backed by leading
                 <br />
                 security &amp; AI
                 <br />
                 venture investors.
               </h2>
-              <p className="font-heading text-[18px] sm:text-[19px] leading-[1.35] text-white/50 mt-5 max-w-[330px]">
+              <p className="font-heading text-[16px] sm:text-[18px] leading-[1.45] text-white/50 mt-4 sm:mt-5 max-w-[330px]">
                 Built by security researchers and engineers from Google,
                 Cloudflare, Microsoft, and GitHub.
               </p>
             </div>
 
             {/* Right 3x2 Investor Card Grid with Subtle Background Grid & Corner Dots */}
-            <div className="relative p-10 sm:p-14 md:p-16 border border-white/[0.035]">
+            <div className="relative p-5 sm:p-14 md:p-16 border border-white/[0.035]">
               {/* Subtle square grid background (shifted -1px so outer top/left lines never double up) */}
               <div
                 className="pointer-events-none absolute inset-0"
@@ -288,16 +277,16 @@ export default function InvestorsAndRuntime() {
               ))}
 
               {/* 3x2 Dark Logo Cards (auto-cycling all 9 investors like Webflow __AB_LOGO_LOOP_INIT__) */}
-              <div className="relative z-10 grid grid-cols-2 sm:grid-cols-3 gap-8 sm:gap-11">
+              <div className="relative z-10 grid grid-cols-3 gap-3 sm:gap-8 lg:gap-11">
                 {visibleCards.map((card, i) => (
                   <div
                     key={`${card.name}-${i}`}
-                    className="h-[118px] sm:h-[136px] rounded-[4px] bg-[#262626] border border-white/[0.08] flex items-center justify-center px-6 hover:bg-[#2d2d2d] transition-all duration-500"
+                    className="h-[88px] sm:h-[136px] rounded-[4px] bg-[#262626] border border-white/[0.08] flex items-center justify-center px-2.5 sm:px-6 hover:bg-[#2d2d2d] transition-all duration-500"
                   >
                     <img
                       src={card.src}
                       alt={card.name}
-                      className="max-w-[78%] max-h-[42%] object-contain opacity-95 transition-opacity duration-500"
+                      className="max-w-[85%] sm:max-w-[78%] max-h-[48%] sm:max-h-[42%] object-contain opacity-95 transition-opacity duration-500"
                     />
                   </div>
                 ))}
@@ -318,11 +307,11 @@ export default function InvestorsAndRuntime() {
         }}
       >
         {/* Uses the EXACT same max-w-[1600px] px-14 grid-cols-[40%_60%] gap-10 as Investors above so //01 aligns straight under the corner dot! */}
-        <div className="w-full max-w-[1600px] mx-auto px-6 md:px-14 py-24 md:py-32">
+        <div className="w-full max-w-[1600px] mx-auto px-5 sm:px-6 md:px-14 py-16 sm:py-24 md:py-32">
           <div className="grid grid-cols-1 lg:grid-cols-[40%_60%] lg:gap-10">
             <div className="hidden lg:block" />
             {/* Vertical Timeline Grid: Left rail (-ml-[18px] centers dot/line directly under the Investors corner dot) | Right content */}
-            <div className="grid grid-cols-[36px_1fr] gap-x-5 sm:gap-x-7 lg:-ml-[18px]">
+            <div className="grid grid-cols-[28px_1fr] sm:grid-cols-[36px_1fr] gap-x-4 sm:gap-x-7 lg:-ml-[18px]">
               {/* ===== //01 One runtime. ===== */}
               <div className="relative flex flex-col items-center pt-1">
                 <span className="font-mono-zd text-[9px] text-[#f3b23a] leading-none mb-2">
@@ -330,7 +319,7 @@ export default function InvestorsAndRuntime() {
                 </span>
                 <span className="w-[5px] h-[5px] rounded-full bg-[#f3b23a] shrink-0" />
                 {/* Muted base line + scroll-linked amber fill connecting //01 down to //02 */}
-                <div className="relative w-px flex-1 bg-white/15 mt-1.5 mb-2 min-h-[120px] overflow-hidden">
+                <div className="relative w-px flex-1 bg-white/15 mt-1.5 mb-2 min-h-[80px] sm:min-h-[120px] overflow-hidden">
                   <div
                     data-fw-line-1
                     className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
@@ -338,10 +327,10 @@ export default function InvestorsAndRuntime() {
                 </div>
               </div>
 
-              <div className="pb-20 sm:pb-24">
+              <div className="pb-14 sm:pb-24">
                 <h2
                   data-scrub-trigger="1"
-                  className="font-heading text-[48px] sm:text-[60px] md:text-[68px] leading-[0.98] tracking-[-0.025em] text-white font-normal"
+                  className="font-heading text-[36px] sm:text-[60px] md:text-[68px] leading-[0.98] tracking-[-0.025em] text-white font-normal"
                 >
                   <CharRevealText words={STEP_1_WORDS} group="1" />
                 </h2>
@@ -354,7 +343,7 @@ export default function InvestorsAndRuntime() {
                 </span>
                 <span className="w-[5px] h-[5px] rounded-full bg-[#f3b23a] shrink-0" />
                 {/* Muted base line + scroll-linked amber fill connecting //02 down to //03 */}
-                <div className="relative w-px flex-1 bg-white/15 mt-1.5 mb-2 min-h-[300px] overflow-hidden">
+                <div className="relative w-px flex-1 bg-white/15 mt-1.5 mb-2 min-h-[220px] sm:min-h-[300px] overflow-hidden">
                   <div
                     data-fw-line-fill
                     className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
@@ -363,10 +352,10 @@ export default function InvestorsAndRuntime() {
                 <span className="w-[5px] h-[5px] rounded-full bg-[#f3b23a] shrink-0" />
               </div>
 
-              <div data-fw-fade className="pb-20 sm:pb-24">
+              <div data-fw-fade className="pb-14 sm:pb-24">
                 <h2
                   data-scrub-trigger="2"
-                  className="font-heading text-[48px] sm:text-[60px] md:text-[68px] leading-[0.98] tracking-[-0.025em] text-white font-normal mb-10 sm:mb-12"
+                  className="font-heading text-[36px] sm:text-[60px] md:text-[68px] leading-[0.98] tracking-[-0.025em] text-white font-normal mb-7 sm:mb-12"
                 >
                   <CharRevealText words={STEP_2_WORDS} group="2" />
                 </h2>
@@ -374,23 +363,23 @@ export default function InvestorsAndRuntime() {
                 {/* INPUTS Double-Bordered Grid Card */}
                 <div className="max-w-[540px] p-[5px] rounded-[8px] border border-white/[0.08] bg-[#161616]">
                   <div
-                    className="relative rounded-[5px] border border-white/[0.06] px-6 py-5 bg-[#191919]"
+                    className="relative rounded-[5px] border border-white/[0.06] px-4 sm:px-6 py-4 sm:py-5 bg-[#191919]"
                     style={{
                       backgroundImage:
                         "linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px)",
                       backgroundSize: "18px 18px",
                     }}
                   >
-                    <div className="font-mono-zd text-[11px] font-semibold uppercase tracking-[0.12em] text-white/55 pb-4 mb-5 border-b border-white/[0.06]">
+                    <div className="font-mono-zd text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.12em] text-white/55 pb-3 sm:pb-4 mb-4 sm:mb-5 border-b border-white/[0.06]">
                       Inputs
                     </div>
-                    <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-5">
+                    <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 sm:gap-x-6 gap-y-3.5 sm:gap-y-5">
                       {INPUTS.map((label) => (
-                        <div key={label} className="flex items-center gap-2.5">
-                          <span className="w-[18px] h-[18px] rounded-[3px] bg-[#f3b23a]/15 border border-[#f3b23a]/40 text-[#f3b23a] font-mono-zd text-[7.5px] font-medium flex items-center justify-center shrink-0">
+                        <div key={label} className="flex items-center gap-2 sm:gap-2.5">
+                          <span className="w-[16px] h-[16px] sm:w-[18px] sm:h-[18px] rounded-[3px] bg-[#f3b23a]/15 border border-[#f3b23a]/40 text-[#f3b23a] font-mono-zd text-[7px] sm:text-[7.5px] font-medium flex items-center justify-center shrink-0">
                             AI
                           </span>
-                          <span className="font-label text-[11px] font-medium uppercase tracking-[0.04em] text-white/85 whitespace-nowrap">
+                          <span className="font-label text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.04em] text-white/85 whitespace-nowrap">
                             {label}
                           </span>
                         </div>
@@ -410,7 +399,7 @@ export default function InvestorsAndRuntime() {
               <div data-fw-fade>
                 <h3
                   data-scrub-trigger="3"
-                  className="font-heading text-[26px] sm:text-[30px] md:text-[31px] leading-[1.3] tracking-[-0.015em] text-white font-normal mb-12 sm:mb-14 max-w-[820px]"
+                  className="font-heading text-[22px] sm:text-[30px] md:text-[31px] leading-[1.3] tracking-[-0.015em] text-white font-normal mb-8 sm:mb-14 max-w-[820px]"
                 >
                   <CharRevealText words={STATEMENT_WORDS} group="3" />
                 </h3>
@@ -421,23 +410,23 @@ export default function InvestorsAndRuntime() {
                   className="max-w-[540px] p-[5px] rounded-[8px] border border-white/[0.08] bg-[#161616]"
                 >
                   <div
-                    className="relative rounded-[5px] border border-white/[0.06] px-6 py-5 bg-[#191919]"
+                    className="relative rounded-[5px] border border-white/[0.06] px-4 sm:px-6 py-4 sm:py-5 bg-[#191919]"
                     style={{
                       backgroundImage:
                         "linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px)",
                       backgroundSize: "18px 18px",
                     }}
                   >
-                    <div className="font-mono-zd text-[11px] font-semibold uppercase tracking-[0.12em] text-white/55 pb-4 mb-5 border-b border-white/[0.06]">
+                    <div className="font-mono-zd text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.12em] text-white/55 pb-3 sm:pb-4 mb-4 sm:mb-5 border-b border-white/[0.06]">
                       Outputs
                     </div>
-                    <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-5">
+                    <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 sm:gap-x-6 gap-y-3.5 sm:gap-y-5">
                       {OUTPUTS.map((label) => (
-                        <div key={label} className="flex items-center gap-2.5">
-                          <span className="text-[#f3b23a] text-[11px] leading-none shrink-0">
+                        <div key={label} className="flex items-center gap-2 sm:gap-2.5">
+                          <span className="text-[#f3b23a] text-[10px] sm:text-[11px] leading-none shrink-0">
                             →
                           </span>
-                          <span className="font-label text-[11px] font-medium uppercase tracking-[0.04em] text-white/85 whitespace-nowrap">
+                          <span className="font-label text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.04em] text-white/85 whitespace-nowrap">
                             {label}
                           </span>
                         </div>

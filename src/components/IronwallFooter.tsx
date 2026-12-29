@@ -107,17 +107,17 @@ export default function IronwallFooter() {
       {/* Section 7: Developer Experience (exact match to Image 2: #222 canvas, centered heading, staggered overlapping double terminal windows + dashed connectors) */}
       <section
         id="developers"
-        className="w-full bg-[#222222] text-white py-24 md:py-32 px-4 md:px-7 overflow-hidden"
+        className="w-full bg-[#222222] text-white py-16 sm:py-24 md:py-32 px-2.5 sm:px-4 md:px-7 overflow-hidden"
       >
         <div className="max-w-[960px] mx-auto">
           {/* Centered Heading + Subtitle */}
           <div className="text-center mb-16 md:mb-20">
-            <h2 className="font-heading text-[40px] sm:text-[50px] md:text-[54px] leading-[1.04] tracking-[-0.02em] text-white font-normal">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.04] tracking-[-0.02em] text-white font-normal">
               Put a firewall in front
               <br />
               of your stack in minutes.
             </h2>
-            <p className="text-[16px] sm:text-[17px] leading-[1.45] text-white/55 max-w-[400px] mx-auto mt-5">
+            <p className="text-[16px] sm:text-[18px] leading-[1.45] text-white/55 max-w-[400px] mx-auto mt-5">
               One API. Send any prompt or model output, get an instant threat
               verdict. Works with OpenAI, Anthropic, Gemini, and self-hosted
               models.
@@ -253,13 +253,13 @@ export default function IronwallFooter() {
         </div>
 
         {/* In the Press: Wider 3-Column macOS-Style Card Grid */}
-        <div className="max-w-[1440px] mx-auto mt-24">
-          <div className="p-5 sm:p-8 md:p-10 rounded-[14px] bg-[#181818]/90 border border-white/[0.04]">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-7">
+        <div className="max-w-[1440px] mx-auto mt-16 sm:mt-24">
+          <div className="p-2.5 sm:p-8 md:p-10 rounded-[14px] bg-[#181818]/90 border border-white/[0.04]">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-7">
               {PRESS_ITEMS.map((item) => (
                 <div
                   key={item.name}
-                  className="p-2.5 rounded-[10px] bg-white/[0.04] border border-white/[0.05] flex items-stretch min-w-0"
+                  className="p-1.5 sm:p-2.5 rounded-[10px] bg-white/[0.04] border border-white/[0.05] flex items-stretch min-w-0"
                 >
                   <div className="rounded-[5px] bg-[#222222] border border-[#3d3d3d] flex flex-col flex-1 min-w-0 overflow-hidden">
                     {/* Window Dots Bar */}
@@ -358,10 +358,10 @@ export default function IronwallFooter() {
       >
         {/* Centered Heading + Subtitle */}
         <div className="max-w-[760px] mx-auto px-6 text-center mb-16 md:mb-20">
-          <h2 className="font-heading text-[38px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal">
+          <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal">
             Built for security-first enterprises.
           </h2>
-          <p className="text-[17px] sm:text-[19px] leading-[1.4] text-white/55 max-w-[440px] mx-auto mt-4">
+          <p className="text-[16px] sm:text-[18px] leading-[1.45] text-white/55 max-w-[440px] mx-auto mt-4">
             Zero-retention inspection, encryption, and deployment controls for
             teams running sensitive AI workloads.
           </p>
@@ -768,12 +768,18 @@ export function FooterSection() {
             </div>
           </div>
 
+          {/* Subtle mobile-only bottom dark scrim so giant wordmark stays crisp over warm glow */}
+          <div
+            aria-hidden="true"
+            className="lg:hidden pointer-events-none absolute inset-x-0 bottom-0 h-[150px] bg-gradient-to-t from-black/55 via-black/20 to-transparent -z-10"
+          />
+
           {/* Giant Outlined Footer Wordmark */}
-          <div className="relative pt-14 pb-4 flex items-end justify-between">
+          <div className="relative pt-6 sm:pt-14 pb-2 sm:pb-4 flex items-end justify-between">
             <img
               src="/images/ironwall-footer.webp"
               alt="IRONWALL"
-              className="w-full h-auto opacity-85 brightness-125 select-none pointer-events-none"
+              className="w-full h-auto opacity-100 brightness-150 contrast-125 lg:opacity-85 lg:brightness-125 lg:contrast-100 select-none pointer-events-none"
             />
           </div>
         </div>

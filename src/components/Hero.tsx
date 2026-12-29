@@ -76,7 +76,7 @@ export default function Hero({
           </div>
 
           {/* Architectural 5-Track CSS Grid (full viewport height, exact match to main page "/") */}
-          <div className="relative z-10 flex-1 w-full grid grid-cols-1 lg:grid-cols-[34.5%_16px_1fr_16px_22.5%] lg:grid-rows-[1fr_16px_minmax(325px,375px)_16px_185px]">
+          <div className="relative z-10 flex-1 w-full pt-[92px] lg:pt-0 grid grid-cols-1 lg:grid-cols-[34.5%_16px_1fr_16px_22.5%] lg:grid-rows-[1fr_16px_minmax(325px,375px)_16px_185px]">
             {/* ===== ROW 1: Top Empty Row (behind navbar) ===== */}
             <div className="hidden lg:block border-r border-b border-white/[0.055]" />
             <div className="hidden lg:block border-b border-white/[0.055]" />
@@ -87,11 +87,11 @@ export default function Hero({
             {/* ===== ROW 2: Clean 16px Horizontal Band (NO vertical lines inside!) ===== */}
             <div className="hidden lg:block lg:col-span-5" />
 
-            {/* ===== COL 1 (ROWS 3–5): Video Thumbnail Card (anchored tight to bottom with clean gap above) ===== */}
-            <div className="lg:row-span-3 p-3 lg:p-3.5 border-t border-r border-white/[0.055] flex items-end">
+            {/* ===== COL 1 (ROWS 3–5): Video Thumbnail Card (bottom on mobile, Col 1 on desktop) ===== */}
+            <div className="order-4 lg:order-none lg:row-span-3 p-3 lg:p-3.5 border-t border-r border-white/[0.055] flex items-end">
               <div
                 data-hero-reveal
-                className="relative w-full h-full max-h-[585px] rounded-[6px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] group cursor-pointer"
+                className="relative w-full h-[280px] sm:h-[360px] lg:h-full max-h-[585px] rounded-[6px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] group cursor-pointer"
                 onClick={() => setLightboxOpen(true)}
                 role="button"
                 tabIndex={0}
@@ -129,7 +129,7 @@ export default function Hero({
 
             {/* ===== ROW 3: Headline (spans cols 3–5 when wideTitle, else col 3 + CTA in col 5) ===== */}
             <div
-              className={`py-10 lg:py-12 px-6 lg:px-6 border-x border-t border-b border-white/[0.055] flex flex-col justify-center ${
+              className={`order-1 lg:order-none py-8 lg:py-12 px-5 lg:px-6 border-x border-t border-b border-white/[0.055] flex flex-col justify-center ${
                 wideTitle ? "lg:col-span-3" : ""
               }`}
             >
@@ -159,11 +159,11 @@ export default function Hero({
             {!wideTitle && (
               <>
                 <div className="hidden lg:block border-t border-b border-white/[0.055]" />
-                <div className="py-8 lg:py-12 px-6 lg:pl-7 border-l border-t border-b border-white/[0.055] flex items-center lg:justify-start">
+                <div className="order-3 lg:order-none py-6 lg:py-12 px-5 lg:pl-7 border-l border-t border-b border-white/[0.055] flex items-center lg:justify-start">
                   <a
                     data-hero-reveal
                     href={ctaHref}
-                    className="group w-full sm:w-auto lg:min-w-[172px] h-[52px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[14.5px] font-semibold inline-flex items-center justify-between gap-3 whitespace-nowrap transition-colors duration-200"
+                    className="group w-auto lg:min-w-[172px] h-[52px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[14.5px] font-semibold inline-flex items-center justify-between gap-4 whitespace-nowrap transition-colors duration-200"
                   >
                     <span>Get Access</span>
                     <ArrowRightCircle
@@ -179,7 +179,7 @@ export default function Hero({
             <div className="hidden lg:block lg:col-span-3" />
 
             {/* ===== ROW 5, COL 3: Subtext ===== */}
-            <div className="py-8 lg:py-10 px-6 lg:px-6 border-x border-t border-white/[0.055] flex items-center">
+            <div className="order-2 lg:order-none py-7 lg:py-10 px-5 lg:px-6 border-x border-t border-white/[0.055] flex items-center">
               <p
                 data-hero-reveal
                 className="text-[16.5px] sm:text-[18px] leading-[1.45] text-[#c2bbb3] max-w-[460px] font-normal"
@@ -192,7 +192,11 @@ export default function Hero({
             <div className="hidden lg:block border-t border-white/[0.055]" />
 
             {/* ===== ROW 5, COL 5: Bottom-Right Cell (holds CTA when wideTitle) ===== */}
-            <div className="border-l border-t border-white/[0.055] flex items-center px-6 lg:pl-7 py-6 lg:py-0">
+            <div
+              className={`border-l border-t border-white/[0.055] items-center px-5 lg:pl-7 lg:py-0 ${
+                wideTitle ? "order-3 lg:order-none flex py-6" : "hidden lg:flex"
+              }`}
+            >
               {wideTitle && (
                 <a
                   data-hero-reveal

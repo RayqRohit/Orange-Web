@@ -55,116 +55,55 @@ export default function PlatformTabs() {
   const [activeId, setActiveId] = useState("anchor");
   const active = TABS.find((t) => t.id === activeId) ?? TABS[0];
 
-  return (
-    <section
-      id="platform"
-      className="w-full text-white py-24 md:py-36 px-6 sm:px-10 md:px-14"
-      style={{
-        background:
-          "linear-gradient(180deg, #101010 0%, #0c0c0c 28%, #070707 60%, #030303 82%, #000000 100%)",
-      }}
-    >
-      <div className="max-w-[1100px] mx-auto">
-        {/* macOS-style Dark App Window Container (with matching double-border outer frame) */}
-        <div className="p-[10px] rounded-[14px] border border-white/[0.07] bg-[#161616] shadow-2xl">
-        <div className="rounded-[8px] border border-white/[0.1] bg-[#161616] overflow-hidden">
-          {/* Top Window Title Bar with 3 Hollow Dots */}
-          <div className="h-[42px] px-4 bg-[#1a1a1a] border-b border-white/[0.08] flex items-center gap-2">
-            <span className="w-[10px] h-[10px] rounded-full border border-white/15" />
-            <span className="w-[10px] h-[10px] rounded-full border border-white/15" />
-            <span className="w-[10px] h-[10px] rounded-full border border-white/15" />
-          </div>
+  const renderTabPanel = (tab: (typeof TABS)[number]) => (
+    <div className="min-w-0 bg-[#141414] p-5 sm:p-10 md:p-12 flex flex-col justify-between gap-8 sm:gap-10">
+      {/* Top Heading + Description + Learn More CTA */}
+      <div>
+        <div className="flex items-start gap-2.5 mb-4 sm:mb-5">
+          <span className="font-mono-zd text-[10px] text-[#f3b23a] pt-1.5 sm:pt-2 shrink-0">
+            {tab.code}
+          </span>
+          <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.04] tracking-[-0.02em] text-white font-normal">
+            {tab.title}
+          </h2>
+        </div>
 
-          {/* Main Split Layout: Left Sidebar Tabs | Right Content & Preview */}
-          <div className="grid grid-cols-1 lg:grid-cols-[270px_1fr] min-h-[540px]">
-            {/* Left Vertical Tab Sidebar */}
-            <div className="bg-[#090909] border-b lg:border-b-0 lg:border-r border-white/[0.08] flex flex-row lg:flex-col overflow-x-auto lg:overflow-x-visible">
-              {TABS.map((tab) => {
-                const isActive = tab.id === activeId;
-                return (
-                  <button
-                    key={tab.id}
-                    type="button"
-                    onClick={() => setActiveId(tab.id)}
-                    className={`min-w-[200px] lg:min-w-0 text-left px-5 py-5 border-r lg:border-r-0 border-b border-white/[0.08] transition-colors cursor-pointer ${isActive
-                      ? "bg-[#1a1a1a]"
-                      : "bg-[#090909] hover:bg-[#121212]"
-                      }`}
-                  >
-                    <div className="flex items-start gap-2 mb-1">
-                      <span
-                        className={`font-mono-zd text-[9px] leading-none pt-[2px] shrink-0 ${isActive ? "text-[#f3b23a]" : "text-white/40"
-                          }`}
-                      >
-                        {tab.code}
-                      </span>
-                      <span
-                        className={`font-label text-[12.5px] font-medium uppercase tracking-[0.03em] leading-none ${isActive ? "text-white" : "text-white/55"
-                          }`}
-                      >
-                        {tab.title}
-                      </span>
-                    </div>
-                    <p
-                      className={`font-label text-[12px] leading-[1.35] pl-[31px] mt-1.5 ${isActive ? "text-white/75" : "text-white/35"
-                        }`}
-                    >
-                      {tab.subtitle}
-                    </p>
-                  </button>
-                );
-              })}
-            </div>
+        <div className="pl-0 sm:pl-9 max-w-[540px]">
+          <p className="text-[16px] sm:text-[18px] font-normal text-white leading-[1.4]">
+            {tab.subtitle}
+          </p>
+          <p className="text-[16px] sm:text-[18px] font-normal text-white/50 leading-[1.4] mt-1.5 sm:mt-1">
+            {tab.description}
+          </p>
 
-            {/* Right Active Tab Pane */}
-            <div className="min-w-0 bg-[#141414] p-8 sm:p-10 md:p-12 flex flex-col justify-between gap-10">
-              {/* Top Heading + Description + Learn More CTA */}
-              <div>
-                <div className="flex items-start gap-2.5 mb-5">
-                  <span className="font-mono-zd text-[10px] text-[#f3b23a] pt-2 shrink-0">
-                    {active.code}
-                  </span>
-                  <h2 className="font-heading text-[38px] sm:text-[44px] leading-[1.02] tracking-[-0.02em] text-white font-normal">
-                    {active.title}
-                  </h2>
-                </div>
+          <a
+            href="/get-access"
+            className="group inline-flex items-center gap-2.5 mt-6 sm:mt-7 text-[14.5px] sm:text-[15px] font-medium text-white hover:text-[#ff7114] transition-colors"
+          >
+            <span>{tab.cta}</span>
+            <span className="inline-flex items-center justify-center w-5 h-5 rounded-[4px] bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
+              <svg
+                viewBox="0 0 12 12"
+                fill="none"
+                className="w-3 h-3"
+                aria-hidden="true"
+              >
+                <path
+                  d="M9.5 6H2.5M6.75 3.25L9.5 6L6.75 8.75"
+                  stroke="currentColor"
+                  strokeWidth="1.35"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
 
-                <div className="pl-0 sm:pl-9 max-w-[540px]">
-                  <p className="text-[17.5px] sm:text-[18.5px] font-normal text-white leading-[1.35]">
-                    {active.subtitle}
-                  </p>
-                  <p className="text-[17.5px] sm:text-[18.5px] font-normal text-white/50 leading-[1.38] mt-1">
-                    {active.description}
-                  </p>
-
-                  <a
-                    href="/get-access"
-                    className="group inline-flex items-center gap-2.5 mt-7 text-[15px] font-medium text-white hover:text-[#ff7114] transition-colors"
-                  >
-                    <span>{active.cta}</span>
-                    <span className="inline-flex items-center justify-center w-5 h-5 rounded-[4px] bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
-                      <svg
-                        viewBox="0 0 12 12"
-                        fill="none"
-                        className="w-3 h-3"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M9.5 6H2.5M6.75 3.25L9.5 6L6.75 8.75"
-                          stroke="currentColor"
-                          strokeWidth="1.35"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                        />
-                      </svg>
-                    </span>
-                  </a>
-                </div>
-              </div>
-
-              {/* Bottom Interactive Code/Diff Preview Cards */}
-              <div className="pl-0 sm:pl-9">
-                {active.id === "anchor" && (
+      {/* Bottom Interactive Code/Diff Preview Cards */}
+      <div className="pl-0 sm:pl-9">
+        {tab.id === "anchor" && (
                   <div className="grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] gap-4 items-center">
                     {/* Left: AI AGENT Blocked Card */}
                     <div className="rounded-[4px] border border-white/[0.08] bg-[#191919] overflow-hidden h-full">
@@ -217,7 +156,7 @@ export default function PlatformTabs() {
                   </div>
                 )}
 
-                {active.id === "policy" && (
+                {tab.id === "policy" && (
                   <div className="rounded-[4px] border border-white/[0.08] bg-[#191919] overflow-hidden font-mono-zd text-[11.5px]">
                     <div className="px-4 py-2.5 border-b border-white/[0.06] flex items-center gap-2">
                       <IronwallMark className="w-3.5 h-3.5 text-white" />
@@ -248,7 +187,7 @@ export default function PlatformTabs() {
                   </div>
                 )}
 
-                {active.id === "guard" && (
+                {tab.id === "guard" && (
                   <div className="space-y-3">
                     {/* Top: cURL Request Card with 3 hollow dots */}
                     <div className="rounded-[4px] border border-white/[0.08] bg-[#141414] overflow-hidden">
@@ -315,7 +254,7 @@ export default function PlatformTabs() {
                   </div>
                 )}
 
-                {active.id === "command" && (
+                {tab.id === "command" && (
                   <div className="space-y-3">
                     {/* 2x2 Metrics Grid inside double-bordered frame */}
                     <div className="p-[5px] rounded-[6px] border border-white/[0.08] bg-[#101010]">
@@ -411,10 +350,124 @@ export default function PlatformTabs() {
                     </div>
                   </div>
                 )}
+      </div>
+    </div>
+  );
+
+  return (
+    <section
+      id="platform"
+      className="w-full text-white py-16 md:py-36 px-3.5 sm:px-10 md:px-14"
+      style={{
+        background:
+          "linear-gradient(180deg, #101010 0%, #0c0c0c 28%, #070707 60%, #030303 82%, #000000 100%)",
+      }}
+    >
+      <div className="max-w-[1100px] mx-auto">
+        {/* macOS-style Dark App Window Container (with matching double-border outer frame) */}
+        <div className="p-[6px] sm:p-[10px] rounded-[14px] border border-white/[0.07] bg-[#161616] shadow-2xl">
+          <div className="rounded-[8px] border border-white/[0.1] bg-[#161616] overflow-hidden">
+            {/* Top Window Title Bar with 3 Hollow Dots */}
+            <div className="h-[38px] sm:h-[42px] px-4 bg-[#1a1a1a] border-b border-white/[0.08] flex items-center gap-2">
+              <span className="w-[10px] h-[10px] rounded-full border border-white/15" />
+              <span className="w-[10px] h-[10px] rounded-full border border-white/15" />
+              <span className="w-[10px] h-[10px] rounded-full border border-white/15" />
+            </div>
+
+            {/* Mobile Full-Width Accordion (< lg) */}
+            <div className="lg:hidden flex flex-col divide-y divide-white/[0.08]">
+              {TABS.map((tab) => {
+                const isActive = tab.id === activeId;
+                return (
+                  <div key={tab.id}>
+                    <button
+                      type="button"
+                      onClick={() => setActiveId(tab.id)}
+                      className={`w-full text-left px-5 py-4 transition-colors cursor-pointer ${
+                        isActive ? "bg-[#1a1a1a]" : "bg-[#090909] hover:bg-[#121212]"
+                      }`}
+                    >
+                      <div className="flex items-start gap-2 mb-1">
+                        <span
+                          className={`font-mono-zd text-[9px] leading-none pt-[2px] shrink-0 ${
+                            isActive ? "text-[#f3b23a]" : "text-white/40"
+                          }`}
+                        >
+                          {tab.code}
+                        </span>
+                        <span
+                          className={`font-label text-[12.5px] font-medium uppercase tracking-[0.03em] leading-none ${
+                            isActive ? "text-white" : "text-white/55"
+                          }`}
+                        >
+                          {tab.title}
+                        </span>
+                      </div>
+                      <p
+                        className={`font-label text-[12px] leading-[1.35] pl-[31px] mt-1.5 ${
+                          isActive ? "text-white/75" : "text-white/35"
+                        }`}
+                      >
+                        {tab.subtitle}
+                      </p>
+                    </button>
+                    {isActive && (
+                      <div className="border-t border-white/[0.08]">
+                        {renderTabPanel(tab)}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+
+            {/* Desktop Split Layout (>= lg): Left Sidebar Tabs | Right Content & Preview */}
+            <div className="hidden lg:grid lg:grid-cols-[270px_1fr] min-h-[540px]">
+              {/* Left Vertical Tab Sidebar */}
+              <div className="bg-[#090909] border-r border-white/[0.08] flex flex-col">
+                {TABS.map((tab) => {
+                  const isActive = tab.id === activeId;
+                  return (
+                    <button
+                      key={tab.id}
+                      type="button"
+                      onClick={() => setActiveId(tab.id)}
+                      className={`text-left px-5 py-5 border-b border-white/[0.08] transition-colors cursor-pointer ${
+                        isActive ? "bg-[#1a1a1a]" : "bg-[#090909] hover:bg-[#121212]"
+                      }`}
+                    >
+                      <div className="flex items-start gap-2 mb-1">
+                        <span
+                          className={`font-mono-zd text-[9px] leading-none pt-[2px] shrink-0 ${
+                            isActive ? "text-[#f3b23a]" : "text-white/40"
+                          }`}
+                        >
+                          {tab.code}
+                        </span>
+                        <span
+                          className={`font-label text-[12.5px] font-medium uppercase tracking-[0.03em] leading-none ${
+                            isActive ? "text-white" : "text-white/55"
+                          }`}
+                        >
+                          {tab.title}
+                        </span>
+                      </div>
+                      <p
+                        className={`font-label text-[12px] leading-[1.35] pl-[31px] mt-1.5 ${
+                          isActive ? "text-white/75" : "text-white/35"
+                        }`}
+                      >
+                        {tab.subtitle}
+                      </p>
+                    </button>
+                  );
+                })}
               </div>
+
+              {/* Right Active Tab Pane */}
+              {renderTabPanel(active)}
             </div>
           </div>
-        </div>
         </div>
       </div>
     </section>

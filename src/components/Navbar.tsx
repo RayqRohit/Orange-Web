@@ -217,13 +217,13 @@ export default function Navbar() {
               scrolled ? "-translate-y-full" : "translate-y-0"
             }`}
           >
-            <div className="w-full px-2 bg-[#1a1a1a] rounded-b-[16px] flex items-center justify-center">
+            <div className="w-full px-2 sm:px-4 bg-[#1a1a1a] rounded-b-[16px] flex items-center justify-center">
               <a
                 href="/about/press"
-                className="group inline-flex items-center justify-center gap-3 px-3 py-4 text-white text-[13.5px] hover:opacity-95 transition-opacity"
+                className="group w-full max-w-[1100px] inline-flex items-center justify-between sm:justify-center gap-3 px-2 sm:px-3 py-3 sm:py-4 text-white text-[12.5px] sm:text-[13.5px] hover:opacity-95 transition-opacity"
               >
-                <TechCrunchIcon className="w-[22px] h-[14px] shrink-0" />
-                <span className="font-semibold tracking-[-0.01em] truncate">
+                <TechCrunchIcon className="w-[20px] sm:w-[22px] h-[14px] shrink-0" />
+                <span className="font-semibold tracking-[-0.01em] leading-[1.35] sm:truncate">
                   Ironwall AI Raises $12M Seed Round to Stop Prompt Injections in Production
                 </span>
                 <span className="inline-flex items-center justify-center w-5 h-5 rounded-[6px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
@@ -262,14 +262,14 @@ export default function Navbar() {
           scrolled ? "pt-4 px-4 md:px-6" : "pt-6 px-4 md:px-6"
         }`}
       >
-        <div className="w-full flex items-center justify-between gap-4">
+        <div className="w-full flex items-center justify-between gap-2 sm:gap-4">
           {/* Left Logo Card */}
           <Link
             href="/"
-            className="h-[58px] px-6 py-1 rounded-[8px] bg-black flex items-center justify-center hover:bg-[#0c0c0c] transition-colors"
+            className="h-[40px] lg:h-[58px] px-3 lg:px-6 py-1 rounded-[7px] lg:rounded-[8px] bg-black flex items-center justify-center hover:bg-[#0c0c0c] transition-colors shrink-0"
             aria-label="Ironwall AI Homepage"
           >
-            <IronwallLogo />
+            <IronwallLogo className="!h-[18px] lg:!h-6" />
           </Link>
 
           {/* Right Desktop Nav Container */}
@@ -470,27 +470,38 @@ export default function Navbar() {
             </div>
           </div>
 
-          {/* Mobile Hamburger */}
-          <button
-            type="button"
-            onClick={() => setMobileOpen(!mobileOpen)}
-            aria-label="Toggle Menu"
-            className="lg:hidden h-[46px] px-4 rounded-[6px] bg-black border border-white/15 text-white flex items-center gap-2 text-[13px] font-medium"
-          >
-            <span>{mobileOpen ? "Close" : "Menu"}</span>
-            <span className="flex flex-col gap-1 w-4">
-              <span
-                className={`h-[1.5px] w-full bg-white transition-transform ${
-                  mobileOpen ? "rotate-45 translate-y-[2.5px]" : ""
-                }`}
-              />
-              <span
-                className={`h-[1.5px] w-full bg-white transition-transform ${
-                  mobileOpen ? "-rotate-45 -translate-y-[2.5px]" : ""
-                }`}
-              />
-            </span>
-          </button>
+          {/* Mobile Right Pill: Get Access + Menu */}
+          <div className="lg:hidden flex items-center h-[40px] bg-black rounded-[7px] p-1 gap-0.5 shrink-0">
+            <a
+              href="/get-access"
+              className="h-full px-2.5 sm:px-3 rounded-[5px] bg-white text-black text-[12px] font-medium tracking-[-0.01rem] flex items-center justify-center whitespace-nowrap hover:bg-white/90 transition-colors"
+            >
+              Get Access
+            </a>
+            <button
+              type="button"
+              onClick={() => setMobileOpen(!mobileOpen)}
+              aria-label="Toggle Menu"
+              className="h-full px-2.5 text-white flex items-center gap-1.5 text-[12px] font-medium cursor-pointer"
+            >
+              <span>{mobileOpen ? "Close" : "Menu"}</span>
+              {mobileOpen ? (
+                <span className="text-[12px] leading-none text-[#ff7114]">✕</span>
+              ) : (
+                <span className="grid grid-cols-3 gap-[2px]" aria-hidden="true">
+                  <span className="w-[2px] h-[2px] rounded-full bg-[#ff7114]" />
+                  <span className="w-[2px] h-[2px] rounded-full bg-[#ff7114]" />
+                  <span className="w-[2px] h-[2px] rounded-full bg-[#ff7114]" />
+                  <span className="w-[2px] h-[2px] rounded-full bg-[#ff7114]" />
+                  <span className="w-[2px] h-[2px] rounded-full bg-[#ff7114]" />
+                  <span className="w-[2px] h-[2px] rounded-full bg-[#ff7114]" />
+                  <span className="w-[2px] h-[2px] rounded-full bg-[#ff7114]" />
+                  <span className="w-[2px] h-[2px] rounded-full bg-[#ff7114]" />
+                  <span className="w-[2px] h-[2px] rounded-full bg-[#ff7114]" />
+                </span>
+              )}
+            </button>
+          </div>
         </div>
       </div>
 
