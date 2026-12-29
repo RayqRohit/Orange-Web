@@ -23,9 +23,7 @@
         "text": "Sentinel Redact is a new model in the Sentinel family. You send it text, and it sends the same text back with personal and sensitive data removed, along with a count of what it took out. Sentinel 3.0 checks what AI writes, and Sentinel Redact cleans what AI reads."
       },
       {
-        "tag": "iframe",
-        "src": "https://www.youtube.com/embed/cGPlbqGScaE",
-        "caption": ""
+        "tag": "interactive_demo"
       },
       {
         "tag": "h2",
@@ -450,9 +448,7 @@
         "text": "Ironwall AI Audit checks the messages your company has already sent against the regulations you follow and your own company policies. You pick a source and a time period, and it comes back with a clear report and a short list of what to do next."
       },
       {
-        "tag": "iframe",
-        "src": "https://www.youtube.com/embed/l3UWVuxlKFA",
-        "caption": ""
+        "tag": "interactive_demo"
       },
       {
         "tag": "h2",
@@ -585,9 +581,7 @@
         "text": "Ironwall AI for ChatGPT and Codex is one plugin that works inside both. It checks what ChatGPT and Codex write against the regulations you follow and your own company policies, before the work goes out. Your team keeps working the way it does today, and the rules come along with them."
       },
       {
-        "tag": "iframe",
-        "src": "https://www.youtube.com/embed/WuCllIGE8Yc",
-        "caption": ""
+        "tag": "interactive_demo"
       },
       {
         "tag": "h2",
@@ -720,9 +714,7 @@
         "text": "Ironwall AI for Claude is a plugin that works in Claude, Cowork and Claude Code. It checks what Claude writes against the regulations you follow and your own company policies while the work is being done, so problems are fixed before anything goes out."
       },
       {
-        "tag": "iframe",
-        "src": "https://www.youtube.com/embed/_-zTMumHRbc",
-        "caption": ""
+        "tag": "interactive_demo"
       },
       {
         "tag": "h2",
@@ -846,9 +838,7 @@
         "text": "Ironwall AI for Google Workspace checks what your team writes in Gmail, Docs, Slides and Sheets as they write it, and it checks the files already in Drive. A risky line gets underlined, a better version is one click away, and when Gemini writes the draft, your rules are already applied."
       },
       {
-        "tag": "iframe",
-        "src": "https://www.youtube.com/embed/WDBcWkhjB8A",
-        "caption": ""
+        "tag": "interactive_demo"
       },
       {
         "tag": "h2",
@@ -1038,9 +1028,7 @@
         "text": "Ironwall AI for Microsoft 365 checks what your people write in Outlook, Word, Excel and PowerPoint against the regulations you follow and your own company policies, while they work. When Copilot writes the draft, your rules are already applied."
       },
       {
-        "tag": "iframe",
-        "src": "https://www.youtube.com/embed/RPW0CzcECts",
-        "caption": ""
+        "tag": "interactive_demo"
       },
       {
         "tag": "h2",
@@ -1240,9 +1228,7 @@
         "text": "Ironwall AI for Slack is an app you add to your workspace. It checks the messages in the channels you choose against the regulations you follow and your own company policies, and it shows the right people what needs a second look. It works quietly in the background and never interrupts a conversation."
       },
       {
-        "tag": "iframe",
-        "src": "https://www.youtube.com/embed/GdTH-UmvXRM",
-        "caption": ""
+        "tag": "interactive_demo"
       },
       {
         "tag": "h2",

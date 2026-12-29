@@ -3,6 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
+import BlogInteractiveDemo from "@/components/BlogInteractiveDemo";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export type ArticleBlock = {
@@ -201,6 +202,9 @@ export default function ResourceArticlePage({
                     )}
                   </figure>
                 );
+              }
+              if (block.tag === "interactive_demo") {
+                return <BlogInteractiveDemo key={idx} slug={article.slug} />;
               }
               if (block.tag === "iframe" && block.src) {
                 return (
