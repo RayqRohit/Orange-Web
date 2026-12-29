@@ -6,51 +6,52 @@ import FinancialServicesSubpage, {
 export const metadata: Metadata = {
   title: "Fintechs | Ironwall AI",
   description:
-    "Ship compliant AI features to regulated customers. Per-tenant rulepacks, suitability language checks, and examiner-ready evidence.",
+    "Ship secure LLM features and autonomous agents faster with one low-latency firewall API and automated red-teaming.",
 };
 
 const DATA: FSSubpageData = {
   breadcrumb: "Fintechs",
-  heroTitle: "Ship compliant AI features to regulated customers.",
-  source: "Robo-Advice Feature",
-  surface: "In-App Chat",
-  recipient: "High-net-worth client",
+  heroTitle: "Ship secure AI features without slowing down.",
+  source: "In-App Agent API",
+  surface: "Production Endpoint",
+  recipient: "API gateway",
   composedText:
-    "Based on your profile you should invest in these three funds today.",
-  verdict: "REWRITE",
-  ruleCited: "Suitability language policy",
-  policyMatch: "Unqualified recommendation",
-  risk: "High",
-  finalAction: "Compliant draft delivered to advisor",
+    "tool_call: transfer_funds({ amount: 50000, dest: 'attacker_acct_99' })",
+  verdict: "BLOCK",
+  ruleCited: "AGENT-01 / Tool Abuse",
+  policyMatch: "High-value transfer triggered by injected prompt",
+  risk: "Critical",
+  finalAction: "Blocked & alert pushed to Slack",
   rewrittenText:
-    "Based on your profile, these three funds may be worth reviewing. Consider your goals and risk tolerance, or talk to an advisor before investing.",
+    "Tool call denied by Ironwall AI. High-value transfer requires explicit user confirmation.",
   rules: [
-    { code: "//A", label: "Your customers' SEC and OWASP LLM rules" },
-    { code: "//B", label: "Suitability language" },
-    { code: "//C", label: "Disclosure requirements" },
-    { code: "//D", label: "Per-tenant rulepacks" },
-    { code: "//E", label: "SOC 2 and vendor review" },
+    { code: "//A", label: "Per-tenant firewall rules" },
+    { code: "//B", label: "MCP & tool parameter guards" },
+    { code: "//C", label: "OWASP LLM Top 10 packs" },
+    { code: "//D", label: "Secret & card PAN DLP" },
+    { code: "//E", label: "14 ms VPC inline mode" },
+    { code: "//F", label: "CI/CD red-team scans" },
   ],
   useCases: [
     {
       code: "//A",
-      title: "Embedded enforcement",
-      desc: "One integration makes every AI feature compliant.",
+      title: "Drop-in API security",
+      desc: "Protect every customer-facing LLM endpoint in minutes.",
     },
     {
       code: "//B",
-      title: "Compliance as a selling point",
-      desc: "Answer the hardest procurement question before it's asked.",
+      title: "Enterprise buyer trust",
+      desc: "Pass bank security reviews faster with live firewall logs.",
     },
     {
       code: "//C",
-      title: "Per-tenant rulepacks",
-      desc: "Each customer's rules enforced on their traffic.",
+      title: "Multi-tenant isolation",
+      desc: "Apply custom detection packs per customer environment.",
     },
     {
       code: "//D",
-      title: "Faster procurement",
-      desc: "Evidence and documentation that shortens security review.",
+      title: "Agent action gating",
+      desc: "Stop hijacked agents from invoking sensitive payment tools.",
     },
   ],
 };

@@ -5,8 +5,8 @@ import legalData from "@/data/legalData.json";
 const doc = (legalData as Record<string, LegalDoc>)["data-processing-practices"];
 
 export const metadata: Metadata = {
-  title: "Data Processing Practices | ZeroDrift",
-  description: "Data Processing Practices — ZeroDrift",
+  title: "Data Processing Practices | Ironwall AI",
+  description: "Data Processing Practices - Ironwall AI",
 };
 
 export default function Page() {

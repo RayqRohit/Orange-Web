@@ -5,8 +5,8 @@ import legalData from "@/data/legalData.json";
 const doc = (legalData as Record<string, LegalDoc>)["privacy-statement"];
 
 export const metadata: Metadata = {
-  title: "Privacy Statement | ZeroDrift AI Communication Firewall",
-  description: "Privacy Statement — ZeroDrift",
+  title: "Privacy Statement | Ironwall AI",
+  description: "Privacy Statement - Ironwall AI",
 };
 
 export default function Page() {

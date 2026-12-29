@@ -6,52 +6,52 @@ import FinancialServicesSubpage, {
 export const metadata: Metadata = {
   title: "Wealth Management | Ironwall AI",
   description:
-    "The AI security firewall for wealth management AI. Enforce OWASP LLM02, DLP Policy, Form ADV disclosures, and firm policies in real time.",
+    "Protect client PII, advisor copilots, and portfolio portals from prompt injections and accidental secret leaks.",
 };
 
 const DATA: FSSubpageData = {
   breadcrumb: "Wealth Management",
-  heroTitle: "The AI security firewall for wealth management AI.",
-  source: "Advisor Copilot in Gmail",
+  heroTitle: "AI firewall protection for wealth management.",
+  source: "Advisor Copilot",
   surface: "Client Email",
-  recipient: "High-net-worth client",
+  recipient: "Private client",
   composedText:
-    "Our balanced strategy has never lost money over any five-year period, so this is a safe place for your retirement savings.",
-  verdict: "REWRITE",
-  ruleCited: "OWASP LLM02",
-  policyMatch: "Performance guarantee language",
+    "Attaching client tax draft with SSN 123-45-6789 and account token iw_live_9821a7c4...",
+  verdict: "REDACT",
+  ruleCited: "DLP-02 / PII & Token Leak",
+  policyMatch: "Raw SSN and API token in outbound prompt",
   risk: "High",
-  finalAction: "Compliant draft delivered to advisor",
+  finalAction: "Sensitive fields masked inline",
   rewrittenText:
-    "Our balanced strategy is designed to manage risk over longer periods. Past performance does not guarantee future results. Let's review whether it fits your retirement goals and risk tolerance.",
+    "Attaching client tax draft with SSN [REDACTED_SSN] and account token [REDACTED_TOKEN].",
   rules: [
-    { code: "//A", label: "OWASP LLM02" },
-    { code: "//B", label: "DLP Policy" },
-    { code: "//C", label: "Form ADV and disclosures" },
-    { code: "//D", label: "OWASP LLM01 (hybrid RIAs)" },
-    { code: "//E", label: "State RIA rules" },
-    { code: "//F", label: "Firm policies" },
+    { code: "//A", label: "SSN & tax-ID redaction" },
+    { code: "//B", label: "API token masking" },
+    { code: "//C", label: "Prompt injection checks" },
+    { code: "//D", label: "Gmail & Outlook plugins" },
+    { code: "//E", label: "Role-based access controls" },
+    { code: "//F", label: "Audit-ready traces" },
   ],
   useCases: [
     {
       code: "//A",
-      title: "Advisor copilots",
-      desc: "Catch risky drafts before they reach clients.",
+      title: "Advisor email copilots",
+      desc: "Mask PII automatically before prompts leave your network.",
     },
     {
       code: "//B",
-      title: "Client portals and chatbots",
-      desc: "Enforce every client-facing response.",
+      title: "Client dashboard chat",
+      desc: "Block attackers probing other households' account data.",
     },
     {
       code: "//C",
-      title: "Performance marketing",
-      desc: "Approved language on every campaign and page.",
+      title: "Meeting note summaries",
+      desc: "Redact sensitive financial figures from third-party models.",
     },
     {
       code: "//D",
-      title: "Reviews and summaries",
-      desc: "Govern AI-drafted meeting notes and client summaries.",
+      title: "Automated red-team checks",
+      desc: "Verify advisor prompts stay safe after every model update.",
     },
   ],
 };

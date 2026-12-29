@@ -95,7 +95,7 @@ function GlitchText({
 }
 
 const TOC_ITEMS = [
-  { id: "rules", code: "//01", label: "Rules" },
+  { id: "rules", code: "//01", label: "Defenses" },
   { id: "use-cases", code: "//02", label: "Use Cases" },
 ];
 
@@ -175,14 +175,14 @@ export default function FinancialServicesSubpage({
                     href="/solutions"
                     className="text-white/55 hover:text-white transition-colors"
                   >
-                    Solutions
+                    Teams
                   </Link>
                   <span className="text-white/35">/</span>
                   <Link
                     href="/solutions/financial-services"
                     className="text-white/55 hover:text-white transition-colors"
                   >
-                    Financial Services
+                    Finance
                   </Link>
                   <span className="text-white/35">/</span>
                   <span className="text-[#ff7114]">{data.breadcrumb}</span>
@@ -221,10 +221,10 @@ export default function FinancialServicesSubpage({
                 <div className="p-6 md:p-7 flex flex-col gap-6">
                   <div className="font-label text-[12px] leading-[1.65]">
                     <div className="text-[#f3b23a] uppercase tracking-[0.06em] mb-0.5">
-                      // Command
+                      // Firewall
                     </div>
                     <div className="text-white/90 font-medium mb-2">
-                      Financial Services Enforcement
+                      Finance AI Protection
                     </div>
                     <div>
                       <span className="text-white/45">Source: </span>
@@ -240,7 +240,7 @@ export default function FinancialServicesSubpage({
                     </div>
                     <div>
                       <span className="text-white/45">Status: </span>
-                      <span className="text-white/85">Enforced before send</span>
+                      <span className="text-white/85">Inspected inline</span>
                       <span className="ac-caret" />
                     </div>
                   </div>
@@ -251,7 +251,7 @@ export default function FinancialServicesSubpage({
                       <span className="w-[9px] h-[9px] rounded-full border border-white/[0.16]" />
                       <span className="w-[9px] h-[9px] rounded-full border border-white/[0.16]" />
                       <span className="ml-2 font-label text-[10.5px] uppercase tracking-[0.06em] text-white/45">
-                        AI-Drafted Email
+                        Incoming Prompt
                       </span>
                     </div>
                     <div className="p-4 text-[13.5px] leading-[1.6] text-white/75 font-label">
@@ -325,13 +325,13 @@ export default function FinancialServicesSubpage({
                         className="w-[14px] h-[14px] object-contain shrink-0"
                       />
                       <span className="font-label text-[10.5px] uppercase tracking-[0.06em] text-white/75">
-                        Compliant Rewrite
+                        Firewall Output
                       </span>
                     </div>
                     <div className="p-4 text-[13.5px] leading-[1.6] font-label">
                       <div className="text-white/40 mb-1.5">
-                        Sent {"{"}{" "}
-                        <span className="text-[#4ade80]">// Rewritten</span>
+                        Result {"{"}{" "}
+                        <span className="text-[#4ade80]">// Protected</span>
                       </div>
                       <p className="pl-2 text-white/90 min-h-[4.8em]">
                         <GlitchText
@@ -417,10 +417,10 @@ export default function FinancialServicesSubpage({
             <div id="rules" className="scroll-mt-28 space-y-8">
               <div>
                 <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                  Why Ironwall AI Enforces
+                  Why Ironwall AI
                 </div>
                 <h2 className="font-heading text-[36px] sm:text-[46px] leading-[1.06] text-white font-normal">
-                  Built for the rules you answer to.
+                  Built to stop modern AI threats.
                 </h2>
               </div>
 
@@ -460,10 +460,10 @@ export default function FinancialServicesSubpage({
             <div id="use-cases" className="scroll-mt-28 space-y-8">
               <div>
                 <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                  Why Ironwall AI Enforces
+                  Why Ironwall AI
                 </div>
                 <h2 className="font-heading text-[36px] sm:text-[46px] leading-[1.06] text-white font-normal">
-                  Use Cases
+                  Where Teams Deploy It
                 </h2>
               </div>
 
@@ -500,22 +500,22 @@ export default function FinancialServicesSubpage({
         {/* Full-width Learn more strip (Exact folder reference) */}
         <div className="max-w-[1380px] mx-auto pt-28 md:pt-40 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-center">
           <span className="font-heading text-[18px] text-white/40 font-normal">
-            Learn more:
+            Explore more:
           </span>
           <Link
             href="/solutions/financial-services"
             className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
           >
-            <span>Financial Services</span>
+            <span>Finance Overview</span>
             <span className="w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
               →
             </span>
           </Link>
           <Link
-            href="/solutions/financial-services"
+            href="/solutions"
             className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
           >
-            <span>Other Segments</span>
+            <span>All Teams</span>
             <span className="w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
               →
             </span>
@@ -524,7 +524,7 @@ export default function FinancialServicesSubpage({
             href="/platform/overview"
             className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
           >
-            <span>Platform Overview</span>
+            <span>Product Overview</span>
             <span className="w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
               →
             </span>
@@ -552,7 +552,7 @@ export default function FinancialServicesSubpage({
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Autonomous doesn&apos;t mean unaccountable.
+                Ship AI faster with security built in.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />

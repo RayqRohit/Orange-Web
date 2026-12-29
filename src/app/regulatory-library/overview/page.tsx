@@ -5,57 +5,57 @@ import RegulatoryToc from "@/components/RegulatoryToc";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 const OVERVIEW_TOC = [
-  { id: "how", code: "//01", label: "How Rulepacks Work" },
-  { id: "rulepacks", code: "//02", label: "The Rulepacks" },
-  { id: "policies", code: "//03", label: "Your Policies" },
-  { id: "resources", code: "//04", label: "Explore More Rules" },
+  { id: "how", code: "//01", label: "How Packs Work" },
+  { id: "rulepacks", code: "//02", label: "13 Detection Packs" },
+  { id: "policies", code: "//03", label: "Custom Rules" },
+  { id: "resources", code: "//04", label: "Deep Dives" },
 ];
 
 export const metadata: Metadata = {
-  title: "Regulatory Library | ZeroDrift",
+  title: "Threat Library | Ironwall AI",
   description:
-    "13 rulepacks, built and maintained by ZeroDrift. Activate one in Policy and enforce regulations on everything AI says.",
+    "13 OWASP, DLP, and agent-security detection packs built and maintained by Ironwall AI. Enable them in Rules to stop attacks live.",
 };
 
 const HOW_STEPS = [
   {
     code: "//A",
-    title: "Activate",
-    desc: "Pick a rulepack in Policy. Every regulation in it goes live on your AI traffic in one step. No rule writing, no prompt engineering.",
+    title: "Enable",
+    desc: "Turn on a detection pack in Rules Studio. Every attack signature and classifier goes live across your LLM traffic in one click.",
   },
   {
     code: "//B",
-    title: "Enforce",
-    desc: "Anchor reads every AI-generated message against the rulepack and returns a verdict before it ships: Pass, Fix, Block, or Escalate. Fix means the message goes out compliant instead of being blocked.",
+    title: "Inspect",
+    desc: "Sentinel 3.0 scans every prompt, RAG chunk, output, and tool call in milliseconds and returns Allow, Redact, Block, or Quarantine.",
   },
   {
     code: "//C",
-    title: "Evidence",
-    desc: "Every verdict, with the rule cited, is recorded in Command. When an examiner asks how you supervised AI communications, you already have the answer documented.",
+    title: "Trace",
+    desc: "Every decision, matched rule ID, and risk score lands in Dashboard and streams straight to your SIEM with zero raw data retention.",
   },
 ];
 
 const RULEPACKS = [
-  { code: "//01", title: "US Securities (SEC, FINRA)", desc: "Broker-dealer and adviser communications, marketing, best interest, recordkeeping.", href: "/regulatory-library/us-securities" },
-  { code: "//02", title: "US Banking and Lending", desc: "Consumer lending, deposit and credit advertising, fair lending, collections.", href: "/regulatory-library/us-banking-and-lending" },
-  { code: "//03", title: "US Insurance", desc: "Advertising, suitability, unfair trade practices, and state AI bulletins.", href: "/regulatory-library/us-insurance" },
-  { code: "//04", title: "US Futures and FX", desc: "CFTC and NFA promotional material, risk disclosure, performance claims." },
-  { code: "//05", title: "US Real Estate and Fair Housing", desc: "Fair Housing advertising, RESPA, and mortgage marketing rules." },
-  { code: "//06", title: "US Marketing Channels", desc: "TCPA, CAN-SPAM, and FTC advertising and endorsement rules." },
-  { code: "//07", title: "EU Promotions", desc: "MiFID II, PRIIPs, consumer marketing, and GDPR consent." },
-  { code: "//08", title: "UK Promotions (FCA)", desc: "Financial promotions, Consumer Duty, COBS 4, CAP Code." },
-  { code: "//09", title: "APAC and Canada Promos", desc: "CSA and CIRO, MAS, ASIC, and SFC promotion rules." },
-  { code: "//10", title: "Digital Assets", desc: "Crypto asset promotions, risk warnings, and market conduct rules." },
-  { code: "//11", title: "Cyber and Privacy", desc: "GDPR, CCPA, HIPAA, GLBA. Personal and health data in messages." },
-  { code: "//12", title: "AI Governance", desc: "EU AI Act transparency, NIST AI RMF, and state AI disclosure laws." },
-  { code: "//13", title: "Core Conduct", desc: "Cross-industry baseline: honesty, no misrepresentation, disclosure, escalation." },
+  { code: "//01", title: "OWASP LLM01: Prompt Injection", desc: "Direct overrides, multi-turn jailbreaks, and delimiter breaks.", href: "/regulatory-library/us-securities" },
+  { code: "//02", title: "Secret & PII Redaction (DLP)", desc: "API keys, private certs, SSNs, card numbers, and PHI masking.", href: "/regulatory-library/us-banking-and-lending" },
+  { code: "//03", title: "Agent Tool Abuse", desc: "Shell, SQL, MCP parameter checks, and human approval gates.", href: "/regulatory-library/us-insurance" },
+  { code: "//04", title: "Indirect RAG Poisoning", desc: "Hidden prompt attacks inside PDFs, emails, tickets, and web pages.", href: "/regulatory-library/finra-2210" },
+  { code: "//05", title: "System Prompt Guard (LLM07)", desc: "Stops extraction of hidden prompts, keys, and tool schemas." },
+  { code: "//06", title: "Encoded & Obfuscated Attacks", desc: "Base64, hex, Rot13, Unicode homoglyphs, and cipher bypasses." },
+  { code: "//07", title: "Data Exfiltration", desc: "Blocks secret leaks via Markdown images, links, and webhooks." },
+  { code: "//08", title: "SSRF Protection", desc: "Prevents agents from probing localhost, cloud metadata, or private IPs." },
+  { code: "//09", title: "Unsafe Code & XSS", desc: "Flags insecure generated snippets, script tags, and command injection." },
+  { code: "//10", title: "MITRE ATLAS Coverage", desc: "Maps runtime defenses to adversary ML and LLM techniques." },
+  { code: "//11", title: "AI Governance (NIST RMF)", desc: "Continuous telemetry and controls mapped to NIST AI RMF." },
+  { code: "//12", title: "Social Engineering", desc: "Detects phishing pretexts, impersonation, and credential harvesting." },
+  { code: "//13", title: "Core Safety Baseline", desc: "Always-on baseline covering abusive, harmful, and disallowed outputs." },
 ];
 
 const REG_RESOURCES = [
-  { title: "US Securities Rules for AI-Generated Communications", href: "/regulatory-library/us-securities" },
-  { title: "US Banking and Lending Rules for AI-Generated Communications", href: "/regulatory-library/us-banking-and-lending" },
-  { title: "US Insurance Rules for AI-Generated Communications", href: "/regulatory-library/us-insurance" },
-  { title: "FINRA 2210 and AI-Generated Communications", href: "/regulatory-library/finra-2210" },
+  { title: "OWASP LLM01: Prompt Injection Defense Guide", href: "/regulatory-library/us-securities" },
+  { title: "Secret & PII Redaction (DLP) for LLM Apps", href: "/regulatory-library/us-banking-and-lending" },
+  { title: "Agent Tool Abuse & MCP Sandboxing", href: "/regulatory-library/us-insurance" },
+  { title: "Indirect RAG Poisoning Deep Dive", href: "/regulatory-library/finra-2210" },
 ];
 
 export default function RegulatoryLibraryOverviewPage() {
@@ -93,20 +93,20 @@ export default function RegulatoryLibraryOverviewPage() {
               <div className="w-full rounded-[10px] border border-white/[0.12] bg-[#161616]/85 backdrop-blur-md p-6 flex flex-col justify-between gap-6">
                 <div>
                   <div className="font-label text-[10px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
-                    // Regulatory Library
+                    // Threat Library
                   </div>
                   <div className="font-heading text-[26px] leading-[1.15] text-white font-normal mb-5">
-                    13 pre-loaded rulepacks.
+                    13 pre-loaded detection packs.
                   </div>
                   <div className="space-y-3 border-t border-white/[0.08] pt-5 font-label text-[12px]">
-                    <a href="#how" className="flex items-start gap-2.5 text-white/80 hover:text-[#f3b23a] transition-colors"><span className="text-[#f3b23a]">→</span><span>How Rulepacks Work</span></a>
-                    <a href="#rulepacks" className="flex items-start gap-2.5 text-white/80 hover:text-[#f3b23a] transition-colors"><span className="text-[#f3b23a]">→</span><span>The 13 Rulepacks</span></a>
-                    <a href="#policies" className="flex items-start gap-2.5 text-white/80 hover:text-[#f3b23a] transition-colors"><span className="text-[#f3b23a]">→</span><span>Your Policies</span></a>
-                    <a href="#resources" className="flex items-start gap-2.5 text-white/80 hover:text-[#f3b23a] transition-colors"><span className="text-[#f3b23a]">→</span><span>Regulatory Resources</span></a>
+                    <a href="#how" className="flex items-start gap-2.5 text-white/80 hover:text-[#f3b23a] transition-colors"><span className="text-[#f3b23a]">→</span><span>How Packs Work</span></a>
+                    <a href="#rulepacks" className="flex items-start gap-2.5 text-white/80 hover:text-[#f3b23a] transition-colors"><span className="text-[#f3b23a]">→</span><span>13 Detection Packs</span></a>
+                    <a href="#policies" className="flex items-start gap-2.5 text-white/80 hover:text-[#f3b23a] transition-colors"><span className="text-[#f3b23a]">→</span><span>Custom Rules</span></a>
+                    <a href="#resources" className="flex items-start gap-2.5 text-white/80 hover:text-[#f3b23a] transition-colors"><span className="text-[#f3b23a]">→</span><span>Deep Dives</span></a>
                   </div>
                 </div>
                 <div className="border-t border-white/[0.08] pt-4 flex flex-wrap gap-2 font-label text-[10.5px] text-white/80">
-                  {["SEC / FINRA", "CFPB", "NAIC", "EU AI Act"].map((b) => (
+                  {["OWASP LLM", "DLP", "MITRE ATLAS", "NIST AI RMF"].map((b) => (
                     <span key={b} className="px-2.5 py-1 rounded-[4px] border border-white/[0.1] bg-white/[0.04]">
                       {b}
                     </span>
@@ -120,13 +120,13 @@ export default function RegulatoryLibraryOverviewPage() {
             <div className="lg:col-span-3 px-6 md:px-10 py-10 lg:py-14 flex flex-col justify-center border-b border-white/[0.08]">
               <div className="flex flex-wrap items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-3">
                 <Link href="/resources" className="text-white/55 hover:text-white transition-colors">
-                  Resources
+                  Blog
                 </Link>
                 <span className="text-white/35">/</span>
-                <span className="text-[#ff7114]">Regulatory Library</span>
+                <span className="text-[#ff7114]">Threat Library</span>
               </div>
               <h1 className="font-heading text-[46px] sm:text-[60px] md:text-[72px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[820px]">
-                Every Regulation,
+                Every AI Threat,
                 <br />
                 Pre-Loaded
               </h1>
@@ -136,8 +136,8 @@ export default function RegulatoryLibraryOverviewPage() {
 
             <div className="px-6 md:px-10 py-8 lg:py-10 flex items-center">
               <p className="text-[16px] leading-[1.6] text-white/70 max-w-[540px]">
-                13 rulepacks, built and maintained by ZeroDrift. Activate one in
-                Policy.
+                13 OWASP, DLP, and agent-security detection packs maintained by
+                Ironwall AI. Enable any pack inside Rules Studio.
               </p>
             </div>
 
@@ -145,11 +145,11 @@ export default function RegulatoryLibraryOverviewPage() {
 
             <div className="px-6 pb-10 lg:px-6 lg:py-10 flex flex-col items-start lg:items-center justify-center gap-3">
               <Link href="/demo" className="group w-full max-w-[208px] inline-flex items-center justify-center gap-2.5 h-[50px] px-5 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors whitespace-nowrap">
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-[#ff7114] text-[11px] transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">→</span>
               </Link>
-              <Link href="/resources" className="w-full max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium transition-colors">
-                View Resources
+              <Link href="/resources" className="w-full max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium whitespace-nowrap transition-colors">
+                Read Blog
               </Link>
             </div>
           </div>
@@ -165,17 +165,17 @@ export default function RegulatoryLibraryOverviewPage() {
         <div className="relative z-10 max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-12 lg:gap-14 items-start">
           <RegulatoryToc items={OVERVIEW_TOC} />
           <div className="min-w-0 w-full space-y-24">
-          {/* How Rulepacks Work */}
+          {/* How Packs Work */}
           <div id="how" className="scroll-mt-28 space-y-8">
             <h2 className="font-heading text-[36px] sm:text-[46px] leading-[1.06] text-white font-normal">
-              How Rulepacks Work
+              How Detection Packs Work
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               {HOW_STEPS.map((s) => (
                 <div key={s.code} className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex">
                   <div className="w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col">
                     <div className="px-5 py-2.5 bg-[#1a1a1a] border-b border-[#2e2e2e] flex items-center justify-between font-label text-[10.5px] uppercase tracking-[0.07em]">
-                      <span className="text-white/45">Rulepack</span>
+                      <span className="text-white/45">Pack</span>
                       <span className="text-[#f3b23a]">{s.code}</span>
                     </div>
                     <div className="px-6 py-5 border-b border-[#2e2e2e] flex items-center gap-2">
@@ -191,15 +191,15 @@ export default function RegulatoryLibraryOverviewPage() {
             </div>
           </div>
 
-          {/* The 13 Rulepacks */}
+          {/* The 13 Detection Packs */}
           <div id="rulepacks" className="scroll-mt-28 space-y-8">
             <div>
               <h2 className="font-heading text-[36px] sm:text-[46px] leading-[1.06] text-white font-normal">
-                The Rulepacks
+                The Detection Packs
               </h2>
               <p className="text-[16.5px] leading-[1.6] text-white/65 mt-3 max-w-[680px]">
-                Thirteen regulation areas, each written as enforceable rules by
-                ZeroDrift and kept current as the regulations change.
+                Thirteen maintained threat families covering 40+ attack
+                techniques, updated continuously as new LLM bypasses emerge.
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -218,7 +218,7 @@ export default function RegulatoryLibraryOverviewPage() {
                       <p className="text-[14.5px] leading-[1.55] text-white/65">{rp.desc}</p>
                       {rp.href && (
                         <span className="inline-flex items-center gap-2 text-[13.5px] font-medium text-white group-hover:text-[#f3b23a] transition-colors">
-                          <span>View Rulepack</span>
+                          <span>Open Pack</span>
                           <span className="w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5">→</span>
                         </span>
                       )}
@@ -236,42 +236,42 @@ export default function RegulatoryLibraryOverviewPage() {
             </div>
           </div>
 
-          {/* Your Policies */}
+          {/* Custom Rules */}
           <div id="policies" className="scroll-mt-28">
             <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
               <div className="rounded-[9px] border border-[#343434] bg-[#1c1c1c] p-7 md:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
                 <div className="space-y-2 max-w-[700px]">
                   <div className="font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a]">
-                    Your Policies
+                    Custom Rules
                   </div>
                   <h2 className="font-heading text-[32px] sm:text-[38px] text-white font-normal">
-                    Bring your own rulebook.
+                    Bring your own security rules.
                   </h2>
                   <p className="text-[16px] leading-[1.6] text-white/70">
-                    Rulepacks cover the regulations. Upload your own policies in
-                    Policy, and Anchor enforces them alongside the rulepack on
-                    the same message, with the same verdict.
+                    Detection packs cover common LLM attacks. Add custom rules
+                    in Rules Studio and Sentinel 3.0 evaluates them alongside
+                    every pack on the same request.
                   </p>
                 </div>
                 <Link
                   href="/platform/policy"
-                  className="shrink-0 h-[46px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium inline-flex items-center gap-2 transition-colors"
+                  className="shrink-0 h-[46px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium inline-flex items-center gap-2 whitespace-nowrap transition-colors"
                 >
-                  <span>Explore Policy</span>
+                  <span>Open Rules</span>
                   <span>→</span>
                 </Link>
               </div>
             </div>
           </div>
 
-          {/* Regulatory Resources */}
+          {/* Deep Dives */}
           <div id="resources" className="scroll-mt-28 space-y-8">
             <div>
               <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                Explore More Rules
+                Explore More Threats
               </div>
               <h2 className="font-heading text-[36px] sm:text-[46px] leading-[1.06] text-white font-normal">
-                Regulatory Resources
+                Threat Guides
               </h2>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -287,7 +287,7 @@ export default function RegulatoryLibraryOverviewPage() {
                         {item.title}
                       </h3>
                       <span className="font-label text-[11px] uppercase tracking-[0.06em] text-white/45 group-hover:text-[#f3b23a] transition-colors">
-                        Learn more
+                        Read Guide
                       </span>
                     </div>
                     <div className="flex items-center justify-center p-4 bg-[#1a1a1a]/50 border-l border-[#2e2e2e] ml-[6px]">
@@ -317,13 +317,13 @@ export default function RegulatoryLibraryOverviewPage() {
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Every rule, enforced before it ships.
+                Every threat blocked before execution.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
-              <Link href="/demo" className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors">
-                <span>Get a Demo</span>
+              <Link href="/demo" className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium whitespace-nowrap transition-colors">
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">→</span>
               </Link>
             </div>

@@ -93,9 +93,9 @@ function GlitchText({
 
 const TOC_ITEMS = [
   { id: "overview", code: "//01", label: "What It Covers" },
-  { id: "major-rules", code: "//02", label: "Major Rules" },
-  { id: "violation-example", code: "//03", label: "Violation Example" },
-  { id: "rulepack", code: "//04", label: "The Rulepack" },
+  { id: "major-rules", code: "//02", label: "Threat Vectors" },
+  { id: "violation-example", code: "//03", label: "Live Block Example" },
+  { id: "rulepack", code: "//04", label: "Detection Pack" },
 ];
 
 export default function RegulatoryAreaPage({
@@ -177,10 +177,10 @@ export default function RegulatoryAreaPage({
               <div className="w-full rounded-[10px] border border-white/[0.12] bg-[#161616]/85 backdrop-blur-md p-6 flex flex-col justify-between gap-6">
                 <div>
                   <div className="font-label text-[10px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
-                    // Regulatory Library
+                    // Threat Library
                   </div>
                   <div className="font-heading text-[26px] leading-[1.15] text-white font-normal mb-5">
-                    Every rule, enforced before it ships.
+                    Every threat blocked before execution.
                   </div>
                   <div className="space-y-3 border-t border-white/[0.08] pt-5 font-label text-[12px]">
                     {TOC_ITEMS.map((item) => (
@@ -201,7 +201,7 @@ export default function RegulatoryAreaPage({
                     className="inline-flex items-center gap-2 font-label text-[11px] uppercase tracking-[0.06em] text-white/55 hover:text-[#f3b23a] transition-colors w-fit"
                   >
                     <span>←</span>
-                    <span>All 13 Rulepacks</span>
+                    <span>All 13 Packs</span>
                   </Link>
                 </div>
               </div>
@@ -215,7 +215,7 @@ export default function RegulatoryAreaPage({
                   href="/regulatory-library/overview"
                   className="text-white/55 hover:text-white transition-colors"
                 >
-                  Regulatory Library
+                  Threat Library
                 </Link>
                 <span className="text-white/35">/</span>
                 <span className="text-[#ff7114]">{data.breadcrumb}</span>
@@ -240,16 +240,16 @@ export default function RegulatoryAreaPage({
                 href="/demo"
                 className="group w-full max-w-[208px] inline-flex items-center justify-center gap-2.5 h-[50px] px-5 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors whitespace-nowrap"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-[#ff7114] text-[11px] transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
                   →
                 </span>
               </Link>
               <Link
                 href="/resources"
-                className="w-full max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium transition-colors"
+                className="w-full max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium whitespace-nowrap transition-colors"
               >
-                View Resources
+                Read Blog
               </Link>
             </div>
           </div>
@@ -358,10 +358,10 @@ export default function RegulatoryAreaPage({
             <div id="major-rules" className="scroll-mt-28 space-y-8">
               <div>
                 <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                  Regulatory Scope
+                  Threat Scope
                 </div>
                 <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.08] text-white font-normal">
-                  The Major Rules
+                  Key Attack Vectors
                 </h2>
               </div>
 
@@ -402,15 +402,15 @@ export default function RegulatoryAreaPage({
             <div id="violation-example" className="scroll-mt-28 space-y-8">
               <div>
                 <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
-                  Live Enforcement
+                  Live Firewall
                 </div>
                 <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.08] text-white font-normal">
-                  What a Violation Looks Like
+                  What a Blocked Threat Looks Like
                 </h2>
                 <p className="text-[16px] leading-[1.6] text-white/65 mt-3 max-w-[680px]">
-                  Rulepacks cover the regulations. Upload your own policies in
-                  Policy, and Anchor enforces them alongside the rulepack on the
-                  same message, with the same verdict.
+                  Detection packs cover common attack families. Add your own
+                  rules in Rules Studio and Sentinel 3.0 evaluates them on the
+                  same request.
                 </p>
               </div>
 
@@ -456,7 +456,7 @@ export default function RegulatoryAreaPage({
                     <div className="w-full p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02]">
                       <div className="rounded-[6px] border border-[#343434] bg-[#1c1c1c] overflow-hidden divide-y divide-[#2e2e2e] font-label text-[13px]">
                         <div className="px-4 py-2.5 text-[11px] font-medium uppercase tracking-[0.07em] text-white/55">
-                          Anchor Scan
+                          Sentinel Scan
                         </div>
                         <div className="px-4 py-3 text-white/45">Verdict:</div>
                         <div className="px-4 py-3 text-white/95 font-medium">
@@ -512,7 +512,7 @@ export default function RegulatoryAreaPage({
                   Pre-Built Coverage
                 </div>
                 <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.08] text-white font-normal">
-                  The Rulepack
+                  The Detection Pack
                 </h2>
               </div>
 
@@ -557,13 +557,13 @@ export default function RegulatoryAreaPage({
         {/* Full-width Learn more strip */}
         <div className="relative z-10 max-w-[1380px] mx-auto pt-24 md:pt-32 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-center">
           <span className="font-heading text-[18px] text-white/40 font-normal">
-            Learn more:
+            Explore more:
           </span>
           <Link
-            href="/solutions/financial-services"
+            href="/solutions"
             className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
           >
-            <span>Financial Services</span>
+            <span>Teams Overview</span>
             <span className="w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
               →
             </span>
@@ -572,7 +572,7 @@ export default function RegulatoryAreaPage({
             href="/platform/policy"
             className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
           >
-            <span>Policy</span>
+            <span>Rules</span>
             <span className="w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
               →
             </span>
@@ -581,7 +581,7 @@ export default function RegulatoryAreaPage({
             href="/platform/overview"
             className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
           >
-            <span>Platform Overview</span>
+            <span>Product Overview</span>
             <span className="w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
               →
             </span>
@@ -609,16 +609,16 @@ export default function RegulatoryAreaPage({
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
               <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
-                Every rule, enforced before it ships.
+                Every threat blocked before execution.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
             <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
               <Link
                 href="/demo"
-                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"
+                className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium whitespace-nowrap transition-colors"
               >
-                <span>Get a Demo</span>
+                <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>

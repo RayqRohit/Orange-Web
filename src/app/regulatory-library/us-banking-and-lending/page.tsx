@@ -4,42 +4,43 @@ import RegulatoryAreaPage, {
 } from "@/components/RegulatoryAreaPage";
 
 export const metadata: Metadata = {
-  title: "US Banking and Lending Rules for AI-Generated Communications | ZeroDrift",
+  title: "Secret & PII Redaction (DLP) | Ironwall AI",
   description:
-    "The CFPB rulebook and your own policies. One verdict on every customer message, before it ships.",
+    "Strip API keys, tokens, SSNs, and sensitive customer records before they leave your environment or reach an external LLM.",
 };
 
 const DATA: RegulatoryAreaData = {
-  breadcrumb: "US Banking & Lending",
-  heroTitle: "US banking and lending rules, enforced on everything AI says.",
+  breadcrumb: "Secret & PII Leaks",
+  heroTitle: "Keep secrets and customer PII out of every model.",
   heroSubtitle:
-    "The CFPB rulebook and your own policies. One verdict on every customer message, before it ships.",
+    "Automatic inline redaction for API keys, credentials, SSNs, and internal data before prompts leave your VPC.",
   coversParagraphs: [
-    "Consumer banking and lending in the US is regulated by the CFPB, the prudential regulators (OCC, Federal Reserve, FDIC), and state agencies. The core federal rules sit in Dodd-Frank and a set of implementing regulations: Reg Z for credit, Reg B for fair lending, Reg DD for deposits, Reg F for collections. Most of them say something specific about what a bank or lender may tell a customer.",
-    "Three requirements do most of the work. Nothing unfair, deceptive, or abusive: a product cannot be described in a way that misleads a reasonable consumer. Rate and fee claims have to include the required terms, stated in the required way (APR for credit, APY for deposits). No message may discourage or treat an applicant differently on a prohibited basis. Collections add rules about when, how often, and how a consumer can be contacted. A chatbot or drafting assistant is held to all of it.",
+    "Engineers and employees routinely paste stack traces, config files, database rows, and customer tickets straight into AI assistants. Once raw credentials or PII hit a third-party model provider, you lose control over where that data travels.",
+    "Ironwall AI combines high-precision secret scanners with context-aware entity detection to mask sensitive values in milliseconds. Safe prompts keep flowing seamlessly while raw keys, tokens, and personal records never leave your perimeter.",
   ],
   majorRules: [
-    { code: "//01", title: "UDAAP (Dodd-Frank Sections 1031 and 1036)", desc: "Unfair, deceptive, or abusive acts or practices" },
-    { code: "//02", title: "Regulation Z (Truth in Lending Act)", desc: "Credit advertising and APR disclosure" },
-    { code: "//03", title: "Regulation B (Equal Credit Opportunity Act)", desc: "Fair lending, no discouragement" },
-    { code: "//04", title: "Regulation F (Fair Debt Collection Practices Act)", desc: "Debt collection communications" },
-    { code: "//05", title: "Regulation DD (Truth in Savings Act)", desc: "Deposit account advertising and APY" },
-    { code: "//06", title: "Fair Credit Reporting Act (FCRA)", desc: "Adverse action and prescreened offers" },
+    { code: "//01", title: "Cloud & API Credentials", desc: "AWS, GCP, OpenAI, Stripe, GitHub, and JWT tokens" },
+    { code: "//02", title: "Private Keys & Certs", desc: "SSH, RSA, PEM blocks, and database connection strings" },
+    { code: "//03", title: "Personal Identifiers (PII)", desc: "SSNs, passport numbers, emails, phone numbers, addresses" },
+    { code: "//04", title: "Financial Records", desc: "Credit card PANs, bank routing, and IBAN numbers" },
+    { code: "//05", title: "Healthcare Data (PHI)", desc: "MRNs, diagnoses, and HIPAA-protected patient records" },
+    { code: "//06", title: "Markdown & URL Exfiltration", desc: "Stops secret leaks hidden inside image tags or links" },
   ],
-  aiDraft: "Good news, there are no fees on this checking account.",
-  verdict: "Fix",
-  ruleCited: "UDAAP; Regulation DD",
+  aiDraft:
+    "Debug this deploy error: DATABASE_URL=postgres://admin:s3cr3tPass@prod-db:5432/app and STRIPE_KEY=sk_live_51Nx92KpLm...",
+  verdict: "Redact",
+  ruleCited: "DLP-02 / Live Secret Leak",
   safeOutput:
-    "This checking account has no monthly maintenance fee. Other fees may apply, including overdraft and wire transfer fees. The full fee schedule is at [link].",
+    "Debug this deploy error: DATABASE_URL=[REDACTED_DB_URI] and STRIPE_KEY=[REDACTED_API_KEY]",
   rulepackItems: [
-    { code: "//01", label: "Credit advertising" },
-    { code: "//02", label: "Deposit advertising" },
-    { code: "//03", label: "Fair lending" },
-    { code: "//04", label: "Collections" },
-    { code: "//05", label: "Disclosures" },
-    { code: "//06", label: "UDAAP" },
+    { code: "//01", label: "API keys & tokens" },
+    { code: "//02", label: "Private keys" },
+    { code: "//03", label: "PII redaction" },
+    { code: "//04", label: "PHI masking" },
+    { code: "//05", label: "Exfiltration guard" },
+    { code: "//06", label: "Zero-retention logs" },
   ],
-  rulepackCta: "Activate the US Banking and Lending rulepack in Policy.",
+  rulepackCta: "Enable the Secret & PII DLP pack in Rules.",
 };
 
 export default function UsBankingAndLendingPage() {

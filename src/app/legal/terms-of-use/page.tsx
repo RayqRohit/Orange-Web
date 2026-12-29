@@ -5,8 +5,8 @@ import legalData from "@/data/legalData.json";
 const doc = (legalData as Record<string, LegalDoc>)["terms-of-use"];
 
 export const metadata: Metadata = {
-  title: "Terms of Use | ZeroDrift AI Compliance Firewall",
-  description: "Terms of Use — ZeroDrift",
+  title: "Terms of Use | Ironwall AI",
+  description: "Terms of Use - Ironwall AI",
 };
 
 export default function Page() {

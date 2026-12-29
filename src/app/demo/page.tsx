@@ -4,9 +4,9 @@ import DemoForm from "@/components/DemoForm";
 import { FooterSection } from "@/components/DevXTrustFooter";
 
 export const metadata: Metadata = {
-  title: "Get a Demo | ZeroDrift",
+  title: "Get Access | Ironwall AI",
   description:
-    "Answer three quick questions and pick a time. We walk you through the platform, set up your account on the call, and your first 30 days are free.",
+    "Tell us about your AI stack and pick a time. We walk you through Ironwall AI, connect your first model in minutes, and your first 30 days are free.",
 };
 
 export default function DemoPage() {
@@ -48,12 +48,12 @@ export default function DemoPage() {
           {/* Left: Static on mobile/tablet, Sticky at top 40% on lg/xl */}
           <div className="flex flex-col gap-5 sm:gap-6 self-start max-w-[48rem] w-full lg:sticky lg:top-[40%] lg:pt-4 px-2 sm:px-0">
             <h1 className="font-heading text-[40px] sm:text-[56px] md:text-[64px] lg:text-[68px] xl:text-[74px] leading-[1.02] tracking-[-0.025em] text-white font-normal">
-              Get a demo of ZeroDrift
+              Get access to Ironwall AI
             </h1>
             <p className="text-[15.5px] sm:text-[16.5px] lg:text-[17px] leading-[1.55] text-white/75 max-w-[660px]">
-              Answer three quick questions and pick a time. We walk you through
-              the platform, set up your account on the call, and your first 30
-              days are free.
+              Tell us about your models and pick a time. We walk you through
+              Sentinel 3.0 live, connect your first endpoint on the call, and
+              your first 30 days are free.
             </p>
           </div>
 

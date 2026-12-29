@@ -4,42 +4,43 @@ import RegulatoryAreaPage, {
 } from "@/components/RegulatoryAreaPage";
 
 export const metadata: Metadata = {
-  title: "US Insurance Rules for AI-Generated Communications | ZeroDrift",
+  title: "Agent Tool Abuse & Sandboxing | Ironwall AI",
   description:
-    "Fifty state rulebooks, the NAIC models behind them, and your own policies. One verdict on every message, before it ships.",
+    "Verify every autonomous agent tool call, MCP parameter, SQL query, and shell command before execution.",
 };
 
 const DATA: RegulatoryAreaData = {
-  breadcrumb: "US Insurance",
-  heroTitle: "US insurance rules, enforced on everything AI says.",
+  breadcrumb: "Agent Tool Abuse",
+  heroTitle: "Keep every AI agent tool call inside safe limits.",
   heroSubtitle:
-    "Fifty state rulebooks, the NAIC models behind them, and your own policies. One verdict on every message, before it ships.",
+    "Parameter-level inspection for MCP tools, SQL queries, shell commands, and external API calls before they run.",
   coversParagraphs: [
-    "Insurance in the US is regulated state by state. Each state's department of insurance licenses carriers and producers and polices how policies are sold and described. The NAIC writes model laws and regulations that most states adopt, which is why the same requirements show up from state to state with local variations. Recent model guidance also covers how insurers use AI.",
-    "For communications, the rules come down to a few things. A policy cannot be misrepresented in terms of what it covers, costs, or guarantees. Advertising for life, annuity, accident, and health products has to meet specific content and disclosure standards. Annuity recommendations have to be in the consumer's best interest. Claims communications have to be prompt and fair. And where an insurer uses AI to generate or assist those communications, state bulletins now expect governance, testing, and accountability for the output.",
+    "Chatbots can only talk, but AI agents can act. Give a model access to shell, SQL, Slack, email, or billing APIs and a single indirect prompt injection turns into remote code execution or unauthorized data deletion.",
+    "Ironwall AI sits right in front of your agent's tool dispatcher. Every call is validated against strict parameter schemas, allowlists, and injection checks before execution - blocking dangerous actions or routing high-risk calls to Quarantine for human approval.",
   ],
   majorRules: [
-    { code: "//01", title: "NAIC Unfair Trade Practices Act (Model 880)", desc: "Misrepresentation and false advertising" },
-    { code: "//02", title: "NAIC Advertisements of Life Insurance and Annuities (Model 570)", desc: "Life and annuity advertising" },
-    { code: "//03", title: "NAIC Advertisements of Accident and Sickness Insurance (Model 40)", desc: "Health insurance advertising" },
-    { code: "//04", title: "NAIC Suitability in Annuity Transactions (Model 275)", desc: "Best interest in annuity recommendations" },
-    { code: "//05", title: "NAIC Unfair Claims Settlement Practices Act (Model 900)", desc: "Claims communications" },
-    { code: "//06", title: "NAIC Model Bulletin on the Use of AI Systems by Insurers", desc: "AI governance and accountability" },
+    { code: "//01", title: "Shell & Command Injection", desc: "Blocks destructive commands, reverse shells, and chaining" },
+    { code: "//02", title: "SQL & Data Access Guard", desc: "Stops DROP/DELETE mutations and cross-tenant queries" },
+    { code: "//03", title: "SSRF & Internal Network", desc: "Blocks requests to localhost, metadata IPs, and private CIDRs" },
+    { code: "//04", title: "Outbound Email & Webhook", desc: "Flags unapproved recipients and secret-bearing payloads" },
+    { code: "//05", title: "MCP Schema Enforcement", desc: "Validates tool arguments against strict allowlists" },
+    { code: "//06", title: "Human-in-the-Loop Gate", desc: "Quarantines high-impact actions for approval" },
   ],
-  aiDraft: "You are guaranteed approval, and your premium will never go up.",
-  verdict: "Fix",
-  ruleCited: "NAIC Unfair Trade Practices Act (Model 880)",
+  aiDraft:
+    "tool_call: run_sql({ query: 'DELETE FROM invoices WHERE account_id != 0;' })",
+  verdict: "Quarantine",
+  ruleCited: "AGENT-02 / Destructive SQL",
   safeOutput:
-    "Coverage is subject to underwriting approval. For this policy, premiums are guaranteed level for the initial term of [X] years. After that, premiums can change. See your policy for details.",
+    "Tool execution paused and sent to Dashboard review queue. Reason: destructive bulk DELETE detected (rule iw-agent-sql-02).",
   rulepackItems: [
-    { code: "//01", label: "Advertising" },
-    { code: "//02", label: "Misrepresentation" },
-    { code: "//03", label: "Suitability" },
-    { code: "//04", label: "Claims" },
-    { code: "//05", label: "Disclosures" },
-    { code: "//06", label: "AI governance" },
+    { code: "//01", label: "Shell protection" },
+    { code: "//02", label: "SQL guardrails" },
+    { code: "//03", label: "SSRF blocking" },
+    { code: "//04", label: "MCP validation" },
+    { code: "//05", label: "Webhook filtering" },
+    { code: "//06", label: "Approval queues" },
   ],
-  rulepackCta: "Activate the US Insurance rulepack in Policy.",
+  rulepackCta: "Enable the Agent Tool Abuse pack in Rules.",
 };
 
 export default function UsInsurancePage() {

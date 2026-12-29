@@ -19,7 +19,7 @@ export default function SignInCard() {
       return;
     }
     setStatusMessage(
-      "This is a frontend preview of ZeroDrift Sign In. Connect your auth provider to complete login."
+      "This is a frontend preview of Ironwall AI Log In. Connect your auth provider to complete login."
     );
   };
 
@@ -34,25 +34,25 @@ export default function SignInCard() {
             <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
           </div>
           <span className="font-label text-[10px] uppercase tracking-[0.08em] text-white/35">
-            app.zerodrift.ai
+            app.ironwall.ai
           </span>
         </div>
 
         {/* Label strip */}
         <div className="px-6 py-2.5 bg-[#1c1c1c] border-b border-[#2e2e2e] font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a]">
-          {mode === "signin" ? "// Sign In" : "// Password Recovery"}
+          {mode === "signin" ? "// Log In" : "// Password Reset"}
         </div>
 
         <div className="p-6 sm:p-7 space-y-6">
           {/* Heading */}
           <div className="space-y-1.5">
             <h1 className="font-heading text-[32px] sm:text-[36px] leading-[1.08] text-white font-normal">
-              {mode === "signin" ? "Sign in to ZeroDrift" : "Reset your password"}
+              {mode === "signin" ? "Log in to Ironwall AI" : "Reset your password"}
             </h1>
             <p className="text-[14.5px] leading-[1.5] text-white/60">
               {mode === "signin"
-                ? "Access your policies, live verdicts, and audit evidence."
-                : "Enter your work email and we will send you a recovery link."}
+                ? "Manage firewall rules, live alerts, and red-team scans."
+                : "Enter your work email and we will send you a reset link."}
             </p>
           </div>
 
@@ -138,7 +138,7 @@ export default function SignInCard() {
               className="group w-full h-[50px] rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[15px] font-medium flex items-center justify-center gap-2.5 transition-colors cursor-pointer mt-2"
             >
               <span>
-                {mode === "signin" ? "Sign in" : "Send recovery link"}
+                {mode === "signin" ? "Log in" : "Reset Password"}
               </span>
               <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-white text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
                 →
@@ -221,19 +221,19 @@ export default function SignInCard() {
               }}
               className="w-full font-label text-[12px] text-white/60 hover:text-white transition-colors cursor-pointer"
             >
-              ← Back to Sign in
+              ← Back to Log in
             </button>
           )}
         </div>
 
         {/* Bottom bar */}
         <div className="px-6 py-4 bg-[#1c1c1c] border-t border-[#2e2e2e] flex items-center justify-between gap-3 text-[13px]">
-          <span className="text-white/50">New to ZeroDrift?</span>
+          <span className="text-white/50">New to Ironwall AI?</span>
           <Link
             href="/demo"
-            className="font-medium text-[#ff7114] hover:text-[#ff8f42] transition-colors"
+            className="font-medium text-[#ff7114] hover:text-[#ff8f42] transition-colors whitespace-nowrap"
           >
-            Get a Demo →
+            Get Access →
           </Link>
         </div>
       </div>

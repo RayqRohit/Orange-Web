@@ -4,9 +4,9 @@ import SignInCard from "@/components/SignInCard";
 import { ZeroDriftLogo } from "@/components/Icons";
 
 export const metadata: Metadata = {
-  title: "Sign In | ZeroDrift",
+  title: "Log In | Ironwall AI",
   description:
-    "Sign in to the ZeroDrift Enforcement Runtime console to manage policies, monitor verdicts, and export audit evidence.",
+    "Log in to the Ironwall AI console to configure firewall rules, inspect live alerts, and manage red-team scans.",
 };
 
 export default function SignInPage() {
@@ -40,16 +40,16 @@ export default function SignInPage() {
           <Link
             href="/"
             className="h-[52px] px-5 rounded-[8px] bg-black flex items-center justify-center hover:bg-[#0c0c0c] transition-colors"
-            aria-label="ZeroDrift Homepage"
+            aria-label="Ironwall AI Homepage"
           >
             <ZeroDriftLogo />
           </Link>
           <Link
             href="/"
-            className="h-[42px] px-4 rounded-[6px] border border-white/15 bg-black/50 hover:bg-black/75 text-white/85 text-[13px] font-medium flex items-center gap-2 transition-colors"
+            className="h-[42px] px-4 rounded-[6px] border border-white/15 bg-black/50 hover:bg-black/75 text-white/85 text-[13px] font-medium flex items-center gap-2 transition-colors whitespace-nowrap"
           >
             <span>←</span>
-            <span>Back to site</span>
+            <span>Home</span>
           </Link>
         </header>
 

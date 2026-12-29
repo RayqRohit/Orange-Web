@@ -3,12 +3,12 @@
 import React, { useState } from "react";
 
 const USE_CASES = [
-  "AI agents & copilots",
-  "Customer-facing chatbot",
-  "Marketing & retail communications",
-  "Advisor / employee email & messaging",
-  "Regulated document drafting",
-  "API / platform integration",
+  "Prompt-injection firewall",
+  "Autonomous AI agents & MCP tools",
+  "Secret & PII redaction (DLP)",
+  "RAG document poisoning defense",
+  "Automated LLM red-teaming",
+  "VPC / self-hosted gateway",
   "Other",
 ];
 
@@ -70,9 +70,9 @@ export default function DemoForm() {
           Thanks for reaching out
         </h2>
         <p className="text-[15.5px] leading-[1.6] text-white/65 max-w-[420px]">
-          The ZeroDrift team will follow up shortly at{" "}
+          The Ironwall AI team will follow up shortly at{" "}
           <span className="text-white/95">{email || "your work email"}</span> to
-          walk you through the platform and set up your account.
+          walk you through Sentinel 3.0 and activate your sandbox.
         </p>
         <button
           type="button"
@@ -86,9 +86,9 @@ export default function DemoForm() {
             setSelectedSurfaces([]);
             setOtherSurface("");
           }}
-          className="h-[44px] px-5 rounded-[4px] border border-white/15 bg-[#222222] hover:bg-[#2a2a2a] text-white text-[13.5px] font-medium transition-colors cursor-pointer"
+          className="h-[44px] px-5 rounded-[4px] border border-white/15 bg-[#222222] hover:bg-[#2a2a2a] text-white text-[13.5px] font-medium transition-colors cursor-pointer whitespace-nowrap"
         >
-          Submit another request
+          Send Another Request
         </button>
       </div>
     );
@@ -167,7 +167,7 @@ export default function DemoForm() {
           className="flex items-center gap-1.5 font-label text-[12.5px] font-medium uppercase tracking-[0.06em] text-white/85"
         >
           <span className="text-[#f3b23a]">→</span>
-          <span>What&apos;s your use case?</span>
+          <span>What are you looking to protect?</span>
         </label>
         <div className="relative">
           <select
@@ -203,7 +203,7 @@ export default function DemoForm() {
           className="flex items-center gap-1.5 font-label text-[12.5px] font-medium uppercase tracking-[0.06em] text-white/85"
         >
           <span className="text-[#f3b23a]">→</span>
-          <span>What&apos;s your estimated monthly volume of messages?</span>
+          <span>Estimated monthly scan volume?</span>
         </label>
         <div className="relative">
           <select
@@ -236,7 +236,7 @@ export default function DemoForm() {
       <div className="space-y-2.5">
         <div className="flex items-center gap-1.5 font-label text-[12.5px] font-medium uppercase tracking-[0.06em] text-white/85">
           <span className="text-[#f3b23a]">→</span>
-          <span>What surface do you want to enforce your rules on?</span>
+          <span>Which AI surfaces are you running?</span>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -321,9 +321,9 @@ export default function DemoForm() {
       {/* Submit button */}
       <button
         type="submit"
-        className="group w-full h-[54px] rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[16px] font-medium flex items-center justify-center gap-3 transition-colors cursor-pointer"
+        className="group w-full h-[54px] rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[16px] font-medium flex items-center justify-center gap-3 transition-colors cursor-pointer whitespace-nowrap"
       >
-        <span>Continue to booking</span>
+        <span>Request Access</span>
         <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-white text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
           →
         </span>
