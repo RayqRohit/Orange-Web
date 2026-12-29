@@ -10,21 +10,21 @@ const INVESTOR_GROUPS = [
   [
     {
       name: "&&",
-      src: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbaa07240986af8d8c026_%26%26logo.svg",
+      src: "/images/assets/andandlogo.svg",
     },
     {
       name: "Atlas SGR",
-      src: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dba916a8c4c864ca265cf_atlas.svg",
+      src: "/images/assets/atlas.svg",
     },
     {
       name: "Founders Future",
-      src: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dba766fd583e3d4596afe_founders.svg",
+      src: "/images/assets/founders.svg",
     },
   ],
   [
     {
       name: "a16z speedrun",
-      src: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbae213e32476fe0ddd70_speedrin.svg",
+      src: "/images/assets/speedrin.svg",
     },
     {
       name: "Reign Ventures",
@@ -32,21 +32,21 @@ const INVESTOR_GROUPS = [
     },
     {
       name: "PitchDrive",
-      src: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbac7c6c95b73e181f24d_pitchdrive.svg",
+      src: "/images/assets/pitchdrive.svg",
     },
   ],
   [
     {
       name: "Active Capital",
-      src: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbabe50737dcbcaa9e7cd_active-capital.svg",
+      src: "/images/assets/active-capital.svg",
     },
     {
       name: "Geek Ventures",
-      src: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbab87d2619c3e2c1cd33_geek.svg",
+      src: "/images/assets/geek.svg",
     },
     {
       name: "Converge",
-      src: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbaaff338ddaf9f9b5adc_converge.svg",
+      src: "/images/assets/converge.svg",
     },
   ],
 ];

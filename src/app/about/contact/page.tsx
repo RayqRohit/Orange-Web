@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
-import { FooterSection } from "@/components/DevXTrustFooter";
+import { FooterSection } from "@/components/IronwallFooter";
 
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Talk to Ironwall AI. Request access, reach security support, or contact press. 4 World Trade Center, 150 Greenwich Street, 29th Floor, New York, NY 10007.",
+    "Talk to Ironwall AI. Request access, reach security support, or contact press. 548 Market Street, Suite 41200, San Francisco, CA 94104.",
 };
 
 const CONTACT_CHANNELS = [
@@ -49,7 +49,7 @@ export default function ContactPage() {
         <section className="relative w-full rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06]">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a79a0d8ef73f18d36a78086_zerodrift-hero.webp"
+              src="/images/hero-bg.webp"
               alt=""
               className="w-full h-full object-cover object-left-top opacity-100"
             />
@@ -201,11 +201,11 @@ export default function ContactPage() {
                       Address:
                     </div>
                     <address className="not-italic text-[16px] leading-[1.65] text-white/80">
-                      4 World Trade Center
+                      548 Market Street
                       <br />
                       150 Greenwich Street, 29th Floor
                       <br />
-                      New York, NY 10007
+                      San Francisco, CA 94104
                     </address>
                   </div>
                 </div>
@@ -226,7 +226,7 @@ export default function ContactPage() {
               <div className="relative min-h-[280px] sm:min-h-[360px] lg:min-h-[420px] bg-[#141414] overflow-hidden">
                 <img
                   src="/images/office.png"
-                  alt="Ironwall AI Headquarters at 4 World Trade Center, New York"
+                  alt="Ironwall AI Headquarters at 548 Market Street, San Francisco"
                   className="w-full h-full object-cover"
                 />
               </div>

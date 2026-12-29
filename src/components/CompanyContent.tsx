@@ -10,16 +10,16 @@ const TOC_ITEMS = [
 ];
 
 const PEDIGREE_LOGOS = [
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae5c7671b48ac3203870c_DeepMind_logo.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae5db6c5e1f3f0192c0fb_Microsoft_logo.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae5eba03b7dea4ba9576a_Goldman_Sachs_logo.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae5f8226178a845076a55_GitHub_Logo.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae60aaa08dc15205ccc4c_Google_logo.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae61b764d377fba5f6004_Adobe_Corporate_logo.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae636fb6ecd0dfb49c87e_c3ai_logo.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae6525c822c13b3fe996f_Zoom_Communications_ogo.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9ae66677765dd7b7eb327a_Walmart_logo.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a9aedc98f2f15f5ff9f721f_McKesson_logo.svg",
+  "/images/assets/DeepMind_logo.svg",
+  "/images/assets/Microsoft_logo.svg",
+  "/images/assets/Goldman_Sachs_logo.svg",
+  "/images/assets/GitHub_Logo.svg",
+  "/images/assets/Google_logo.svg",
+  "/images/assets/Adobe_Corporate_logo.svg",
+  "/images/assets/c3ai_logo.svg",
+  "/images/assets/Zoom_Communications_ogo.svg",
+  "/images/assets/Walmart_logo.svg",
+  "/images/assets/McKesson_logo.svg",
 ];
 
 const TEAM_MEMBERS = [
@@ -80,15 +80,15 @@ const TEAM_MEMBERS = [
 ];
 
 const INVESTOR_LOGOS = [
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbae213e32476fe0ddd70_speedrin.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbad7b6113635fb5085a6_reign.png",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbac7c6c95b73e181f24d_pitchdrive.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbabe50737dcbcaa9e7cd_active-capital.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbab87d2619c3e2c1cd33_geek.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbaaff338ddaf9f9b5adc_converge.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dbaa07240986af8d8c026_%26%26logo.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dba916a8c4c864ca265cf_atlas.svg",
-  "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a1dba766fd583e3d4596afe_founders.svg",
+  "/images/assets/speedrin.svg",
+  "/images/assets/reign.png",
+  "/images/assets/pitchdrive.svg",
+  "/images/assets/active-capital.svg",
+  "/images/assets/geek.svg",
+  "/images/assets/converge.svg",
+  "/images/assets/andandlogo.svg",
+  "/images/assets/atlas.svg",
+  "/images/assets/founders.svg",
 ];
 
 const OPEN_ROLES = [
@@ -443,7 +443,7 @@ export default function CompanyContent() {
                 {/* Table Header */}
                 <div className="px-6 py-4 bg-[#1f1f1f] border-b border-[#2e2e2e] flex items-center gap-2.5">
                   <img
-                    src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                    src="/icon.png"
                     alt=""
                     className="w-[16px] h-[16px] object-contain shrink-0"
                   />

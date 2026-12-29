@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { ZeroDriftMark } from "./Icons";
+import { IronwallMark } from "./Icons";
 
 interface TabData {
   id: string;
@@ -197,7 +197,7 @@ export default function PlatformTabs() {
                     {/* Right: Ironwall AI Defended Card */}
                     <div className="rounded-[4px] border border-white/[0.08] bg-[#191919] overflow-hidden h-full">
                       <div className="px-4 py-2.5 border-b border-white/[0.06] flex items-center gap-2">
-                        <ZeroDriftMark className="w-3.5 h-3.5 text-white" />
+                        <IronwallMark className="w-3.5 h-3.5 text-white" />
                         <span className="font-label text-[11.5px] font-medium text-white/90">
                           Ironwall AI
                         </span>
@@ -220,7 +220,7 @@ export default function PlatformTabs() {
                 {active.id === "policy" && (
                   <div className="rounded-[4px] border border-white/[0.08] bg-[#191919] overflow-hidden font-mono-zd text-[11.5px]">
                     <div className="px-4 py-2.5 border-b border-white/[0.06] flex items-center gap-2">
-                      <ZeroDriftMark className="w-3.5 h-3.5 text-white" />
+                      <IronwallMark className="w-3.5 h-3.5 text-white" />
                       <span className="font-label text-[11.5px] font-medium text-white/90">
                         Ironwall AI · A detection rule your team writes
                       </span>
@@ -281,7 +281,7 @@ export default function PlatformTabs() {
                     {/* Bottom: Ironwall AI JSON Verdict Card */}
                     <div className="rounded-[4px] border border-white/[0.08] bg-[#141414] overflow-hidden">
                       <div className="px-4 py-2.5 border-b border-white/[0.06] flex items-center gap-2">
-                        <ZeroDriftMark className="w-3.5 h-3.5 text-white" />
+                        <IronwallMark className="w-3.5 h-3.5 text-white" />
                         <span className="font-label text-[11.5px] font-medium text-white/90">
                           Ironwall AI
                         </span>

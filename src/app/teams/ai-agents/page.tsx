@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import AiAgentsCopilotsContent from "@/components/AiAgentsCopilotsContent";
-import { FooterSection } from "@/components/DevXTrustFooter";
-import { ZeroDriftMark } from "@/components/Icons";
+import { FooterSection } from "@/components/IronwallFooter";
+import { IronwallMark } from "@/components/Icons";
 
 export const metadata: Metadata = {
   title: "AI Agents | Teams",
@@ -21,7 +21,7 @@ export default function AiAgentsCopilotsPage() {
         <section className="relative w-full rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06]">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a79a0d8ef73f18d36a78086_zerodrift-hero.webp"
+              src="/images/hero-bg.webp"
               alt=""
               className="w-full h-full object-cover object-left-top opacity-100"
             />
@@ -112,7 +112,7 @@ export default function AiAgentsCopilotsPage() {
                     </div>
                     <div className="px-4 py-2.5 border-b border-white/[0.07] flex items-center gap-2 font-label text-[10.5px] uppercase tracking-[0.06em] text-white/75">
                       <img
-                        src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1ad99c55af9680ca2ed397_ai%20scan.svg"
+                        src="/images/assets/ai-scan.svg"
                         alt=""
                         className="w-[14px] h-[14px] object-contain opacity-80"
                       />
@@ -184,7 +184,7 @@ export default function AiAgentsCopilotsPage() {
                           <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
                         </div>
                         <div className="px-4 py-2.5 border-b border-[#2e2e2e] flex items-center gap-2 font-label text-[10.5px] uppercase tracking-[0.06em] text-white/85">
-                          <ZeroDriftMark className="w-[13px] h-[13px] text-white" />
+                          <IronwallMark className="w-[13px] h-[13px] text-white" />
                           <span>Ironwall Sandbox</span>
                         </div>
                         <div className="p-5 font-label text-[11.5px] leading-[1.68] text-white/65">

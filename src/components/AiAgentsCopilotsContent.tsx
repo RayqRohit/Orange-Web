@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
-import { ZeroDriftMark } from "@/components/Icons";
+import { IronwallMark } from "@/components/Icons";
 
 const TOC_ITEMS = [
   { id: "why-it-matters", code: "//01", label: "Why It Matters" },
@@ -422,7 +422,7 @@ export default function AiAgentsCopilotsContent() {
             </div>
           </div>
 
-          {/* ===== //02 WHERE ZERODRIFT SITS (3 stacked horizontal cards with 9 amber arrows) ===== */}
+          {/* ===== //02 WHERE IRONWALL SITS (3 stacked horizontal cards with 9 amber arrows) ===== */}
           <div id="where-ironwall-sits" className="scroll-mt-28">
             <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
               One enforcement layer between AI output and delivery.
@@ -643,7 +643,7 @@ export default function AiAgentsCopilotsContent() {
                     <span className="text-[#f3b23a]">&quot;suggested_fix&quot;</span>: &quot;The fund may be appropriate for certain investors depending on objectives, risk tolerance, and time horizon. Past performance does not guarantee future results.&quot;,{"\n  "}
                     <span className="text-[#f3b23a]">&quot;evidence_id&quot;</span>: &quot;evd_9x2f81&quot;{"\n}"}
                   </pre>
-                  <ZeroDriftMark className="pointer-events-none absolute right-4 bottom-4 w-5 h-5 text-white/25" />
+                  <IronwallMark className="pointer-events-none absolute right-4 bottom-4 w-5 h-5 text-white/25" />
                 </div>
               </div>
             </div>
@@ -733,7 +733,7 @@ export default function AiAgentsCopilotsContent() {
                   >
                     <div className="px-6 py-4 bg-[#222222] group-hover:bg-[#262626] border-b border-[#343434] flex items-center gap-2.5 transition-colors">
                       <img
-                        src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                        src="/icon.png"
                         alt=""
                         className="w-[15px] h-[15px] object-contain shrink-0"
                       />
@@ -761,9 +761,9 @@ export default function AiAgentsCopilotsContent() {
                   }}
                 >
                   {[
-                    "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b981d503d973ad660c01_AICPA.svg",
-                    "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b953ef4f6618e73a9815_ISO.svg",
-                    "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b94bc9a204dd3a432bca_GDPR.svg",
+                    "/images/assets/AICPA.svg",
+                    "/images/assets/ISO.svg",
+                    "/images/assets/GDPR.svg",
                   ].map((src) => (
                     <div
                       key={src}

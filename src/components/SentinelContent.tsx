@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
-import { ZeroDriftMark } from "./Icons";
+import { IronwallMark } from "./Icons";
 
 const TOC_ITEMS = [
   { id: "enforcement", code: "//01", label: "Inspection" },
@@ -126,7 +126,7 @@ const REGULATIONS = [
   },
 ];
 
-export default function AnchorContent() {
+export default function SentinelContent() {
   const [activeIdx, setActiveIdx] = useState(0);
   const [progresses, setProgresses] = useState<number[]>([0, 0, 0, 0, 0, 0]);
 
@@ -268,7 +268,7 @@ export default function AnchorContent() {
                 {/* Middle 8px vertical double-line gutter */}
                 <div className="hidden md:block w-[8px] border-x border-[#343434] bg-[#1e1e1e]" />
 
-                {/* Right cell: Mini macOS Anchor 3.0 window */}
+                {/* Right cell: Mini macOS Sentinel window */}
                 <div className="p-6 flex items-center justify-center border-t md:border-t-0 border-[#343434]">
                   <div className="w-full rounded-[6px] border border-[#343434] bg-[#1d1d1d] overflow-hidden">
                     <div className="h-[34px] px-3.5 border-b border-[#343434] flex items-center gap-1.5">
@@ -277,7 +277,7 @@ export default function AnchorContent() {
                       <span className="w-[10px] h-[10px] rounded-full border border-white/[0.14]" />
                     </div>
                     <div className="px-4 py-4 flex items-center gap-2.5">
-                      <ZeroDriftMark className="w-4 h-4 text-white shrink-0" />
+                      <IronwallMark className="w-4 h-4 text-white shrink-0" />
                       <span className="font-label text-[12.5px] uppercase tracking-[0.04em] text-white/85 whitespace-nowrap">
                         Sentinel 3.0 · 96.4% Blocked
                       </span>
@@ -314,7 +314,7 @@ export default function AnchorContent() {
                       </div>
                       <div className="px-4 py-2.5 border-b border-[#343434] flex items-center gap-2">
                         <img
-                          src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1ad99c55af9680ca2ed397_ai%20scan.svg"
+                          src="/images/assets/ai-scan.svg"
                           alt=""
                           aria-hidden="true"
                           className="w-3.5 h-3.5 object-contain opacity-65"
@@ -346,15 +346,15 @@ export default function AnchorContent() {
                     {[
                       {
                         alt: "AICPA",
-                        src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b981d503d973ad660c01_AICPA.svg",
+                        src: "/images/assets/AICPA.svg",
                       },
                       {
                         alt: "ISO 27001",
-                        src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b953ef4f6618e73a9815_ISO.svg",
+                        src: "/images/assets/ISO.svg",
                       },
                       {
                         alt: "GDPR",
-                        src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b94bc9a204dd3a432bca_GDPR.svg",
+                        src: "/images/assets/GDPR.svg",
                       },
                     ].map((b) => (
                       <span
@@ -430,7 +430,7 @@ export default function AnchorContent() {
                   </div>
                 </div>
 
-                {/* Col 3: ZeroDrift Compliant Rewrite */}
+                {/* Col 3: Ironwall Compliant Rewrite */}
                 <div className="p-6 flex items-start">
                   <div className="w-full rounded-[6px] border border-[#343434] bg-[#1e1e1e] overflow-hidden">
                     <div className="h-[34px] px-3.5 border-b border-[#343434] flex items-center gap-1.5">
@@ -439,7 +439,7 @@ export default function AnchorContent() {
                       <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
                     </div>
                     <div className="px-4 py-2.5 border-b border-[#343434] flex items-center gap-2">
-                      <ZeroDriftMark className="w-3.5 h-3.5 text-white shrink-0" />
+                      <IronwallMark className="w-3.5 h-3.5 text-white shrink-0" />
                       <span className="font-label text-[10.5px] uppercase tracking-[0.06em] text-white/55 leading-[1.3]">
                         Ironwall Response
                       </span>

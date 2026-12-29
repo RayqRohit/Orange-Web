@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import BenchmarkContent from "@/components/BenchmarkContent";
-import AnchorStreamCanvas from "@/components/AnchorStreamCanvas";
-import { FooterSection } from "@/components/DevXTrustFooter";
+import SentinelStreamCanvas from "@/components/SentinelStreamCanvas";
+import { FooterSection } from "@/components/IronwallFooter";
 
 export const metadata: Metadata = {
   title: "Benchmarks | Security",
@@ -51,8 +51,8 @@ export default function BenchmarkPage() {
       {/* ===== HERO SECTION (Exact dark scanner stream matching Image 2) ===== */}
       <div className="relative w-full bg-[#222222]">
         <section className="relative w-full overflow-hidden bg-[#181818] border-b border-white/[0.06]">
-          {/* Live Animated Message Stream + Glowing Vertical Anchor 3.0 Beam */}
-          <AnchorStreamCanvas />
+          {/* Live Animated Message Stream + Glowing Vertical Sentinel Beam */}
+          <SentinelStreamCanvas />
 
           <div className="relative z-10 max-w-[1460px] mx-auto px-6 md:px-10 pt-36 md:pt-44 pb-16 md:pb-20">
             {/* Breadcrumb */}

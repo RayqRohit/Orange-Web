@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import DevelopersContent from "@/components/DevelopersContent";
-import { FooterSection } from "@/components/DevXTrustFooter";
+import { FooterSection } from "@/components/IronwallFooter";
 
 export const metadata: Metadata = {
   title: "Docs",
@@ -20,7 +20,7 @@ export default function DevelopersPage() {
         <section className="relative w-full rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06]">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a79a0d8ef73f18d36a78086_zerodrift-hero.webp"
+              src="/images/hero-bg.webp"
               alt=""
               className="w-full h-full object-cover object-left-top opacity-100"
             />
@@ -82,7 +82,7 @@ export default function DevelopersPage() {
                         </div>
                         <div className="px-5 py-6 flex items-start gap-3">
                           <img
-                            src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1dd45a0181933572617227_small-arrow-ylw.svg"
+                            src="/images/assets/small-arrow-ylw.svg"
                             alt=""
                             className="w-[14px] h-[14px] mt-[6px] object-contain shrink-0"
                           />
@@ -115,7 +115,7 @@ export default function DevelopersPage() {
                         </div>
                         <div className="px-5 py-6 flex items-start gap-3">
                           <img
-                            src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1dd460f187201ec6e53cea_Checkmark.svg"
+                            src="/images/assets/Checkmark.svg"
                             alt=""
                             className="w-[14px] h-[14px] mt-[6px] object-contain shrink-0"
                           />
@@ -139,7 +139,7 @@ export default function DevelopersPage() {
 
                 {/* Right Column: Enforcement API + 9 ↓ arrows + 4-col ruled table */}
                 <div className="p-5 sm:p-6 flex flex-col justify-between">
-                  {/* Top card: //A ZeroDrift Enforcement API */}
+                  {/* Top card: //A Ironwall Enforcement API */}
                   <div className="p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02]">
                     <div className="rounded-[6px] border border-[#343434] bg-[#1c1c1c] overflow-hidden">
                       <div className="px-5 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">

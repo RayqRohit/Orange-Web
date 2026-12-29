@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import AiLeadershipContent from "@/components/AiLeadershipContent";
-import { FooterSection } from "@/components/DevXTrustFooter";
+import { FooterSection } from "@/components/IronwallFooter";
 
 export const metadata: Metadata = {
   title: "Leadership | Teams",
@@ -29,7 +29,7 @@ export default function AiLeadershipPage() {
         <section className="relative w-full rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06]">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a79a0d8ef73f18d36a78086_zerodrift-hero.webp"
+              src="/images/hero-bg.webp"
               alt=""
               className="w-full h-full object-cover object-left-top opacity-100"
             />
@@ -176,8 +176,8 @@ export default function AiLeadershipPage() {
                                     <img
                                       src={
                                         isDrift
-                                          ? "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg"
-                                          : "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4060320e5984388e11e_clean.svg"
+                                          ? "/images/assets/escalated.svg"
+                                          : "/images/assets/clean.svg"
                                       }
                                       alt=""
                                       className="w-[18px] h-[18px] object-contain shrink-0"

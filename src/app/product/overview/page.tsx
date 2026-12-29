@@ -3,8 +3,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import OverviewContent from "@/components/OverviewContent";
-import { FooterSection } from "@/components/DevXTrustFooter";
-import { ZeroDriftLogo } from "@/components/Icons";
+import { FooterSection } from "@/components/IronwallFooter";
+import { IronwallLogo } from "@/components/Icons";
 
 export const metadata: Metadata = {
   title: "Overview | Product",
@@ -17,19 +17,19 @@ const SURFACES = ["AGENTS", "COPILOTS", "CHAT", "RAG", "TOOLS", "APIS"];
 const OUTPUT_VERDICTS = [
   {
     label: "ALLOWED",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b9435f1ccb067524a4db_Icon%20Approved.svg",
+    icon: "/images/assets/Icon-Approved.svg",
   },
   {
     label: "REDACTED",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b94361facbefc5278cfe_Icon%20rewritten.svg",
+    icon: "/images/assets/Icon-rewritten.svg",
   },
   {
     label: "BLOCKED",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b94361facbefc5278cfb_Icon%20blocked.svg",
+    icon: "/images/assets/Icon-blocked.svg",
   },
   {
     label: "QUARANTINED",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg",
+    icon: "/images/assets/escalated.svg",
   },
 ];
 
@@ -44,7 +44,7 @@ export default function PlatformOverviewPage() {
           {/* Exact Inner-Page Hero Glow Image */}
           <div className="absolute inset-0 pointer-events-none select-none">
             <img
-              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a79a0d8ef73f18d36a78086_zerodrift-hero.webp"
+              src="/images/hero-bg.webp"
               alt=""
               className="w-full h-full object-cover object-left-top"
             />
@@ -165,12 +165,12 @@ export default function PlatformOverviewPage() {
                   </span>
                 </div>
 
-                {/* Column 2: Tall Center ZERODRIFT Card */}
+                {/* Column 2: Tall Center IRONWALL Card */}
                 <div className="p-5 sm:p-6 flex items-center justify-center border-b lg:border-b-0 lg:border-x border-white/[0.06]">
                   <div className="w-full h-full min-h-[280px] p-[6px] rounded-[10px] border border-white/[0.06] bg-[#1a1a1a]/60 flex">
                     <div className="w-full rounded-[6px] border border-white/[0.07] bg-[#151515] flex flex-col justify-between overflow-hidden">
                       <div className="flex-1 flex items-center justify-center px-6 py-12">
-                        <ZeroDriftLogo />
+                        <IronwallLogo />
                       </div>
                       <div className="px-5 py-5 border-t border-white/[0.06] bg-[#191919] flex items-center justify-center gap-2">
                         <span className="text-[#f3b23a] text-[9px] leading-none pt-[1px]">

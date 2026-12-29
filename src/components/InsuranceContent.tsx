@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { ZeroDriftMark } from "@/components/Icons";
+import { IronwallMark } from "@/components/Icons";
 
 const TOC_ITEMS = [
   { id: "why-it-matters", code: "//01", label: "Why It Matters" },
@@ -246,7 +246,7 @@ export default function InsuranceContent() {
               <div className="rounded-[8px] overflow-hidden border border-[#343434] bg-[#1e1e1e]">
                 <div className="px-6 py-5 border-b border-[#343434] bg-[#212121] flex items-center gap-4">
                   <div className="w-[44px] h-[44px] rounded-[6px] border border-[#f3b23a]/25 bg-[#f3b23a]/[0.08] flex items-center justify-center flex-none">
-                    <ZeroDriftMark className="w-[22px] h-[22px] text-[#f3b23a]" />
+                    <IronwallMark className="w-[22px] h-[22px] text-[#f3b23a]" />
                   </div>
                   <h3 className="font-heading text-[22px] leading-none text-white/75 font-normal">
                     Regulatory Areas

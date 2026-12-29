@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
-import { FooterSection } from "@/components/DevXTrustFooter";
+import { FooterSection } from "@/components/IronwallFooter";
 
 export type FSSubpageData = {
   breadcrumb: string;
@@ -152,7 +152,7 @@ export default function FinancialServicesSubpage({
         <section className="relative w-full rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06]">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a79a0d8ef73f18d36a78086_zerodrift-hero.webp"
+              src="/images/hero-bg.webp"
               alt=""
               className="w-full h-full object-cover object-left-top opacity-100"
             />
@@ -320,7 +320,7 @@ export default function FinancialServicesSubpage({
                   <div className="rounded-[6px] border border-[#343434] bg-[#181818] overflow-hidden">
                     <div className="h-[34px] px-3.5 border-b border-[#2e2e2e] flex items-center gap-2">
                       <img
-                        src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                        src="/icon.png"
                         alt=""
                         className="w-[14px] h-[14px] object-contain shrink-0"
                       />

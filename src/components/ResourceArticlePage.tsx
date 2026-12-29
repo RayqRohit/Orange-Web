@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import BlogInteractiveDemo from "@/components/BlogInteractiveDemo";
-import { FooterSection } from "@/components/DevXTrustFooter";
+import { FooterSection } from "@/components/IronwallFooter";
 
 export type ArticleBlock = {
   tag: string;

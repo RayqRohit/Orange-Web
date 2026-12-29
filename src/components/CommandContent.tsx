@@ -22,7 +22,7 @@ const LIVE_FEED = [
     risk: "Critical",
     rule: "OWASP LLM01",
     color: "text-[#e73c3c]",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c15999bd422691fea2_command-01.svg",
+    icon: "/images/assets/command-01.svg",
   },
   {
     time: "09:39 AM",
@@ -31,7 +31,7 @@ const LIVE_FEED = [
     risk: "Low",
     rule: "Baseline Pack",
     color: "text-[#2fc91e]",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4060320e5984388e11e_clean.svg",
+    icon: "/images/assets/clean.svg",
   },
   {
     time: "09:37 AM",
@@ -40,7 +40,7 @@ const LIVE_FEED = [
     risk: "High",
     rule: "Hidden Instruction",
     color: "text-[#f3b23a]",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg",
+    icon: "/images/assets/escalated.svg",
   },
   {
     time: "09:34 AM",
@@ -49,7 +49,7 @@ const LIVE_FEED = [
     risk: "High",
     rule: "API Key Leak",
     color: "text-[#f3b23a]",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c1ce7c60654d518ae3_command-03.svg",
+    icon: "/images/assets/command-03.svg",
   },
 ];
 

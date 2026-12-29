@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
-import { ZeroDriftMark } from "@/components/Icons";
+import { IronwallMark } from "@/components/Icons";
 
 const TOC_ITEMS = [
   { id: "one-api", code: "//01", label: "One API" },
@@ -18,32 +18,32 @@ const BUILD_SURFACES = [
   {
     name: "AI Agents",
     desc: "Agent outputs, recommendations, and handoffs.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc28c89451e429ffff_Bot.svg",
+    icon: "/images/assets/Bot.svg",
   },
   {
     name: "Email",
     desc: "Advisor messages, marketing emails, and customer comms.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc81c60eedf19c0f26_email.svg",
+    icon: "/images/assets/email.svg",
   },
   {
     name: "Chat and Messaging",
     desc: "Client portals, chatbots, and internal copilots.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc29b58e74fa66c3dd_Chat.svg",
+    icon: "/images/assets/Chat.svg",
   },
   {
     name: "Marketing",
     desc: "Campaigns, claims, disclosures, and approvals.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc321baeb989e77af5_Web%20page%204.svg",
+    icon: "/images/assets/Web-page-4.svg",
   },
   {
     name: "Documents",
     desc: "Reports, proposals, summaries, and client materials.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efcce7c60654d4038c0_Document%203%20lines.svg",
+    icon: "/images/assets/Document-3-lines.svg",
   },
   {
     name: "APIs",
     desc: "Model outputs, integrations, and enterprise systems.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc6b8fa6046c3091f4_Code.svg",
+    icon: "/images/assets/Code.svg",
   },
 ];
 
@@ -51,27 +51,27 @@ const VERDICTS = [
   {
     name: "Pass",
     desc: "The output is safe to deliver.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4060320e5984388e11e_clean.svg",
+    icon: "/images/assets/clean.svg",
   },
   {
     name: "Rewrite",
     desc: "Return a compliant version before delivery.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c1ce7c60654d518ae3_command-03.svg",
+    icon: "/images/assets/command-03.svg",
   },
   {
     name: "Block",
     desc: "Stop the output before it reaches the user.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c15999bd422691fea2_command-01.svg",
+    icon: "/images/assets/command-01.svg",
   },
   {
     name: "Escalate",
     desc: "Route high-risk content to review.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg",
+    icon: "/images/assets/escalated.svg",
   },
   {
     name: "Log",
     desc: "Store the evidence ID, rule citation, and metadata for auditability.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c78a5c4c72358e56c49fd_white-02.svg",
+    icon: "/images/assets/white-02.svg",
   },
 ];
 
@@ -787,7 +787,7 @@ export default function DevelopersContent() {
                     <span className="text-[#f3b23a]">&quot;risk_level&quot;</span>: &quot;high&quot;,{"\n  "}
                     <span className="text-[#f3b23a]">&quot;evidence_id&quot;</span>: &quot;evd_9x2f81&quot;{"\n}"}
                   </pre>
-                  <ZeroDriftMark className="pointer-events-none absolute right-4 bottom-4 w-5 h-5 text-white/25" />
+                  <IronwallMark className="pointer-events-none absolute right-4 bottom-4 w-5 h-5 text-white/25" />
                 </div>
               </div>
             </div>
@@ -942,11 +942,11 @@ export default function DevelopersContent() {
                 >
                   <div className="flex flex-wrap items-center justify-center gap-4">
                     {[
-                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b981d503d973ad660c01_AICPA.svg",
-                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b953ef4f6618e73a9815_ISO.svg",
-                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a7a4e0a48eb07d3f18c1491_HIPAA.svg",
-                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a7a4e237d16484e20c6c914_SOC.svg",
-                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b94bc9a204dd3a432bca_GDPR.svg",
+                      "/images/assets/AICPA.svg",
+                      "/images/assets/ISO.svg",
+                      "/images/assets/HIPAA.svg",
+                      "/images/assets/SOC.svg",
+                      "/images/assets/GDPR.svg",
                     ].map((src) => (
                       <div
                         key={src}
@@ -1075,10 +1075,10 @@ export default function DevelopersContent() {
                 >
                   <div className="grid grid-cols-2 gap-6">
                     {[
-                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4060320e5984388e11e_clean.svg",
-                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c1ce7c60654d518ae3_command-03.svg",
-                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c15999bd422691fea2_command-01.svg",
-                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg",
+                      "/images/assets/clean.svg",
+                      "/images/assets/command-03.svg",
+                      "/images/assets/command-01.svg",
+                      "/images/assets/escalated.svg",
                     ].map((src) => (
                       <div
                         key={src}

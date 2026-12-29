@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import CompanyContent from "@/components/CompanyContent";
-import { FooterSection } from "@/components/DevXTrustFooter";
+import { FooterSection } from "@/components/IronwallFooter";
 
 export const metadata: Metadata = {
   title: "Our Team",
@@ -20,7 +20,7 @@ export default function CompanyPage() {
         <section className="relative w-full min-h-[calc(100vh-16px)] rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] flex flex-col">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a79a0d8ef73f18d36a78086_zerodrift-hero.webp"
+              src="/images/hero-bg.webp"
               alt=""
               className="w-full h-full object-cover object-left-bottom opacity-95"
             />
@@ -72,7 +72,7 @@ export default function CompanyPage() {
                       Headquarters
                     </span>
                     <span className="text-[12px] text-white/90">
-                      4 World Trade Center, NY
+                      548 Market Street, SF
                     </span>
                   </div>
                   <div>
@@ -171,12 +171,12 @@ export default function CompanyPage() {
               </div>
             </div>
 
-            {/* Right double-bordered ZeroDrift HQ card */}
+            {/* Right double-bordered Ironwall HQ card */}
             <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex">
               <div className="w-full rounded-[8px] border border-[#343434] bg-[#191919] overflow-hidden flex flex-col">
                 <div className="px-5 py-4 border-b border-[#2e2e2e] flex items-center gap-2.5 bg-[#1e1e1e]">
                   <img
-                    src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                    src="/icon.png"
                     alt=""
                     className="w-[16px] h-[16px] object-contain shrink-0"
                   />
@@ -192,7 +192,7 @@ export default function CompanyPage() {
                         Headquarters:
                       </td>
                       <td className="px-5 py-4 text-white/90">
-                        4 World Trade Center, New York
+                        548 Market Street, San Francisco
                       </td>
                     </tr>
                     <tr className="divide-x divide-[#2e2e2e]">

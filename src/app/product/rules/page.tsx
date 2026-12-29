@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import PolicyContent from "@/components/PolicyContent";
-import { FooterSection } from "@/components/DevXTrustFooter";
+import { FooterSection } from "@/components/IronwallFooter";
 
 export const metadata: Metadata = {
   title: "Rules | Product",
@@ -46,19 +46,19 @@ const POLICY_WINDOWS = [
     items: [
       {
         label: "Allow",
-        icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4060320e5984388e11e_clean.svg",
+        icon: "/images/assets/clean.svg",
       },
       {
         label: "Redact",
-        icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c1ce7c60654d518ae3_command-03.svg",
+        icon: "/images/assets/command-03.svg",
       },
       {
         label: "Block",
-        icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c15999bd422691fea2_command-01.svg",
+        icon: "/images/assets/command-01.svg",
       },
       {
         label: "Quarantine",
-        icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg",
+        icon: "/images/assets/escalated.svg",
       },
     ],
   },
@@ -78,7 +78,7 @@ export default function PolicyPage() {
             className="pointer-events-none absolute inset-0 z-0"
           >
             <img
-              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a79a0d8ef73f18d36a78086_zerodrift-hero.webp"
+              src="/images/hero-bg.webp"
               alt=""
               className="w-full h-full object-cover object-left-top opacity-100"
             />

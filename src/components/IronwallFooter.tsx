@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { ZeroDriftLogo } from "./Icons";
+import { IronwallLogo } from "./Icons";
 
 const PRESS_ITEMS = [
   {
@@ -44,15 +44,15 @@ const COMPLIANCE_BADGES = [
 const FOOTER_BADGES = [
   {
     alt: "AICPA SOC 2",
-    src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b981d503d973ad660c01_AICPA.svg",
+    src: "/images/assets/AICPA.svg",
   },
   {
     alt: "ISO 27001",
-    src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b953ef4f6618e73a9815_ISO.svg",
+    src: "/images/assets/ISO.svg",
   },
   {
     alt: "GDPR",
-    src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b94bc9a204dd3a432bca_GDPR.svg",
+    src: "/images/assets/GDPR.svg",
   },
 ];
 
@@ -101,7 +101,7 @@ const FOOTER_COMPANY = [
   { label: "Contact", href: "/about/contact" },
 ];
 
-export default function DevXTrustFooter() {
+export default function IronwallFooter() {
   return (
     <>
       {/* Section 7: Developer Experience (exact match to Image 2: #222 canvas, centered heading, staggered overlapping double terminal windows + dashed connectors) */}
@@ -496,10 +496,10 @@ export function FooterSection() {
         </div>
 
         <div className="relative z-10 w-full px-6 sm:px-10 lg:px-12 pt-14 pb-8">
-          {/* Top Row: ZeroDrift Logo (left) | Tagline + 3 Cert Badges (right) */}
+          {/* Top Row: Ironwall Logo (left) | Tagline + 3 Cert Badges (right) */}
           <div className="flex flex-wrap items-center justify-between gap-6 pb-20 lg:pb-24">
             <Link href="/" className="inline-flex">
-              <ZeroDriftLogo className="!h-[28px]" />
+              <IronwallLogo className="!h-[28px]" />
             </Link>
 
             <div className="flex flex-wrap items-center gap-5">

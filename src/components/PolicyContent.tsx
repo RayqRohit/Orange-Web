@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { ZeroDriftMark } from "./Icons";
+import { IronwallMark } from "./Icons";
 
 const TOC_ITEMS = [
   { id: "pre-built-rulepacks", code: "//01", label: "Detection Packs" },
@@ -297,7 +297,7 @@ export default function PolicyContent() {
                   }}
                 >
                   <span className="w-[58px] h-[58px] rounded-[6px] bg-[#1f1f1f] border border-white/[0.06] flex items-center justify-center">
-                    <ZeroDriftMark className="w-[24px] h-[24px] text-white" />
+                    <IronwallMark className="w-[24px] h-[24px] text-white" />
                   </span>
                 </div>
               </div>
@@ -432,7 +432,7 @@ export default function PolicyContent() {
                       {Array.from({ length: 9 }).map((_, aIdx) => (
                         <img
                           key={aIdx}
-                          src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c92ef8def5a8ce090cc44_e2557beae0767ef66ae8d5f20e63cc59_arrow-down.svg"
+                          src="/images/assets/arrow-down.svg"
                           alt=""
                           className="w-3.5 h-3.5 object-contain opacity-65"
                         />

@@ -91,7 +91,7 @@ export default function EngineeringHeroVisual() {
             <div className="w-full max-w-[320px] rounded-[10px] border border-white/[0.09] bg-[#1d1d1d]/95 p-6 sm:p-7 flex flex-col items-center text-center shadow-[0_12px_40px_rgba(0,0,0,0.45)]">
               <div className="flex items-center justify-center gap-2.5 mb-5">
                 <img
-                  src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                  src="/icon.png"
                   alt=""
                   className="w-[22px] h-[22px] object-contain shrink-0"
                 />
@@ -215,7 +215,7 @@ export default function EngineeringHeroVisual() {
                 {"\n});"}
               </pre>
               <img
-                src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1ab3d38f833a456a811ed9_small-logo.svg"
+                src="/icon.png"
                 alt=""
                 className="pointer-events-none absolute right-4 bottom-4 w-[18px] h-[18px] object-contain opacity-65"
               />

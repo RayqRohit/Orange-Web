@@ -203,7 +203,7 @@ export default function CompanySecurityContent() {
                   </div>
                   <div className="px-6 py-4 border-b border-[#2e2e2e] bg-[#222222] flex items-center gap-2.5">
                     <img
-                      src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                      src="/icon.png"
                       alt=""
                       className="w-[16px] h-[16px] object-contain shrink-0"
                     />
@@ -247,9 +247,9 @@ export default function CompanySecurityContent() {
                 >
                   <div className="flex flex-wrap items-center justify-center gap-5">
                     {[
-                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b981d503d973ad660c01_AICPA.svg",
-                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b953ef4f6618e73a9815_ISO.svg",
-                      "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b94bc9a204dd3a432bca_GDPR.svg",
+                      "/images/assets/AICPA.svg",
+                      "/images/assets/ISO.svg",
+                      "/images/assets/GDPR.svg",
                     ].map((src) => (
                       <div
                         key={src}

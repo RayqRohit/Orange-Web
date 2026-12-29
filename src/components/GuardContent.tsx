@@ -2,7 +2,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { ZeroDriftMark } from "./Icons";
+import { IronwallMark } from "./Icons";
 
 const GLITCH_CHARS = "!?/\\|][}{><";
 
@@ -218,19 +218,19 @@ const ENFORCE_CONTROLS = [
 const PROVIDERS = [
   {
     title: "OpenAI",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1ca18d850dcc5431e411dc_gtp.svg",
+    icon: "/images/assets/gtp.svg",
   },
   {
     title: "Anthropic",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1ca18d29b58e74fa9733f8_Anthropic_Symbol_0%201.svg",
+    icon: "/images/assets/Anthropic_Symbol_0-1.svg",
   },
   {
     title: "Other LLM providers",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1ca18dbd358dea9a0e8796_Server%20cloud.svg",
+    icon: "/images/assets/Server-cloud.svg",
   },
   {
     title: "Internal models",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1ca18d5999bd4226b2343d_Ai%20Chip.svg",
+    icon: "/images/assets/Ai-Chip.svg",
   },
 ];
 
@@ -245,7 +245,7 @@ function GlossaryCallout({ text, href }: { text: string; href: string }) {
         >
           <div className="flex items-start gap-2.5 px-6 sm:pl-7 sm:pr-5 py-5 sm:border-r border-[#343434] transition-colors group-hover:bg-white/[0.02]">
             <img
-              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+              src="/icon.png"
               alt=""
               aria-hidden="true"
               className="w-3 h-3 object-contain shrink-0 mt-[6px]"
@@ -458,7 +458,7 @@ export default function GuardContent() {
                       <div className="flex items-center justify-center px-3 py-3 md:py-0 border-y md:border-y-0 md:border-x border-white/[0.07] bg-[#1d1d1d]">
                         <span className="w-7 h-7 rounded-[4px] border border-white/[0.08] bg-[#222222] flex items-center justify-center rotate-90 md:rotate-0">
                           <img
-                            src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b943e91ceb202c650580_Arrow%20-%20Right.svg"
+                            src="/images/assets/Arrow---Right.svg"
                             alt=""
                             aria-hidden="true"
                             className="w-3 h-3 object-contain opacity-80"
@@ -676,9 +676,9 @@ export default function GuardContent() {
                     </code>
                   </pre>
 
-                  {/* Tiny ZeroDrift mark bottom-right corner */}
+                  {/* Tiny Ironwall mark bottom-right corner */}
                   <span className="pointer-events-none absolute right-4 bottom-3.5 opacity-60">
-                    <ZeroDriftMark className="w-3.5 h-3.5 text-white" />
+                    <IronwallMark className="w-3.5 h-3.5 text-white" />
                   </span>
                 </div>
               </div>

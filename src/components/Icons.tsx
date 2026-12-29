@@ -1,6 +1,6 @@
 import React from "react";
 
-export function ZeroDriftMark({ className = "w-6 h-6" }: { className?: string }) {
+export function IronwallMark({ className = "w-6 h-6" }: { className?: string }) {
   return (
     <svg
       viewBox="0 0 32 32"
@@ -28,7 +28,7 @@ export function ZeroDriftMark({ className = "w-6 h-6" }: { className?: string })
   );
 }
 
-export function ZeroDriftLogo({ className = "" }: { className?: string }) {
+export function IronwallLogo({ className = "" }: { className?: string }) {
   return (
     <img
       src="/images/ironwall-logo.webp"
@@ -113,7 +113,7 @@ export function NavChevron({ open = false }: { open?: boolean }) {
   return (
     <span className="w-[19.2px] h-[19.2px] rounded-[2px] bg-white/10 flex items-center justify-center shrink-0">
       <img
-        src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a193ea9cb6467aa2041a322_Caret%20Down%20MD.svg"
+        src="/images/assets/Caret-Down-MD.svg"
         alt=""
         className={`w-4 h-4 object-contain transition-transform duration-200 ${
           open ? "rotate-180" : ""

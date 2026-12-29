@@ -2,7 +2,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { ZeroDriftMark } from "@/components/Icons";
+import { IronwallMark } from "@/components/Icons";
 
 const GLITCH_CHARS = "!?/\\|][}{><";
 
@@ -690,7 +690,7 @@ export default function AiPlatformsVendorsContent() {
                     </code>
                   </pre>
                   <div className="absolute right-4 bottom-4 opacity-45 pointer-events-none">
-                    <ZeroDriftMark className="w-[14px] h-[14px] text-white" />
+                    <IronwallMark className="w-[14px] h-[14px] text-white" />
                   </div>
                 </div>
               </div>

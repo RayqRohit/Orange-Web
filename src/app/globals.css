@@ -2,7 +2,7 @@
 
 @font-face {
   font-family: "Rhymes Display";
-  src: url("https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1947353de2dbc833022fb7_Rhymes%20Display%20Light.woff2")
+  src: url("/fonts/Rhymes-Display-Light.woff2")
     format("woff2");
   font-weight: 400;
   font-style: normal;
@@ -11,7 +11,7 @@
 
 @font-face {
   font-family: "Interdisplay";
-  src: url("https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1949b24b8ad7985448900d_InterDisplay-Regular.woff2")
+  src: url("/fonts/InterDisplay-Regular.woff2")
     format("woff2");
   font-weight: 400;
   font-style: normal;
@@ -20,7 +20,7 @@
 
 @font-face {
   font-family: "Interdisplay";
-  src: url("https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1be37ee5f5c22bc8405f7a_InterDisplay-Medium.woff2")
+  src: url("/fonts/InterDisplay-Medium.woff2")
     format("woff2");
   font-weight: 500;
   font-style: normal;
@@ -29,7 +29,7 @@
 
 @font-face {
   font-family: "Interdisplay";
-  src: url("https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1be37ea2cdcf4a94abf026_InterDisplay-SemiBold.woff2")
+  src: url("/fonts/InterDisplay-SemiBold.woff2")
     format("woff2");
   font-weight: 600;
   font-style: normal;
@@ -38,7 +38,7 @@
 
 @font-face {
   font-family: "Aeonik";
-  src: url("https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a182e4769f2737388b78401_AeonikFonoVF-Regular.woff2")
+  src: url("/fonts/AeonikFonoVF-Regular.woff2")
     format("woff2");
   font-weight: 100 900;
   font-style: normal;
@@ -47,7 +47,7 @@
 
 @font-face {
   font-family: "Martian Mono";
-  src: url("https://webflow-files-prod.global.ssl.fastly.net/6a16d2a26330dc8d02325ee0/fonts/6aad8bd49db8118d9677d681-MartianMono-400.woff2")
+  src: url("/fonts/MartianMono-400.woff2")
     format("woff2");
   font-weight: 400 500;
   font-style: normal;
@@ -232,7 +232,7 @@ body::-webkit-scrollbar,
   opacity: 1;
 }
 
-/* Anchor 3.0 Benchmark animated SVG icons (exact reference) */
+/* Sentinel Benchmark animated SVG icons (exact reference) */
 .a4-ico {
   width: 56px;
   height: 56px;
@@ -330,7 +330,7 @@ body::-webkit-scrollbar,
   animation-delay: 1.4s;
 }
 
-/* Why Anchor 48x48 animated SVG icons (exact reference) */
+/* Why Sentinel 48x48 animated SVG icons (exact reference) */
 .a4-why-ico {
   width: 48px;
   height: 48px;

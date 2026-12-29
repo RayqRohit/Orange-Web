@@ -46,32 +46,32 @@ const COVERAGE_CARDS = [
   {
     title: "AI Agents",
     desc: "Tool calls, memory reads, and autonomous actions.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc28c89451e429ffff_Bot.svg",
+    icon: "/images/assets/Bot.svg",
   },
   {
     title: "Copilots",
     desc: "Employee assistants, coding agents, and internal chat.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc81c60eedf19c0f26_email.svg",
+    icon: "/images/assets/email.svg",
   },
   {
     title: "Chat Apps",
     desc: "Customer-facing bots, portals, and support widgets.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc29b58e74fa66c3dd_Chat.svg",
+    icon: "/images/assets/Chat.svg",
   },
   {
     title: "RAG Pipelines",
     desc: "Retrieved documents, indirect injections, and citations.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc321baeb989e77af5_Web%20page%204.svg",
+    icon: "/images/assets/Web-page-4.svg",
   },
   {
     title: "Tool Calls",
     desc: "Database queries, webhooks, and external API actions.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efcce7c60654d4038c0_Document%203%20lines.svg",
+    icon: "/images/assets/Document-3-lines.svg",
   },
   {
     title: "Model APIs",
     desc: "OpenAI, Anthropic, Gemini, and self-hosted endpoints.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc6b8fa6046c3091f4_Code.svg",
+    icon: "/images/assets/Code.svg",
   },
 ];
 
@@ -241,7 +241,7 @@ export default function OverviewContent() {
                   <div>
                     <div className="px-6 py-4 border-b border-white/[0.07] bg-[#242424] flex items-center gap-2.5">
                       <img
-                        src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                        src="/icon.png"
                         alt=""
                         aria-hidden="true"
                         className="w-4 h-4 object-contain shrink-0"
@@ -271,7 +271,7 @@ export default function OverviewContent() {
                 <div>
                   <div className="px-6 py-4 border-b border-white/[0.07] bg-[#242424] flex items-center gap-2.5">
                     <img
-                      src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                      src="/icon.png"
                       alt=""
                       aria-hidden="true"
                       className="w-4 h-4 object-contain shrink-0"
@@ -308,15 +308,15 @@ export default function OverviewContent() {
                   {[
                     {
                       alt: "AICPA",
-                      src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b981d503d973ad660c01_AICPA.svg",
+                      src: "/images/assets/AICPA.svg",
                     },
                     {
                       alt: "ISO 27001",
-                      src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b953ef4f6618e73a9815_ISO.svg",
+                      src: "/images/assets/ISO.svg",
                     },
                     {
                       alt: "GDPR",
-                      src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a19b94bc9a204dd3a432bca_GDPR.svg",
+                      src: "/images/assets/GDPR.svg",
                     },
                   ].map((b) => (
                     <span
@@ -353,7 +353,7 @@ export default function OverviewContent() {
             {/* Visual Diagram */}
             <div className="mb-10">
               <img
-                src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6ae1eadffb1f1df1d37b4101_from-to-delivery.avif"
+                src="/images/assets/from-to-delivery.avif"
                 alt="From raw prompt to verified execution"
                 className="w-full h-auto block"
               />
@@ -372,7 +372,7 @@ export default function OverviewContent() {
                 >
                   <div className="flex items-start gap-2.5 px-6 sm:pl-7 sm:pr-5 py-5 sm:border-r border-[#343434] transition-colors group-hover:bg-white/[0.02]">
                     <img
-                      src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                      src="/icon.png"
                       alt=""
                       aria-hidden="true"
                       className="w-3 h-3 object-contain shrink-0 mt-[6px]"
@@ -416,7 +416,7 @@ export default function OverviewContent() {
                 >
                   <div className="flex items-start gap-2.5 px-6 sm:pl-7 sm:pr-5 py-5 sm:border-r border-[#343434] transition-colors group-hover:bg-white/[0.02]">
                     <img
-                      src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                      src="/icon.png"
                       alt=""
                       aria-hidden="true"
                       className="w-3 h-3 object-contain shrink-0 mt-[6px]"

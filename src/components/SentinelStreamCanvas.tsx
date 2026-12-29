@@ -30,7 +30,7 @@ interface Spark {
   decay: number;
 }
 
-export default function AnchorStreamCanvas() {
+export default function SentinelStreamCanvas() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
 
   useEffect(() => {
@@ -228,7 +228,7 @@ export default function AnchorStreamCanvas() {
         ctx.fillRect(sp.x, sp.y, sp.size, sp.size);
       }
 
-      // Frameless "■ ANCHOR 3.0" label centered directly across the beam (exact match to Image 2)
+      // Frameless "■ SENTINEL" label centered directly across the beam (exact match to Image 2)
       if (width >= 768) {
         const label = "SENTINEL 3.0";
         ctx.globalAlpha = 1;

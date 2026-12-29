@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import RegulatoryToc from "@/components/RegulatoryToc";
-import { FooterSection } from "@/components/DevXTrustFooter";
+import { FooterSection } from "@/components/IronwallFooter";
 
 const RAG_TOC = [
   { id: "rule", code: "//01", label: "How RAG poisoning works" },
@@ -44,7 +44,7 @@ export default function Finra2210Content() {
         <section className="relative w-full min-h-[calc(100vh-16px)] rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] flex flex-col">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a79a0d8ef73f18d36a78086_zerodrift-hero.webp"
+              src="/images/hero-bg.webp"
               alt=""
               className="w-full h-full object-cover object-left-bottom opacity-95"
             />
@@ -156,7 +156,7 @@ export default function Finra2210Content() {
               <div className="w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col">
                 <div className="grid grid-cols-[auto_1fr] items-stretch">
                   <div className="px-6 py-4 flex items-center gap-3 border-r border-[#2e2e2e]">
-                    <img src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg" alt="" className="w-[16px] h-[16px] object-contain shrink-0" />
+                    <img src="/icon.png" alt="" className="w-[16px] h-[16px] object-contain shrink-0" />
                     <h2 className="font-heading text-[26px] sm:text-[29px] leading-tight text-white/95 font-normal">
                       How RAG poisoning works
                     </h2>
@@ -213,7 +213,7 @@ export default function Finra2210Content() {
                   <div className="w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col">
                     <div className="grid grid-cols-[auto_1fr] items-stretch">
                       <div className="px-5 py-3.5 flex items-center gap-2.5 border-r border-[#2e2e2e]">
-                        <img src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg" alt="" className="w-[14px] h-[14px] object-contain shrink-0" />
+                        <img src="/icon.png" alt="" className="w-[14px] h-[14px] object-contain shrink-0" />
                         <h3 className="font-heading text-[20px] leading-snug text-white/95 font-normal">
                           {item.title}
                         </h3>
@@ -316,7 +316,7 @@ export default function Finra2210Content() {
                   <div className="grid grid-cols-[auto_1fr] items-stretch">
                     <div className="px-5 py-3.5 flex items-center gap-2.5 border-r border-[#2e2e2e]">
                       <img
-                        src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                        src="/icon.png"
                         alt=""
                         className="w-[14px] h-[14px] object-contain shrink-0"
                       />

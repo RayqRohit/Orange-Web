@@ -1,5 +1,5 @@
 import React from "react";
-import { ZeroDriftMark } from "./Icons";
+import { IronwallMark } from "./Icons";
 
 const LEFT_PILLARS = [
   {
@@ -165,7 +165,7 @@ function IndustryCard({
   );
 }
 
-export default function AnchorAndIndustries() {
+export default function SentinelAndIndustries() {
   return (
     <>
       {/* Section 5: Introducing Anchor (exact Webflow .anchor_bg-gradient + experience-grid.png) */}
@@ -258,7 +258,7 @@ export default function AnchorAndIndustries() {
                 {/* Spec Header */}
                 <div className="px-5 py-4 border-b border-white/[0.08] flex items-center gap-2.5 bg-[#1a1a1a]">
                   <img
-                    src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                    src="/icon.png"
                     alt=""
                     aria-hidden="true"
                     className="w-6 h-6 object-contain shrink-0"
@@ -374,7 +374,7 @@ export default function AnchorAndIndustries() {
               className="md:rounded-tr-[6px] border-t-0 md:border-t"
             />
 
-            {/* Bottom-Left Subtle Grid Tile with White ZeroDrift Emblem */}
+            {/* Bottom-Left Subtle Grid Tile with White Ironwall Emblem */}
             <div className="hidden md:flex justify-end items-start">
               <div
                 className="relative w-[176px] h-[176px] border-l border-b border-white/[0.08] flex items-center justify-center bg-[#252525]"
@@ -385,7 +385,7 @@ export default function AnchorAndIndustries() {
                 }}
               >
                 <div className="w-[54px] h-[54px] rounded-[4px] bg-[#2c2c2c] border border-white/[0.1] flex items-center justify-center">
-                  <ZeroDriftMark className="w-6 h-6 text-white" />
+                  <IronwallMark className="w-6 h-6 text-white" />
                 </div>
               </div>
             </div>

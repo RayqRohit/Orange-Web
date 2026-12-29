@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import ComplianceContent from "@/components/ComplianceContent";
-import { FooterSection } from "@/components/DevXTrustFooter";
+import { FooterSection } from "@/components/IronwallFooter";
 
 export const metadata: Metadata = {
   title: "Red Teams | Teams",
@@ -12,19 +12,19 @@ export const metadata: Metadata = {
 
 const TODAY_STATS = [
   {
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c78a5c4c72358e56c49fd_white-02.svg",
+    icon: "/images/assets/white-02.svg",
     text: "184,920 PROMPTS SCANNED",
   },
   {
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c1ce7c60654d518ae3_command-03.svg",
+    icon: "/images/assets/command-03.svg",
     text: "612 SECRETS REDACTED",
   },
   {
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg",
+    icon: "/images/assets/escalated.svg",
     text: "19 QUARANTINED SESSIONS",
   },
   {
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c15999bd422691fea2_command-01.svg",
+    icon: "/images/assets/command-01.svg",
     text: "43 INJECTIONS BLOCKED",
   },
 ];
@@ -33,28 +33,28 @@ const RECENT_ENFORCEMENT = [
   {
     time: "02:41 PM",
     surface: "Support Agent",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c15999bd422691fea2_command-01.svg",
+    icon: "/images/assets/command-01.svg",
     verdict: "BLOCK",
     rule: "OWASP LLM01",
   },
   {
     time: "02:39 PM",
     surface: "Coding Copilot",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4060320e5984388e11e_clean.svg",
+    icon: "/images/assets/clean.svg",
     verdict: "ALLOW",
     rule: "Baseline Pack",
   },
   {
     time: "02:37 PM",
     surface: "RAG Pipeline",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c1ce7c60654d518ae3_command-03.svg",
+    icon: "/images/assets/command-03.svg",
     verdict: "REDACT",
     rule: "API Key Leak",
   },
   {
     time: "02:34 PM",
     surface: "Tool Agent",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg",
+    icon: "/images/assets/escalated.svg",
     verdict: "QUARANTINE",
     rule: "Shell Abuse",
   },
@@ -70,7 +70,7 @@ export default function CompliancePage() {
         <section className="relative w-full rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06]">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a79a0d8ef73f18d36a78086_zerodrift-hero.webp"
+              src="/images/hero-bg.webp"
               alt=""
               className="w-full h-full object-cover object-left-top opacity-100"
             />

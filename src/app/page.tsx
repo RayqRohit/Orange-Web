@@ -3,8 +3,8 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import InvestorsAndRuntime from "@/components/InvestorsAndRuntime";
 import PlatformTabs from "@/components/PlatformTabs";
-import AnchorAndIndustries from "@/components/AnchorAndIndustries";
-import DevXTrustFooter from "@/components/DevXTrustFooter";
+import SentinelAndIndustries from "@/components/SentinelAndIndustries";
+import IronwallFooter from "@/components/IronwallFooter";
 
 export const metadata: Metadata = {
   title: {
@@ -19,8 +19,8 @@ export default function HomePage() {
       <Hero />
       <InvestorsAndRuntime />
       <PlatformTabs />
-      <AnchorAndIndustries />
-      <DevXTrustFooter />
+      <SentinelAndIndustries />
+      <IronwallFooter />
     </main>
   );
 }

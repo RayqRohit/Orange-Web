@@ -214,27 +214,27 @@ const BY_ROLE = [
 const BY_SURFACE = [
   {
     label: "AI Agents",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc28c89451e429ffff_Bot.svg",
+    icon: "/images/assets/Bot.svg",
   },
   {
     label: "Copilots",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc81c60eedf19c0f26_email.svg",
+    icon: "/images/assets/email.svg",
   },
   {
     label: "Chat Apps",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc29b58e74fa66c3dd_Chat.svg",
+    icon: "/images/assets/Chat.svg",
   },
   {
     label: "RAG Pipelines",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc321baeb989e77af5_Web%20page%204.svg",
+    icon: "/images/assets/Web-page-4.svg",
   },
   {
     label: "Tool Calls",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efcce7c60654d4038c0_Document%203%20lines.svg",
+    icon: "/images/assets/Document-3-lines.svg",
   },
   {
     label: "Model APIs",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1b4efc6b8fa6046c3091f4_Code.svg",
+    icon: "/images/assets/Code.svg",
   },
 ];
 

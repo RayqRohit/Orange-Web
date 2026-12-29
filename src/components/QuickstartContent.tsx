@@ -67,7 +67,7 @@ const VERDICT_TYPES = [
     badge: "text-emerald-400 bg-emerald-500/10 border-emerald-500/25",
     snippet: 'if (action === "allow") return forward(prompt);',
     desc: "Clean request with zero injections, jailbreaks, or secret leaks detected.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4060320e5984388e11e_clean.svg",
+    icon: "/images/assets/clean.svg",
   },
   {
     verdict: "redact",
@@ -78,7 +78,7 @@ const VERDICT_TYPES = [
     badge: "text-[#f3b23a] bg-[#f3b23a]/10 border-[#f3b23a]/25",
     snippet: 'if (action === "redact") return forward(res.sanitized_text);',
     desc: "PII, API keys, or secrets detected - masked version returned ready to use.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c1ce7c60654d518ae3_command-03.svg",
+    icon: "/images/assets/command-03.svg",
   },
   {
     verdict: "block",
@@ -89,7 +89,7 @@ const VERDICT_TYPES = [
     badge: "text-red-400 bg-red-500/10 border-red-500/25",
     snippet: 'if (action === "block") return deny(res.trace_id);',
     desc: "Critical threat - halt the prompt or tool call before reaching your model.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c15999bd422691fea2_command-01.svg",
+    icon: "/images/assets/command-01.svg",
   },
   {
     verdict: "quarantine",
@@ -100,7 +100,7 @@ const VERDICT_TYPES = [
     badge: "text-amber-300 bg-amber-400/10 border-amber-400/25",
     snippet: 'if (action === "quarantine") return alertSOC(res);',
     desc: "Suspicious multi-turn or indirect injection isolated for security review.",
-    icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg",
+    icon: "/images/assets/escalated.svg",
   },
 ];
 

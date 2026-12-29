@@ -372,7 +372,7 @@
       {
         "tag": "codeblock",
         "label": "Code",
-        "text": "POST https://api.ironwall.ai/api/v3/content/validate \\\nx-api-key: \"YOUR KEY\"\n{\n\"email_text\": \"Guaranteed 15% returns, no risk. Act now!\",\n\"mode\"\"sync\",\n\"model_engine\"\"anchor_3_0\"\n}"
+        "text": "POST https://api.ironwall.ai/api/v3/content/validate \\\nx-api-key: \"YOUR KEY\"\n{\n\"email_text\": \"Guaranteed 15% returns, no risk. Act now!\",\n\"mode\"\"sync\",\n\"model_engine\"\"sentinel_v3\"\n}"
       },
       {
         "tag": "p",
@@ -561,7 +561,7 @@
     "blocks": [
       {
         "tag": "p",
-        "lead": "By Kumesh Aroomoogan",
+        "lead": "By Arjun Malhotra",
         "text": "· November 17, 2026"
       },
       {
@@ -694,7 +694,7 @@
     "blocks": [
       {
         "tag": "p",
-        "lead": "By Kumesh Aroomoogan",
+        "lead": "By Arjun Malhotra",
         "text": "·  December 1, 2026"
       },
       {
@@ -1208,7 +1208,7 @@
     "blocks": [
       {
         "tag": "p",
-        "lead": "By Kumesh Aroomoogan",
+        "lead": "By Arjun Malhotra",
         "text": "·  November 19, 2026"
       },
       {
@@ -1394,7 +1394,7 @@
       },
       {
         "tag": "p",
-        "text": "Our engineering leadership came in with a head start. Ashok Loganathan, our Head of Engineering, was previously Global Head of Engineering at Goldman Sachs and helped build core Microsoft systems including Bing Search. Anand Loganathan, our Head of Platform Engineering, led Chrome OS Enterprise at Google and spent 18 years building large-scale infrastructure across Google and Microsoft. Between them, and Christy Warren, our Head of Operations, running the program day to day, we had a team that had already built regulated infrastructure before, just not yet for ourselves."
+        "text": "Our engineering leadership came in with a head start. Vikram Nair, our Head of Engineering, was previously Global Head of Engineering at Goldman Sachs and helped build core Microsoft systems including Bing Search. Siddharth Rao, our Head of Platform Engineering, led Chrome OS Enterprise at Google and spent 18 years building large-scale infrastructure across Google and Microsoft. Between them, and Elena Vance, our Head of Operations, running the program day to day, we had a team that had already built regulated infrastructure before, just not yet for ourselves."
       },
       {
         "tag": "p",
@@ -1419,7 +1419,7 @@
     "blocks": [
       {
         "tag": "p",
-        "lead": "By Corey Hobbs, Founding Principal PM",
+        "lead": "By Daniel Carter, Founding Principal PM",
         "text": ""
       },
       {

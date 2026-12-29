@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
-  ZeroDriftLogo,
+  IronwallLogo,
   TechCrunchIcon,
   NavPrefixArrow,
   NavChevron,
@@ -269,7 +269,7 @@ export default function Navbar() {
             className="h-[58px] px-6 py-1 rounded-[8px] bg-black flex items-center justify-center hover:bg-[#0c0c0c] transition-colors"
             aria-label="Ironwall AI Homepage"
           >
-            <ZeroDriftLogo />
+            <IronwallLogo />
           </Link>
 
           {/* Right Desktop Nav Container */}

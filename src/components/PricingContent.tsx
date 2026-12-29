@@ -69,20 +69,20 @@ const PLANS = [
 ];
 
 const SURFACES = [
-  { name: "Claude", icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6af0ff670297ed6103a8e0a6_zd-surface-claude.png" },
-  { name: "Claude Code", icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6af0ff68e0afb851eccc5cfa_zd-surface-claude-code.png" },
-  { name: "Codex", icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6af0ff6983c68ab4f0779b31_zd-surface-codex.png" },
-  { name: "ChatGPT", icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6af0ff690297ed6103a8e0fa_zd-surface-chatgpt.png" },
-  { name: "Copilot", icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6af0ff69eb2678b37622761f_zd-surface-copilot.png" },
-  { name: "Gemini", icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6af0ff6ad509977f05114a1e_zd-surface-gemini.png" },
-  { name: "Gmail", icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6af0ff6bd509977f05114a80_zd-surface-gmail.png" },
-  { name: "Outlook", icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6af0ff6bd509977f05114ab0_zd-surface-outlook.png" },
-  { name: "Slack", icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6af0ff6c9fa8955d9cf85f6e_zd-surface-slack.png" },
-  { name: "Teams", icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6af0ff6cb3ce0ff7f426df71_zd-surface-teams.png" },
-  { name: "Workspace", icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6af0ff6c84e7ff9e17ab1535_zd-surface-workspace.png" },
-  { name: "Microsoft 365", icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6af0ff6cd8298818a1c714dd_zd-surface-microsoft-365.png" },
-  { name: "API", icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6af0ff6c0297ed6103a8e32f_zd-surface-api.png" },
-  { name: "SDKs", icon: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6af0ff6c0297ed6103a8e342_zd-surface-sdks.png" },
+  { name: "Claude", icon: "/images/assets/surface-claude.png" },
+  { name: "Claude Code", icon: "/images/assets/surface-claude-code.png" },
+  { name: "Codex", icon: "/images/assets/surface-codex.png" },
+  { name: "ChatGPT", icon: "/images/assets/surface-chatgpt.png" },
+  { name: "Copilot", icon: "/images/assets/surface-copilot.png" },
+  { name: "Gemini", icon: "/images/assets/surface-gemini.png" },
+  { name: "Gmail", icon: "/images/assets/surface-gmail.png" },
+  { name: "Outlook", icon: "/images/assets/surface-outlook.png" },
+  { name: "Slack", icon: "/images/assets/surface-slack.png" },
+  { name: "Teams", icon: "/images/assets/surface-teams.png" },
+  { name: "Workspace", icon: "/images/assets/surface-workspace.png" },
+  { name: "Microsoft 365", icon: "/images/assets/surface-microsoft-365.png" },
+  { name: "API", icon: "/images/assets/surface-api.png" },
+  { name: "SDKs", icon: "/images/assets/surface-sdks.png" },
 ];
 
 const RULEPACKS = [

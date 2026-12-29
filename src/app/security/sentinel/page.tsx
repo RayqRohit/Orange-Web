@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
-import AnchorContent from "@/components/AnchorContent";
-import { FooterSection } from "@/components/DevXTrustFooter";
-import { ZeroDriftLogo } from "@/components/Icons";
+import SentinelContent from "@/components/SentinelContent";
+import { FooterSection } from "@/components/IronwallFooter";
+import { IronwallLogo } from "@/components/Icons";
 
 export const metadata: Metadata = {
   title: "Sentinel AI | Security",
@@ -59,7 +59,7 @@ export default function AnchorPage() {
             className="pointer-events-none absolute inset-0 z-0"
           >
             <img
-              src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a79a0d8ef73f18d36a78086_zerodrift-hero.webp"
+              src="/images/hero-bg.webp"
               alt=""
               className="w-full h-full object-cover object-left-top opacity-100"
             />
@@ -117,7 +117,7 @@ export default function AnchorPage() {
                   {/* Logo | At a glance header row */}
                   <div className="grid grid-cols-1 sm:grid-cols-[150px_1fr] border-b border-[#343434] bg-[#212121]">
                     <div className="px-5 py-3.5 sm:border-r border-[#343434] flex items-center">
-                      <ZeroDriftLogo className="!h-[14px] w-auto opacity-85" />
+                      <IronwallLogo className="!h-[14px] w-auto opacity-85" />
                     </div>
                     <div className="px-5 py-3.5 flex items-center">
                       <h2 className="font-heading text-[21px] leading-none text-white/75 font-normal">
@@ -219,19 +219,19 @@ export default function AnchorPage() {
                   {[
                     {
                       alt: "Pass",
-                      src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4060320e5984388e11e_clean.svg",
+                      src: "/images/assets/clean.svg",
                     },
                     {
                       alt: "Rewrite",
-                      src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c1ce7c60654d518ae3_command-03.svg",
+                      src: "/images/assets/command-03.svg",
                     },
                     {
                       alt: "Block",
-                      src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1bf4c15999bd422691fea2_command-01.svg",
+                      src: "/images/assets/command-01.svg",
                     },
                     {
                       alt: "Escalate",
-                      src: "https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c4e6528c89451e44990f8_escalated.svg",
+                      src: "/images/assets/escalated.svg",
                     },
                   ].map((v) => (
                     <span
@@ -253,7 +253,7 @@ export default function AnchorPage() {
       </div>
 
       {/* ===== UNIFIED STICKY TOC + CONTENT (//01 - //06) ===== */}
-      <AnchorContent />
+      <SentinelContent />
 
       {/* ===== FINAL CTA (Live Orange Gradient Video + Double-Line Architectural Grid) ===== */}
       <section className="relative w-full bg-[#222222] px-2 pt-4 pb-8">

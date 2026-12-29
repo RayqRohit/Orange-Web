@@ -4,7 +4,7 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 
 const TOC_ITEMS = [
-  { id: "zerodrift-terms", code: "//01", label: "Ironwall Terms" },
+  { id: "ironwall-terms", code: "//01", label: "Ironwall Terms" },
   { id: "regulation-terms", code: "//02", label: "Threat Terms" },
   { id: "ai-terms", code: "//03", label: "AI Security" },
   { id: "explore-more", code: "//04", label: "Deep Dives" },
@@ -16,7 +16,7 @@ type Term = {
   href?: string;
 };
 
-const ZERODRIFT_TERMS: Term[] = [
+const IRONWALL_TERMS: Term[] = [
   {
     term: "Sentinel 3.0",
     def: "Ironwall AI's purpose-built security model family for prompt-injection and leak detection.",
@@ -165,7 +165,7 @@ function TermCard({ item }: { item: Term }) {
       <div className="grid grid-cols-[auto_1fr] items-stretch">
         <div className="px-5 py-3.5 flex items-center gap-2.5 border-r border-[#2e2e2e]">
           <img
-            src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+            src="/icon.png"
             alt=""
             className="w-[14px] h-[14px] object-contain shrink-0"
           />
@@ -285,7 +285,7 @@ export default function GlossaryContent() {
                 <div className="grid grid-cols-[auto_1fr] items-stretch">
                   <div className="px-6 py-4 flex items-center gap-3 border-r border-[#2e2e2e]">
                     <img
-                      src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a183d2c4c5deaf6efae0441_Lockup.svg"
+                      src="/icon.png"
                       alt=""
                       className="w-[18px] h-[18px] object-contain shrink-0"
                     />
@@ -380,7 +380,7 @@ export default function GlossaryContent() {
 
           <div className="min-w-0 w-full space-y-24">
             {/* //01 Ironwall Terms */}
-            <div id="zerodrift-terms" className="scroll-mt-28">
+            <div id="ironwall-terms" className="scroll-mt-28">
               <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
                 Ironwall AI Terms
               </div>
@@ -388,7 +388,7 @@ export default function GlossaryContent() {
                 The platform, one term at a time.
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                {ZERODRIFT_TERMS.map((item) => (
+                {IRONWALL_TERMS.map((item) => (
                   <TermCard key={item.term} item={item} />
                 ))}
               </div>

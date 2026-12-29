@@ -3,7 +3,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import CommandContent from "@/components/CommandContent";
-import { FooterSection } from "@/components/DevXTrustFooter";
+import { FooterSection } from "@/components/IronwallFooter";
 
 export const metadata: Metadata = {
   title: "Dashboard | Product",
@@ -46,7 +46,7 @@ export default function CommandPage() {
                       </div>
                       <div className="px-4 py-5 flex items-start gap-2.5">
                         <img
-                          src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1dd45a0181933572617227_small-arrow-ylw.svg"
+                          src="/images/assets/small-arrow-ylw.svg"
                           alt=""
                           aria-hidden="true"
                           className="w-3 h-3 object-contain shrink-0 mt-[7px]"
@@ -70,7 +70,7 @@ export default function CommandPage() {
 
                 {/* Col 3 (Spans both rows): Right Stacked Panels + 9 Amber Down Arrows */}
                 <div className="lg:row-span-2 p-6 flex flex-col justify-between border-t lg:border-t-0 border-white/[0.07]">
-                  {/* Top Panel: //A ZeroDrift Enforcement API | //B ZeroDrift Guard */}
+                  {/* Top Panel: //A Ironwall Enforcement API | //B Ironwall Guard */}
                   <div className="p-[6px] rounded-[10px] border border-white/[0.06] bg-[#222222]/50">
                     <div className="rounded-[6px] border border-[#343434] bg-[#1f1f1f] overflow-hidden">
                       <div className="px-4 py-2.5 border-b border-[#343434] bg-[#222222]">
@@ -107,7 +107,7 @@ export default function CommandPage() {
                     {Array.from({ length: 9 }).map((_, idx) => (
                       <img
                         key={idx}
-                        src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1c92ef8def5a8ce090cc44_e2557beae0767ef66ae8d5f20e63cc59_arrow-down.svg"
+                        src="/images/assets/arrow-down.svg"
                         alt=""
                         className="w-3.5 h-3.5 object-contain opacity-65"
                       />
@@ -179,7 +179,7 @@ export default function CommandPage() {
                       </div>
                       <div className="px-4 py-5 flex items-start gap-2.5">
                         <img
-                          src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a1dd460f187201ec6e53cea_Checkmark.svg"
+                          src="/images/assets/Checkmark.svg"
                           alt=""
                           aria-hidden="true"
                           className="w-3.5 h-3.5 object-contain shrink-0 mt-[6px]"

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SignInCard from "@/components/SignInCard";
-import { ZeroDriftLogo } from "@/components/Icons";
+import { IronwallLogo } from "@/components/Icons";
 
 export const metadata: Metadata = {
   title: "Log In",
@@ -22,7 +22,7 @@ export default function SignInPage() {
         {/* Background amber image */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
           <img
-            src="https://cdn.prod.website-files.com/6a16d2a26330dc8d02325ee0/6a79a0d8ef73f18d36a78086_zerodrift-hero.webp"
+            src="/images/hero-bg.webp"
             alt=""
             className="w-full h-full object-cover object-left-center opacity-100"
           />
@@ -42,7 +42,7 @@ export default function SignInPage() {
             className="h-[52px] px-5 rounded-[8px] bg-black flex items-center justify-center hover:bg-[#0c0c0c] transition-colors"
             aria-label="Ironwall AI Homepage"
           >
-            <ZeroDriftLogo />
+            <IronwallLogo />
           </Link>
           <Link
             href="/"
