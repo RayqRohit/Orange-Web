@@ -24,58 +24,58 @@ const PEDIGREE_LOGOS = [
 
 const TEAM_MEMBERS = [
   {
-    name: "Kumesh Aroomoogan",
+    name: "Arjun Malhotra",
     role: "Founder & CEO",
-    bio: "Serial AI Founder // Built and Exited Accern // $70M+ Raised // 13+ Years in Enterprise AI",
-    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a240c0e2bde23886a46df76_team-06.jpg",
+    bio: "Previously Built & Exited CloudShield Security // 12+ Years in AppSec & AI Infrastructure",
+    photo: "/images/team/arjun-malhotra.webp",
   },
   {
-    name: "Ashok Loganathan",
-    role: "Founding Head of Engineering",
-    bio: "Ex-Microsoft and Goldman Sachs // Built Core Microsoft Bing Systems // 20+ Years in AI and Engineering",
-    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a240c169401d162eb425b95_team-05.jpg",
+    name: "Vikram Nair",
+    role: "Co-Founder & Head of Engineering",
+    bio: "Ex-Cloudflare & CrowdStrike // Led Low-Latency Proxy Systems // 18+ Years in Distributed Systems",
+    photo: "/images/team/vikram-nair.webp",
   },
   {
-    name: "Anand Loganathan",
-    role: "Founding Head of Platforms",
-    bio: "Ex-Google and Microsoft // Led Google Chrome OS Enterprise // 18+ Years Building Enterprise Platforms",
-    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a240c1d45841096e85c0792_team-04.jpg",
+    name: "Siddharth Rao",
+    role: "Head of Platform & Infrastructure",
+    bio: "Ex-Google Cloud & Datadog // Built Multi-Region VPC Gateways // 15+ Years in Cloud Security",
+    photo: "/images/team/siddharth-rao.webp",
   },
   {
-    name: "Christy Warren",
-    role: "Founding Head of Operations",
-    bio: "Ex-McKesson and Northrop Grumman // 14+ Years in Executive Operations",
-    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a240c2b9238ab0bbd525da0_team-01.jpg",
+    name: "Hannah Mercer",
+    role: "Head of Security Operations",
+    bio: "Ex-Palo Alto Networks & Okta // 13+ Years in Enterprise Trust & Security Compliance",
+    photo: "/images/team/hannah-mercer.webp",
   },
   {
-    name: "Corey Hobbs",
-    role: "Founding Principal Product Manager",
-    bio: "Ex-GitHub, Adobe, Zoom, and Astronomer // Built GitHub Marketplace // 10+ Years in Developer Platforms",
-    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a776e6ecdda46ac3d2cab12_team-07.jpg",
+    name: "Daniel Brooks",
+    role: "Principal Product Manager",
+    bio: "Ex-Snyk & GitHub // Built Developer Security Tooling // 10+ Years in AppSec & DevTools",
+    photo: "/images/team/daniel-brooks.webp",
   },
   {
-    name: "Halley Young, PhD",
-    role: "Founding Applied AI Scientist",
-    bio: "Ex-Google DeepMind and Microsoft AI // Penn PhD // Research in Controllable Generative AI",
-    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a776ed23fc87e8931d975ab_team-08.jpg",
+    name: "Dr. Maya Lin",
+    role: "Lead AI Security Researcher",
+    bio: "Ex-Anthropic & DeepMind // Stanford PhD // Adversarial ML & Prompt-Injection Defense",
+    photo: "/images/team/maya-lin.webp",
   },
   {
-    name: "Pavel Gasanov",
-    role: "Senior Software Engineer",
-    bio: "14+ Years Building Enterprise Software // Built Fortune 500 and Million-User Systems",
-    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a240c2754dbb1a98a91b5ac_team-02.jpg",
+    name: "Nikita Volkov",
+    role: "Staff Systems Engineer",
+    bio: "Ex-Stripe & Envoy // 14+ Years Building Sub-15ms Edge Proxies & Rust Gateways",
+    photo: "/images/team/nikita-volkov.webp",
   },
   {
-    name: "Tony Lu",
-    role: "Senior GTM Engineer",
-    bio: "Ex-C3 AI, Fractal, and Mu Sigma // 17+ Years in Enterprise Technology and AI",
-    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a240cc16c87c45a3a904278_team-03.jpg",
+    name: "Kevin Zhang",
+    role: "Head of Red-Team Research",
+    bio: "Ex-Wiz & Mandiant // 11+ Years in Offensive Security & LLM Jailbreak Research",
+    photo: "/images/team/kevin-zhang.webp",
   },
   {
-    name: "John Jung",
-    role: "Senior Software Engineer",
-    bio: "Ex-Adobe and Walmart Tech // 10+ Years Building Enterprise Software",
-    photo: "https://cdn.prod.website-files.com/6a1d868859200783f8e2fb41/6a8b8de91621e066e9c4e39e_johncodex.png",
+    name: "Marcus Chen",
+    role: "Senior SDK & Integrations Engineer",
+    bio: "Ex-Vercel & OpenAI // 9+ Years Building TypeScript, Python & Agent Framework SDKs",
+    photo: "/images/team/marcus-chen.webp",
   },
 ];
 
@@ -333,7 +333,7 @@ export default function CompanyContent() {
                     <div className="px-4 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
                       Ironwall AI Team
                     </div>
-                    <div className="aspect-[4/3.6] w-full bg-[#151515] overflow-hidden border-b border-[#2e2e2e]">
+                    <div className="aspect-square w-full bg-[#151515] overflow-hidden border-b border-[#2e2e2e]">
                       <img
                         src={member.photo}
                         alt={member.name}
