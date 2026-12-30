@@ -281,7 +281,7 @@ export default function CompanyContent() {
 
             {/* Team pedigree logo grid (4 per row on dark grid with corner dots) */}
             <div
-              className="relative border border-white/[0.08] bg-[#181818] p-8 md:p-10"
+              className="relative border border-white/[0.08] bg-[#181818] px-3.5 py-7 sm:p-8 md:p-10"
               style={{
                 backgroundImage:
                   "linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px)",
@@ -293,16 +293,16 @@ export default function CompanyContent() {
               <span aria-hidden="true" className="hidden lg:block absolute -left-[3px] -bottom-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
               <span aria-hidden="true" className="hidden lg:block absolute -right-[3px] -bottom-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
 
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-5">
                 {PEDIGREE_LOGOS.map((src) => (
                   <div
                     key={src}
-                    className="h-[78px] rounded-[6px] border border-white/[0.07] bg-[#1f1f1f]/95 hover:border-white/[0.14] transition-colors flex items-center justify-center px-6"
+                    className="h-[68px] sm:h-[78px] rounded-[6px] border border-white/[0.07] bg-[#1f1f1f]/95 hover:border-white/[0.14] transition-colors flex items-center justify-center px-3.5 sm:px-6"
                   >
                     <img
                       src={src}
                       alt=""
-                      className="max-h-[28px] max-w-[126px] object-contain opacity-65 hover:opacity-95 transition-opacity brightness-0 invert"
+                      className="max-h-[26px] sm:max-h-[28px] max-w-[105px] sm:max-w-[126px] object-contain opacity-65 hover:opacity-95 transition-opacity brightness-0 invert"
                     />
                   </div>
                 ))}
@@ -400,7 +400,7 @@ export default function CompanyContent() {
             </h2>
 
             <div
-              className="relative border border-white/[0.08] bg-[#181818] p-8 md:p-10"
+              className="relative border border-white/[0.08] bg-[#181818] px-3.5 py-7 sm:p-8 md:p-10"
               style={{
                 backgroundImage:
                   "linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px)",
@@ -412,11 +412,11 @@ export default function CompanyContent() {
               <span aria-hidden="true" className="hidden lg:block absolute -left-[3px] -bottom-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
               <span aria-hidden="true" className="hidden lg:block absolute -right-[3px] -bottom-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
 
-              <div className="grid grid-cols-2 md:grid-cols-3 gap-5">
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-5">
                 {INVESTOR_LOGOS.map((src) => (
                   <div
                     key={src}
-                    className="h-[78px] rounded-[6px] border border-white/[0.07] bg-[#1f1f1f]/95 hover:border-white/[0.14] transition-colors flex items-center justify-center px-6"
+                    className="h-[68px] sm:h-[78px] rounded-[6px] border border-white/[0.07] bg-[#1f1f1f]/95 hover:border-white/[0.14] transition-colors flex items-center justify-center px-3.5 sm:px-6"
                   >
                     <img
                       src={src}

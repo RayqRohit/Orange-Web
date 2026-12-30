@@ -182,19 +182,25 @@ function TermCard({ item }: { item: Term }) {
       {/* Bottom row: description | optional orange square arrow button */}
       <div
         className={`grid items-stretch flex-1 ${
-          item.href ? "grid-cols-[1fr_76px]" : "grid-cols-1"
+          item.href ? "grid-cols-1 md:grid-cols-[1fr_76px]" : "grid-cols-1"
         }`}
       >
         <div
-          className={`px-6 py-6 flex items-center ${
-            item.href ? "border-r border-[#2e2e2e]" : ""
+          className={`px-5 sm:px-6 py-5 sm:py-6 flex items-center ${
+            item.href ? "md:border-r border-[#2e2e2e]" : ""
           }`}
         >
-          <p className="text-[16px] leading-[1.55] text-white/65">{item.def}</p>
+          <p className="text-[15.5px] sm:text-[16px] leading-[1.55] text-white/65">{item.def}</p>
         </div>
         {item.href && (
-          <div className="flex items-center justify-center p-4 bg-[#1a1a1a]/50 border-l border-[#2e2e2e] ml-[6px]">
-            <span className="w-[40px] h-[40px] rounded-[6px] bg-[#ff7114] group-hover:bg-[#ff8330] transition-colors flex items-center justify-center">
+          <div className="flex items-center justify-start md:justify-center px-5 py-4 md:p-4 bg-[#1a1a1a]/50 border-t md:border-t-0 md:border-l border-[#2e2e2e] md:ml-[6px]">
+            <span className="md:hidden inline-flex items-center gap-2.5 h-[40px] px-4 rounded-[5px] bg-[#ff7114] text-black text-[13.5px] font-medium">
+              <span>Learn more</span>
+              <span className="w-[18px] h-[18px] rounded-full bg-black text-white flex items-center justify-center text-[10px] leading-none">
+                →
+              </span>
+            </span>
+            <span className="hidden md:flex w-[40px] h-[40px] rounded-[6px] bg-[#ff7114] group-hover:bg-[#ff8330] transition-colors items-center justify-center">
               <span className="w-[18px] h-[18px] rounded-full bg-black text-white flex items-center justify-center text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
                 →
               </span>
@@ -276,20 +282,20 @@ export default function GlossaryContent() {
         <div className="grid grid-cols-1 lg:grid-cols-[230px_1fr] gap-12 lg:gap-14 items-start">
           <div className="hidden lg:block" />
           <div className="space-y-6">
-            <div className="relative p-6 md:p-7 rounded-[16px] bg-[#191919]/95 border border-white/[0.06]">
+            <div className="relative p-3 sm:p-6 md:p-7 rounded-[16px] bg-[#191919]/95 border border-white/[0.06]">
               <Link
                 href="/glossary/what-is-an-ai-firewall-runtime"
                 className="relative z-10 group w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col"
               >
                 {/* Top row: icon+title | empty #242424 cell */}
                 <div className="grid grid-cols-[auto_1fr] items-stretch">
-                  <div className="px-6 py-4 flex items-center gap-3 border-r border-[#2e2e2e]">
+                  <div className="px-4 sm:px-6 py-4 flex items-center gap-2.5 sm:gap-3 border-r border-[#2e2e2e]">
                     <img
                       src="/images/ironwall-mark.png"
                       alt=""
-                      className="w-[18px] h-[18px] object-contain shrink-0"
+                      className="w-[16px] h-[16px] sm:w-[18px] sm:h-[18px] object-contain shrink-0"
                     />
-                    <h2 className="font-heading text-[26px] sm:text-[29px] leading-tight text-white/95 font-normal">
+                    <h2 className="font-heading text-[21px] sm:text-[29px] leading-tight text-white/95 font-normal">
                       What is an AI Firewall Runtime?
                     </h2>
                   </div>
@@ -300,17 +306,23 @@ export default function GlossaryContent() {
                 <div className="h-[6px] w-full border-y border-[#2e2e2e] bg-[#161616]/60" />
 
                 {/* Bottom row: description | orange square arrow button */}
-                <div className="grid grid-cols-[1fr_86px] items-stretch">
-                  <div className="px-6 py-6 flex items-center border-r border-[#2e2e2e]">
-                    <p className="text-[17px] leading-[1.6] text-white/65 max-w-[780px]">
+                <div className="grid grid-cols-1 md:grid-cols-[1fr_86px] items-stretch">
+                  <div className="px-5 sm:px-6 py-5 sm:py-6 flex items-center md:border-r border-[#2e2e2e]">
+                    <p className="text-[15.5px] sm:text-[17px] leading-[1.6] text-white/65 max-w-[780px]">
                       An AI firewall runtime sits directly in the path of your
                       LLMs and agents, inspecting every prompt, document, and
                       tool call to Allow, Redact, Block, or Quarantine threats
                       in milliseconds before they execute.
                     </p>
                   </div>
-                  <div className="flex items-center justify-center p-4 bg-[#1a1a1a]/50 border-l border-[#2e2e2e] ml-[6px]">
-                    <span className="w-[36px] h-[36px] rounded-[6px] bg-[#ff7114] group-hover:bg-[#ff8330] transition-colors flex items-center justify-center">
+                  <div className="flex items-center justify-start md:justify-center px-5 py-4 md:p-4 bg-[#1a1a1a]/50 border-t md:border-t-0 md:border-l border-[#2e2e2e] md:ml-[6px]">
+                    <span className="md:hidden inline-flex items-center gap-2.5 h-[40px] px-4 rounded-[5px] bg-[#ff7114] text-black text-[13.5px] font-medium">
+                      <span>Learn more</span>
+                      <span className="w-[18px] h-[18px] rounded-full bg-black text-white flex items-center justify-center text-[10px] leading-none">
+                        →
+                      </span>
+                    </span>
+                    <span className="hidden md:flex w-[36px] h-[36px] rounded-[6px] bg-[#ff7114] group-hover:bg-[#ff8330] transition-colors items-center justify-center">
                       <span className="w-[18px] h-[18px] rounded-full bg-black text-white flex items-center justify-center text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
                         →
                       </span>
@@ -439,17 +451,23 @@ export default function GlossaryContent() {
                     href={item.href}
                     className="group p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex"
                   >
-                    <div className="w-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] group-hover:border-[#f3b23a]/40 transition-colors overflow-hidden grid grid-cols-[1fr_76px] items-stretch">
-                      <div className="px-6 py-5 flex flex-row items-baseline gap-2.5 border-r border-[#2e2e2e]">
+                    <div className="w-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] group-hover:border-[#f3b23a]/40 transition-colors overflow-hidden grid grid-cols-1 md:grid-cols-[1fr_76px] items-stretch">
+                      <div className="px-5 sm:px-6 py-5 flex flex-row items-baseline gap-2.5 md:border-r border-[#2e2e2e]">
                         <span className="font-label text-[10.5px] text-[#f3b23a] shrink-0">
                           {item.code}
                         </span>
-                        <span className="font-heading text-[22px] text-white font-normal leading-snug">
+                        <span className="font-heading text-[21px] sm:text-[22px] text-white font-normal leading-snug">
                           {item.title}
                         </span>
                       </div>
-                      <div className="flex items-center justify-center p-4 bg-[#1a1a1a]/50 border-l border-[#2e2e2e] ml-[6px]">
-                        <span className="w-[34px] h-[34px] rounded-[6px] bg-[#ff7114] group-hover:bg-[#ff8330] transition-colors flex items-center justify-center shrink-0">
+                      <div className="flex items-center justify-start md:justify-center px-5 py-3.5 md:p-4 bg-[#1a1a1a]/50 border-t md:border-t-0 md:border-l border-[#2e2e2e] md:ml-[6px]">
+                        <span className="md:hidden inline-flex items-center gap-2.5 h-[38px] px-4 rounded-[5px] bg-[#ff7114] text-black text-[13px] font-medium">
+                          <span>Learn more</span>
+                          <span className="w-[18px] h-[18px] rounded-full bg-black text-white flex items-center justify-center text-[10px] leading-none">
+                            →
+                          </span>
+                        </span>
+                        <span className="hidden md:flex w-[34px] h-[34px] rounded-[6px] bg-[#ff7114] group-hover:bg-[#ff8330] transition-colors items-center justify-center shrink-0">
                           <span className="w-[18px] h-[18px] rounded-full bg-black text-white flex items-center justify-center text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
                             →
                           </span>

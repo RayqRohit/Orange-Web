@@ -45,7 +45,7 @@ export default function CompanyPage() {
             <div className="hidden lg:block lg:col-span-5 h-[16px] border-b border-white/[0.08]" />
 
             {/* Row 3 Left (spanning Title + Description rows): Company Info Card (NO video) */}
-            <div className="lg:row-span-3 p-4 lg:p-5 flex items-stretch pt-28 lg:pt-5">
+            <div className="order-3 lg:order-none lg:row-span-3 px-4 py-2 lg:p-5 flex items-stretch">
               <div className="w-full rounded-[10px] border border-white/[0.12] bg-[#161616]/85 backdrop-blur-md p-6 flex flex-col justify-between gap-6">
                 <div>
                   <div className="font-label text-[10px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
@@ -89,11 +89,11 @@ export default function CompanyPage() {
             <div className="hidden lg:block lg:row-span-3 border-x border-white/[0.08]" />
 
             {/* Row 3 Right: Eyebrow + H1 Title */}
-            <div className="lg:col-span-3 px-6 md:px-10 py-10 lg:py-14 flex flex-col justify-center border-b border-white/[0.08]">
+            <div className="order-1 lg:order-none lg:col-span-3 px-5 sm:px-6 md:px-10 pt-28 pb-6 lg:py-14 flex flex-col justify-center border-b border-white/[0.08]">
               <div className="font-label text-[11px] font-medium uppercase tracking-[0.08em] text-[#ff7114] mb-3">
                 About
               </div>
-              <h1 className="font-heading text-[46px] sm:text-[60px] md:text-[72px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[820px]">
+              <h1 className="font-heading text-[38px] sm:text-[60px] md:text-[72px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[820px]">
                 We are building the
                 <br />
                 Firewall for Modern AI.
@@ -104,7 +104,7 @@ export default function CompanyPage() {
             <div className="hidden lg:block lg:col-span-3 h-[16px] border-b border-white/[0.08]" />
 
             {/* Row 5 Middle: Description */}
-            <div className="px-6 md:px-10 py-8 lg:py-10 flex items-center">
+            <div className="order-2 lg:order-none px-5 sm:px-6 md:px-10 py-5 lg:py-10 flex items-center">
               <p className="text-[16px] leading-[1.6] text-white/70 max-w-[540px]">
                 AI models and agents now touch sensitive data, internal tools,
                 and live customers. Ironwall AI inspects every prompt, document,
@@ -116,10 +116,10 @@ export default function CompanyPage() {
             <div className="hidden lg:block border-x border-white/[0.08]" />
 
             {/* Row 5 Right: CTA Buttons */}
-            <div className="px-6 pb-10 lg:px-6 lg:py-10 flex flex-col items-start lg:items-center justify-center gap-3">
+            <div className="order-4 lg:order-none px-5 sm:px-6 pt-3 pb-8 lg:px-6 lg:py-10 flex flex-col items-start lg:items-center justify-center gap-3">
               <Link
                 href="/get-access"
-                className="group w-full max-w-[200px] inline-flex items-center justify-center gap-3 h-[50px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14.5px] font-medium whitespace-nowrap transition-colors"
+                className="group w-full lg:max-w-[200px] inline-flex items-center justify-center gap-3 h-[50px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14.5px] font-medium whitespace-nowrap transition-colors"
               >
                 <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-[#ff7114] text-[11px] transition-transform duration-200 group-hover:translate-x-0.5">
@@ -128,7 +128,7 @@ export default function CompanyPage() {
               </Link>
               <a
                 href="#open-roles"
-                className="w-full max-w-[200px] inline-flex items-center justify-center h-[44px] px-6 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium whitespace-nowrap transition-colors"
+                className="w-full lg:max-w-[200px] inline-flex items-center justify-center h-[44px] px-6 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium whitespace-nowrap transition-colors"
               >
                 See Open Roles
               </a>

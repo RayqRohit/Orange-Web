@@ -96,12 +96,12 @@ export default function ContactPage() {
 
         {/* Straddling 3-Card Contact Windows (Exact folder reference) */}
         <div className="relative z-20 w-full pt-4 lg:pt-0 lg:-mt-[166px] pl-1 sm:pl-4 lg:pl-[19%] pr-1 sm:pr-4 lg:pr-8">
-          <div className="relative rounded-t-[16px] bg-gradient-to-b from-[#1a1a1a] via-[#1c1c1c] to-[#222222] p-6 sm:p-8 pb-10">
+          <div className="relative rounded-t-[16px] bg-gradient-to-b from-[#1a1a1a] via-[#1c1c1c] to-[#222222] p-2.5 sm:p-8 pb-8 sm:pb-10">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
               {CONTACT_CHANNELS.map((channel) => (
                 <div
                   key={channel.title}
-                  className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex"
+                  className="p-[4px] sm:p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex"
                 >
                   <div className="w-full rounded-[6px] border border-[#343434] bg-[#222222] overflow-hidden flex flex-col">
                     {/* Row 1: macOS 3-dot bar */}

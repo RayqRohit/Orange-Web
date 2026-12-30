@@ -284,19 +284,18 @@ export default function ResourcesContent() {
               </h2>
             </div>
 
-            <div className="flex flex-wrap items-center gap-3">
-              <div className="inline-flex rounded-[7px] border border-[#343434] bg-[#181818] p-1">
+            <div className="w-full md:w-auto flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-3">
+              <div className="w-full sm:w-auto grid grid-cols-[auto_1fr_1fr] sm:inline-flex rounded-[7px] border border-[#343434] bg-[#181818] p-1">
                 {(["All", "Product Launch", "Security & Trust"] as Category[]).map(
                   (c) => (
                     <button
                       key={c}
                       type="button"
                       onClick={() => setCategory(c)}
-                      className={`px-4 h-[40px] rounded-[5px] font-label text-[13px] transition-colors whitespace-nowrap cursor-pointer ${
-                        category === c
-                          ? "bg-[#2b2418] text-[#f3b23a]"
-                          : "text-white/55 hover:text-white/90"
-                      }`}
+                      className={`px-3 sm:px-4 h-[38px] sm:h-[40px] rounded-[5px] font-label text-[12px] sm:text-[13px] transition-colors whitespace-nowrap cursor-pointer ${category === c
+                        ? "bg-[#2b2418] text-[#f3b23a]"
+                        : "text-white/55 hover:text-white/90"
+                        }`}
                     >
                       {c}
                     </button>
@@ -309,7 +308,7 @@ export default function ResourcesContent() {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search articles..."
-                className="h-[48px] w-[250px] px-4 rounded-[7px] border border-[#343434] bg-[#181818] text-[14.5px] text-white placeholder:text-white/40 focus:outline-none focus:border-[#f3b23a]/50"
+                className="h-[46px] sm:h-[48px] w-full sm:w-[250px] px-4 rounded-[7px] border border-[#343434] bg-[#181818] text-[14.5px] text-white placeholder:text-white/40 focus:outline-none focus:border-[#f3b23a]/50"
               />
             </div>
           </div>
@@ -359,17 +358,17 @@ export default function ResourcesContent() {
 
         {/* ===== NEWSLETTER ===== */}
         <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
-          <div className="relative rounded-[9px] border border-[#343434] bg-[#181818] p-8 md:p-12 overflow-hidden">
+          <div className="relative rounded-[9px] border border-[#343434] bg-[#181818] p-5 sm:p-8 md:p-12 overflow-hidden">
             <div
               aria-hidden="true"
               className="pointer-events-none absolute -right-28 top-1/2 -translate-y-1/2 w-[480px] h-[480px] rounded-full bg-[#f3b23a]/14 blur-[140px]"
             />
-            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-8 items-center">
+            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-5 sm:gap-8 items-center">
               <div>
                 <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
                   // Newsletter
                 </div>
-                <h2 className="font-heading text-[30px] sm:text-[36px] leading-[1.1] text-white font-normal">
+                <h2 className="font-heading text-[26px] sm:text-[36px] leading-[1.12] text-white font-normal">
                   New LLM attack vectors, firewall benchmarks, and release
                   notes. Zero fluff.
                 </h2>
@@ -391,7 +390,7 @@ export default function ResourcesContent() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="Your work email"
-                      className="flex-1 h-[48px] px-4 rounded-[5px] border border-white/[0.12] bg-[#121212] text-[14px] text-white placeholder:text-white/35 focus:outline-none focus:border-[#f3b23a]/50"
+                      className="w-full sm:flex-1 h-[48px] shrink-0 px-4 rounded-[5px] border border-white/[0.12] bg-[#121212] text-[14px] text-white placeholder:text-white/35 focus:outline-none focus:border-[#f3b23a]/50"
                     />
                     <button
                       type="submit"
