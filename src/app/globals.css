@@ -969,21 +969,59 @@ body::-webkit-scrollbar,
   white-space: nowrap !important;
 }
 
-[data-ab-button] .ab-char {
+[data-ab-button] .ab-char,
+.ab-char {
   display: inline-block;
   position: relative;
   overflow: hidden;
   vertical-align: middle;
-  line-height: inherit;
+  line-height: 1.15;
 }
 
-[data-ab-button] .ab-char-face {
+[data-ab-button] .ab-char-face,
+.ab-char-face {
   display: block;
   will-change: transform;
+  transition: transform 0.38s cubic-bezier(0.65, 0, 0.35, 1);
 }
 
-[data-ab-button] .ab-char-face.is-clone {
+[data-ab-button] .ab-char-face.is-clone,
+.ab-char-face.is-clone {
   position: absolute;
   left: 0;
   top: 0;
+  transform: translateY(100%);
+}
+
+[data-ab-button]:hover .ab-char-face.is-original,
+[data-ab-nav]:hover .ab-char-face.is-original {
+  transform: translateY(-100%);
+}
+
+[data-ab-button]:hover .ab-char-face.is-clone,
+[data-ab-nav]:hover .ab-char-face.is-clone {
+  transform: translateY(0%);
+}
+
+@keyframes abArrowFly {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  45% {
+    transform: translateX(18px);
+    opacity: 0;
+  }
+  50% {
+    transform: translateX(-18px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+[data-ab-button]:hover [data-ab-arrow-anim] {
+  animation: abArrowFly 0.42s cubic-bezier(0.4, 0, 0.2, 1) forwards;
 }

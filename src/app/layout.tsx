@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import ScrollIndicator from "@/components/ScrollIndicator";
+import GlobalAnimations from "@/components/GlobalAnimations";
 
 export const metadata: Metadata = {
   title: {
@@ -32,6 +33,7 @@ export default function RootLayout({
     <html lang="en">
       <body className="antialiased selection:bg-[#ff7114] selection:text-black">
         {children}
+        <GlobalAnimations />
         <ScrollIndicator />
       </body>
     </html>

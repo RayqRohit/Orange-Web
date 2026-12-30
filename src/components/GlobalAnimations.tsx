@@ -40,6 +40,60 @@ function withTrigger(
   return { ...vars, scrollTrigger: triggerCfg };
 }
 
+function findArrowEl(btn: HTMLElement): HTMLElement | null {
+  const explicit = btn.querySelector<HTMLElement>("[data-ab-arrow]");
+  if (explicit) {
+    const innerSvg = explicit.querySelector<HTMLElement>("svg");
+    if (innerSvg) {
+      if (innerSvg.parentElement) innerSvg.parentElement.style.overflow = "hidden";
+      return innerSvg;
+    }
+    // Check if explicit wraps an arrow text badge (e.g. ArrowRightCircle -> <span>→</span>)
+    const innerSpans = explicit.querySelectorAll<HTMLElement>("span");
+    for (let i = innerSpans.length - 1; i >= 0; i--) {
+      const s = innerSpans[i];
+      const t = s.textContent?.trim() ?? "";
+      if ((t === "→" || t === "↗") && s.children.length === 0) {
+        const wrapper = document.createElement("span");
+        wrapper.style.display = "inline-block";
+        wrapper.style.lineHeight = "1";
+        wrapper.textContent = t;
+        s.textContent = "";
+        s.style.overflow = "hidden";
+        s.appendChild(wrapper);
+        return wrapper;
+      }
+    }
+    explicit.style.overflow = "hidden";
+    return explicit;
+  }
+
+  // Auto-detect arrow badge or glyph inside any button/CTA
+  const spans = btn.querySelectorAll<HTMLElement>("span, svg");
+  for (let i = spans.length - 1; i >= 0; i--) {
+    const el = spans[i];
+    const txt = el.textContent?.trim() ?? "";
+    if (el.tagName.toLowerCase() === "svg") {
+      const parent = el.parentElement;
+      if (parent && parent !== btn && parent.children.length === 1) {
+        parent.style.overflow = "hidden";
+      }
+      return el;
+    }
+    if ((txt === "→" || txt === "↗") && el.children.length === 0) {
+      const wrapper = document.createElement("span");
+      wrapper.style.display = "inline-block";
+      wrapper.style.lineHeight = "1";
+      wrapper.textContent = txt;
+      el.textContent = "";
+      el.style.overflow = "hidden";
+      el.appendChild(wrapper);
+      return wrapper;
+    }
+  }
+  return null;
+}
+
 function findButtonTextEl(
   btn: Element,
   arrow: Element | null
@@ -47,14 +101,59 @@ function findButtonTextEl(
   const candidates = btn.querySelectorAll<HTMLElement>("*");
   for (let i = 0; i < candidates.length; i++) {
     const el = candidates[i];
-    if (arrow && (el === arrow || arrow.contains(el) || el.contains(arrow))) {
+    if (
+      arrow &&
+      (el === arrow ||
+        arrow.contains(el) ||
+        el.contains(arrow) ||
+        el.parentElement === arrow)
+    ) {
       continue;
     }
-    if (el.children.length === 0 && (el.textContent?.trim().length ?? 0) > 0) {
+    const txt = el.textContent?.trim() ?? "";
+    if (
+      el.children.length === 0 &&
+      txt.length > 0 &&
+      txt !== "→" &&
+      txt !== "↗"
+    ) {
       return el;
     }
   }
+  // Fallback: if button has direct text node (e.g. <a class="...">Get Access</a>)
+  for (let i = 0; i < btn.childNodes.length; i++) {
+    const node = btn.childNodes[i];
+    if (node.nodeType === Node.TEXT_NODE && (node.textContent?.trim().length ?? 0) > 0) {
+      const span = document.createElement("span");
+      span.textContent = node.textContent?.trim() ?? "";
+      btn.replaceChild(span, node);
+      return span;
+    }
+  }
   return null;
+}
+
+function isCtaButton(el: HTMLElement): boolean {
+  if (el.hasAttribute("data-ab-button")) return true;
+  if (el.closest("#platform") && el.tagName === "BUTTON") return false;
+  if (el.closest("header")) return false;
+  const txt = el.textContent?.trim() ?? "";
+  if (!txt || txt.length > 42 || txt === "+" || txt === "×") return false;
+  const cls = el.className || "";
+  if (typeof cls !== "string") return false;
+  // Match styled buttons, pill/box CTAs, and "group inline-flex" arrow links
+  return (
+    cls.includes("bg-[#ff7114]") ||
+    cls.includes("bg-white") ||
+    cls.includes("h-[4") ||
+    cls.includes("h-[5") ||
+    cls.includes("h-[6") ||
+    cls.includes("h-1") ||
+    ((cls.includes("inline-flex") || cls.includes("flex")) &&
+      (cls.includes("rounded-[4px]") || cls.includes("rounded-[6px]")) &&
+      (txt.includes("→") || cls.includes("border"))) ||
+    (cls.includes("group") && cls.includes("inline-flex") && (txt.includes("→") || !!el.querySelector("svg")))
+  );
 }
 
 function setupSlotButton(
@@ -63,79 +162,93 @@ function setupSlotButton(
 ) {
   if (btn.dataset.abBtnInit === "1" || !isVisible(btn)) return;
   btn.dataset.abBtnInit = "1";
+  btn.setAttribute("data-ab-button", "");
 
-  const arrow = btn.querySelector<HTMLElement>("[data-ab-arrow]");
+  const arrow = findArrowEl(btn);
+  if (arrow) {
+    arrow.setAttribute("data-ab-arrow-anim", "");
+  }
   const textEl = findButtonTextEl(btn, arrow);
 
-  let textTl: gsap.core.Timeline | null = null;
+  const originals: HTMLElement[] = [];
+  const clones: HTMLElement[] = [];
+
   if (textEl) {
     const label = textEl.textContent?.trim() ?? "";
     if (label && label.length <= 42) {
       textEl.dataset.abOrigText = label;
       textEl.innerHTML = "";
-      const originals: HTMLElement[] = [];
-      const clones: HTMLElement[] = [];
 
-      label.split("").forEach((ch) => {
+      label.split("").forEach((ch, idx) => {
         const box = document.createElement("span");
         box.className = "ab-char";
+        box.style.display = "inline-block";
+        box.style.position = "relative";
+        box.style.overflow = "hidden";
+        box.style.verticalAlign = "middle";
+        box.style.lineHeight = "1.15";
 
         const orig = document.createElement("span");
         orig.className = "ab-char-face is-original";
         orig.textContent = ch === " " ? "\u00a0" : ch;
+        orig.style.display = "block";
+        orig.style.willChange = "transform";
+        orig.style.transform = "translateY(0%)";
+        orig.style.transition = `transform 0.38s cubic-bezier(0.65, 0, 0.35, 1) ${idx * 22}ms`;
 
         const clone = document.createElement("span");
         clone.className = "ab-char-face is-clone";
         clone.textContent = ch === " " ? "\u00a0" : ch;
+        clone.style.display = "block";
+        clone.style.position = "absolute";
+        clone.style.left = "0";
+        clone.style.top = "0";
+        clone.style.willChange = "transform";
+        clone.style.transform = "translateY(100%)";
+        clone.style.transition = `transform 0.38s cubic-bezier(0.65, 0, 0.35, 1) ${idx * 22}ms`;
 
         box.appendChild(orig);
         box.appendChild(clone);
         textEl.appendChild(box);
-
         originals.push(orig);
         clones.push(clone);
       });
-
-      gsap.set(clones, { yPercent: 100 });
-
-      textTl = gsap.timeline({ paused: true });
-      textTl.to(
-        originals,
-        { yPercent: -100, duration: 0.38, ease: "power3.inOut", stagger: 0.025 },
-        0
-      );
-      textTl.to(
-        clones,
-        { yPercent: 0, duration: 0.38, ease: "power3.inOut", stagger: 0.025 },
-        0
-      );
     }
   }
 
-  let arrowTl: gsap.core.Timeline | null = null;
-  if (arrow) {
-    arrowTl = gsap.timeline({ paused: true });
-    arrowTl
-      .to(arrow, { x: 20, opacity: 0, duration: 0.2, ease: "power2.in" })
-      .set(arrow, { x: -20 })
-      .to(arrow, { x: 0, opacity: 1, duration: 0.2, ease: "power2.out" });
-  }
-
   const onEnter = () => {
-    if (textTl) textTl.timeScale(1).play();
-    if (arrowTl) arrowTl.play(0);
+    for (let i = 0; i < originals.length; i++) {
+      originals[i].style.transform = "translateY(-100%)";
+      clones[i].style.transform = "translateY(0%)";
+    }
+    if (arrow && typeof arrow.animate === "function") {
+      arrow.animate(
+        [
+          { transform: "translateX(0px)", opacity: 1 },
+          { transform: "translateX(18px)", opacity: 0, offset: 0.45 },
+          { transform: "translateX(-18px)", opacity: 0, offset: 0.5 },
+          { transform: "translateX(0px)", opacity: 1 },
+        ],
+        { duration: 420, easing: "cubic-bezier(0.4, 0, 0.2, 1)" }
+      );
+    }
   };
+
   const onLeave = () => {
-    if (textTl) textTl.timeScale(1.4).reverse();
-    if (arrowTl) arrowTl.reverse();
+    for (let i = 0; i < originals.length; i++) {
+      originals[i].style.transform = "translateY(0%)";
+      clones[i].style.transform = "translateY(100%)";
+    }
   };
 
   btn.addEventListener("mouseenter", onEnter);
   btn.addEventListener("mouseleave", onLeave);
+
   cleanups.push(() => {
     btn.removeEventListener("mouseenter", onEnter);
     btn.removeEventListener("mouseleave", onLeave);
     delete btn.dataset.abBtnInit;
+    if (arrow) arrow.removeAttribute("data-ab-arrow-anim");
     if (textEl && textEl.dataset.abOrigText) {
       textEl.textContent = textEl.dataset.abOrigText;
       delete textEl.dataset.abOrigText;
@@ -147,113 +260,53 @@ export default function GlobalAnimations() {
   const pathname = usePathname();
 
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      document.documentElement.classList.add("gsap-loaded");
-      return;
-    }
-
     let mounted = true;
     const cleanups: Array<() => void> = [];
 
     const ctx = gsap.context(() => {
-      // 1. Explicit [data-ab-button] + automatic CTA links site-wide
-      const buttonSet = new Set<HTMLElement>();
-      document.querySelectorAll<HTMLElement>("[data-ab-button]").forEach((el) => {
-        buttonSet.add(el);
+      // Wait for React streaming/selective hydration of {children} to finish before mutating DOM
+      let btnRaf = 0;
+      let observer: MutationObserver | null = null;
+      const startTimer = window.setTimeout(() => {
+        if (!mounted) return;
+
+        // 1. Explicit [data-ab-button] + ALL CTA buttons/links in main/footer (Navbar handles its own hydration-safe hover)
+        const initButtons = () => {
+          const buttonSet = new Set<HTMLElement>();
+          document.querySelectorAll<HTMLElement>("main [data-ab-button], footer [data-ab-button]").forEach((el) => {
+            buttonSet.add(el);
+          });
+          document
+            .querySelectorAll<HTMLElement>("main a, main button, footer a, footer button")
+            .forEach((el) => {
+              if (isCtaButton(el)) buttonSet.add(el);
+            });
+          buttonSet.forEach((btn) => setupSlotButton(btn, cleanups));
+        };
+
+        initButtons();
+
+        // Re-scan when tabs/accordions/modals dynamically mount new buttons
+        observer = new MutationObserver(() => {
+          cancelAnimationFrame(btnRaf);
+          btnRaf = requestAnimationFrame(() => {
+            if (mounted) initButtons();
+          });
+        });
+        observer.observe(document.body, { childList: true, subtree: true });
+
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(initSplits);
+        } else {
+          initSplits();
+        }
+      }, 450);
+
+      cleanups.push(() => {
+        window.clearTimeout(startTimer);
+        cancelAnimationFrame(btnRaf);
+        observer?.disconnect();
       });
-      document
-        .querySelectorAll<HTMLElement>(
-          'main a[href="/get-access"], main a[href="/docs"], main a[href="/blog"], main a.bg-\\[\\#ff7114\\]'
-        )
-        .forEach((el) => {
-          buttonSet.add(el);
-        });
-      buttonSet.forEach((btn) => setupSlotButton(btn, cleanups));
-
-      // 2. Desktop navbar link slot-machine hover (>= 992px)
-      if (window.matchMedia("(min-width: 992px)").matches) {
-        document
-          .querySelectorAll<HTMLElement>("[data-ab-nav]")
-          .forEach((navEl) => {
-            if (navEl.dataset.abBtnInit === "1" || !isVisible(navEl)) return;
-            navEl.dataset.abBtnInit = "1";
-            const labelEl = navEl.querySelector<HTMLElement>("[data-ab-nav-label]") ?? navEl;
-            const label = labelEl.textContent?.trim() ?? "";
-            if (!label || label.length > 24) return;
-            labelEl.dataset.abOrigText = label;
-            labelEl.innerHTML = "";
-            const originals: HTMLElement[] = [];
-            const clones: HTMLElement[] = [];
-            label.split("").forEach((ch) => {
-              const box = document.createElement("span");
-              box.className = "ab-char";
-              const orig = document.createElement("span");
-              orig.className = "ab-char-face is-original";
-              orig.textContent = ch === " " ? "\u00a0" : ch;
-              const clone = document.createElement("span");
-              clone.className = "ab-char-face is-clone";
-              clone.textContent = ch === " " ? "\u00a0" : ch;
-              box.appendChild(orig);
-              box.appendChild(clone);
-              labelEl.appendChild(box);
-              originals.push(orig);
-              clones.push(clone);
-            });
-            gsap.set(clones, { yPercent: 100 });
-            const tl = gsap.timeline({ paused: true });
-            tl.to(originals, { yPercent: -100, duration: 0.32, ease: "power3.inOut", stagger: 0.02 }, 0);
-            tl.to(clones, { yPercent: 0, duration: 0.32, ease: "power3.inOut", stagger: 0.02 }, 0);
-            const onEnter = () => tl.timeScale(1).play();
-            const onLeave = () => tl.timeScale(1.4).reverse();
-            navEl.addEventListener("mouseenter", onEnter);
-            navEl.addEventListener("mouseleave", onLeave);
-            cleanups.push(() => {
-              navEl.removeEventListener("mouseenter", onEnter);
-              navEl.removeEventListener("mouseleave", onLeave);
-              delete navEl.dataset.abBtnInit;
-              if (labelEl.dataset.abOrigText) {
-                labelEl.textContent = labelEl.dataset.abOrigText;
-                delete labelEl.dataset.abOrigText;
-              }
-            });
-          });
-      }
-
-      // 3. Navbar fade when scrolling into Footer (matches zerodrift.com)
-      const nav = document.querySelector<HTMLElement>("header");
-      const footer = document.querySelector<HTMLElement>("footer");
-      if (nav && footer) {
-        let ticking = false;
-        const updateNavFade = () => {
-          const footerRect = footer.getBoundingClientRect();
-          const vh = window.innerHeight;
-          const fadeStart = vh * 0.95;
-          const fadeEnd = vh * 0.35;
-          const p = Math.min(
-            1,
-            Math.max(0, (fadeStart - footerRect.top) / Math.max(fadeStart - fadeEnd, 1))
-          );
-          nav.style.opacity = String(1 - p);
-          nav.style.pointerEvents = p > 0.92 ? "none" : "";
-        };
-        const onScroll = () => {
-          if (ticking) return;
-          ticking = true;
-          requestAnimationFrame(() => {
-            ticking = false;
-            updateNavFade();
-          });
-        };
-        window.addEventListener("scroll", onScroll, { passive: true });
-        window.addEventListener("resize", onScroll, { passive: true });
-        updateNavFade();
-        cleanups.push(() => {
-          window.removeEventListener("scroll", onScroll);
-          window.removeEventListener("resize", onScroll);
-          nav.style.opacity = "";
-          nav.style.pointerEvents = "";
-        });
-      }
     });
 
     const initSplits = () => {
@@ -474,12 +527,6 @@ export default function GlobalAnimations() {
         document.documentElement.classList.add("gsap-loaded");
       });
     };
-
-    if (document.fonts && document.fonts.ready) {
-      document.fonts.ready.then(initSplits);
-    } else {
-      initSplits();
-    }
 
     return () => {
       mounted = false;

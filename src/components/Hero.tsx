@@ -34,8 +34,10 @@ export default function Hero({
   const sectionRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
+    const targets = sectionRef.current?.querySelectorAll("[data-hero-reveal]");
+    if (!targets?.length) return;
     const ctx = gsap.context(() => {
-      gsap.from("[data-hero-reveal]", {
+      gsap.from(targets, {
         y: 22,
         opacity: 0,
         duration: 0.85,

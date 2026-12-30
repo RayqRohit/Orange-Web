@@ -206,6 +206,120 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // Hydration-safe desktop nav slot-machine hover + footer fade (runs strictly after Navbar hydrates)
+  useEffect(() => {
+    const header = headerRef.current;
+    if (!header) return;
+    const cleanups: Array<() => void> = [];
+
+    if (window.matchMedia("(min-width: 992px)").matches) {
+      header
+        .querySelectorAll<HTMLElement>("[data-ab-nav], [data-ab-button]")
+        .forEach((navEl) => {
+          if (navEl.dataset.abBtnInit === "1") return;
+          navEl.dataset.abBtnInit = "1";
+          const labelEl =
+            navEl.querySelector<HTMLElement>("[data-ab-nav-label]") ??
+            (navEl.querySelector("span") as HTMLElement | null) ??
+            navEl;
+          const label = labelEl.textContent?.trim() ?? "";
+          if (!label || label.length > 24) return;
+          labelEl.dataset.abOrigText = label;
+          labelEl.innerHTML = "";
+          const originals: HTMLElement[] = [];
+          const clones: HTMLElement[] = [];
+          label.split("").forEach((ch, idx) => {
+            const box = document.createElement("span");
+            box.className = "ab-char";
+            box.style.display = "inline-block";
+            box.style.position = "relative";
+            box.style.overflow = "hidden";
+            box.style.verticalAlign = "middle";
+            box.style.lineHeight = "1.15";
+            const orig = document.createElement("span");
+            orig.className = "ab-char-face is-original";
+            orig.textContent = ch === " " ? "\u00a0" : ch;
+            orig.style.display = "block";
+            orig.style.transform = "translateY(0%)";
+            orig.style.transition = `transform 0.34s cubic-bezier(0.65, 0, 0.35, 1) ${idx * 18}ms`;
+            const clone = document.createElement("span");
+            clone.className = "ab-char-face is-clone";
+            clone.textContent = ch === " " ? "\u00a0" : ch;
+            clone.style.display = "block";
+            clone.style.position = "absolute";
+            clone.style.left = "0";
+            clone.style.top = "0";
+            clone.style.transform = "translateY(100%)";
+            clone.style.transition = `transform 0.34s cubic-bezier(0.65, 0, 0.35, 1) ${idx * 18}ms`;
+            box.appendChild(orig);
+            box.appendChild(clone);
+            labelEl.appendChild(box);
+            originals.push(orig);
+            clones.push(clone);
+          });
+          const onEnter = () => {
+            for (let i = 0; i < originals.length; i++) {
+              originals[i].style.transform = "translateY(-100%)";
+              clones[i].style.transform = "translateY(0%)";
+            }
+          };
+          const onLeave = () => {
+            for (let i = 0; i < originals.length; i++) {
+              originals[i].style.transform = "translateY(0%)";
+              clones[i].style.transform = "translateY(100%)";
+            }
+          };
+          navEl.addEventListener("mouseenter", onEnter);
+          navEl.addEventListener("mouseleave", onLeave);
+          cleanups.push(() => {
+            navEl.removeEventListener("mouseenter", onEnter);
+            navEl.removeEventListener("mouseleave", onLeave);
+            delete navEl.dataset.abBtnInit;
+            if (labelEl.dataset.abOrigText) {
+              labelEl.textContent = labelEl.dataset.abOrigText;
+              delete labelEl.dataset.abOrigText;
+            }
+          });
+        });
+    }
+
+    const footer = document.querySelector<HTMLElement>("footer");
+    if (footer) {
+      let ticking = false;
+      const updateNavFade = () => {
+        const footerRect = footer.getBoundingClientRect();
+        const vh = window.innerHeight;
+        const fadeStart = vh * 0.95;
+        const fadeEnd = vh * 0.35;
+        const p = Math.min(
+          1,
+          Math.max(0, (fadeStart - footerRect.top) / Math.max(fadeStart - fadeEnd, 1))
+        );
+        header.style.opacity = String(1 - p);
+        header.style.pointerEvents = p > 0.92 ? "none" : "";
+      };
+      const onScroll = () => {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          ticking = false;
+          updateNavFade();
+        });
+      };
+      window.addEventListener("scroll", onScroll, { passive: true });
+      window.addEventListener("resize", onScroll, { passive: true });
+      updateNavFade();
+      cleanups.push(() => {
+        window.removeEventListener("scroll", onScroll);
+        window.removeEventListener("resize", onScroll);
+        header.style.opacity = "";
+        header.style.pointerEvents = "";
+      });
+    }
+
+    return () => cleanups.forEach((fn) => fn());
+  }, [pathname]);
+
   // Desktop dropdown GSAP scaleY + link stagger animation (matches zerodrift.com)
   useEffect(() => {
     const header = headerRef.current;
