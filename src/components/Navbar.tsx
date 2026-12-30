@@ -1,8 +1,9 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import gsap from "gsap";
 import {
   IronwallLogo,
   TechCrunchIcon,
@@ -196,12 +197,93 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileSubmenu, setMobileSubmenu] = useState<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
+  const headerRef = useRef<HTMLElement>(null);
+  const mobileDrawerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 30);
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  // Desktop dropdown GSAP scaleY + link stagger animation (matches zerodrift.com)
+  useEffect(() => {
+    const header = headerRef.current;
+    if (!header) return;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const panels = header.querySelectorAll<HTMLElement>("[data-nav-dropdown]");
+    panels.forEach((panel) => {
+      const key = panel.getAttribute("data-nav-dropdown");
+      const box = panel.firstElementChild as HTMLElement | null;
+      const links = panel.querySelectorAll<HTMLElement>("[data-nav-dd-link]");
+      if (!box) return;
+      gsap.killTweensOf([box, ...Array.from(links)]);
+      if (key === openDropdown) {
+        gsap.set(panel, { visibility: "visible", pointerEvents: "auto" });
+        if (reduced) {
+          gsap.set(box, { scaleY: 1, opacity: 1 });
+          gsap.set(links, { opacity: 1, y: 0 });
+          return;
+        }
+        gsap.fromTo(
+          box,
+          { scaleY: 0, opacity: 0, transformOrigin: "top center" },
+          { scaleY: 1, opacity: 1, duration: 0.35, ease: "power3.out" }
+        );
+        if (links.length) {
+          gsap.fromTo(
+            links,
+            { opacity: 0, y: -4 },
+            {
+              opacity: 1,
+              y: 0,
+              duration: 0.28,
+              stagger: 0.045,
+              delay: 0.08,
+              ease: "power2.out",
+              clearProps: "transform",
+            }
+          );
+        }
+      } else {
+        if (reduced) {
+          gsap.set(box, { scaleY: 0, opacity: 0 });
+          gsap.set(panel, { visibility: "hidden", pointerEvents: "none" });
+          return;
+        }
+        gsap.to(box, {
+          scaleY: 0,
+          opacity: 0,
+          transformOrigin: "top center",
+          duration: 0.2,
+          ease: "power2.in",
+          onComplete: () => {
+            gsap.set(panel, { visibility: "hidden", pointerEvents: "none" });
+          },
+        });
+      }
+    });
+  }, [openDropdown]);
+
+  // Mobile drawer entrance animation
+  useEffect(() => {
+    if (!mobileOpen || !mobileDrawerRef.current) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const drawer = mobileDrawerRef.current;
+    const items = drawer.querySelectorAll<HTMLElement>("[data-mobile-nav-item]");
+    gsap.fromTo(
+      drawer,
+      { opacity: 0, y: -10 },
+      { opacity: 1, y: 0, duration: 0.28, ease: "power3.out", clearProps: "transform" }
+    );
+    if (items.length) {
+      gsap.fromTo(
+        items,
+        { opacity: 0, y: 12 },
+        { opacity: 1, y: 0, duration: 0.3, stagger: 0.04, delay: 0.05, ease: "power2.out", clearProps: "transform" }
+      );
+    }
+  }, [mobileOpen]);
 
   useEffect(() => {
     if (!mobileOpen) return;
@@ -216,7 +298,7 @@ export default function Navbar() {
   }, [mobileOpen]);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50">
+    <header ref={headerRef} className="fixed top-0 left-0 right-0 z-50">
       {/* Top TechCrunch Announcement Banner (homepage "/" only) */}
       {showBanner && (
       <div
@@ -299,6 +381,7 @@ export default function Navbar() {
                     onMouseEnter={() => setOpenDropdown(item.label)}
                   >
                     <button
+                      data-ab-nav=""
                       type="button"
                       onClick={() =>
                         setOpenDropdown(openDropdown === item.label ? null : item.label)
@@ -306,12 +389,14 @@ export default function Navbar() {
                       className="group flex items-center gap-[4px] px-[12px] py-[8px] text-[17.5px] font-medium leading-[18px] tracking-[-0.02rem] text-white/80 hover:text-white rounded-[4px] transition-colors cursor-pointer"
                     >
                       <NavPrefixArrow />
-                      <span className="whitespace-nowrap">{item.label}</span>
+                      <span data-ab-nav-label="" className="whitespace-nowrap">{item.label}</span>
                       <NavChevron open={openDropdown === item.label} />
                     </button>
 
-                    {openDropdown === item.label && DROPDOWNS[item.label] && (
+                    {DROPDOWNS[item.label] && (
                       <div
+                        data-nav-dropdown={item.label}
+                        style={{ visibility: "hidden", pointerEvents: "none" }}
                         className={`absolute top-full left-0 pt-[20px] ${
                           item.label === "Teams"
                             ? "min-w-[36rem]"
@@ -321,9 +406,10 @@ export default function Navbar() {
                         }`}
                       >
                         {item.label === "Teams" ? (
-                          <div className="bg-[#222222] border-t border-l border-[#2c2c2c] rounded-[4px] overflow-hidden shadow-2xl">
+                          <div className="bg-[#222222] border-t border-l border-[#2c2c2c] rounded-[4px] overflow-hidden shadow-2xl origin-top">
                             {/* //00 Full-width header */}
                             <Link
+                              data-nav-dd-link=""
                               href="/teams"
                               onClick={() => setOpenDropdown(null)}
                               className="flex flex-col gap-[2px] px-[16px] py-[16px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
@@ -348,6 +434,7 @@ export default function Navbar() {
                             <div className="grid grid-cols-2">
                               {DROPDOWNS.Teams.slice(1, 5).map((sub) => (
                                 <a
+                                  data-nav-dd-link=""
                                   key={sub.label}
                                   href={sub.href}
                                   onClick={() => setOpenDropdown(null)}
@@ -375,6 +462,7 @@ export default function Navbar() {
                             <div className="grid grid-cols-2">
                               {DROPDOWNS.Teams.slice(5, 9).map((sub) => (
                                 <a
+                                  data-nav-dd-link=""
                                   key={sub.label}
                                   href={sub.href}
                                   onClick={() => setOpenDropdown(null)}
@@ -402,6 +490,7 @@ export default function Navbar() {
                             <div className="grid grid-cols-2">
                               {DROPDOWNS.Teams.slice(9, 10).map((sub) => (
                                 <a
+                                  data-nav-dd-link=""
                                   key={sub.label}
                                   href={sub.href}
                                   onClick={() => setOpenDropdown(null)}
@@ -425,12 +514,13 @@ export default function Navbar() {
                           </div>
                         ) : (
                           <div
-                            className={`bg-[#222222] border-t border-l border-[#2c2c2c] rounded-[4px] grid overflow-hidden shadow-2xl ${
+                            className={`bg-[#222222] border-t border-l border-[#2c2c2c] rounded-[4px] grid overflow-hidden shadow-2xl origin-top ${
                               item.label === "Product" ? "grid-cols-2" : "grid-cols-1"
                             }`}
                           >
                             {DROPDOWNS[item.label].map((sub) => (
                               <a
+                                data-nav-dd-link=""
                                 key={sub.label}
                                 href={sub.href}
                                 onClick={() => setOpenDropdown(null)}
@@ -456,12 +546,13 @@ export default function Navbar() {
                   </div>
                 ) : (
                   <a
+                    data-ab-nav=""
                     key={item.label}
                     href={item.href}
                     className="group flex items-center gap-[4px] px-[12px] py-[8px] text-[17.5px] font-medium leading-[18px] tracking-[-0.02rem] text-white/80 hover:text-white rounded-[4px] transition-colors"
                   >
                     <NavPrefixArrow />
-                    <span className="whitespace-nowrap">{item.label}</span>
+                    <span data-ab-nav-label="" className="whitespace-nowrap">{item.label}</span>
                   </a>
                 )
               )}
@@ -469,16 +560,18 @@ export default function Navbar() {
 
             <div className="flex items-center gap-1 pl-2 h-full">
               <a
+                data-ab-button=""
                 href="/get-access"
                 className="h-full px-7 rounded-[6px] bg-white text-black text-[16.5px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-white/90 transition-colors"
               >
-                Get Access
+                <span>Get Access</span>
               </a>
               <a
+                data-ab-button=""
                 href="/login"
                 className="h-full px-7 rounded-[6px] bg-[#2a2a2a] text-white text-[16.5px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-[#343434] transition-colors"
               >
-                Log in
+                <span>Log in</span>
               </a>
             </div>
           </div>
@@ -520,13 +613,16 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="lg:hidden mt-2 mx-2 sm:mx-4 bg-[#111111]/98 backdrop-blur-xl border border-white/[0.08] rounded-[12px] px-5 pt-2 pb-6 shadow-2xl max-h-[calc(100svh-90px)] overflow-y-auto overscroll-contain">
+        <div
+          ref={mobileDrawerRef}
+          className="lg:hidden mt-2 mx-2 sm:mx-4 bg-[#111111]/98 backdrop-blur-xl border border-white/[0.08] rounded-[12px] px-5 pt-2 pb-6 shadow-2xl max-h-[calc(100svh-90px)] overflow-y-auto overscroll-contain"
+        >
           <div className="flex flex-col">
             {NAV_ITEMS.map((item) => {
               const isExpanded = mobileSubmenu === item.label;
               const subItems = item.hasDropdown ? DROPDOWNS[item.label] ?? [] : [];
               return (
-                <div key={item.label} className="border-b border-white/[0.08]">
+                <div data-mobile-nav-item="" key={item.label} className="border-b border-white/[0.08]">
                   {item.hasDropdown ? (
                     <>
                       <button
