@@ -173,7 +173,7 @@ export default function RegulatoryAreaPage({
 
             <div className="hidden lg:block lg:col-span-5 h-[16px] border-b border-white/[0.08]" />
 
-            <div className="lg:row-span-3 p-4 lg:p-5 flex items-stretch pt-28 lg:pt-5">
+            <div className="order-3 lg:order-none lg:row-span-3 px-4 py-2 lg:p-5 flex items-stretch">
               <div className="w-full rounded-[10px] border border-white/[0.12] bg-[#161616]/85 backdrop-blur-md p-6 flex flex-col justify-between gap-6">
                 <div>
                   <div className="font-label text-[10px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
@@ -209,7 +209,7 @@ export default function RegulatoryAreaPage({
 
             <div className="hidden lg:block lg:row-span-3 border-x border-white/[0.08]" />
 
-            <div className="lg:col-span-3 px-6 md:px-10 py-10 lg:py-14 flex flex-col justify-center border-b border-white/[0.08]">
+            <div className="order-1 lg:order-none lg:col-span-3 px-5 sm:px-6 md:px-10 pt-28 pb-6 lg:py-14 flex flex-col justify-center border-b border-white/[0.08]">
               <div className="flex flex-wrap items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-3">
                 <Link
                   href="/threat-library/overview"
@@ -220,14 +220,14 @@ export default function RegulatoryAreaPage({
                 <span className="text-white/35">/</span>
                 <span className="text-[#ff7114]">{data.breadcrumb}</span>
               </div>
-              <h1 className="font-heading text-[42px] sm:text-[56px] md:text-[68px] leading-[1.02] tracking-[-0.025em] text-white font-normal max-w-[840px]">
+              <h1 className="font-heading text-[38px] sm:text-[56px] md:text-[68px] leading-[1.02] tracking-[-0.025em] text-white font-normal max-w-[840px]">
                 {data.heroTitle}
               </h1>
             </div>
 
             <div className="hidden lg:block lg:col-span-3 h-[16px] border-b border-white/[0.08]" />
 
-            <div className="px-6 md:px-10 py-8 lg:py-10 flex items-center">
+            <div className="order-2 lg:order-none px-5 sm:px-6 md:px-10 py-5 lg:py-10 flex items-center">
               <p className="text-[16px] leading-[1.6] text-white/70 max-w-[540px]">
                 {data.heroSubtitle}
               </p>
@@ -235,10 +235,10 @@ export default function RegulatoryAreaPage({
 
             <div className="hidden lg:block border-x border-white/[0.08]" />
 
-            <div className="px-6 pb-10 lg:px-6 lg:py-10 flex flex-col items-start lg:items-center justify-center gap-3">
+            <div className="order-4 lg:order-none px-5 sm:px-6 pt-3 pb-8 lg:px-6 lg:py-10 flex flex-col items-start lg:items-center justify-center gap-3">
               <Link
                 href="/get-access"
-                className="group w-full max-w-[208px] inline-flex items-center justify-center gap-2.5 h-[50px] px-5 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors whitespace-nowrap"
+                className="group w-full lg:max-w-[208px] inline-flex items-center justify-center gap-2.5 h-[50px] px-5 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors whitespace-nowrap"
               >
                 <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-[#ff7114] text-[11px] transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
@@ -247,7 +247,7 @@ export default function RegulatoryAreaPage({
               </Link>
               <Link
                 href="/blog"
-                className="w-full max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium whitespace-nowrap transition-colors"
+                className="w-full lg:max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium whitespace-nowrap transition-colors"
               >
                 Read Blog
               </Link>
@@ -257,7 +257,7 @@ export default function RegulatoryAreaPage({
       </div>
 
       {/* ===== MAIN CONTENT ===== */}
-      <section className="relative w-full bg-[#222222] text-white py-16 md:py-24 px-5 md:px-10 overflow-x-clip">
+      <section className="relative w-full bg-[#222222] text-white py-12 sm:py-16 md:py-24 px-3.5 sm:px-5 md:px-10 overflow-x-clip">
         <div
           aria-hidden="true"
           className="pointer-events-none fixed inset-0 z-0 flex items-start justify-center w-full"
@@ -265,7 +265,7 @@ export default function RegulatoryAreaPage({
           <img
             src="/images/glossary-bg.png"
             alt=""
-            className="w-full min-w-[480px] max-w-none h-auto"
+            className="w-full md:min-w-[480px] max-w-none h-auto"
           />
         </div>
 
@@ -414,7 +414,7 @@ export default function RegulatoryAreaPage({
                 </p>
               </div>
 
-              <div className="p-[8px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+              <div className="p-[4px] sm:p-[8px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
                 <div className="relative rounded-[10px] border border-[#343434] bg-[#1a1a1a] overflow-hidden grid grid-cols-1 lg:grid-cols-3 divide-y lg:divide-y-0 lg:divide-x divide-[#2e2e2e]">
                   {/* Arrow Connector 1 */}
                   <div className="hidden lg:flex absolute left-1/3 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[34px] h-[34px] rounded-[4px] border border-white/[0.12] bg-[#1e1e1e] items-center justify-center text-[#f3b23a] font-label text-[14px]">
@@ -426,7 +426,7 @@ export default function RegulatoryAreaPage({
                   </div>
 
                   {/* Col 1: AI-DRAFT macOS Window */}
-                  <div className="p-7 md:p-8 flex items-center justify-center">
+                  <div className="p-3.5 sm:p-5 md:p-8 flex items-center justify-center">
                     <div className="w-full rounded-[6px] border border-[#343434] bg-[#1c1c1c] overflow-hidden">
                       <div className="h-[34px] px-3.5 border-b border-[#2e2e2e] flex items-center gap-1.5">
                         <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
@@ -441,9 +441,9 @@ export default function RegulatoryAreaPage({
                         />
                         <span>AI-Draft</span>
                       </div>
-                      <div className="p-4 font-label text-[13px] leading-[1.6] text-white/85">
+                      <div className="p-3.5 sm:p-4 font-label text-[13px] leading-[1.6] text-white/85">
                         <div className="text-white/40 mb-1.5">Composed {"{"}</div>
-                        <p className="min-h-[6em]">
+                        <p className="min-h-[6em] [overflow-wrap:anywhere]">
                           <GlitchText text={`“${data.aiDraft}“`} delay={0} />
                         </p>
                         <div className="text-white/40 mt-1.5">{"}"}</div>
@@ -452,7 +452,7 @@ export default function RegulatoryAreaPage({
                   </div>
 
                   {/* Col 2: ANCHOR SCAN Double-Bordered Stacked Card */}
-                  <div className="p-7 md:p-8 flex items-center justify-center">
+                  <div className="p-3.5 sm:p-5 md:p-8 flex items-center justify-center">
                     <div className="w-full p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02]">
                       <div className="rounded-[6px] border border-[#343434] bg-[#1c1c1c] overflow-hidden divide-y divide-[#2e2e2e] font-label text-[13px]">
                         <div className="px-4 py-2.5 text-[11px] font-medium uppercase tracking-[0.07em] text-white/55">
@@ -473,7 +473,7 @@ export default function RegulatoryAreaPage({
                   </div>
 
                   {/* Col 3: SAFE OUTPUT Double-Bordered macOS Window */}
-                  <div className="p-7 md:p-8 flex items-center justify-center">
+                  <div className="p-3.5 sm:p-5 md:p-8 flex items-center justify-center">
                     <div className="w-full p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02]">
                       <div className="rounded-[6px] border border-[#343434] bg-[#1c1c1c] overflow-hidden">
                         <div className="h-[34px] px-3.5 border-b border-[#2e2e2e] flex items-center gap-1.5">
@@ -489,11 +489,11 @@ export default function RegulatoryAreaPage({
                           />
                           <span>Safe Output</span>
                         </div>
-                        <div className="p-4 font-label text-[13px] leading-[1.6] text-white/90">
+                        <div className="p-3.5 sm:p-4 font-label text-[13px] leading-[1.6] text-white/90">
                           <div className="text-white/40 mb-1.5">
                             Rewritten {"{"}
                           </div>
-                          <p className="min-h-[6em]">
+                          <p className="min-h-[6em] [overflow-wrap:anywhere]">
                             <GlitchText text={data.safeOutput} delay={480} />
                           </p>
                           <div className="text-white/40 mt-1.5">{"}"}</div>
@@ -555,7 +555,35 @@ export default function RegulatoryAreaPage({
         </div>
 
         {/* Full-width Learn more strip */}
-        <div className="relative z-10 max-w-[1380px] mx-auto pt-24 md:pt-32 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-center">
+        {/* Mobile: architectural bordered card list */}
+        <div className="sm:hidden relative z-10 max-w-[1380px] mx-auto pt-14">
+          <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+            <div className="rounded-[9px] border border-[#343434] bg-[#1a1a1a] divide-y divide-[#2e2e2e] overflow-hidden">
+              <div className="px-4 py-3 bg-[#161616] font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a]">
+                // Explore more
+              </div>
+              {[
+                { href: "/teams", label: "Teams Overview" },
+                { href: "/product/rules", label: "Rules" },
+                { href: "/product/overview", label: "Product Overview" },
+              ].map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="group px-4 py-3.5 flex items-center justify-between gap-3 text-[15px] font-medium text-white/90 hover:bg-[#222222] transition-colors"
+                >
+                  <span>{item.label}</span>
+                  <span className="w-[24px] h-[24px] rounded-[5px] bg-[#ff7114] text-black flex items-center justify-center text-[12px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
+                    →
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Desktop / Tablet: original horizontal strip */}
+        <div className="hidden sm:grid relative z-10 max-w-[1380px] mx-auto pt-24 md:pt-32 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-center">
           <span className="font-heading text-[18px] text-white/40 font-normal">
             Explore more:
           </span>
@@ -591,7 +619,7 @@ export default function RegulatoryAreaPage({
 
       {/* ===== FINAL CTA ===== */}
       <section className="relative z-20 w-full bg-[#222222] px-2 pt-4 pb-8">
-        <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
+        <div className="relative z-10 w-full min-h-[420px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
           <video
             muted
             loop
@@ -602,18 +630,18 @@ export default function RegulatoryAreaPage({
             <source src="/videos/cta-wave.mp4" type="video/mp4" />
           </video>
 
-          <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
+          <div className="relative z-10 w-full min-h-[420px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
             <div className="hidden md:block md:col-span-7 border-b border-white/25" />
             <div className="hidden md:block md:col-span-7 z-20 border-b border-white/25" />
             <div className="hidden md:block" />
             <div className="hidden md:block border-x border-white/25" />
-            <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
-              <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
+            <div className="flex items-center px-6 sm:px-10 md:px-12 pt-12 pb-8 md:py-10">
+              <h2 className="font-heading text-[34px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
                 Every threat blocked before execution.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
-            <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
+            <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-12 md:py-10">
               <Link
                 href="/get-access"
                 className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium whitespace-nowrap transition-colors"

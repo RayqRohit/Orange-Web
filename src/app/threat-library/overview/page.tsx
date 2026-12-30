@@ -89,7 +89,7 @@ export default function RegulatoryLibraryOverviewPage() {
             <div className="hidden lg:block h-[270px] border-b border-white/[0.08]" />
             <div className="hidden lg:block lg:col-span-5 h-[16px] border-b border-white/[0.08]" />
 
-            <div className="lg:row-span-3 p-4 lg:p-5 flex items-stretch pt-28 lg:pt-5">
+            <div className="order-3 lg:order-none lg:row-span-3 px-4 py-2 lg:p-5 flex items-stretch">
               <div className="w-full rounded-[10px] border border-white/[0.12] bg-[#161616]/85 backdrop-blur-md p-6 flex flex-col justify-between gap-6">
                 <div>
                   <div className="font-label text-[10px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
@@ -117,7 +117,7 @@ export default function RegulatoryLibraryOverviewPage() {
 
             <div className="hidden lg:block lg:row-span-3 border-x border-white/[0.08]" />
 
-            <div className="lg:col-span-3 px-6 md:px-10 py-10 lg:py-14 flex flex-col justify-center border-b border-white/[0.08]">
+            <div className="order-1 lg:order-none lg:col-span-3 px-5 sm:px-6 md:px-10 pt-28 pb-6 lg:py-14 flex flex-col justify-center border-b border-white/[0.08]">
               <div className="flex flex-wrap items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-3">
                 <Link href="/blog" className="text-white/55 hover:text-white transition-colors">
                   Blog
@@ -125,7 +125,7 @@ export default function RegulatoryLibraryOverviewPage() {
                 <span className="text-white/35">/</span>
                 <span className="text-[#ff7114]">Threat Library</span>
               </div>
-              <h1 className="font-heading text-[46px] sm:text-[60px] md:text-[72px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[820px]">
+              <h1 className="font-heading text-[38px] sm:text-[60px] md:text-[72px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[820px]">
                 Every AI Threat,
                 <br />
                 Pre-Loaded
@@ -134,7 +134,7 @@ export default function RegulatoryLibraryOverviewPage() {
 
             <div className="hidden lg:block lg:col-span-3 h-[16px] border-b border-white/[0.08]" />
 
-            <div className="px-6 md:px-10 py-8 lg:py-10 flex items-center">
+            <div className="order-2 lg:order-none px-5 sm:px-6 md:px-10 py-5 lg:py-10 flex items-center">
               <p className="text-[16px] leading-[1.6] text-white/70 max-w-[540px]">
                 13 OWASP, DLP, and agent-security detection packs maintained by
                 Ironwall AI. Enable any pack inside Rules Studio.
@@ -143,12 +143,12 @@ export default function RegulatoryLibraryOverviewPage() {
 
             <div className="hidden lg:block border-x border-white/[0.08]" />
 
-            <div className="px-6 pb-10 lg:px-6 lg:py-10 flex flex-col items-start lg:items-center justify-center gap-3">
-              <Link href="/get-access" className="group w-full max-w-[208px] inline-flex items-center justify-center gap-2.5 h-[50px] px-5 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors whitespace-nowrap">
+            <div className="order-4 lg:order-none px-5 sm:px-6 pt-3 pb-8 lg:px-6 lg:py-10 flex flex-col items-start lg:items-center justify-center gap-3">
+              <Link href="/get-access" className="group w-full lg:max-w-[208px] inline-flex items-center justify-center gap-2.5 h-[50px] px-5 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors whitespace-nowrap">
                 <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-[#ff7114] text-[11px] transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">→</span>
               </Link>
-              <Link href="/blog" className="w-full max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium whitespace-nowrap transition-colors">
+              <Link href="/blog" className="w-full lg:max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium whitespace-nowrap transition-colors">
                 Read Blog
               </Link>
             </div>
@@ -157,9 +157,9 @@ export default function RegulatoryLibraryOverviewPage() {
       </div>
 
       {/* ===== CONTENT ===== */}
-      <section className="relative w-full bg-[#222222] text-white py-16 md:py-24 px-5 md:px-10 overflow-x-clip">
+      <section className="relative w-full bg-[#222222] text-white py-12 sm:py-16 md:py-24 px-3.5 sm:px-5 md:px-10 overflow-x-clip">
         <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-0 flex items-start justify-center w-full">
-          <img src="/images/glossary-bg.png" alt="" className="w-full min-w-[480px] max-w-none h-auto" />
+          <img src="/images/glossary-bg.png" alt="" className="w-full md:min-w-[480px] max-w-none h-auto" />
         </div>
 
         <div className="relative z-10 max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-12 lg:gap-14 items-start">
@@ -274,7 +274,39 @@ export default function RegulatoryLibraryOverviewPage() {
                 Threat Guides
               </h2>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {/* Mobile: single stacked card list matching reference */}
+            <div className="md:hidden p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+              <div className="rounded-[9px] border border-[#343434] bg-[#1c1c1c] divide-y divide-[#2e2e2e] overflow-hidden">
+                {REG_RESOURCES.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="group block"
+                  >
+                    <div className="px-4 py-5 flex items-start gap-2.5 border-b border-[#2e2e2e]">
+                      <span
+                        aria-hidden="true"
+                        className="mt-1.5 w-[10px] h-[10px] rounded-full border-[2px] border-[#f3b23a] border-dashed shrink-0"
+                      />
+                      <h3 className="font-heading text-[20px] leading-[1.22] text-white font-normal">
+                        {item.title}
+                      </h3>
+                    </div>
+                    <div className="px-4 py-3.5">
+                      <span className="inline-flex items-center gap-2.5 h-[36px] px-3.5 rounded-[4px] bg-[#ff7114] group-hover:bg-[#ff8330] text-black text-[12.5px] font-medium transition-colors">
+                        <span>Read Guide</span>
+                        <span className="w-[18px] h-[18px] rounded-full bg-black text-white flex items-center justify-center text-[10px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
+                          →
+                        </span>
+                      </span>
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            {/* Desktop: 2-column grid */}
+            <div className="hidden md:grid md:grid-cols-2 gap-4">
               {REG_RESOURCES.map((item) => (
                 <Link
                   key={item.href}
@@ -306,7 +338,7 @@ export default function RegulatoryLibraryOverviewPage() {
 
       {/* ===== FINAL CTA ===== */}
       <section className="relative z-20 w-full bg-[#222222] px-2 pt-4 pb-8">
-        <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
+        <div className="relative z-10 w-full min-h-[420px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
           <video
             muted
             loop
@@ -316,18 +348,18 @@ export default function RegulatoryLibraryOverviewPage() {
           >
             <source src="/videos/cta-wave.mp4" type="video/mp4" />
           </video>
-          <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
+          <div className="relative z-10 w-full min-h-[420px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
             <div className="hidden md:block md:col-span-7 border-b border-white/25" />
             <div className="hidden md:block md:col-span-7 z-20 border-b border-white/25" />
             <div className="hidden md:block" />
             <div className="hidden md:block border-x border-white/25" />
-            <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
-              <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
+            <div className="flex items-center px-6 sm:px-10 md:px-12 pt-12 pb-8 md:py-10">
+              <h2 className="font-heading text-[34px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
                 Every threat blocked before execution.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
-            <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
+            <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-12 md:py-10">
               <Link href="/get-access" className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium whitespace-nowrap transition-colors">
                 <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">→</span>

@@ -373,7 +373,7 @@ export default function GuardContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-6 md:px-10">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-6 md:px-10">
       <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[260px_1fr] gap-12 lg:gap-16 items-start">
         {/* ===== LEFT STICKY TOC RAIL ===== */}
         <aside className="hidden lg:block sticky top-32 pt-2">
@@ -429,10 +429,10 @@ export default function GuardContent() {
         </aside>
 
         {/* ===== RIGHT CONTINUOUS CONTENT COLUMN ===== */}
-        <div className="min-w-0 w-full space-y-28 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36">
           {/* //01 Runtime Enforcement Flow */}
           <div id="runtime-enforcement-flow" className="scroll-mt-32">
-            <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[700px]">
+            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[700px]">
               One security layer between attackers and your models.
             </h2>
 
@@ -512,7 +512,7 @@ export default function GuardContent() {
 
           {/* //02 What Firewall Stops */}
           <div id="what-guard-enforces" className="scroll-mt-32">
-            <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
               Defense-in-depth at runtime.
             </h2>
             <p className="text-[17px] sm:text-[18px] leading-[1.55] text-white/60 max-w-[620px] mb-10">
@@ -549,7 +549,7 @@ export default function GuardContent() {
 
           {/* //03 Example Verdict */}
           <div id="example-verdict" className="scroll-mt-32">
-            <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
               Structured verdicts your code can act on.
             </h2>
             <p className="text-[17px] sm:text-[18px] leading-[1.55] text-white/60 max-w-[640px] mb-10">
@@ -692,7 +692,7 @@ export default function GuardContent() {
 
           {/* //04 Model Compatibility */}
           <div id="provider-compatibility" className="scroll-mt-32">
-            <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
               Works with every LLM stack
               <br />
               your team runs today.

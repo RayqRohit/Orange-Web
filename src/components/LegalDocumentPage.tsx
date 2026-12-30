@@ -87,16 +87,16 @@ export default function LegalDocumentPage({ doc }: { doc: LegalDoc }) {
           </div>
 
           <div className="relative z-10 w-full">
-            <div className="w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[440px] md:min-h-[510px]">
+            <div className="w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[460px] lg:min-h-[510px]">
               <div className="hidden lg:block" />
               <div className="hidden lg:block border-x border-white/[0.08]" />
-              <div className="flex flex-col justify-end px-6 md:px-10 pb-12 md:pb-14 pt-36 md:pt-48">
+              <div className="flex flex-col justify-end px-5 sm:px-6 md:px-10 pb-16 lg:pb-14 pt-52 lg:pt-48">
                 <div className="flex items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-2">
                   <span className="text-white/55">Legal</span>
                   <span className="text-white/35">/</span>
                   <span className="text-[#ff7114]">{doc.title}</span>
                 </div>
-                <h1 className="font-heading text-[50px] sm:text-[62px] md:text-[72px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[780px]">
+                <h1 className="font-heading text-[38px] sm:text-[62px] md:text-[72px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[780px]">
                   {doc.title}
                 </h1>
               </div>
@@ -116,7 +116,7 @@ export default function LegalDocumentPage({ doc }: { doc: LegalDoc }) {
       </div>
 
       {/* ===== DOCUMENT CONTENT ===== */}
-      <section className="relative w-full bg-[#222222] text-white py-16 md:py-24 px-5 md:px-10 overflow-x-clip">
+      <section className="relative w-full bg-[#222222] text-white py-12 sm:py-16 md:py-24 px-3.5 sm:px-5 md:px-10 overflow-x-clip">
         <div
           aria-hidden="true"
           className="pointer-events-none fixed inset-0 z-0 flex items-start justify-center w-full"
@@ -124,7 +124,7 @@ export default function LegalDocumentPage({ doc }: { doc: LegalDoc }) {
           <img
             src="/images/glossary-bg.png"
             alt=""
-            className="w-full min-w-[480px] max-w-none h-auto"
+            className="w-full md:min-w-[480px] max-w-none h-auto"
           />
         </div>
 

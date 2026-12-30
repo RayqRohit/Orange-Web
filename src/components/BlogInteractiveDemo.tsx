@@ -14,7 +14,7 @@ function M365ComposerDemo() {
   return (
     <div className="my-8 p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
       <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden">
-        <div className="h-[38px] px-4 border-b border-[#2e2e2e] bg-[#161616] flex items-center justify-between">
+        <div className="min-h-[38px] px-3.5 sm:px-4 py-2 sm:py-0 border-b border-[#2e2e2e] bg-[#161616] flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-1.5">
             <span className="w-[10px] h-[10px] rounded-full border border-white/[0.18]" />
             <span className="w-[10px] h-[10px] rounded-full border border-white/[0.18]" />
@@ -152,7 +152,7 @@ function GoogleWorkspaceTableDemo() {
   return (
     <div className="my-8 p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
       <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden">
-        <div className="h-[38px] px-4 border-b border-[#2e2e2e] bg-[#161616] flex items-center justify-between">
+        <div className="min-h-[38px] px-3.5 sm:px-4 py-2 sm:py-0 border-b border-[#2e2e2e] bg-[#161616] flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-1.5">
             <span className="w-[10px] h-[10px] rounded-full border border-white/[0.18]" />
             <span className="w-[10px] h-[10px] rounded-full border border-white/[0.18]" />
@@ -220,17 +220,17 @@ function AuditExplorerDemo() {
   return (
     <div className="my-8 p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
       <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden">
-        <div className="h-[38px] px-4 border-b border-[#2e2e2e] bg-[#161616] flex items-center justify-between">
+        <div className="min-h-[38px] px-3.5 sm:px-4 py-2 sm:py-0 border-b border-[#2e2e2e] bg-[#161616] flex flex-wrap items-center justify-between gap-2">
           <span className="font-label text-[10.5px] uppercase tracking-[0.07em] text-[#f3b23a]">
             // 7-Day Historical Audit
           </span>
-          <div className="flex items-center gap-1.5">
+          <div className="flex flex-wrap items-center gap-1.5">
             {(["All", "Slack", "OpenAI API", "RAG"] as const).map((s) => (
               <button
                 key={s}
                 type="button"
                 onClick={() => setSource(s)}
-                className={`px-2.5 py-0.5 rounded-[3px] font-label text-[10.5px] cursor-pointer active:scale-[0.97] ${EASE} ${
+                className={`px-2.5 py-0.5 rounded-[3px] font-label text-[10.5px] whitespace-nowrap cursor-pointer active:scale-[0.97] ${EASE} ${
                   source === s
                     ? "bg-[#ff7114] text-black font-semibold"
                     : "text-white/55 hover:text-white"
@@ -385,7 +385,7 @@ function ClaudeMcpTerminalDemo() {
   return (
     <div className="my-8 p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
       <div className="rounded-[8px] border border-[#343434] bg-[#141414] overflow-hidden font-mono text-[12.5px]">
-        <div className="h-[38px] px-4 border-b border-[#2e2e2e] bg-[#181818] flex items-center justify-between">
+        <div className="min-h-[38px] px-3.5 sm:px-4 py-2 sm:py-0 border-b border-[#2e2e2e] bg-[#181818] flex flex-wrap items-center justify-between gap-2">
           <span className="font-label text-[10.5px] uppercase tracking-[0.07em] text-[#f3b23a]">
             // Claude Code · MCP Tool Firewall
           </span>

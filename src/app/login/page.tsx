@@ -39,10 +39,10 @@ export default function SignInPage() {
         <header className="relative z-10 w-full px-5 sm:px-8 pt-6 flex items-center justify-between gap-4">
           <Link
             href="/"
-            className="h-[52px] px-5 rounded-[8px] bg-black flex items-center justify-center hover:bg-[#0c0c0c] transition-colors"
+            className="h-[40px] lg:h-[52px] px-3 lg:px-5 rounded-[8px] bg-black flex items-center justify-center hover:bg-[#0c0c0c] transition-colors"
             aria-label="Ironwall AI Homepage"
           >
-            <IronwallLogo />
+            <IronwallLogo className="!h-[18px] lg:!h-6" />
           </Link>
           <Link
             href="/"

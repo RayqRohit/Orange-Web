@@ -28,7 +28,7 @@ export default function NotFound() {
         <img
           src="/images/glossary-bg.png"
           alt=""
-          className="w-full min-w-[480px] max-w-none h-auto"
+          className="w-full md:min-w-[480px] max-w-none h-auto"
         />
       </div>
 
