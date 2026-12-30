@@ -125,8 +125,8 @@ export default function HealthcareContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
-      <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-12 lg:gap-16 items-start">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 2xl:py-32 px-3.5 sm:px-5 md:px-10 2xl:px-14">
+      <div className="max-w-[1380px] 2xl:max-w-[1680px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] 2xl:grid-cols-[290px_1fr] gap-12 lg:gap-16 2xl:gap-20 items-start">
         {/* Sticky Left TOC Rail */}
         <aside className="hidden lg:block sticky top-32 pt-2">
           <nav className="relative flex flex-col">
@@ -141,14 +141,14 @@ export default function HealthcareContent() {
                     className="group flex items-baseline gap-3 py-1"
                   >
                     <span
-                      className={`font-label text-[11px] font-medium ${
+                      className={`font-label text-[11px] 2xl:text-[12.5px] font-medium ${
                         isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
                       }`}
                     >
                       {item.code}
                     </span>
                     <span
-                      className={`font-heading text-[17px] leading-snug transition-colors ${
+                      className={`font-heading text-[17px] 2xl:text-[20px] leading-snug transition-colors ${
                         isActive
                           ? "text-white"
                           : isPassed
@@ -160,7 +160,7 @@ export default function HealthcareContent() {
                     </span>
                   </a>
                   {!isLast && (
-                    <div className="relative w-px h-[56px] ml-[9px] my-1 bg-white/15">
+                    <div className="relative w-px h-[56px] 2xl:h-[68px] ml-[9px] my-1 bg-white/15">
                       <div
                         className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
                         style={{
@@ -176,14 +176,14 @@ export default function HealthcareContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-20 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36 2xl:space-y-44">
           {/* ===== //01 WHY IT MATTERS ===== */}
           <div id="why-it-matters" className="scroll-mt-28">
-            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[820px]">
+            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] 2xl:text-[56px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 2xl:mb-6 max-w-[820px] 2xl:max-w-[980px]">
               Healthcare communication is the highest-stakes AI deployment
               surface in any industry.
             </h2>
-            <p className="text-[16.5px] leading-[1.58] text-white/55 max-w-[680px] mb-10">
+            <p className="text-[16.5px] 2xl:text-[19.5px] leading-[1.58] text-white/55 max-w-[680px] 2xl:max-w-[820px] mb-10 2xl:mb-12">
               Providers, payers, digital health platforms, and pharma companies
               are deploying AI across patient communication, member services,
               care coordination, and clinical support. Every generated message
@@ -191,26 +191,26 @@ export default function HealthcareContent() {
               disclosure requirements.
             </p>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 2xl:gap-5">
               {RISK_CARDS.map((card) => (
                 <div
                   key={card.code}
                   className="p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02] flex"
                 >
                   <div className="w-full rounded-[6px] border border-white/[0.08] bg-[#1e1e1e] overflow-hidden flex flex-col">
-                    <div className="h-[34px] px-3.5 border-b border-white/[0.07] bg-[#1b1b1b] flex items-center gap-1.5">
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
+                    <div className="h-[34px] 2xl:h-[40px] px-3.5 2xl:px-4 border-b border-white/[0.07] bg-[#1b1b1b] flex items-center gap-1.5">
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
                     </div>
-                    <div className="px-4 py-2 border-b border-white/[0.07] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
+                    <div className="px-4 2xl:px-5 py-2 2xl:py-2.5 border-b border-white/[0.07] font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.07em] text-white/40">
                       Ironwall AI Developer Platform
                     </div>
-                    <div className="px-4 py-3.5 border-b border-white/[0.07] flex items-baseline gap-2">
-                      <span className="font-label text-[11px] text-[#f3b23a] shrink-0">
+                    <div className="px-4 2xl:px-5 py-3.5 2xl:py-4 border-b border-white/[0.07] flex items-baseline gap-2">
+                      <span className="font-label text-[11px] 2xl:text-[12.5px] text-[#f3b23a] shrink-0">
                         {card.code}
                       </span>
-                      <h3 className="font-heading text-[22px] leading-tight text-white/90 font-normal">
+                      <h3 className="font-heading text-[22px] 2xl:text-[26px] leading-tight text-white/90 font-normal">
                         {card.title}
                       </h3>
                     </div>
@@ -219,9 +219,9 @@ export default function HealthcareContent() {
                       {card.bullets.map((b) => (
                         <div
                           key={b}
-                          className="px-4 py-3.5 flex items-center gap-2.5 font-label text-[13px] text-white/65"
+                          className="px-4 2xl:px-5 py-3.5 2xl:py-4 flex items-center gap-2.5 font-label text-[13px] 2xl:text-[15px] text-white/65"
                         >
-                          <span className="text-[#f3b23a] text-[12px]">→</span>
+                          <span className="text-[#f3b23a] text-[12px] 2xl:text-[14px]">→</span>
                           <span>{b}</span>
                         </div>
                       ))}
@@ -234,10 +234,10 @@ export default function HealthcareContent() {
 
           {/* ===== //02 REGULATORY COVERAGE ===== */}
           <div id="regulatory-coverage" className="scroll-mt-28">
-            <h2 className="font-heading text-[34px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[920px]">
+            <h2 className="font-heading text-[34px] sm:text-[46px] md:text-[52px] 2xl:text-[62px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 2xl:mb-6 max-w-[920px] 2xl:max-w-[1060px]">
               Built for the standards that govern healthcare communication.
             </h2>
-            <p className="text-[17px] leading-[1.6] text-white/60 max-w-[760px] mb-10">
+            <p className="text-[17px] 2xl:text-[20px] leading-[1.6] text-white/60 max-w-[760px] 2xl:max-w-[880px] mb-10 2xl:mb-12">
               Ironwall AI maintains rulepacks across the regulations, clinical
               standards, and organizational policies that govern healthcare
               communication, marketing, privacy, and patient interaction.
@@ -246,11 +246,11 @@ export default function HealthcareContent() {
             {/* Double-bordered 2x6 Regulatory Areas Grid Card */}
             <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] mb-4">
               <div className="rounded-[8px] overflow-hidden border border-[#343434] bg-[#1e1e1e]">
-                <div className="px-6 py-5 border-b border-[#343434] bg-[#212121] flex items-center gap-4">
-                  <div className="w-[44px] h-[44px] rounded-[6px] border border-[#f3b23a]/25 bg-[#f3b23a]/[0.08] flex items-center justify-center flex-none">
-                    <IronwallMark className="w-[22px] h-[22px] text-[#f3b23a]" />
+                <div className="px-6 2xl:px-8 py-5 2xl:py-6 border-b border-[#343434] bg-[#212121] flex items-center gap-4">
+                  <div className="w-[44px] h-[44px] 2xl:w-[52px] 2xl:h-[52px] rounded-[6px] border border-[#f3b23a]/25 bg-[#f3b23a]/[0.08] flex items-center justify-center flex-none">
+                    <IronwallMark className="w-[22px] h-[22px] 2xl:w-[26px] 2xl:h-[26px] text-[#f3b23a]" />
                   </div>
-                  <h3 className="font-heading text-[22px] leading-none text-white/75 font-normal">
+                  <h3 className="font-heading text-[22px] 2xl:text-[26px] leading-none text-white/75 font-normal">
                     Regulatory Areas
                   </h3>
                 </div>
@@ -259,14 +259,14 @@ export default function HealthcareContent() {
                   {REGULATORY_AREAS.map((area, idx) => (
                     <div
                       key={area.code}
-                      className={`px-6 py-4 border-[#2e2e2e] flex items-baseline gap-3 ${
+                      className={`px-6 2xl:px-8 py-4 2xl:py-5 border-[#2e2e2e] flex items-baseline gap-3 ${
                         idx < 10 ? "border-b" : idx === 10 ? "border-b sm:border-b-0" : ""
                       } ${idx % 2 === 0 ? "sm:border-r" : ""}`}
                     >
-                      <span className="font-label text-[10px] text-[#f3b23a] shrink-0">
+                      <span className="font-label text-[10px] 2xl:text-[11.5px] text-[#f3b23a] shrink-0">
                         {area.code}
                       </span>
-                      <span className="font-heading text-[16.5px] leading-snug text-white/80 font-normal">
+                      <span className="font-heading text-[16.5px] 2xl:text-[20px] leading-snug text-white/80 font-normal">
                         {area.label}
                       </span>
                     </div>
@@ -276,7 +276,7 @@ export default function HealthcareContent() {
             </div>
 
             <div className="p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="rounded-[6px] border border-[#343434] bg-[#1e1e1e] px-5 py-3.5 text-center font-label text-[10px] uppercase tracking-[0.06em] text-white/60 leading-[1.6]">
+              <div className="rounded-[6px] border border-[#343434] bg-[#1e1e1e] px-5 2xl:px-6 py-3.5 2xl:py-4 text-center font-label text-[10px] 2xl:text-[12px] uppercase tracking-[0.06em] text-white/60 leading-[1.6]">
                 <span className="text-[#f3b23a] mr-2">•</span>
                 For hospitals, health systems, payers, digital health platforms,
                 pharma, life sciences, and AI vendors serving regulated
@@ -288,7 +288,7 @@ export default function HealthcareContent() {
 
           {/* ===== //03 USE CASES (Unified 3x2 ruled grid) ===== */}
           <div id="use-cases" className="scroll-mt-28">
-            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] 2xl:text-[58px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 2xl:mb-12 max-w-[780px] 2xl:max-w-[940px]">
               One platform for every AI communication surface in healthcare.
             </h2>
 
@@ -297,7 +297,7 @@ export default function HealthcareContent() {
                 {USE_CASES.map((uc, idx) => (
                   <div
                     key={uc.code}
-                    className={`p-6 md:p-7 border-[#2e2e2e] flex flex-col ${
+                    className={`p-6 md:p-7 2xl:p-9 border-[#2e2e2e] flex flex-col ${
                       idx < 3 ? "lg:border-b" : "lg:border-b-0"
                     } ${idx < 4 ? "md:border-b" : ""} ${
                       idx % 2 === 0 ? "md:border-r" : ""
@@ -306,14 +306,14 @@ export default function HealthcareContent() {
                     }`}
                   >
                     <div className="flex items-baseline gap-2 mb-2.5">
-                      <span className="font-label text-[10px] text-[#f3b23a] shrink-0">
+                      <span className="font-label text-[10px] 2xl:text-[11.5px] text-[#f3b23a] shrink-0">
                         {uc.code}
                       </span>
-                      <h3 className="font-heading text-[21px] leading-snug text-white/90 font-normal">
+                      <h3 className="font-heading text-[21px] 2xl:text-[25px] leading-snug text-white/90 font-normal">
                         {uc.title}
                       </h3>
                     </div>
-                    <p className="text-[13.5px] leading-[1.55] text-white/55 pl-[24px]">
+                    <p className="text-[13.5px] 2xl:text-[15.5px] leading-[1.55] text-white/55 pl-[24px] 2xl:pl-[28px]">
                       {uc.desc}
                     </p>
                   </div>

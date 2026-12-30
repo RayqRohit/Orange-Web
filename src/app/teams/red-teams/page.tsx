@@ -85,11 +85,11 @@ export default function CompliancePage() {
           </div>
 
           <div className="relative z-10 w-full">
-            <div className="w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[460px] lg:min-h-[430px]">
+            <div className="w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[460px] lg:min-h-[430px] 2xl:min-h-[520px]">
               <div className="hidden lg:block" />
               <div className="hidden lg:block border-x border-white/[0.08]" />
-              <div className="flex flex-col justify-end px-5 sm:px-6 md:px-10 pb-16 lg:pb-12 pt-52 lg:pt-44">
-                <div className="flex items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-2">
+              <div className="flex flex-col justify-end px-5 sm:px-6 md:px-10 2xl:px-14 pb-16 lg:pb-12 2xl:pb-16 pt-52 lg:pt-44 2xl:pt-56">
+                <div className="flex items-center gap-2 font-label text-[11px] 2xl:text-[13px] font-medium uppercase tracking-[0.06em] mb-2 2xl:mb-3">
                   <Link
                     href="/teams"
                     className="text-white/55 hover:text-white transition-colors"
@@ -99,7 +99,7 @@ export default function CompliancePage() {
                   <span className="text-white/35">/</span>
                   <span className="text-[#ff7114]">Red Teams</span>
                 </div>
-                <h1 className="font-heading text-[40px] sm:text-[64px] md:text-[74px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[960px]">
+                <h1 className="font-heading text-[40px] sm:text-[64px] md:text-[74px] 2xl:text-[102px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[960px] 2xl:max-w-[1160px]">
                   Automated red-teaming
                   <br />
                   for every model you ship.
@@ -108,34 +108,34 @@ export default function CompliancePage() {
             </div>
 
             <div className="hidden lg:block w-full h-[16px] border-y border-white/[0.08]" />
-            <div className="hidden lg:grid w-full grid-cols-[28.8%_16px_1fr] h-[196px]">
+            <div className="hidden lg:grid w-full grid-cols-[28.8%_16px_1fr] h-[196px] 2xl:h-[235px]">
               <div />
               <div className="border-x border-white/[0.08]" />
               <div />
             </div>
             <div className="hidden lg:block w-full h-px bg-white/[0.08]" />
-            <div className="hidden lg:block w-full h-[210px]" />
+            <div className="hidden lg:block w-full h-[210px] 2xl:h-[250px]" />
           </div>
         </section>
 
         {/* Straddling Compliance Dashboard Window */}
-        <div className="relative z-20 w-full pt-4 lg:pt-0 lg:-mt-[166px] pl-1 sm:pl-4 lg:pl-[19%] pr-1 sm:pr-4 lg:pr-8">
-          <div className="relative rounded-t-[16px] bg-gradient-to-b from-[#1a1a1a] via-[#1c1c1c] to-[#222222] p-2.5 sm:p-8 pb-4">
-            <div className="grid grid-cols-1 lg:grid-cols-[0.85fr_1.4fr] gap-4">
+        <div className="relative z-20 w-full pt-4 lg:pt-0 lg:-mt-[166px] 2xl:-mt-[205px] pl-1 sm:pl-4 lg:pl-[19%] 2xl:pl-[17%] pr-1 sm:pr-4 lg:pr-8 2xl:pr-12">
+          <div className="relative rounded-t-[16px] bg-gradient-to-b from-[#1a1a1a] via-[#1c1c1c] to-[#222222] p-2.5 sm:p-8 2xl:p-10 pb-4 2xl:pb-6">
+            <div className="grid grid-cols-1 lg:grid-cols-[0.85fr_1.4fr] gap-4 2xl:gap-5">
               {/* //A Today */}
               <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
                 <div className="h-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden">
-                  <div className="h-[34px] px-3.5 border-b border-[#2e2e2e] bg-[#181818] flex items-center gap-1.5">
-                    <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-                    <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-                    <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
+                  <div className="h-[34px] 2xl:h-[40px] px-3.5 2xl:px-4 border-b border-[#2e2e2e] bg-[#181818] flex items-center gap-1.5">
+                    <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
+                    <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
+                    <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
                   </div>
-                  <div className="px-4 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
+                  <div className="px-4 2xl:px-5 py-2 2xl:py-2.5 border-b border-[#2e2e2e] font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.07em] text-white/40">
                     Red-Team Dashboard
                   </div>
-                  <div className="px-4 py-3.5 border-b border-[#2e2e2e] flex items-baseline gap-2">
-                    <span className="font-label text-[10.5px] text-[#f3b23a]">//A</span>
-                    <span className="font-heading text-[24px] leading-tight text-white font-normal">
+                  <div className="px-4 2xl:px-5 py-3.5 2xl:py-4 border-b border-[#2e2e2e] flex items-baseline gap-2">
+                    <span className="font-label text-[10.5px] 2xl:text-[12px] text-[#f3b23a]">//A</span>
+                    <span className="font-heading text-[24px] 2xl:text-[28px] leading-tight text-white font-normal">
                       Today
                     </span>
                   </div>
@@ -144,12 +144,12 @@ export default function CompliancePage() {
                     {TODAY_STATS.map((s) => (
                       <div
                         key={s.text}
-                        className="px-4 py-4 flex items-center gap-3 font-label text-[12px] tracking-[0.02em] text-white/90"
+                        className="px-4 2xl:px-5 py-4 2xl:py-5 flex items-center gap-3 font-label text-[12px] 2xl:text-[14px] tracking-[0.02em] text-white/90"
                       >
                         <img
                           src={s.icon}
                           alt=""
-                          className="w-[20px] h-[20px] object-contain shrink-0"
+                          className="w-[20px] h-[20px] 2xl:w-[24px] 2xl:h-[24px] object-contain shrink-0"
                         />
                         <span>{s.text}</span>
                       </div>
@@ -161,28 +161,28 @@ export default function CompliancePage() {
               {/* //B Recent Enforcement */}
               <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
                 <div className="h-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden">
-                  <div className="h-[34px] px-3.5 border-b border-[#2e2e2e] bg-[#181818] flex items-center gap-1.5">
-                    <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-                    <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-                    <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
+                  <div className="h-[34px] 2xl:h-[40px] px-3.5 2xl:px-4 border-b border-[#2e2e2e] bg-[#181818] flex items-center gap-1.5">
+                    <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
+                    <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
+                    <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
                   </div>
-                  <div className="px-4 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
+                  <div className="px-4 2xl:px-5 py-2 2xl:py-2.5 border-b border-[#2e2e2e] font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.07em] text-white/40">
                     Red-Team Dashboard
                   </div>
-                  <div className="px-4 py-3.5 border-b border-[#2e2e2e] flex items-baseline gap-2">
-                    <span className="font-label text-[10.5px] text-[#f3b23a]">//B</span>
-                    <span className="font-heading text-[24px] leading-tight text-white font-normal">
+                  <div className="px-4 2xl:px-5 py-3.5 2xl:py-4 border-b border-[#2e2e2e] flex items-baseline gap-2">
+                    <span className="font-label text-[10.5px] 2xl:text-[12px] text-[#f3b23a]">//B</span>
+                    <span className="font-heading text-[24px] 2xl:text-[28px] leading-tight text-white font-normal">
                       Recent Probes
                     </span>
                   </div>
                   <div className="overflow-x-auto">
-                    <table className="w-full text-left border-collapse font-label text-[12px]">
+                    <table className="w-full text-left border-collapse font-label text-[12px] 2xl:text-[14px]">
                       <thead>
-                        <tr className="border-b border-[#2e2e2e] divide-x divide-[#2e2e2e] text-[10px] uppercase tracking-[0.07em] text-white/45">
-                          <th className="px-4 py-3.5 font-medium w-[17%]">Time</th>
-                          <th className="px-4 py-3.5 font-medium w-[29%]">Surface</th>
-                          <th className="px-4 py-3.5 font-medium w-[26%]">Action</th>
-                          <th className="px-4 py-3.5 font-medium w-[28%]">Detector</th>
+                        <tr className="border-b border-[#2e2e2e] divide-x divide-[#2e2e2e] text-[10px] 2xl:text-[11.5px] uppercase tracking-[0.07em] text-white/45">
+                          <th className="px-4 2xl:px-5 py-3.5 2xl:py-4 font-medium w-[17%]">Time</th>
+                          <th className="px-4 2xl:px-5 py-3.5 2xl:py-4 font-medium w-[29%]">Surface</th>
+                          <th className="px-4 2xl:px-5 py-3.5 2xl:py-4 font-medium w-[26%]">Action</th>
+                          <th className="px-4 2xl:px-5 py-3.5 2xl:py-4 font-medium w-[28%]">Detector</th>
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-[#2e2e2e]">
@@ -191,23 +191,23 @@ export default function CompliancePage() {
                             key={row.time}
                             className="bg-[#181818]/60 divide-x divide-[#2e2e2e]"
                           >
-                            <td className="px-4 py-3.5 text-white/50 whitespace-nowrap">
+                            <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/50 whitespace-nowrap">
                               {row.time}
                             </td>
-                            <td className="px-4 py-3.5 text-white/90 whitespace-nowrap">
+                            <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/90 whitespace-nowrap">
                               {row.surface}
                             </td>
-                            <td className="px-4 py-3.5 text-white/85 whitespace-nowrap">
+                            <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/85 whitespace-nowrap">
                               <span className="inline-flex items-center gap-2.5">
                                 <img
                                   src={row.icon}
                                   alt=""
-                                  className="w-[18px] h-[18px] object-contain shrink-0"
+                                  className="w-[18px] h-[18px] 2xl:w-[21px] 2xl:h-[21px] object-contain shrink-0"
                                 />
                                 <span>{row.verdict}</span>
                               </span>
                             </td>
-                            <td className="px-4 py-3.5 text-white/85 whitespace-nowrap">
+                            <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/85 whitespace-nowrap">
                               {row.rule}
                             </td>
                           </tr>

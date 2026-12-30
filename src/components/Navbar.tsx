@@ -513,10 +513,10 @@ export default function Navbar() {
                         style={{ visibility: "hidden", pointerEvents: "none" }}
                         className={`absolute top-full left-0 pt-[20px] ${
                           item.label === "Teams"
-                            ? "min-w-[36rem]"
+                            ? "min-w-[36rem] 2xl:min-w-[44rem]"
                             : item.label === "Product"
-                            ? "min-w-[29rem]"
-                            : "min-w-[16.5rem]"
+                            ? "min-w-[29rem] 2xl:min-w-[36rem]"
+                            : "min-w-[16.5rem] 2xl:min-w-[21rem]"
                         }`}
                       >
                         {item.label === "Teams" ? (
@@ -526,23 +526,23 @@ export default function Navbar() {
                               data-nav-dd-link=""
                               href="/teams"
                               onClick={() => setOpenDropdown(null)}
-                              className="flex flex-col gap-[2px] px-[16px] py-[16px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
+                              className="flex flex-col gap-[2px] px-[16px] 2xl:px-[20px] py-[16px] 2xl:py-[20px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
                             >
                               <div className="flex items-start gap-2">
-                                <span className="font-mono-zd text-[9px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
+                                <span className="font-mono-zd text-[9px] 2xl:text-[11px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
                                   {DROPDOWNS.Teams[0].code}
                                 </span>
-                                <span className="font-label text-[13px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
+                                <span className="font-label text-[13px] 2xl:text-[15.5px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
                                   {DROPDOWNS.Teams[0].label}
                                 </span>
                               </div>
-                              <p className="font-label text-[12.5px] leading-[1.4] text-white/60 mt-1 pl-[31px] max-w-[440px]">
+                              <p className="font-label text-[12.5px] 2xl:text-[14.5px] leading-[1.4] text-white/60 mt-1 pl-[31px] 2xl:pl-[36px] max-w-[440px] 2xl:max-w-[540px]">
                                 {DROPDOWNS.Teams[0].desc}
                               </p>
                             </Link>
 
                             {/* BY INDUSTRY */}
-                            <div className="px-[16px] py-[7px] border-r border-b border-[#2c2c2c] font-label text-[10px] font-medium uppercase tracking-[0.06em] text-white/45 bg-[#1d1d1d]">
+                            <div className="px-[16px] 2xl:px-[20px] py-[7px] 2xl:py-[9px] border-r border-b border-[#2c2c2c] font-label text-[10px] 2xl:text-[11.5px] font-medium uppercase tracking-[0.06em] text-white/45 bg-[#1d1d1d]">
                               By Industry
                             </div>
                             <div className="grid grid-cols-2">
@@ -552,17 +552,17 @@ export default function Navbar() {
                                   key={sub.label}
                                   href={sub.href}
                                   onClick={() => setOpenDropdown(null)}
-                                  className="flex flex-col gap-[2px] px-[16px] py-[14px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
+                                  className="flex flex-col gap-[2px] px-[16px] 2xl:px-[20px] py-[14px] 2xl:py-[18px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
                                 >
                                   <div className="flex items-start gap-2">
-                                    <span className="font-mono-zd text-[9px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
+                                    <span className="font-mono-zd text-[9px] 2xl:text-[11px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
                                       {sub.code}
                                     </span>
-                                    <span className="font-label text-[13px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
+                                    <span className="font-label text-[13px] 2xl:text-[15.5px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
                                       {sub.label}
                                     </span>
                                   </div>
-                                  <p className="font-label text-[12px] leading-[1.35] text-white/60 mt-1 pl-[31px]">
+                                  <p className="font-label text-[12px] 2xl:text-[14px] leading-[1.35] text-white/60 mt-1 pl-[31px] 2xl:pl-[36px]">
                                     {sub.desc}
                                   </p>
                                 </a>
@@ -570,7 +570,7 @@ export default function Navbar() {
                             </div>
 
                             {/* BY ROLE */}
-                            <div className="px-[16px] py-[7px] border-r border-b border-[#2c2c2c] font-label text-[10px] font-medium uppercase tracking-[0.06em] text-white/45 bg-[#1d1d1d]">
+                            <div className="px-[16px] 2xl:px-[20px] py-[7px] 2xl:py-[9px] border-r border-b border-[#2c2c2c] font-label text-[10px] 2xl:text-[11.5px] font-medium uppercase tracking-[0.06em] text-white/45 bg-[#1d1d1d]">
                               By Role
                             </div>
                             <div className="grid grid-cols-2">
@@ -580,17 +580,17 @@ export default function Navbar() {
                                   key={sub.label}
                                   href={sub.href}
                                   onClick={() => setOpenDropdown(null)}
-                                  className="flex flex-col gap-[2px] px-[16px] py-[14px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
+                                  className="flex flex-col gap-[2px] px-[16px] 2xl:px-[20px] py-[14px] 2xl:py-[18px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
                                 >
                                   <div className="flex items-start gap-2">
-                                    <span className="font-mono-zd text-[9px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
+                                    <span className="font-mono-zd text-[9px] 2xl:text-[11px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
                                       {sub.code}
                                     </span>
-                                    <span className="font-label text-[13px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
+                                    <span className="font-label text-[13px] 2xl:text-[15.5px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
                                       {sub.label}
                                     </span>
                                   </div>
-                                  <p className="font-label text-[12px] leading-[1.35] text-white/60 mt-1 pl-[31px]">
+                                  <p className="font-label text-[12px] 2xl:text-[14px] leading-[1.35] text-white/60 mt-1 pl-[31px] 2xl:pl-[36px]">
                                     {sub.desc}
                                   </p>
                                 </a>
@@ -598,7 +598,7 @@ export default function Navbar() {
                             </div>
 
                             {/* BY TOOL */}
-                            <div className="px-[16px] py-[7px] border-r border-b border-[#2c2c2c] font-label text-[10px] font-medium uppercase tracking-[0.06em] text-white/45 bg-[#1d1d1d]">
+                            <div className="px-[16px] 2xl:px-[20px] py-[7px] 2xl:py-[9px] border-r border-b border-[#2c2c2c] font-label text-[10px] 2xl:text-[11.5px] font-medium uppercase tracking-[0.06em] text-white/45 bg-[#1d1d1d]">
                               By Tool
                             </div>
                             <div className="grid grid-cols-2">
@@ -608,17 +608,17 @@ export default function Navbar() {
                                   key={sub.label}
                                   href={sub.href}
                                   onClick={() => setOpenDropdown(null)}
-                                  className="flex flex-col gap-[2px] px-[16px] py-[14px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
+                                  className="flex flex-col gap-[2px] px-[16px] 2xl:px-[20px] py-[14px] 2xl:py-[18px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
                                 >
                                   <div className="flex items-start gap-2">
-                                    <span className="font-mono-zd text-[9px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
+                                    <span className="font-mono-zd text-[9px] 2xl:text-[11px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
                                       {sub.code}
                                     </span>
-                                    <span className="font-label text-[13px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
+                                    <span className="font-label text-[13px] 2xl:text-[15.5px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
                                       {sub.label}
                                     </span>
                                   </div>
-                                  <p className="font-label text-[12px] leading-[1.35] text-white/60 mt-1 pl-[31px]">
+                                  <p className="font-label text-[12px] 2xl:text-[14px] leading-[1.35] text-white/60 mt-1 pl-[31px] 2xl:pl-[36px]">
                                     {sub.desc}
                                   </p>
                                 </a>
@@ -638,17 +638,17 @@ export default function Navbar() {
                                 key={sub.label}
                                 href={sub.href}
                                 onClick={() => setOpenDropdown(null)}
-                                className="flex flex-col gap-[2px] px-[13px] py-[16px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors group/item"
+                                className="flex flex-col gap-[2px] px-[13px] 2xl:px-[18px] py-[16px] 2xl:py-[20px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors group/item"
                               >
                                 <div className="flex items-start gap-2">
-                                  <span className="font-mono-zd text-[9px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
+                                  <span className="font-mono-zd text-[9px] 2xl:text-[11px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
                                     {sub.code}
                                   </span>
-                                  <span className="font-label text-[13.5px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
+                                  <span className="font-label text-[13.5px] 2xl:text-[15.5px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
                                     {sub.label}
                                   </span>
                                 </div>
-                                <p className="font-label text-[12.5px] leading-[1.35] text-white/60 mt-1 pl-[31px]">
+                                <p className="font-label text-[12.5px] 2xl:text-[14.5px] leading-[1.35] text-white/60 mt-1 pl-[31px] 2xl:pl-[36px]">
                                   {sub.desc}
                                 </p>
                               </a>

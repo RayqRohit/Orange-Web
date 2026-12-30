@@ -115,7 +115,7 @@ function SurfaceGlitchTyping({ text }: { text: string }) {
     <p
       ref={ref}
       aria-label={text}
-      className="font-label text-[14px] leading-[1.65] text-white/85 min-h-[76px]"
+      className="font-label text-[14px] 2xl:text-[16.5px] leading-[1.65] text-white/85 min-h-[76px] 2xl:min-h-[92px]"
     />
   );
 }
@@ -284,8 +284,8 @@ export default function SolutionsContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
-      <div className="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-[260px_1fr] gap-12 lg:gap-16 items-start">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 2xl:py-32 px-3.5 sm:px-5 md:px-10 2xl:px-14">
+      <div className="max-w-[1440px] 2xl:max-w-[1720px] mx-auto grid grid-cols-1 lg:grid-cols-[260px_1fr] 2xl:grid-cols-[310px_1fr] gap-12 lg:gap-16 2xl:gap-20 items-start">
         {/* Sticky Left TOC Rail (exact live amber progress line) */}
         <aside className="hidden lg:block sticky top-32 pt-2">
           <nav className="relative flex flex-col">
@@ -300,13 +300,13 @@ export default function SolutionsContent() {
                     className="group flex items-baseline gap-3 py-1"
                   >
                     <span
-                      className={`font-label text-[11px] font-medium ${isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
+                      className={`font-label text-[11px] 2xl:text-[12.5px] font-medium ${isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
                         }`}
                     >
                       {item.code}
                     </span>
                     <span
-                      className={`font-heading text-[18px] leading-snug transition-colors ${isActive
+                      className={`font-heading text-[18px] 2xl:text-[21px] leading-snug transition-colors ${isActive
                         ? "text-white"
                         : isPassed
                           ? "text-white/75"
@@ -317,7 +317,7 @@ export default function SolutionsContent() {
                     </span>
                   </a>
                   {!isLast && (
-                    <div className="relative w-px h-[68px] ml-[9px] my-1.5 bg-white/15">
+                    <div className="relative w-px h-[68px] 2xl:h-[80px] ml-[9px] my-1.5 bg-white/15">
                       <div
                         className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
                         style={{ transform: `scaleY(${progress.toFixed(4)})` }}
@@ -331,17 +331,17 @@ export default function SolutionsContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-20 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36 2xl:space-y-44">
           {/* ===== //01 CHOOSE YOUR PATH ===== */}
-          <div id="choose-your-path" className="scroll-mt-28 space-y-14 md:space-y-24">
+          <div id="choose-your-path" className="scroll-mt-28 space-y-14 md:space-y-24 2xl:space-y-28">
             <div>
-              <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
+              <span className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
                 Pick Your Path
               </span>
-              <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[680px]">
+              <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] 2xl:text-[64px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 2xl:mb-6 max-w-[680px] 2xl:max-w-[840px]">
                 Start where your AI attack surface is widest.
               </h2>
-              <p className="text-[16px] sm:text-[18px] leading-[1.6] text-white/60 max-w-[600px]">
+              <p className="text-[16px] sm:text-[18px] 2xl:text-[20.5px] leading-[1.6] text-white/60 max-w-[600px] 2xl:max-w-[740px]">
                 Pick your industry, your role, or the runtime surface you run.
                 Every path sits on the same Sentinel 3.0 firewall.
               </p>
@@ -349,14 +349,14 @@ export default function SolutionsContent() {
 
             {/* //A By Industry */}
             <div id="by-industry" className="scroll-mt-28">
-              <div className="flex items-baseline gap-3 mb-7 pb-4 border-b border-white/[0.08]">
-                <span className="font-label text-[11px] text-[#f3b23a]">{"//A"}</span>
-                <h3 className="font-heading text-[28px] md:text-[32px] text-white font-normal">
+              <div className="flex items-baseline gap-3 mb-7 2xl:mb-9 pb-4 2xl:pb-5 border-b border-white/[0.08]">
+                <span className="font-label text-[11px] 2xl:text-[13px] text-[#f3b23a]">{"//A"}</span>
+                <h3 className="font-heading text-[28px] md:text-[32px] 2xl:text-[38px] text-white font-normal">
                   By Industry
                 </h3>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 2xl:gap-5">
                 {BY_INDUSTRY.map((item) => (
                   <div
                     key={item.code}
@@ -364,19 +364,19 @@ export default function SolutionsContent() {
                   >
                     <div className="w-full rounded-[8px] border border-[#343434] bg-[#1e1e1e] flex flex-col justify-between overflow-hidden">
                       <div>
-                        <div className="px-6 py-3 border-b border-[#343434] bg-[#222222] flex items-center justify-between font-label text-[10px] uppercase tracking-[0.08em]">
+                        <div className="px-6 2xl:px-7 py-3 2xl:py-3.5 border-b border-[#343434] bg-[#222222] flex items-center justify-between font-label text-[10px] 2xl:text-[11.5px] uppercase tracking-[0.08em]">
                           <span className="text-white/45">Ironwall AI</span>
                           <span className="text-[#f3b23a]">{item.code}</span>
                         </div>
-                        <div className="p-6 md:p-7">
-                          <h4 className="font-heading text-[22px] md:text-[24px] leading-[1.18] text-white font-normal mb-5">
+                        <div className="p-6 md:p-7 2xl:p-9">
+                          <h4 className="font-heading text-[22px] md:text-[24px] 2xl:text-[28px] leading-[1.18] text-white font-normal mb-5">
                             {item.title}
                           </h4>
-                          <ul className="space-y-3">
+                          <ul className="space-y-3 2xl:space-y-3.5">
                             {item.bullets.map((b) => (
                               <li
                                 key={b}
-                                className="grid grid-cols-[18px_1fr] gap-2 text-[14.5px] leading-[1.58] text-white/60"
+                                className="grid grid-cols-[18px_1fr] gap-2 text-[14.5px] 2xl:text-[16.5px] leading-[1.58] text-white/60"
                               >
                                 <span className="text-[#f3b23a] font-label">→</span>
                                 <span>{b}</span>
@@ -385,10 +385,10 @@ export default function SolutionsContent() {
                           </ul>
                         </div>
                       </div>
-                      <div className="px-6 md:px-7 py-4 border-t border-[#2e2e2e] bg-[#1a1a1a] flex items-center justify-between">
+                      <div className="px-6 md:px-7 2xl:px-9 py-4 2xl:py-5 border-t border-[#2e2e2e] bg-[#1a1a1a] flex items-center justify-between">
                         <Link
                           href={item.href}
-                          className="group inline-flex items-center gap-2 text-[14px] font-medium text-white/85 hover:text-[#f3b23a] transition-colors"
+                          className="group inline-flex items-center gap-2 text-[14px] 2xl:text-[16px] font-medium text-white/85 hover:text-[#f3b23a] transition-colors"
                         >
                           <span>{item.cta}</span>
                           <span className="transition-transform duration-200 group-hover:translate-x-1">
@@ -404,14 +404,14 @@ export default function SolutionsContent() {
 
             {/* //B By Role */}
             <div id="by-role" className="scroll-mt-28">
-              <div className="flex items-baseline gap-3 mb-7 pb-4 border-b border-white/[0.08]">
-                <span className="font-label text-[11px] text-[#f3b23a]">{"//B"}</span>
-                <h3 className="font-heading text-[28px] md:text-[32px] text-white font-normal">
+              <div className="flex items-baseline gap-3 mb-7 2xl:mb-9 pb-4 2xl:pb-5 border-b border-white/[0.08]">
+                <span className="font-label text-[11px] 2xl:text-[13px] text-[#f3b23a]">{"//B"}</span>
+                <h3 className="font-heading text-[28px] md:text-[32px] 2xl:text-[38px] text-white font-normal">
                   By Role
                 </h3>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 2xl:gap-5">
                 {BY_ROLE.map((item) => (
                   <div
                     key={item.code}
@@ -419,19 +419,19 @@ export default function SolutionsContent() {
                   >
                     <div className="w-full rounded-[8px] border border-[#343434] bg-[#1e1e1e] flex flex-col justify-between overflow-hidden">
                       <div>
-                        <div className="px-6 py-3 border-b border-[#343434] bg-[#222222] flex items-center justify-between font-label text-[10px] uppercase tracking-[0.08em]">
+                        <div className="px-6 2xl:px-7 py-3 2xl:py-3.5 border-b border-[#343434] bg-[#222222] flex items-center justify-between font-label text-[10px] 2xl:text-[11.5px] uppercase tracking-[0.08em]">
                           <span className="text-white/45">Ironwall AI</span>
                           <span className="text-[#f3b23a]">{item.code}</span>
                         </div>
-                        <div className="p-6 md:p-7">
-                          <h4 className="font-heading text-[22px] md:text-[24px] leading-[1.18] text-white font-normal mb-5">
+                        <div className="p-6 md:p-7 2xl:p-9">
+                          <h4 className="font-heading text-[22px] md:text-[24px] 2xl:text-[28px] leading-[1.18] text-white font-normal mb-5">
                             {item.title}
                           </h4>
-                          <ul className="space-y-3">
+                          <ul className="space-y-3 2xl:space-y-3.5">
                             {item.bullets.map((b) => (
                               <li
                                 key={b}
-                                className="grid grid-cols-[18px_1fr] gap-2 text-[14.5px] leading-[1.58] text-white/60"
+                                className="grid grid-cols-[18px_1fr] gap-2 text-[14.5px] 2xl:text-[16.5px] leading-[1.58] text-white/60"
                               >
                                 <span className="text-[#f3b23a] font-label">→</span>
                                 <span>{b}</span>
@@ -440,10 +440,10 @@ export default function SolutionsContent() {
                           </ul>
                         </div>
                       </div>
-                      <div className="px-6 md:px-7 py-4 border-t border-[#2e2e2e] bg-[#1a1a1a] flex items-center justify-between">
+                      <div className="px-6 md:px-7 2xl:px-9 py-4 2xl:py-5 border-t border-[#2e2e2e] bg-[#1a1a1a] flex items-center justify-between">
                         <Link
                           href={item.href}
-                          className="group inline-flex items-center gap-2 text-[14px] font-medium text-white/85 hover:text-[#f3b23a] transition-colors"
+                          className="group inline-flex items-center gap-2 text-[14px] 2xl:text-[16px] font-medium text-white/85 hover:text-[#f3b23a] transition-colors"
                         >
                           <span>{item.cta}</span>
                           <span className="transition-transform duration-200 group-hover:translate-x-1">
@@ -459,9 +459,9 @@ export default function SolutionsContent() {
 
             {/* //C By AI Surface (Exact unified 3-col layout matching Image 2) */}
             <div id="by-surface" className="scroll-mt-28">
-              <div className="flex items-baseline gap-3 mb-7 pb-4 border-b border-white/[0.08]">
-                <span className="font-label text-[11px] text-[#f3b23a]">{"//C"}</span>
-                <h3 className="font-heading text-[28px] md:text-[32px] text-white font-normal">
+              <div className="flex items-baseline gap-3 mb-7 2xl:mb-9 pb-4 2xl:pb-5 border-b border-white/[0.08]">
+                <span className="font-label text-[11px] 2xl:text-[13px] text-[#f3b23a]">{"//C"}</span>
+                <h3 className="font-heading text-[28px] md:text-[32px] 2xl:text-[38px] text-white font-normal">
                   By AI Surface
                 </h3>
               </div>
@@ -476,18 +476,18 @@ export default function SolutionsContent() {
                         className={`flex flex-col border-[#343434] ${idx % 2 === 0 ? "sm:border-r" : ""
                           } ${idx < 4 ? "border-b" : idx === 4 ? "border-b sm:border-b-0" : ""}`}
                       >
-                        <div className="px-4 py-2 border-b border-[#343434] bg-[#212121] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
+                        <div className="px-4 2xl:px-5 py-2 2xl:py-2.5 border-b border-[#343434] bg-[#212121] font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.07em] text-white/40">
                           Ironwall AI
                         </div>
-                        <div className="px-5 py-7 md:py-8 flex items-center gap-3.5 flex-1">
-                          <div className="w-[30px] h-[30px] rounded-[4px] border border-[#f3b23a]/20 bg-[#f3b23a]/[0.08] flex items-center justify-center flex-none">
+                        <div className="px-5 2xl:px-6 py-7 md:py-8 2xl:py-10 flex items-center gap-3.5 2xl:gap-4 flex-1">
+                          <div className="w-[30px] h-[30px] 2xl:w-[36px] 2xl:h-[36px] rounded-[4px] border border-[#f3b23a]/20 bg-[#f3b23a]/[0.08] flex items-center justify-center flex-none">
                             <img
                               src={s.icon}
                               alt={s.label}
-                              className="w-[17px] h-[17px] object-contain"
+                              className="w-[17px] h-[17px] 2xl:w-[20px] 2xl:h-[20px] object-contain"
                             />
                           </div>
-                          <h4 className="font-heading text-[20px] md:text-[21px] leading-tight text-white font-normal">
+                          <h4 className="font-heading text-[20px] md:text-[21px] 2xl:text-[25px] leading-tight text-white font-normal">
                             {s.label}
                           </h4>
                         </div>
@@ -496,21 +496,21 @@ export default function SolutionsContent() {
                   </div>
 
                   {/* Right Column: Embedded macOS Terminal Window */}
-                  <div className="border-t lg:border-t-0 lg:border-l border-[#343434] bg-[#1b1b1b] p-5 md:p-6 flex">
+                  <div className="border-t lg:border-t-0 lg:border-l border-[#343434] bg-[#1b1b1b] p-5 md:p-6 2xl:p-7 flex">
                     <div className="w-full rounded-[6px] border border-[#343434] bg-[#181818] flex flex-col overflow-hidden">
-                      <div className="h-[36px] px-3.5 border-b border-[#2e2e2e] flex items-center gap-1.5">
-                        <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                        <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                        <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
+                      <div className="h-[36px] 2xl:h-[42px] px-3.5 2xl:px-4 border-b border-[#2e2e2e] flex items-center gap-1.5">
+                        <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                        <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                        <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
                       </div>
-                      <div className="p-5 md:p-6 flex flex-col items-start gap-7 flex-1">
+                      <div className="p-5 md:p-6 2xl:p-7 flex flex-col items-start gap-7 2xl:gap-9 flex-1">
                         <SurfaceGlitchTyping text={SURFACE_LINE} />
                         <Link
                           href="/product/overview"
-                          className="group inline-flex items-center justify-between gap-5 h-[56px] px-7 rounded-[4px] border border-white/[0.16] bg-[#141414] hover:border-[#f3b23a]/50 text-white text-[15.5px] font-semibold transition-colors"
+                          className="group inline-flex items-center justify-between gap-5 h-[56px] 2xl:h-[64px] px-7 2xl:px-9 rounded-[4px] border border-white/[0.16] bg-[#141414] hover:border-[#f3b23a]/50 text-white text-[15.5px] 2xl:text-[18px] font-semibold transition-colors"
                         >
                           <span>Explore Firewall</span>
-                          <span className="inline-flex items-center justify-center w-[24px] h-[24px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
+                          <span className="inline-flex items-center justify-center w-[24px] h-[24px] 2xl:w-[28px] 2xl:h-[28px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                             →
                           </span>
                         </Link>
@@ -523,25 +523,25 @@ export default function SolutionsContent() {
           </div>
 
           {/* ===== //02 ONE FIREWALL UNDERNEATH ===== */}
-          <div id="one-runtime" className="scroll-mt-28 pt-12 border-t border-white/[0.08]">
-            <div className="mb-10">
-              <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
+          <div id="one-runtime" className="scroll-mt-28 pt-12 2xl:pt-16 border-t border-white/[0.08]">
+            <div className="mb-10 2xl:mb-12">
+              <span className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
                 One Firewall Underneath
               </span>
-              <h2 className="font-heading text-[34px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[660px]">
+              <h2 className="font-heading text-[34px] sm:text-[46px] md:text-[52px] 2xl:text-[64px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 2xl:mb-6 max-w-[660px] 2xl:max-w-[820px]">
                 Every team runs on the same inline defense layer.
               </h2>
-              <p className="text-[16.5px] md:text-[17.5px] leading-[1.6] text-white/60 max-w-[580px] mb-6">
+              <p className="text-[16.5px] md:text-[17.5px] 2xl:text-[20.5px] leading-[1.6] text-white/60 max-w-[580px] 2xl:max-w-[720px] mb-6 2xl:mb-8">
                 Ironwall AI sits directly between your users, agents, and models
                 - stopping prompt injections, jailbreaks, and secret leaks in
                 milliseconds before damage happens.
               </p>
               <Link
                 href="/product/overview"
-                className="group inline-flex items-center gap-2.5 text-[15px] font-medium text-white hover:text-[#f3b23a] transition-colors"
+                className="group inline-flex items-center gap-2.5 text-[15px] 2xl:text-[17.5px] font-medium text-white hover:text-[#f3b23a] transition-colors"
               >
                 <span>Explore Firewall</span>
-                <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
+                <span className="inline-flex items-center justify-center w-[22px] h-[22px] 2xl:w-[26px] 2xl:h-[26px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>
               </Link>
@@ -549,12 +549,12 @@ export default function SolutionsContent() {
 
             {/* Redesigned 5-step horizontal runtime flow */}
             <div className="p-[10px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] p-5 md:p-6">
-                <div className="flex items-center justify-between gap-3 pb-4 mb-5 border-b border-white/[0.07]">
-                  <span className="font-label text-[10.5px] uppercase tracking-[0.08em] text-white/45">
+              <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] p-5 md:p-6 2xl:p-8">
+                <div className="flex items-center justify-between gap-3 pb-4 2xl:pb-5 mb-5 2xl:mb-6 border-b border-white/[0.07]">
+                  <span className="font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.08em] text-white/45">
                     How inspection works
                   </span>
-                  <span className="font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a]">
+                  <span className="font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.08em] text-[#f3b23a]">
                     5-stage firewall pipeline
                   </span>
                 </div>
@@ -563,21 +563,21 @@ export default function SolutionsContent() {
                   {RUNTIME_STEPS.map((step, idx) => (
                     <React.Fragment key={step.code}>
                       <div className="rounded-[6px] border border-[#343434] bg-[#202020] overflow-hidden flex flex-col">
-                        <div className="px-4 py-2.5 border-b border-[#2e2e2e] bg-[#242424] flex items-center justify-between font-label text-[10.5px]">
+                        <div className="px-4 2xl:px-5 py-2.5 2xl:py-3 border-b border-[#2e2e2e] bg-[#242424] flex items-center justify-between font-label text-[10.5px] 2xl:text-[12px]">
                           <span className="text-[#f3b23a]">{step.code}</span>
                           <span className="w-[6px] h-[6px] rounded-full bg-[#f3b23a]/60" />
                         </div>
-                        <div className="p-4 md:p-5 flex-1 flex flex-col justify-start">
-                          <h3 className="font-heading text-[22px] leading-tight text-white font-normal mb-2">
+                        <div className="p-4 md:p-5 2xl:p-6 flex-1 flex flex-col justify-start">
+                          <h3 className="font-heading text-[22px] 2xl:text-[26px] leading-tight text-white font-normal mb-2">
                             {step.title}
                           </h3>
-                          <p className="text-[13px] leading-[1.5] text-white/55">
+                          <p className="text-[13px] 2xl:text-[15px] leading-[1.5] text-white/55">
                             {step.desc}
                           </p>
                         </div>
                       </div>
                       {idx < RUNTIME_STEPS.length - 1 && (
-                        <div className="hidden lg:flex items-center justify-center text-[#f3b23a] font-label text-[14px]">
+                        <div className="hidden lg:flex items-center justify-center text-[#f3b23a] font-label text-[14px] 2xl:text-[16px]">
                           →
                         </div>
                       )}

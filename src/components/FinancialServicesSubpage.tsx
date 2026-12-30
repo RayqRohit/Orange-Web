@@ -167,11 +167,11 @@ export default function FinancialServicesSubpage({
           </div>
 
           <div className="relative z-10 w-full">
-            <div className="w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[460px] lg:min-h-[430px]">
+            <div className="w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[460px] lg:min-h-[430px] 2xl:min-h-[520px]">
               <div className="hidden lg:block" />
               <div className="hidden lg:block border-x border-white/[0.08]" />
-              <div className="flex flex-col justify-end px-5 sm:px-6 md:px-10 pb-16 lg:pb-12 pt-52 lg:pt-44">
-                <div className="flex flex-wrap items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-2">
+              <div className="flex flex-col justify-end px-5 sm:px-6 md:px-10 2xl:px-14 pb-16 lg:pb-12 2xl:pb-16 pt-52 lg:pt-44 2xl:pt-56">
+                <div className="flex flex-wrap items-center gap-2 font-label text-[11px] 2xl:text-[13px] font-medium uppercase tracking-[0.06em] mb-2 2xl:mb-3">
                   <Link
                     href="/teams"
                     className="text-white/55 hover:text-white transition-colors"
@@ -188,39 +188,39 @@ export default function FinancialServicesSubpage({
                   <span className="text-white/35">/</span>
                   <span className="text-[#ff7114]">{data.breadcrumb}</span>
                 </div>
-                <h1 className="font-heading text-[40px] sm:text-[62px] md:text-[72px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[960px]">
+                <h1 className="font-heading text-[40px] sm:text-[62px] md:text-[72px] 2xl:text-[102px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[960px] 2xl:max-w-[1160px]">
                   {data.heroTitle}
                 </h1>
               </div>
             </div>
 
             <div className="hidden lg:block w-full h-[16px] border-y border-white/[0.08]" />
-            <div className="hidden lg:grid w-full grid-cols-[28.8%_16px_1fr] h-[196px]">
+            <div className="hidden lg:grid w-full grid-cols-[28.8%_16px_1fr] h-[196px] 2xl:h-[235px]">
               <div />
               <div className="border-x border-white/[0.08]" />
               <div />
             </div>
             <div className="hidden lg:block w-full h-px bg-white/[0.08]" />
-            <div className="hidden lg:block w-full h-[210px]" />
+            <div className="hidden lg:block w-full h-[210px] 2xl:h-[250px]" />
           </div>
         </section>
 
         {/* Straddling 3-Column // COMMAND Enforcement Window */}
-        <div className="relative z-20 w-full pt-4 lg:pt-0 lg:-mt-[166px] pl-1 sm:pl-4 lg:pl-[19%] pr-1 sm:pr-4 lg:pr-8">
-          <div className="relative rounded-t-[16px] bg-gradient-to-b from-[#1a1a1a] via-[#1c1c1c] to-[#222222] p-6 sm:p-8 pb-6">
+        <div className="relative z-20 w-full pt-4 lg:pt-0 lg:-mt-[166px] 2xl:-mt-[205px] pl-1 sm:pl-4 lg:pl-[19%] 2xl:pl-[17%] pr-1 sm:pr-4 lg:pr-8 2xl:pr-12">
+          <div className="relative rounded-t-[16px] bg-gradient-to-b from-[#1a1a1a] via-[#1c1c1c] to-[#222222] p-6 sm:p-8 2xl:p-10 pb-6">
             <div className="rounded-[12px] border border-white/[0.08] bg-[#1a1a1a] overflow-hidden">
               <div className="relative grid grid-cols-1 lg:grid-cols-3 divide-y lg:divide-y-0 lg:divide-x divide-white/[0.07]">
                 {/* Arrow Connectors */}
-                <div className="hidden lg:flex absolute left-1/3 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[34px] h-[34px] rounded-[4px] border border-white/[0.12] bg-[#1d1d1d] items-center justify-center text-[#f3b23a] font-label text-[14px]">
+                <div className="hidden lg:flex absolute left-1/3 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[34px] h-[34px] 2xl:w-[40px] 2xl:h-[40px] rounded-[4px] border border-white/[0.12] bg-[#1d1d1d] items-center justify-center text-[#f3b23a] font-label text-[14px] 2xl:text-[16px]">
                   →
                 </div>
-                <div className="hidden lg:flex absolute left-2/3 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[34px] h-[34px] rounded-[4px] border border-white/[0.12] bg-[#1d1d1d] items-center justify-center text-[#f3b23a] font-label text-[14px]">
+                <div className="hidden lg:flex absolute left-2/3 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[34px] h-[34px] 2xl:w-[40px] 2xl:h-[40px] rounded-[4px] border border-white/[0.12] bg-[#1d1d1d] items-center justify-center text-[#f3b23a] font-label text-[14px] 2xl:text-[16px]">
                   →
                 </div>
 
                 {/* Col 1: Metadata + Composed Draft */}
-                <div className="p-6 md:p-7 flex flex-col gap-6">
-                  <div className="font-label text-[12px] leading-[1.65]">
+                <div className="p-6 md:p-7 2xl:p-9 flex flex-col gap-6 2xl:gap-7">
+                  <div className="font-label text-[12px] 2xl:text-[14px] leading-[1.65]">
                     <div className="text-[#f3b23a] uppercase tracking-[0.06em] mb-0.5">
                       // Firewall
                     </div>
@@ -251,11 +251,11 @@ export default function FinancialServicesSubpage({
                       <span className="w-[9px] h-[9px] rounded-full border border-white/[0.16]" />
                       <span className="w-[9px] h-[9px] rounded-full border border-white/[0.16]" />
                       <span className="w-[9px] h-[9px] rounded-full border border-white/[0.16]" />
-                      <span className="ml-2 font-label text-[10.5px] uppercase tracking-[0.06em] text-white/45">
+                      <span className="ml-2 font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.06em] text-white/45">
                         Incoming Prompt
                       </span>
                     </div>
-                    <div className="p-4 text-[13.5px] leading-[1.6] text-white/75 font-label">
+                    <div className="p-4 2xl:p-5 text-[13.5px] 2xl:text-[15.5px] leading-[1.6] text-white/75 font-label">
                       <div className="text-white/40 mb-1.5">Composed {"{"}</div>
                       <p className="pl-2 text-white/85 min-h-[4.8em]">
                         <GlitchText text={`“ ${data.composedText} ”`} delay={0} />
@@ -266,48 +266,48 @@ export default function FinancialServicesSubpage({
                 </div>
 
                 {/* Col 2: Sentinel Scan */}
-                <div className="p-6 md:p-7 flex flex-col justify-center">
+                <div className="p-6 md:p-7 2xl:p-9 flex flex-col justify-center">
                   <div className="rounded-[6px] border border-[#343434] bg-[#181818] overflow-hidden">
-                    <div className="px-4 py-2.5 bg-[#1c1c1c] border-b border-[#2e2e2e] font-label text-[10.5px] uppercase tracking-[0.07em] text-[#f3b23a]">
+                    <div className="px-4 2xl:px-5 py-2.5 2xl:py-3 bg-[#1c1c1c] border-b border-[#2e2e2e] font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.07em] text-[#f3b23a]">
                       Sentinel Scan
                     </div>
-                    <table className="w-full text-left border-collapse font-label text-[12px]">
+                    <table className="w-full text-left border-collapse font-label text-[12px] 2xl:text-[14px]">
                       <tbody className="divide-y divide-[#2e2e2e]">
                         <tr className="divide-x divide-[#2e2e2e]">
-                          <td className="px-4 py-3 text-white/45 w-[40%]">
+                          <td className="px-4 2xl:px-5 py-3 2xl:py-3.5 text-white/45 w-[40%]">
                             Verdict:
                           </td>
-                          <td className="px-4 py-3 text-[#f3b23a] font-medium">
+                          <td className="px-4 2xl:px-5 py-3 2xl:py-3.5 text-[#f3b23a] font-medium">
                             <GlitchText text={data.verdict} delay={200} />
                           </td>
                         </tr>
                         <tr className="divide-x divide-[#2e2e2e]">
-                          <td className="px-4 py-3 text-white/45">
+                          <td className="px-4 2xl:px-5 py-3 2xl:py-3.5 text-white/45">
                             Rule Cited:
                           </td>
-                          <td className="px-4 py-3 text-white/90">
+                          <td className="px-4 2xl:px-5 py-3 2xl:py-3.5 text-white/90">
                             <GlitchText text={data.ruleCited} delay={300} />
                           </td>
                         </tr>
                         <tr className="divide-x divide-[#2e2e2e]">
-                          <td className="px-4 py-3 text-white/45">
+                          <td className="px-4 2xl:px-5 py-3 2xl:py-3.5 text-white/45">
                             Policy Match:
                           </td>
-                          <td className="px-4 py-3 text-white/85">
+                          <td className="px-4 2xl:px-5 py-3 2xl:py-3.5 text-white/85">
                             {data.policyMatch}
                           </td>
                         </tr>
                         <tr className="divide-x divide-[#2e2e2e]">
-                          <td className="px-4 py-3 text-white/45">Risk:</td>
-                          <td className="px-4 py-3 text-[#ff7114] font-medium">
+                          <td className="px-4 2xl:px-5 py-3 2xl:py-3.5 text-white/45">Risk:</td>
+                          <td className="px-4 2xl:px-5 py-3 2xl:py-3.5 text-[#ff7114] font-medium">
                             {data.risk}
                           </td>
                         </tr>
                         <tr className="divide-x divide-[#2e2e2e]">
-                          <td className="px-4 py-3 text-white/45">
+                          <td className="px-4 2xl:px-5 py-3 2xl:py-3.5 text-white/45">
                             Final Action:
                           </td>
-                          <td className="px-4 py-3 text-white/85">
+                          <td className="px-4 2xl:px-5 py-3 2xl:py-3.5 text-white/85">
                             {data.finalAction}
                           </td>
                         </tr>
@@ -317,19 +317,19 @@ export default function FinancialServicesSubpage({
                 </div>
 
                 {/* Col 3: Compliant Rewrite */}
-                <div className="p-6 md:p-7 flex flex-col justify-center">
+                <div className="p-6 md:p-7 2xl:p-9 flex flex-col justify-center">
                   <div className="rounded-[6px] border border-[#343434] bg-[#181818] overflow-hidden">
-                    <div className="h-[34px] px-3.5 border-b border-[#2e2e2e] flex items-center gap-2">
+                    <div className="h-[34px] 2xl:h-[40px] px-3.5 2xl:px-4 border-b border-[#2e2e2e] flex items-center gap-2">
                       <img
                         src="/images/ironwall-mark.png"
                         alt=""
-                        className="w-[14px] h-[14px] object-contain shrink-0"
+                        className="w-[14px] h-[14px] 2xl:w-4 2xl:h-4 object-contain shrink-0"
                       />
-                      <span className="font-label text-[10.5px] uppercase tracking-[0.06em] text-white/75">
+                      <span className="font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.06em] text-white/75">
                         Firewall Output
                       </span>
                     </div>
-                    <div className="p-4 text-[13.5px] leading-[1.6] font-label">
+                    <div className="p-4 2xl:p-5 text-[13.5px] 2xl:text-[15.5px] leading-[1.6] font-label">
                       <div className="text-white/40 mb-1.5">
                         Result {"{"}{" "}
                         <span className="text-[#4ade80]">// Protected</span>
@@ -360,8 +360,8 @@ export default function FinancialServicesSubpage({
       </div>
 
       {/* ===== MAIN CONTENT (Sticky TOC + Rules + Use Cases + Learn more) ===== */}
-      <section className="relative w-full bg-[#222222] text-white py-16 md:py-24 px-5 md:px-10">
-        <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[230px_1fr] gap-12 lg:gap-14 items-start">
+      <section className="relative w-full bg-[#222222] text-white py-16 md:py-24 2xl:py-32 px-5 md:px-10 2xl:px-14">
+        <div className="max-w-[1380px] 2xl:max-w-[1680px] mx-auto grid grid-cols-1 lg:grid-cols-[230px_1fr] 2xl:grid-cols-[280px_1fr] gap-12 lg:gap-14 2xl:gap-20 items-start">
           {/* Sticky Left Scroll-Progress TOC */}
           <aside className="hidden lg:block sticky top-32 pt-2">
             <nav className="relative flex flex-col">
@@ -376,7 +376,7 @@ export default function FinancialServicesSubpage({
                       className="group flex items-baseline gap-3 py-1"
                     >
                       <span
-                        className={`font-label text-[11px] font-medium transition-colors ${
+                        className={`font-label text-[11px] 2xl:text-[12.5px] font-medium transition-colors ${
                           isActive || isPassed
                             ? "text-[#f3b23a]"
                             : "text-white/35 group-hover:text-white/60"
@@ -385,7 +385,7 @@ export default function FinancialServicesSubpage({
                         {item.code}
                       </span>
                       <span
-                        className={`font-heading text-[21px] leading-snug transition-colors ${
+                        className={`font-heading text-[21px] 2xl:text-[24px] leading-snug transition-colors ${
                           isActive
                             ? "text-white"
                             : isPassed
@@ -397,7 +397,7 @@ export default function FinancialServicesSubpage({
                       </span>
                     </a>
                     {!isLast && (
-                      <div className="relative ml-[14px] my-1.5 w-px h-[56px] bg-white/15 overflow-hidden">
+                      <div className="relative ml-[14px] my-1.5 w-px h-[56px] 2xl:h-[68px] bg-white/15 overflow-hidden">
                         <div
                           className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
                           style={{
@@ -413,14 +413,14 @@ export default function FinancialServicesSubpage({
           </aside>
 
           {/* Right Content */}
-          <div className="min-w-0 w-full space-y-24">
+          <div className="min-w-0 w-full space-y-24 2xl:space-y-32">
             {/* //01 Rules */}
-            <div id="rules" className="scroll-mt-28 space-y-8">
+            <div id="rules" className="scroll-mt-28 space-y-8 2xl:space-y-10">
               <div>
-                <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
+                <div className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
                   Why Ironwall AI
                 </div>
-                <h2 className="font-heading text-[36px] sm:text-[46px] leading-[1.06] text-white font-normal">
+                <h2 className="font-heading text-[36px] sm:text-[46px] 2xl:text-[58px] leading-[1.06] text-white font-normal">
                   Built to stop modern AI threats.
                 </h2>
               </div>
@@ -438,16 +438,16 @@ export default function FinancialServicesSubpage({
                     return (
                       <div
                         key={rule.code}
-                        className={`px-6 md:px-7 py-5 md:py-6 flex items-baseline gap-3.5 border-[#2e2e2e] ${
+                        className={`px-6 md:px-7 2xl:px-9 py-5 md:py-6 2xl:py-7 flex items-baseline gap-3.5 border-[#2e2e2e] ${
                           hasBottomOnMobile ? "border-b" : "border-b-0"
                         } ${
                           hasBottomOnDesktop ? "md:border-b" : "md:border-b-0"
                         } ${isLeftCol ? "md:border-r" : "md:border-r-0"}`}
                       >
-                        <span className="font-label text-[10.5px] uppercase tracking-[0.06em] text-[#f3b23a] shrink-0">
+                        <span className="font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.06em] text-[#f3b23a] shrink-0">
                           {rule.code.toUpperCase()}
                         </span>
-                        <h3 className="font-heading text-[24px] sm:text-[26px] leading-snug text-white/95 font-normal">
+                        <h3 className="font-heading text-[24px] sm:text-[26px] 2xl:text-[31px] leading-snug text-white/95 font-normal">
                           {rule.label}
                         </h3>
                       </div>
@@ -458,12 +458,12 @@ export default function FinancialServicesSubpage({
             </div>
 
             {/* //02 Use Cases */}
-            <div id="use-cases" className="scroll-mt-28 space-y-8">
+            <div id="use-cases" className="scroll-mt-28 space-y-8 2xl:space-y-10">
               <div>
-                <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
+                <div className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
                   Why Ironwall AI
                 </div>
-                <h2 className="font-heading text-[36px] sm:text-[46px] leading-[1.06] text-white font-normal">
+                <h2 className="font-heading text-[36px] sm:text-[46px] 2xl:text-[58px] leading-[1.06] text-white font-normal">
                   Where Teams Deploy It
                 </h2>
               </div>
@@ -473,7 +473,7 @@ export default function FinancialServicesSubpage({
                   {data.useCases.map((uc, idx) => (
                     <div
                       key={uc.code}
-                      className={`p-7 md:p-8 flex flex-col gap-3 border-[#2e2e2e] ${
+                      className={`p-7 md:p-8 2xl:p-10 flex flex-col gap-3 border-[#2e2e2e] ${
                         idx < data.useCases.length - 1 ? "border-b" : "border-b-0"
                       } ${
                         idx % 2 === 0 ? "md:border-r" : "md:border-r-0"
@@ -481,13 +481,13 @@ export default function FinancialServicesSubpage({
                         idx < 2 ? "md:border-b" : "md:border-b-0"
                       }`}
                     >
-                      <span className="font-label text-[11px] uppercase tracking-[0.06em] text-[#f3b23a]">
+                      <span className="font-label text-[11px] 2xl:text-[12.5px] uppercase tracking-[0.06em] text-[#f3b23a]">
                         {uc.code}
                       </span>
-                      <h3 className="font-heading text-[24px] leading-snug text-white font-normal">
+                      <h3 className="font-heading text-[24px] 2xl:text-[28px] leading-snug text-white font-normal">
                         {uc.title}
                       </h3>
-                      <p className="text-[15.5px] leading-[1.55] text-white/65">
+                      <p className="text-[15.5px] 2xl:text-[18px] leading-[1.55] text-white/65">
                         {uc.desc}
                       </p>
                     </div>
@@ -499,34 +499,34 @@ export default function FinancialServicesSubpage({
         </div>
 
         {/* Full-width Learn more strip (Exact folder reference) */}
-        <div className="max-w-[1380px] mx-auto pt-28 md:pt-40 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-center">
-          <span className="font-heading text-[18px] text-white/40 font-normal">
+        <div className="max-w-[1380px] 2xl:max-w-[1680px] mx-auto pt-28 md:pt-40 2xl:pt-48 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-center">
+          <span className="font-heading text-[18px] 2xl:text-[21px] text-white/40 font-normal">
             Explore more:
           </span>
           <Link
             href="/teams/finance"
-            className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
+            className="group w-fit inline-flex items-center gap-2.5 text-[15px] 2xl:text-[17.5px] font-medium text-white/85 hover:text-white transition-colors"
           >
             <span>Finance Overview</span>
-            <span className="w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
+            <span className="w-[18px] h-[18px] 2xl:w-[22px] 2xl:h-[22px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] 2xl:text-[13px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
               →
             </span>
           </Link>
           <Link
             href="/teams"
-            className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
+            className="group w-fit inline-flex items-center gap-2.5 text-[15px] 2xl:text-[17.5px] font-medium text-white/85 hover:text-white transition-colors"
           >
             <span>All Teams</span>
-            <span className="w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
+            <span className="w-[18px] h-[18px] 2xl:w-[22px] 2xl:h-[22px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] 2xl:text-[13px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
               →
             </span>
           </Link>
           <Link
             href="/product/overview"
-            className="group w-fit inline-flex items-center gap-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
+            className="group w-fit inline-flex items-center gap-2.5 text-[15px] 2xl:text-[17.5px] font-medium text-white/85 hover:text-white transition-colors"
           >
             <span>Product Overview</span>
-            <span className="w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
+            <span className="w-[18px] h-[18px] 2xl:w-[22px] 2xl:h-[22px] rounded-[4px] bg-[#ff7114] text-black flex items-center justify-center text-[11px] 2xl:text-[13px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
               →
             </span>
           </Link>

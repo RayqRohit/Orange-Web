@@ -137,7 +137,7 @@ export default function OverviewContent() {
 
   return (
     <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-6 md:px-10">
-      <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[260px_1fr] gap-12 lg:gap-16 items-start">
+      <div className="max-w-[1380px] 2xl:max-w-[1680px] mx-auto grid grid-cols-1 lg:grid-cols-[260px_1fr] 2xl:grid-cols-[310px_1fr] gap-12 lg:gap-16 2xl:gap-20 items-start">
         {/* ===== LEFT STICKY TOC RAIL (exact match to Image 2: continuous tall rail + live scroll progress fill) ===== */}
         <aside className="hidden lg:block sticky top-32 pt-2">
           <nav className="relative flex flex-col">
@@ -154,7 +154,7 @@ export default function OverviewContent() {
                     className="group flex items-baseline gap-3 py-1 transition-colors"
                   >
                     <span
-                      className={`font-label text-[11px] font-medium leading-none shrink-0 transition-colors ${
+                      className={`font-label text-[11px] 2xl:text-[12.5px] font-medium leading-none shrink-0 transition-colors ${
                         isActive || isPassed
                           ? "text-[#f3b23a]"
                           : "text-white/35"
@@ -163,7 +163,7 @@ export default function OverviewContent() {
                       {item.code}
                     </span>
                     <span
-                      className={`font-heading text-[16.5px] leading-snug transition-colors ${
+                      className={`font-heading text-[16.5px] 2xl:text-[19px] leading-snug transition-colors ${
                         isActive
                           ? "text-white"
                           : isPassed
@@ -196,16 +196,16 @@ export default function OverviewContent() {
         <div className="min-w-0 w-full space-y-20 md:space-y-36">
           {/* //01 AI Firewall Runtime */}
           <div id="ai-firewall-runtime" className="scroll-mt-32">
-            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 sm:mb-6">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] 2xl:text-[64px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 sm:mb-6">
               What is an AI security firewall?
             </h2>
-            <p className="text-[16px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[600px] mb-5">
+            <p className="text-[16px] sm:text-[18.5px] 2xl:text-[21px] leading-[1.55] text-white/60 max-w-[600px] 2xl:max-w-[720px] mb-5">
               An AI security firewall sits inline between your users, agents,
               and language models, scanning every prompt and response before it
               runs. It decides in milliseconds whether to Allow, Redact, Block,
               or Quarantine each request and logs the full threat trace.
             </p>
-            <p className="text-[16px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[600px]">
+            <p className="text-[16px] sm:text-[18.5px] 2xl:text-[21px] leading-[1.55] text-white/60 max-w-[600px] 2xl:max-w-[720px]">
               Traditional WAFs only understand HTTP payloads and regex rules.
               Ironwall understands natural-language attacks - stopping direct
               and indirect prompt injections, jailbreaks, secret leaks, and
@@ -215,10 +215,10 @@ export default function OverviewContent() {
 
           {/* //02 Platform Products */}
           <div id="platform-products" className="scroll-mt-32">
-            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] 2xl:text-[64px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5">
               Four modules. One defense layer.
             </h2>
-            <p className="text-[16px] sm:text-[18.5px] leading-[1.55] text-white/60 max-w-[620px] mb-10 sm:mb-12">
+            <p className="text-[16px] sm:text-[18.5px] 2xl:text-[21px] leading-[1.55] text-white/60 max-w-[620px] 2xl:max-w-[740px] mb-10 sm:mb-12">
               Ironwall AI combines four core modules in one unified runtime.
               Rules store your security policies and threat signatures. Sentinel
               scores every payload in real time. Firewall connects inline to
@@ -239,25 +239,25 @@ export default function OverviewContent() {
                   }`}
                 >
                   <div>
-                    <div className="px-6 py-4 border-b border-white/[0.07] bg-[#242424] flex items-center gap-2.5">
+                    <div className="px-6 2xl:px-8 py-4 2xl:py-5 border-b border-white/[0.07] bg-[#242424] flex items-center gap-2.5">
                       <img
                         src="/images/ironwall-mark.png"
                         alt=""
                         aria-hidden="true"
-                        className="w-4 h-4 object-contain shrink-0"
+                        className="w-4 h-4 2xl:w-5 2xl:h-5 object-contain shrink-0"
                       />
-                      <h3 className="font-heading text-[21px] leading-none text-white font-normal">
+                      <h3 className="font-heading text-[21px] 2xl:text-[25px] leading-none text-white font-normal">
                         {p.title}
                       </h3>
                     </div>
-                    <p className="px-6 py-7 text-[15.5px] leading-[1.6] text-white/65 min-h-[126px]">
+                    <p className="px-6 2xl:px-8 py-7 2xl:py-9 text-[15.5px] 2xl:text-[17.5px] leading-[1.6] text-white/65 min-h-[126px]">
                       {p.desc}
                     </p>
                   </div>
-                  <div className="px-6 py-5 border-t border-white/[0.07]">
+                  <div className="px-6 2xl:px-8 py-5 2xl:py-6 border-t border-white/[0.07]">
                     <Link
                       href={p.href}
-                      className="group inline-flex items-center gap-2.5 text-[15.5px] font-medium text-white hover:text-[#ff7114] transition-colors"
+                      className="group inline-flex items-center gap-2.5 text-[15.5px] 2xl:text-[17.5px] font-medium text-white hover:text-[#ff7114] transition-colors"
                     >
                       <span>Explore {p.title}</span>
                       <OrangeArrowBadge />
@@ -269,25 +269,25 @@ export default function OverviewContent() {
               {/* Row 2, Col 1: Guard */}
               <div className="bg-[#1f1f1f] border border-t-0 border-white/[0.08] rounded-b-[8px] md:rounded-br-none md:rounded-bl-[8px] flex flex-col justify-between">
                 <div>
-                  <div className="px-6 py-4 border-b border-white/[0.07] bg-[#242424] flex items-center gap-2.5">
+                  <div className="px-6 2xl:px-8 py-4 2xl:py-5 border-b border-white/[0.07] bg-[#242424] flex items-center gap-2.5">
                     <img
                       src="/images/ironwall-mark.png"
                       alt=""
                       aria-hidden="true"
-                      className="w-4 h-4 object-contain shrink-0"
+                      className="w-4 h-4 2xl:w-5 2xl:h-5 object-contain shrink-0"
                     />
-                    <h3 className="font-heading text-[21px] leading-none text-white font-normal">
+                    <h3 className="font-heading text-[21px] 2xl:text-[25px] leading-none text-white font-normal">
                       {PRODUCTS[3].title}
                     </h3>
                   </div>
-                  <p className="px-6 py-7 text-[15.5px] leading-[1.6] text-white/65 min-h-[118px]">
+                  <p className="px-6 2xl:px-8 py-7 2xl:py-9 text-[15.5px] 2xl:text-[17.5px] leading-[1.6] text-white/65 min-h-[118px]">
                     {PRODUCTS[3].desc}
                   </p>
                 </div>
-                <div className="px-6 py-5 border-t border-white/[0.07]">
+                <div className="px-6 2xl:px-8 py-5 2xl:py-6 border-t border-white/[0.07]">
                   <Link
                     href={PRODUCTS[3].href}
-                    className="group inline-flex items-center gap-2.5 text-[15.5px] font-medium text-white hover:text-[#ff7114] transition-colors"
+                    className="group inline-flex items-center gap-2.5 text-[15.5px] 2xl:text-[17.5px] font-medium text-white hover:text-[#ff7114] transition-colors"
                   >
                     <span>Explore {PRODUCTS[3].title}</span>
                     <OrangeArrowBadge />

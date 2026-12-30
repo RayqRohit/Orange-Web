@@ -44,11 +44,11 @@ export default function AiLeadershipPage() {
           </div>
 
           <div className="relative z-10 w-full">
-            <div className="w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[460px] lg:min-h-[430px]">
+            <div className="w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[460px] lg:min-h-[430px] 2xl:min-h-[520px]">
               <div className="hidden lg:block" />
               <div className="hidden lg:block border-x border-white/[0.08]" />
-              <div className="flex flex-col justify-end px-5 sm:px-6 md:px-10 pb-16 lg:pb-12 pt-52 lg:pt-44">
-                <div className="flex items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-2">
+              <div className="flex flex-col justify-end px-5 sm:px-6 md:px-10 2xl:px-14 pb-16 lg:pb-12 2xl:pb-16 pt-52 lg:pt-44 2xl:pt-56">
+                <div className="flex items-center gap-2 font-label text-[11px] 2xl:text-[13px] font-medium uppercase tracking-[0.06em] mb-2 2xl:mb-3">
                   <Link
                     href="/teams"
                     className="text-white/55 hover:text-white transition-colors"
@@ -58,7 +58,7 @@ export default function AiLeadershipPage() {
                   <span className="text-white/35">/</span>
                   <span className="text-[#ff7114]">Leadership</span>
                 </div>
-                <h1 className="font-heading text-[40px] sm:text-[64px] md:text-[74px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[960px]">
+                <h1 className="font-heading text-[40px] sm:text-[64px] md:text-[74px] 2xl:text-[102px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[960px] 2xl:max-w-[1160px]">
                   Clear visibility across
                   <br />
                   every AI system you run.
@@ -67,64 +67,64 @@ export default function AiLeadershipPage() {
             </div>
 
             <div className="hidden lg:block w-full h-[16px] border-y border-white/[0.08]" />
-            <div className="hidden lg:grid w-full grid-cols-[28.8%_16px_1fr] h-[196px]">
+            <div className="hidden lg:grid w-full grid-cols-[28.8%_16px_1fr] h-[196px] 2xl:h-[235px]">
               <div />
               <div className="border-x border-white/[0.08]" />
               <div />
             </div>
             <div className="hidden lg:block w-full h-px bg-white/[0.08]" />
-            <div className="hidden lg:block w-full h-[210px]" />
+            <div className="hidden lg:block w-full h-[210px] 2xl:h-[250px]" />
           </div>
         </section>
 
         {/* Straddling // COMMAND AI Communication Overview Window */}
-        <div className="relative z-20 w-full pt-4 lg:pt-0 lg:-mt-[166px] pl-1 sm:pl-4 lg:pl-[19%] pr-1 sm:pr-4 lg:pr-8">
-          <div className="relative rounded-t-[16px] bg-gradient-to-b from-[#1a1a1a] via-[#1c1c1c] to-[#222222] p-2.5 sm:p-8 pb-4">
+        <div className="relative z-20 w-full pt-4 lg:pt-0 lg:-mt-[166px] 2xl:-mt-[205px] pl-1 sm:pl-4 lg:pl-[19%] 2xl:pl-[17%] pr-1 sm:pr-4 lg:pr-8 2xl:pr-12">
+          <div className="relative rounded-t-[16px] bg-gradient-to-b from-[#1a1a1a] via-[#1c1c1c] to-[#222222] p-2.5 sm:p-8 2xl:p-10 pb-4 2xl:pb-6">
             <div className="rounded-[12px] border border-white/[0.08] bg-[#1a1a1a] overflow-hidden">
               <div className="grid grid-cols-1 lg:grid-cols-[0.78fr_1.22fr] divide-y lg:divide-y-0 lg:divide-x divide-white/[0.07]">
                 {/* Left Column: // COMMAND + Overview KV Window + bottom grid strip */}
                 <div className="flex flex-col">
-                  <div className="p-6 md:p-7 flex-1 flex flex-col gap-5">
+                  <div className="p-6 md:p-7 2xl:p-9 flex-1 flex flex-col gap-5 2xl:gap-6">
                     <div className="font-label">
-                      <div className="text-[11px] uppercase tracking-[0.06em] text-[#f3b23a] mb-0.5">
+                      <div className="text-[11px] 2xl:text-[13px] uppercase tracking-[0.06em] text-[#f3b23a] mb-0.5">
                         // Dashboard
                       </div>
-                      <div className="text-[14px] font-medium text-white/90">
+                      <div className="text-[14px] 2xl:text-[16px] font-medium text-white/90">
                         Org-Wide Security Posture
                       </div>
                     </div>
 
                     <div className="rounded-[6px] border border-white/[0.08] bg-[#181818] overflow-hidden">
-                      <div className="h-[34px] px-3.5 border-b border-white/[0.07] flex items-center gap-1.5">
-                        <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-                        <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-                        <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
+                      <div className="h-[34px] 2xl:h-[40px] px-3.5 2xl:px-4 border-b border-white/[0.07] flex items-center gap-1.5">
+                        <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
+                        <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
+                        <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
                       </div>
-                      <table className="w-full text-left border-collapse font-label text-[12px]">
+                      <table className="w-full text-left border-collapse font-label text-[12px] 2xl:text-[14px]">
                         <tbody className="divide-y divide-white/[0.07]">
                           <tr className="divide-x divide-white/[0.07]">
-                            <td className="px-4 py-3.5 text-white/45 w-[44%]">
+                            <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/45 w-[44%]">
                               Protected AI Systems:
                             </td>
-                            <td className="px-4 py-3.5 text-white/90">47</td>
+                            <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/90">47</td>
                           </tr>
                           <tr className="divide-x divide-white/[0.07]">
-                            <td className="px-4 py-3.5 text-white/45">
+                            <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/45">
                               Protected Surfaces:
                             </td>
-                            <td className="px-4 py-3.5 text-white/90 leading-[1.5]">
+                            <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/90 leading-[1.5]">
                               Agents · Copilots · RAG · Chat · Tool APIs
                             </td>
                           </tr>
                           <tr className="divide-x divide-white/[0.07]">
-                            <td className="px-4 py-3.5 text-white/45">
+                            <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/45">
                               Prompts Scanned Today:
                             </td>
-                            <td className="px-4 py-3.5 text-white/90">184,920</td>
+                            <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/90">184,920</td>
                           </tr>
                           <tr className="divide-x divide-white/[0.07]">
-                            <td className="px-4 py-3.5 text-white/45">02:34 PM</td>
-                            <td className="px-4 py-3.5 text-white/90">
+                            <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/45">02:34 PM</td>
+                            <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/90">
                               Attack Blocked
                             </td>
                           </tr>
@@ -136,7 +136,7 @@ export default function AiLeadershipPage() {
                   {/* Subtle bottom grid strip matching reference */}
                   <div
                     aria-hidden="true"
-                    className="hidden lg:block h-[96px] border-t border-white/[0.08]"
+                    className="hidden lg:block h-[96px] 2xl:h-[115px] border-t border-white/[0.08]"
                     style={{
                       backgroundImage:
                         "linear-gradient(to right, rgba(255,255,255,0.045) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.045) 1px, transparent 1px)",
@@ -146,15 +146,15 @@ export default function AiLeadershipPage() {
                 </div>
 
                 {/* Right Column: Double-bordered AI Systems Sending Messages Window */}
-                <div className="p-6 md:p-7 flex items-center">
+                <div className="p-6 md:p-7 2xl:p-9 flex items-center">
                   <div className="w-full p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02]">
                     <div className="rounded-[6px] border border-[#343434] bg-[#181818] overflow-hidden">
-                      <div className="h-[34px] px-3.5 border-b border-[#2e2e2e] flex items-center gap-1.5">
-                        <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-                        <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-                        <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
+                      <div className="h-[34px] 2xl:h-[40px] px-3.5 2xl:px-4 border-b border-[#2e2e2e] flex items-center gap-1.5">
+                        <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
+                        <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
+                        <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
                       </div>
-                      <div className="px-4 py-2.5 border-b border-[#2e2e2e] font-label text-[10.5px] uppercase tracking-[0.07em] text-white/50">
+                      <div className="px-4 2xl:px-5 py-2.5 2xl:py-3 border-b border-[#2e2e2e] font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.07em] text-white/50">
                         Active AI Models &amp; Agents
                       </div>
                       {/* Mobile Stacked System Cards (< md) */}
@@ -189,7 +189,7 @@ export default function AiLeadershipPage() {
                       </div>
 
                       {/* Desktop 3-Column Table (>= md) */}
-                      <table className="hidden md:table w-full text-left border-collapse font-label text-[12px]">
+                      <table className="hidden md:table w-full text-left border-collapse font-label text-[12px] 2xl:text-[14px]">
                         <tbody className="divide-y divide-[#2e2e2e]">
                           {AI_SYSTEMS.map((sys) => {
                             const isDrift = sys.status === "Attack blocked";
@@ -198,13 +198,13 @@ export default function AiLeadershipPage() {
                                 key={sys.name}
                                 className="divide-x divide-[#2e2e2e]"
                               >
-                                <td className="px-4 py-3.5 text-white/85 leading-[1.45] w-[42%]">
+                                <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/85 leading-[1.45] w-[42%]">
                                   {sys.name}
                                 </td>
-                                <td className="px-4 py-3.5 text-white/45 w-[26%]">
+                                <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/45 w-[26%]">
                                   {sys.env}
                                 </td>
-                                <td className="px-4 py-3.5 w-[32%]">
+                                <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 w-[32%]">
                                   <span className="inline-flex items-center gap-2.5 text-white/55 whitespace-nowrap">
                                     <img
                                       src={
@@ -213,7 +213,7 @@ export default function AiLeadershipPage() {
                                           : "/images/assets/clean.svg"
                                       }
                                       alt=""
-                                      className="w-[18px] h-[18px] object-contain shrink-0"
+                                      className="w-[18px] h-[18px] 2xl:w-[21px] 2xl:h-[21px] object-contain shrink-0"
                                     />
                                     <span>{sys.status}</span>
                                   </span>

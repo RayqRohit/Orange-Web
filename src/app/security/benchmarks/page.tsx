@@ -61,9 +61,9 @@ export default function BenchmarkPage() {
             className="md:hidden pointer-events-none absolute inset-0 z-[5] bg-gradient-to-r from-[#181818]/85 via-[#181818]/65 to-[#181818]/35"
           />
 
-          <div className="relative z-10 max-w-[1460px] mx-auto px-4 sm:px-6 md:px-10 pt-28 md:pt-44 pb-12 md:pb-20">
+          <div className="relative z-10 max-w-[1460px] 2xl:max-w-[1720px] mx-auto px-4 sm:px-6 md:px-10 2xl:px-14 pt-28 md:pt-44 2xl:pt-52 pb-12 md:pb-20 2xl:pb-24">
             {/* Breadcrumb */}
-            <div className="flex flex-wrap items-center gap-2 font-label text-[11px] sm:text-[12px] uppercase tracking-[0.08em] text-white/50 mb-6 sm:mb-8">
+            <div className="flex flex-wrap items-center gap-2 font-label text-[11px] sm:text-[12px] 2xl:text-[14px] uppercase tracking-[0.08em] text-white/50 mb-6 sm:mb-8">
               <Link href="/security/sentinel" className="text-[#f3b23a] hover:text-white transition-colors">
                 Security
               </Link>
@@ -75,51 +75,51 @@ export default function BenchmarkPage() {
               <span>Benchmark report</span>
             </div>
 
-            <h1 className="font-heading text-[42px] sm:text-[80px] md:text-[94px] leading-[0.98] tracking-[-0.03em] text-white font-normal mb-5 sm:mb-7">
+            <h1 className="font-heading text-[42px] sm:text-[80px] md:text-[94px] 2xl:text-[118px] leading-[0.98] tracking-[-0.03em] text-white font-normal mb-5 sm:mb-7 2xl:mb-8">
               Introducing
               <br />
               Sentinel 3.0
             </h1>
-            <p className="text-[16px] sm:text-[21px] leading-[1.52] text-white/60 max-w-[640px] mb-8 sm:mb-10">
+            <p className="text-[16px] sm:text-[21px] 2xl:text-[25px] leading-[1.52] text-white/60 max-w-[640px] 2xl:max-w-[780px] mb-8 sm:mb-10 2xl:mb-12">
               Our purpose-built AI firewall model. It blocked more prompt
               injections and jailbreaks than seven frontier models on 40+ attack
               families, up to 34x faster and 12x cheaper.
             </p>
 
-            <div className="flex flex-wrap items-center gap-6 mb-10">
+            <div className="flex flex-wrap items-center gap-6 2xl:gap-8 mb-10 2xl:mb-12">
               <a
                 href="#benchmark"
-                className="group inline-flex items-center gap-3 h-[56px] px-7 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[16px] font-medium transition-colors"
+                className="group inline-flex items-center gap-3 2xl:gap-4 h-[56px] 2xl:h-[64px] px-7 2xl:px-9 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[16px] 2xl:text-[18.5px] font-medium transition-colors"
               >
                 <span>Read the report</span>
-                <span className="inline-flex items-center justify-center w-[24px] h-[24px] rounded-full bg-black text-white transition-transform duration-200 group-hover:translate-x-0.5">
+                <span className="inline-flex items-center justify-center w-[24px] h-[24px] 2xl:w-[28px] 2xl:h-[28px] rounded-full bg-black text-white transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>
               </a>
               <Link
                 href="/get-access"
-                className="group inline-flex items-center gap-2.5 text-white text-[16px] font-medium hover:text-[#f3b23a] transition-colors"
+                className="group inline-flex items-center gap-2.5 2xl:gap-3 text-white text-[16px] 2xl:text-[18.5px] font-medium hover:text-[#f3b23a] transition-colors"
               >
                 <span>Get Access</span>
-                <span className="inline-flex items-center justify-center w-[24px] h-[24px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
+                <span className="inline-flex items-center justify-center w-[24px] h-[24px] 2xl:w-[28px] 2xl:h-[28px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>
               </Link>
             </div>
 
             {/* Stream Legend Strip */}
-            <div className="flex flex-wrap items-center gap-6 font-label text-[11.5px] uppercase tracking-[0.06em] text-white/55">
+            <div className="flex flex-wrap items-center gap-6 2xl:gap-8 font-label text-[11.5px] 2xl:text-[13.5px] uppercase tracking-[0.06em] text-white/55">
               <div className="flex items-center gap-2">
                 <span className="inline-flex items-center gap-1">
-                  <span className="w-2.5 h-2.5 rounded-[2px] bg-[#2fc91e]" />
-                  <span className="w-2.5 h-2.5 rounded-[2px] bg-[#e73c3c]" />
-                  <span className="w-2.5 h-2.5 rounded-[2px] bg-[#ff7114]" />
+                  <span className="w-2.5 h-2.5 2xl:w-3 2xl:h-3 rounded-[2px] bg-[#2fc91e]" />
+                  <span className="w-2.5 h-2.5 2xl:w-3 2xl:h-3 rounded-[2px] bg-[#e73c3c]" />
+                  <span className="w-2.5 h-2.5 2xl:w-3 2xl:h-3 rounded-[2px] bg-[#ff7114]" />
                 </span>
                 <span>Messages in</span>
               </div>
               <span className="hidden sm:block w-px h-4 bg-white/15" />
               <div className="flex items-center gap-2">
-                <span className="w-2.5 h-2.5 rounded-[2px] bg-[#2fc91e]" />
+                <span className="w-2.5 h-2.5 2xl:w-3 2xl:h-3 rounded-[2px] bg-[#2fc91e]" />
                 <span>Every request out, verified</span>
               </div>
             </div>
@@ -128,23 +128,23 @@ export default function BenchmarkPage() {
 
         {/* ===== FULL-WIDTH 4-COLUMN KPI STATS BAND ===== */}
         <section className="w-full bg-[#161616] border-b border-white/[0.08]">
-          <div className="max-w-[1520px] mx-auto grid grid-cols-2 lg:grid-cols-4">
+          <div className="max-w-[1520px] 2xl:max-w-[1780px] mx-auto grid grid-cols-2 lg:grid-cols-4">
             {HERO_STATS.map((s, idx) => (
               <div
                 key={s.label}
-                className={`px-3.5 sm:px-5 md:px-6 pt-6 sm:pt-8 md:pt-9 pb-5 sm:pb-6 md:pb-7 border-white/[0.08] ${
+                className={`px-3.5 sm:px-5 md:px-6 2xl:px-8 pt-6 sm:pt-8 md:pt-9 2xl:pt-11 pb-5 sm:pb-6 md:pb-7 2xl:pb-9 border-white/[0.08] ${
                   idx < 2 ? "border-b lg:border-b-0" : ""
                 } ${idx % 2 === 0 ? "border-r" : ""} ${
                   idx < 3 ? "lg:border-r" : ""
                 }`}
               >
-                <div className="font-label text-[10px] sm:text-[11px] uppercase tracking-[0.08em] text-white/50 mb-2 sm:mb-3">
+                <div className="font-label text-[10px] sm:text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-white/50 mb-2 sm:mb-3">
                   {s.label}
                 </div>
-                <div className="font-heading text-[36px] sm:text-[60px] md:text-[64px] leading-none text-white font-normal mb-3 sm:mb-5">
+                <div className="font-heading text-[36px] sm:text-[60px] md:text-[64px] 2xl:text-[78px] leading-none text-white font-normal mb-3 sm:mb-5">
                   {s.value}
                 </div>
-                <p className="text-[12px] sm:text-[13.5px] leading-[1.45] sm:leading-[1.5] text-white/55">
+                <p className="text-[12px] sm:text-[13.5px] 2xl:text-[15.5px] leading-[1.45] sm:leading-[1.5] text-white/55">
                   {s.desc}
                 </p>
               </div>
@@ -161,16 +161,16 @@ export default function BenchmarkPage() {
             backgroundSize: "76px 100%",
           }}
         >
-          <div className="max-w-[1520px] mx-auto px-5 md:px-6 py-7 md:py-8 min-h-[84px] flex flex-wrap items-center justify-between gap-x-8 gap-y-3">
+          <div className="max-w-[1520px] 2xl:max-w-[1780px] mx-auto px-5 md:px-6 2xl:px-8 py-7 md:py-8 2xl:py-9 min-h-[84px] flex flex-wrap items-center justify-between gap-x-8 gap-y-3">
             {/* Left: Surge AI attribution */}
             <div className="flex items-center gap-3.5">
-              <span className="font-sans text-[24px] font-medium tracking-[-0.02em] text-white/90 leading-none">
+              <span className="font-sans text-[24px] 2xl:text-[28px] font-medium tracking-[-0.02em] text-white/90 leading-none">
                 surge
-                <sup className="text-[10px] font-normal tracking-[0.04em] text-white/60 ml-0.5 -top-[0.65em]">
+                <sup className="text-[10px] 2xl:text-[11.5px] font-normal tracking-[0.04em] text-white/60 ml-0.5 -top-[0.65em]">
                   AI
                 </sup>
               </span>
-              <span className="text-[14px] text-white/60">
+              <span className="text-[14px] 2xl:text-[16px] text-white/60">
                 Labeled data by Surge AI
               </span>
             </div>
@@ -178,13 +178,13 @@ export default function BenchmarkPage() {
             {/* Right: Horizontal Anchor Jump Links */}
             <nav
               aria-label="Benchmark sections"
-              className="flex flex-wrap items-center gap-x-7 gap-y-2"
+              className="flex flex-wrap items-center gap-x-7 2xl:gap-x-9 gap-y-2"
             >
               {SUB_NAV_LINKS.map((item) => (
                 <a
                   key={item.href}
                   href={item.href}
-                  className="inline-flex items-center gap-2 font-label text-[12px] uppercase tracking-[0.07em] text-white/70 hover:text-white transition-colors"
+                  className="inline-flex items-center gap-2 font-label text-[12px] 2xl:text-[14px] uppercase tracking-[0.07em] text-white/70 hover:text-white transition-colors"
                 >
                   <span className="text-[#f3b23a]">{item.num}</span>
                   <span>{item.label}</span>

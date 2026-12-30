@@ -358,8 +358,8 @@ export default function AiPlatformsVendorsContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
-      <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-12 lg:gap-16 items-start">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 2xl:py-32 px-3.5 sm:px-5 md:px-10 2xl:px-14">
+      <div className="max-w-[1380px] 2xl:max-w-[1680px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] 2xl:grid-cols-[290px_1fr] gap-12 lg:gap-16 2xl:gap-20 items-start">
         {/* Sticky Left TOC Rail */}
         <aside className="hidden lg:block sticky top-32 pt-2">
           <nav className="relative flex flex-col">
@@ -374,14 +374,14 @@ export default function AiPlatformsVendorsContent() {
                     className="group flex items-baseline gap-3 py-1"
                   >
                     <span
-                      className={`font-label text-[11px] font-medium ${
+                      className={`font-label text-[11px] 2xl:text-[12.5px] font-medium ${
                         isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
                       }`}
                     >
                       {item.code}
                     </span>
                     <span
-                      className={`font-heading text-[17px] leading-snug transition-colors ${
+                      className={`font-heading text-[17px] 2xl:text-[20px] leading-snug transition-colors ${
                         isActive
                           ? "text-white"
                           : isPassed
@@ -393,7 +393,7 @@ export default function AiPlatformsVendorsContent() {
                     </span>
                   </a>
                   {!isLast && (
-                    <div className="relative w-px h-[52px] ml-[9px] my-1 bg-white/15">
+                    <div className="relative w-px h-[52px] 2xl:h-[64px] ml-[9px] my-1 bg-white/15">
                       <div
                         className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
                         style={{
@@ -409,36 +409,36 @@ export default function AiPlatformsVendorsContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-20 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36 2xl:space-y-44">
           {/* ===== //01 WHY IT MATTERS ===== */}
           <div id="why-it-matters" className="scroll-mt-28">
-            <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
+            <span className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
               Why It Matters
             </span>
-            <h2 className="font-heading text-[34px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[46px] md:text-[52px] 2xl:text-[62px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 2xl:mb-12 max-w-[780px] 2xl:max-w-[940px]">
               The hardest procurement question, answered.
             </h2>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 2xl:gap-5">
               {BUYER_CARDS.map((card) => (
                 <div
                   key={card.code}
                   className="p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02] flex"
                 >
                   <div className="w-full rounded-[6px] border border-white/[0.08] bg-[#1e1e1e] overflow-hidden flex flex-col">
-                    <div className="h-[34px] px-3.5 border-b border-white/[0.07] bg-[#1b1b1b] flex items-center gap-1.5">
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
+                    <div className="h-[34px] 2xl:h-[40px] px-3.5 2xl:px-4 border-b border-white/[0.07] bg-[#1b1b1b] flex items-center gap-1.5">
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
                     </div>
-                    <div className="px-4 py-2 border-b border-white/[0.07] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
+                    <div className="px-4 2xl:px-5 py-2 2xl:py-2.5 border-b border-white/[0.07] font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.07em] text-white/40">
                       AI Platforms &amp; Vendors
                     </div>
-                    <div className="px-4 py-3.5 border-b border-white/[0.07] flex items-baseline gap-2">
-                      <span className="font-label text-[11px] text-[#f3b23a] shrink-0">
+                    <div className="px-4 2xl:px-5 py-3.5 2xl:py-4 border-b border-white/[0.07] flex items-baseline gap-2">
+                      <span className="font-label text-[11px] 2xl:text-[12.5px] text-[#f3b23a] shrink-0">
                         {card.code}
                       </span>
-                      <h3 className="font-heading text-[22px] leading-tight text-white/90 font-normal">
+                      <h3 className="font-heading text-[22px] 2xl:text-[26px] leading-tight text-white/90 font-normal">
                         {card.title}
                       </h3>
                     </div>
@@ -447,9 +447,9 @@ export default function AiPlatformsVendorsContent() {
                       {card.bullets.map((b) => (
                         <div
                           key={b}
-                          className="px-4 py-3.5 flex items-center gap-2.5 font-label text-[13px] text-white/65"
+                          className="px-4 2xl:px-5 py-3.5 2xl:py-4 flex items-center gap-2.5 font-label text-[13px] 2xl:text-[15px] text-white/65"
                         >
-                          <span className="text-[#f3b23a] text-[12px]">→</span>
+                          <span className="text-[#f3b23a] text-[12px] 2xl:text-[14px]">→</span>
                           <span>{b}</span>
                         </div>
                       ))}
@@ -462,7 +462,7 @@ export default function AiPlatformsVendorsContent() {
 
           {/* ===== //02 HOW IT WORKS (Exact stacked horizontal cards + 9 amber down arrows matching Image 2) ===== */}
           <div id="how-it-works" className="scroll-mt-28">
-            <h2 className="font-heading text-[34px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[600px]">
+            <h2 className="font-heading text-[34px] sm:text-[46px] md:text-[52px] 2xl:text-[62px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 2xl:mb-12 max-w-[600px] 2xl:max-w-[740px]">
               One enforcement layer inside your product
             </h2>
 
@@ -474,14 +474,14 @@ export default function AiPlatformsVendorsContent() {
                   <React.Fragment key={card.code}>
                     <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
                       <div className="rounded-[8px] border border-[#343434] bg-[#1e1e1e] overflow-hidden">
-                        <div className="px-5 py-2 border-b border-[#2e2e2e] bg-[#212121] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
+                        <div className="px-5 2xl:px-6 py-2 2xl:py-2.5 border-b border-[#2e2e2e] bg-[#212121] font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.07em] text-white/40">
                           AI Platforms &amp; Vendors
                         </div>
-                        <div className="px-5 py-4 border-b border-[#2e2e2e] flex items-baseline gap-2.5">
-                          <span className="font-label text-[11px] text-[#f3b23a] shrink-0">
+                        <div className="px-5 2xl:px-6 py-4 2xl:py-5 border-b border-[#2e2e2e] flex items-baseline gap-2.5">
+                          <span className="font-label text-[11px] 2xl:text-[12.5px] text-[#f3b23a] shrink-0">
                             {card.code}
                           </span>
-                          <h3 className="font-heading text-[24px] leading-tight text-white/90 font-normal">
+                          <h3 className="font-heading text-[24px] 2xl:text-[28px] leading-tight text-white/90 font-normal">
                             {card.title}
                           </h3>
                         </div>
@@ -489,7 +489,7 @@ export default function AiPlatformsVendorsContent() {
                           {padded.map((b, idx) => (
                             <div
                               key={`${card.code}-${idx}`}
-                              className={`px-5 py-3.5 border-[#2e2e2e] flex items-center gap-2.5 font-label text-[13px] text-white/65 min-h-[48px] ${
+                              className={`px-5 2xl:px-6 py-3.5 2xl:py-4 border-[#2e2e2e] flex items-center gap-2.5 font-label text-[13px] 2xl:text-[15px] text-white/65 min-h-[48px] 2xl:min-h-[56px] ${
                                 idx < padded.length - 3 ? "border-b" : ""
                               } ${(idx + 1) % 3 !== 0 ? "sm:border-r" : ""} ${
                                 idx < padded.length - 1 ? "border-b sm:border-b-0" : ""
@@ -497,7 +497,7 @@ export default function AiPlatformsVendorsContent() {
                             >
                               {b ? (
                                 <>
-                                  <span className="text-[#f3b23a] text-[12px]">→</span>
+                                  <span className="text-[#f3b23a] text-[12px] 2xl:text-[14px]">→</span>
                                   <span>{b}</span>
                                 </>
                               ) : null}
@@ -510,7 +510,7 @@ export default function AiPlatformsVendorsContent() {
                     {cardIdx < LAYER_CARDS.length - 1 && (
                       <div
                         aria-hidden="true"
-                        className="py-5 grid grid-cols-9 text-center text-[#f3b23a]/80 font-label text-[14px]"
+                        className="py-5 2xl:py-6 grid grid-cols-9 text-center text-[#f3b23a]/80 font-label text-[14px] 2xl:text-[16px]"
                       >
                         {Array.from({ length: 9 }).map((_, i) => (
                           <span key={i}>↓</span>
@@ -525,13 +525,13 @@ export default function AiPlatformsVendorsContent() {
 
           {/* ===== //03 CONTROLS ===== */}
           <div id="controls" className="scroll-mt-28">
-            <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
+            <span className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
               Why Ironwall AI Enforces
             </span>
-            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-4 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] 2xl:text-[58px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-4 2xl:mb-5 max-w-[780px] 2xl:max-w-[940px]">
               Controls for high-volume AI output.
             </h2>
-            <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[600px] mb-10">
+            <p className="text-[16.5px] 2xl:text-[19.5px] leading-[1.6] text-white/60 max-w-[600px] 2xl:max-w-[740px] mb-10 2xl:mb-12">
               Ironwall AI applies policy enforcement to the outputs your agents,
               copilots, and applications generate.
             </p>
@@ -541,7 +541,7 @@ export default function AiPlatformsVendorsContent() {
                 {CONTROLS.map((c, idx) => (
                   <div
                     key={c.code}
-                    className={`p-6 md:p-7 border-[#2e2e2e] flex flex-col ${
+                    className={`p-6 md:p-7 2xl:p-9 border-[#2e2e2e] flex flex-col ${
                       idx < 3 ? "lg:border-b" : "lg:border-b-0"
                     } ${idx < 4 ? "md:border-b" : ""} ${
                       idx % 2 === 0 ? "md:border-r" : ""
@@ -550,14 +550,14 @@ export default function AiPlatformsVendorsContent() {
                     }`}
                   >
                     <div className="flex items-baseline gap-2 mb-2.5">
-                      <span className="font-label text-[10px] text-[#f3b23a] shrink-0">
+                      <span className="font-label text-[10px] 2xl:text-[11.5px] text-[#f3b23a] shrink-0">
                         {c.code}
                       </span>
-                      <h3 className="font-heading text-[21px] leading-snug text-white/90 font-normal">
+                      <h3 className="font-heading text-[21px] 2xl:text-[25px] leading-snug text-white/90 font-normal">
                         {c.title}
                       </h3>
                     </div>
-                    <p className="text-[13.5px] leading-[1.55] text-white/55 pl-[24px]">
+                    <p className="text-[13.5px] 2xl:text-[15.5px] leading-[1.55] text-white/55 pl-[24px] 2xl:pl-[28px]">
                       {c.desc}
                     </p>
                   </div>
@@ -568,39 +568,39 @@ export default function AiPlatformsVendorsContent() {
 
           {/* ===== //04 DEVELOPER IMPLEMENTATION (Exact staggered windows + glitch typing matching Image 2) ===== */}
           <div id="developer-api" className="scroll-mt-28">
-            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal max-w-[640px] mb-6">
+            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[50px] 2xl:text-[60px] leading-[1.06] tracking-[-0.02em] text-white font-normal max-w-[640px] 2xl:max-w-[780px] mb-6 2xl:mb-8">
               Add enforcement without rebuilding your AI stack.
             </h2>
             <Link
               href="/get-access"
-              className="group inline-flex items-center gap-3 h-[52px] px-6 rounded-[4px] border border-white/[0.16] bg-[#1a1a1a] hover:border-[#f3b23a]/50 text-white text-[15px] font-medium transition-colors mb-12"
+              className="group inline-flex items-center gap-3 2xl:gap-4 h-[52px] 2xl:h-[60px] px-6 2xl:px-8 rounded-[4px] border border-white/[0.16] bg-[#1a1a1a] hover:border-[#f3b23a]/50 text-white text-[15px] 2xl:text-[17.5px] font-medium transition-colors mb-12 2xl:mb-14"
             >
               <span>Talk to an Engineer</span>
-              <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
+              <span className="inline-flex items-center justify-center w-[22px] h-[22px] 2xl:w-[26px] 2xl:h-[26px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                 →
               </span>
             </Link>
 
             {/* Staggered cURL + JSON Windows with Curved Dashed Amber Connectors (zero overlap) */}
-            <div className="relative max-w-[980px] mb-12 pt-2">
+            <div className="relative max-w-[980px] 2xl:max-w-[1160px] mb-12 2xl:mb-14 pt-2">
               {/* Top-left cURL Window */}
-              <div className="relative z-20 w-full md:w-[540px] p-[8px] rounded-[12px] border border-white/[0.06] bg-[#262626]">
+              <div className="relative z-20 w-full md:w-[540px] 2xl:w-[640px] p-[8px] rounded-[12px] border border-white/[0.06] bg-[#262626]">
                 <div className="rounded-[8px] overflow-hidden border border-[#343434] bg-[#222222]">
-                  <div className="h-[34px] px-3.5 border-b border-[#343434] bg-[#242424] flex items-center justify-between">
+                  <div className="h-[34px] 2xl:h-[40px] px-3.5 2xl:px-4 border-b border-[#343434] bg-[#242424] flex items-center justify-between">
                     <div className="flex items-center gap-1.5">
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
                     </div>
                     <button
                       type="button"
                       onClick={handleCopy}
-                      className="font-label text-[9.5px] uppercase tracking-[0.06em] text-white/40 hover:text-[#f3b23a] transition-colors cursor-pointer"
+                      className="font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.06em] text-white/40 hover:text-[#f3b23a] transition-colors cursor-pointer"
                     >
                       {copied ? "Copied" : "Copy"}
                     </button>
                   </div>
-                  <pre className="p-4 sm:p-5 font-label text-[11px] leading-[1.68] text-white/80 whitespace-pre-wrap break-words">
+                  <pre className="p-4 sm:p-5 2xl:p-6 font-label text-[11px] 2xl:text-[13.5px] leading-[1.68] text-white/80 whitespace-pre-wrap break-words">
                     <code>
                       <span className="text-[#f3b23a]">curl</span> -X POST https://api.ironwall.ai/v1/firewall/inspect \{"\n"}
                       -H &quot;x-api-key: YOUR_API_KEY&quot; \{"\n"}
@@ -619,7 +619,7 @@ export default function AiPlatformsVendorsContent() {
                 aria-hidden="true"
                 viewBox="0 0 110 175"
                 fill="none"
-                className="hidden md:block pointer-events-none absolute left-[539px] top-[118px] w-[108px] h-[160px] z-20"
+                className="hidden md:block pointer-events-none absolute left-[539px] 2xl:left-[639px] top-[118px] 2xl:top-[136px] w-[108px] 2xl:w-[125px] h-[160px] 2xl:h-[185px] z-20"
               >
                 <path
                   d="M0 10 H68 Q84 10 84 26 V164"
@@ -643,7 +643,7 @@ export default function AiPlatformsVendorsContent() {
                 aria-hidden="true"
                 viewBox="0 0 100 100"
                 fill="none"
-                className="hidden md:block pointer-events-none absolute left-[62px] top-[236px] w-[96px] h-[110px] z-20"
+                className="hidden md:block pointer-events-none absolute left-[62px] 2xl:left-[75px] top-[236px] 2xl:top-[276px] w-[96px] 2xl:w-[110px] h-[110px] 2xl:h-[125px] z-20"
               >
                 <path
                   d="M10 0 V56 Q10 72 26 72 H92"
@@ -663,16 +663,16 @@ export default function AiPlatformsVendorsContent() {
               </svg>
 
               {/* Bottom-right Staggered JSON Response Window (clean gap, no overlap) */}
-              <div className="relative z-10 w-full md:w-[640px] md:ml-[155px] mt-8 md:mt-[44px] p-[8px] rounded-[12px] border border-white/[0.06] bg-[#262626]">
+              <div className="relative z-10 w-full md:w-[640px] 2xl:w-[760px] md:ml-[155px] 2xl:ml-[185px] mt-8 md:mt-[44px] 2xl:mt-[52px] p-[8px] rounded-[12px] border border-white/[0.06] bg-[#262626]">
                 <div className="relative rounded-[8px] overflow-hidden border border-[#343434] bg-[#202020]">
-                  <div className="h-[34px] px-3.5 border-b border-[#343434] bg-[#242424] flex items-center justify-between">
+                  <div className="h-[34px] 2xl:h-[40px] px-3.5 2xl:px-4 border-b border-[#343434] bg-[#242424] flex items-center justify-between">
                     <div className="flex items-center gap-1.5">
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
                     </div>
                   </div>
-                  <pre className="p-5 sm:p-6 font-label text-[11.5px] leading-[1.72] text-white/80 whitespace-pre-wrap break-words">
+                  <pre className="p-5 sm:p-6 2xl:p-7 font-label text-[11.5px] 2xl:text-[13.5px] leading-[1.72] text-white/80 whitespace-pre-wrap break-words">
                     <code>
                       &#123;{"\n"}
                       {"  "}<span className="text-[#f3b23a]">&quot;verdict&quot;</span>: &quot;rewrite&quot;,{"\n"}
@@ -690,7 +690,7 @@ export default function AiPlatformsVendorsContent() {
                     </code>
                   </pre>
                   <div className="absolute right-4 bottom-4 opacity-45 pointer-events-none">
-                    <IronwallMark className="w-[14px] h-[14px] text-white" />
+                    <IronwallMark className="w-[14px] h-[14px] 2xl:w-4 2xl:h-4 text-white" />
                   </div>
                 </div>
               </div>
@@ -698,14 +698,14 @@ export default function AiPlatformsVendorsContent() {
 
             {/* Before / After one call strip */}
             <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] mb-4">
-              <div className="grid grid-cols-1 md:grid-cols-2 rounded-[8px] border border-[#343434] bg-[#161616] divide-y md:divide-y-0 md:divide-x divide-[#2e2e2e] font-label text-[12px]">
-                <div className="p-5">
+              <div className="grid grid-cols-1 md:grid-cols-2 rounded-[8px] border border-[#343434] bg-[#161616] divide-y md:divide-y-0 md:divide-x divide-[#2e2e2e] font-label text-[12px] 2xl:text-[14px]">
+                <div className="p-5 2xl:p-6">
                   <span className="text-white/40 block mb-1.5">// Before</span>
                   <code className="text-white/75 break-all">
                     curl https://api.openai.com/v1/chat/completions
                   </code>
                 </div>
-                <div className="p-5">
+                <div className="p-5 2xl:p-6">
                   <span className="text-[#f3b23a] block mb-1.5">
                     // Add one call before you ship the output
                   </span>
@@ -717,7 +717,7 @@ export default function AiPlatformsVendorsContent() {
             </div>
 
             <div className="p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="rounded-[6px] border border-[#343434] bg-[#1e1e1e] px-5 py-3.5 text-center font-label text-[10px] uppercase tracking-[0.06em] text-white/60 leading-[1.6]">
+              <div className="rounded-[6px] border border-[#343434] bg-[#1e1e1e] px-5 2xl:px-6 py-3.5 2xl:py-4 text-center font-label text-[10px] 2xl:text-[12px] uppercase tracking-[0.06em] text-white/60 leading-[1.6]">
                 <span className="text-[#f3b23a] mr-2">•</span>
                 For every team shipping AI agents, copilots, and chatbots in
                 regulated environments.
@@ -728,7 +728,7 @@ export default function AiPlatformsVendorsContent() {
 
           {/* ===== //05 BUILT FOR YOU ===== */}
           <div id="built-for-you" className="scroll-mt-28">
-            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] 2xl:text-[58px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 2xl:mb-12 max-w-[780px] 2xl:max-w-[940px]">
               Built for the AI products regulated buyers are evaluating.
             </h2>
 
@@ -737,7 +737,7 @@ export default function AiPlatformsVendorsContent() {
                 {BUILT_FOR_YOU.map((item, idx) => (
                   <div
                     key={item.code}
-                    className={`p-6 md:p-7 border-[#2e2e2e] flex flex-col ${
+                    className={`p-6 md:p-7 2xl:p-9 border-[#2e2e2e] flex flex-col ${
                       idx < 3 ? "lg:border-b" : "lg:border-b-0"
                     } ${idx < 4 ? "md:border-b" : ""} ${
                       idx % 2 === 0 ? "md:border-r" : ""
@@ -746,14 +746,14 @@ export default function AiPlatformsVendorsContent() {
                     }`}
                   >
                     <div className="flex items-baseline gap-2 mb-2.5">
-                      <span className="font-label text-[10px] text-[#f3b23a] shrink-0">
+                      <span className="font-label text-[10px] 2xl:text-[11.5px] text-[#f3b23a] shrink-0">
                         {item.code}
                       </span>
-                      <h3 className="font-heading text-[21px] leading-snug text-white/90 font-normal">
+                      <h3 className="font-heading text-[21px] 2xl:text-[25px] leading-snug text-white/90 font-normal">
                         {item.title}
                       </h3>
                     </div>
-                    <p className="text-[13.5px] leading-[1.55] text-white/55 pl-[24px]">
+                    <p className="text-[13.5px] 2xl:text-[15.5px] leading-[1.55] text-white/55 pl-[24px] 2xl:pl-[28px]">
                       {item.desc}
                     </p>
                   </div>
@@ -764,19 +764,19 @@ export default function AiPlatformsVendorsContent() {
 
           {/* ===== //06 PRODUCTS USED (Redesigned rich interactive cards) ===== */}
           <div id="products-used" className="scroll-mt-28">
-            <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
+            <span className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
               Ironwall AI Stack
             </span>
-            <h2 className="font-heading text-[36px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-3">
+            <h2 className="font-heading text-[36px] md:text-[44px] 2xl:text-[54px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-3">
               Products Used
             </h2>
-            <p className="text-[15.5px] leading-[1.55] text-white/55 mb-9 max-w-[560px]">
+            <p className="text-[15.5px] 2xl:text-[18.5px] leading-[1.55] text-white/55 mb-9 2xl:mb-11 max-w-[560px] 2xl:max-w-[680px]">
               Every product connects through one runtime API  -  start with a
               single endpoint and expand as your customers require it.
             </p>
 
             <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
-              <div className="rounded-[8px] border border-[#343434] bg-[#181818] p-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+              <div className="rounded-[8px] border border-[#343434] bg-[#181818] p-4 2xl:p-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 2xl:gap-4">
                 {PRODUCTS_USED.map((p) => (
                   <Link
                     key={p.code}
@@ -784,20 +784,20 @@ export default function AiPlatformsVendorsContent() {
                     className="group rounded-[6px] border border-[#343434] bg-[#1f1f1f] hover:border-[#f3b23a]/45 hover:bg-[#242019] transition-all duration-200 overflow-hidden flex flex-col justify-between"
                   >
                     <div>
-                      <div className="px-4 py-2.5 border-b border-[#2e2e2e] bg-[#222222] group-hover:bg-[#2b241a] transition-colors flex items-center justify-between font-label text-[10.5px]">
+                      <div className="px-4 2xl:px-5 py-2.5 2xl:py-3 border-b border-[#2e2e2e] bg-[#222222] group-hover:bg-[#2b241a] transition-colors flex items-center justify-between font-label text-[10.5px] 2xl:text-[12px]">
                         <span className="text-[#f3b23a]">{p.code}</span>
                         <span className="w-[6px] h-[6px] rounded-full bg-white/20 group-hover:bg-[#f3b23a] transition-colors" />
                       </div>
-                      <div className="px-4 pt-5 pb-4">
-                        <h3 className="font-heading text-[24px] leading-tight text-white/90 group-hover:text-white font-normal mb-1.5">
+                      <div className="px-4 2xl:px-5 pt-5 2xl:pt-6 pb-4 2xl:pb-5">
+                        <h3 className="font-heading text-[24px] 2xl:text-[28px] leading-tight text-white/90 group-hover:text-white font-normal mb-1.5">
                           {p.title}
                         </h3>
-                        <p className="font-label text-[11px] text-white/45 group-hover:text-white/65 transition-colors">
+                        <p className="font-label text-[11px] 2xl:text-[12.5px] text-white/45 group-hover:text-white/65 transition-colors">
                           {p.role}
                         </p>
                       </div>
                     </div>
-                    <div className="px-4 py-3 border-t border-[#2e2e2e] flex items-center justify-between font-label text-[10.5px] uppercase tracking-[0.06em] text-white/45 group-hover:text-[#f3b23a] transition-colors">
+                    <div className="px-4 2xl:px-5 py-3 2xl:py-3.5 border-t border-[#2e2e2e] flex items-center justify-between font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.06em] text-white/45 group-hover:text-[#f3b23a] transition-colors">
                       <span>Explore</span>
                       <span className="transition-transform duration-200 group-hover:translate-x-0.5">
                         →

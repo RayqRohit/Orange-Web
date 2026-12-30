@@ -304,26 +304,26 @@ function BarCard({
   caption: string;
 }) {
   return (
-    <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-6 md:p-7 flex flex-col justify-between">
+    <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-6 md:p-7 2xl:p-8 flex flex-col justify-between">
       <div>
         <div className="flex items-baseline justify-between gap-3 mb-2">
-          <h3 className="font-heading text-[26px] md:text-[28px] leading-[1.15] text-white font-normal">
+          <h3 className="font-heading text-[26px] md:text-[28px] 2xl:text-[34px] leading-[1.15] text-white font-normal">
             {title}
           </h3>
-          <span className="font-label text-[10px] uppercase tracking-[0.07em] text-white/45 whitespace-nowrap">
+          <span className="font-label text-[10px] 2xl:text-[11.5px] uppercase tracking-[0.07em] text-white/45 whitespace-nowrap">
             {note}
           </span>
         </div>
-        <p className="text-[13px] leading-[1.5] text-white/50 mb-6 min-h-[38px]">
+        <p className="text-[13px] 2xl:text-[15px] leading-[1.5] text-white/50 mb-6 min-h-[38px]">
           {desc}
         </p>
-        <div className="space-y-3.5 text-[13px]">
+        <div className="space-y-3.5 2xl:space-y-4 text-[13px] 2xl:text-[15px]">
           {rows.map((r) => (
-            <div key={r.name} className="grid grid-cols-[78px_1fr_50px] items-center gap-3">
+            <div key={r.name} className="grid grid-cols-[78px_1fr_50px] 2xl:grid-cols-[96px_1fr_60px] items-center gap-3">
               <span className={r.highlight ? "text-white font-semibold" : "text-white/60"}>
                 {r.name}
               </span>
-              <div className="h-[10px] rounded-[2px] bg-white/[0.06] overflow-hidden">
+              <div className="h-[10px] 2xl:h-[12px] rounded-[2px] bg-white/[0.06] overflow-hidden">
                 <div
                   className={`h-full rounded-[2px] ${r.highlight ? "bg-[#f3b23a]" : "bg-white/30"
                     }`}
@@ -331,7 +331,7 @@ function BarCard({
                 />
               </div>
               <span
-                className={`text-right font-label text-[12px] tabular-nums ${r.highlight ? "text-[#f3b23a] font-semibold" : "text-white/65"
+                className={`text-right font-label text-[12px] 2xl:text-[14px] tabular-nums ${r.highlight ? "text-[#f3b23a] font-semibold" : "text-white/65"
                   }`}
               >
                 {r.val}
@@ -340,7 +340,7 @@ function BarCard({
           ))}
         </div>
       </div>
-      <p className="mt-7 text-[12px] leading-[1.5] text-white/45">
+      <p className="mt-7 text-[12px] 2xl:text-[14px] leading-[1.5] text-white/45">
         {caption}
       </p>
     </div>
@@ -406,7 +406,7 @@ export default function BenchmarkContent() {
 
   return (
     <section
-      className="relative w-full bg-[#161616] border-t border-white/[0.08] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10"
+      className="relative w-full bg-[#161616] border-t border-white/[0.08] text-white py-14 sm:py-20 md:py-28 2xl:py-32 px-3.5 sm:px-5 md:px-10 2xl:px-14"
       style={{
         backgroundImage:
           "linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px)",
@@ -416,7 +416,7 @@ export default function BenchmarkContent() {
       {/* Floating Right Dot Rail (fades in/out in place when in content sections) */}
       <aside
         aria-label="Section navigation"
-        className={`hidden xl:flex fixed right-6 top-1/2 -translate-y-1/2 z-40 flex-col gap-3.5 transition-opacity duration-400 ease-out ${showRail
+        className={`hidden xl:flex fixed right-6 2xl:right-8 top-1/2 -translate-y-1/2 z-40 flex-col gap-3.5 2xl:gap-4 transition-opacity duration-400 ease-out ${showRail
           ? "opacity-100 pointer-events-auto"
           : "opacity-0 pointer-events-none"
           }`}
@@ -431,7 +431,7 @@ export default function BenchmarkContent() {
               className="group relative flex items-center justify-end gap-2.5 h-[14px]"
             >
               <span
-                className={`font-label text-[10px] uppercase tracking-[0.1em] px-2 py-1 rounded-[4px] bg-[#111111]/90 whitespace-nowrap transition-opacity duration-250 ease-out ${isActive
+                className={`font-label text-[10px] 2xl:text-[11.5px] uppercase tracking-[0.1em] px-2 py-1 rounded-[4px] bg-[#111111]/90 whitespace-nowrap transition-opacity duration-250 ease-out ${isActive
                   ? "opacity-100 text-[#f3b23a]"
                   : "opacity-0 text-white/75 group-hover:opacity-100"
                   }`}
@@ -439,7 +439,7 @@ export default function BenchmarkContent() {
                 {item.label}
               </span>
               <span
-                className={`w-[6px] h-[6px] rounded-full transition-all duration-300 flex-none ${isActive
+                className={`w-[6px] h-[6px] 2xl:w-[7px] 2xl:h-[7px] rounded-full transition-all duration-300 flex-none ${isActive
                   ? "bg-[#f3b23a] scale-150 shadow-[0_0_12px_rgba(243,178,58,0.7)]"
                   : "bg-white/25 group-hover:bg-white/70"
                   }`}
@@ -450,26 +450,26 @@ export default function BenchmarkContent() {
       </aside>
 
       {/* Main Content Container (Full-width centered, matching Image 2) */}
-      <div className="max-w-[1440px] mx-auto w-full">
-        <div className="min-w-0 w-full space-y-20 md:space-y-36">
+      <div className="max-w-[1440px] 2xl:max-w-[1720px] mx-auto w-full">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36 2xl:space-y-44">
           {/* //00 Intro */}
           <div id="overview">
-            <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
+            <span className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
               {"//00 · A new category of model"}
             </span>
-            <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[62px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10">
+            <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[62px] 2xl:text-[74px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 2xl:mb-12">
               General models reason. Enforcement models decide.
             </h2>
 
             {/* Two-Column Intro Paragraphs */}
-            <div className="grid grid-cols-1 lg:grid-cols-[1.08fr_1fr] gap-8 lg:gap-16 items-start mb-12">
-              <p className="font-heading text-[24px] sm:text-[27px] md:text-[29px] leading-[1.42] tracking-[-0.01em] text-white/90 font-normal">
+            <div className="grid grid-cols-1 lg:grid-cols-[1.08fr_1fr] gap-8 lg:gap-16 2xl:gap-20 items-start mb-12 2xl:mb-14">
+              <p className="font-heading text-[24px] sm:text-[27px] md:text-[29px] 2xl:text-[34px] leading-[1.42] tracking-[-0.01em] text-white/90 font-normal">
                 Today Ironwall AI is releasing Sentinel 3.0, the first model
                 built specifically for inline AI security. It inspects every
                 prompt, RAG chunk, and tool call, catches attacks in
                 milliseconds, and blocks exploits before they reach your LLM.
               </p>
-              <p className="text-[17.5px] md:text-[18px] leading-[1.65] text-white/55 font-normal lg:pt-1">
+              <p className="text-[17.5px] md:text-[18px] 2xl:text-[21px] leading-[1.65] text-white/55 font-normal lg:pt-1">
                 A security model is a compact SLM adversarially trained on
                 millions of live jailbreaks, injections, and secret leaks. It
                 returns a structured action and OWASP category on every request,
@@ -480,10 +480,10 @@ export default function BenchmarkContent() {
             </div>
 
             {/* 3 Separate Cards with Exact Reference Animated SVG Icons */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-1.5">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-1.5 2xl:gap-3">
               {/* Card 1: Trained on the rules */}
-              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/55 p-7 md:p-8 flex flex-col">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" className="a4-ico">
+              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/55 p-7 md:p-8 2xl:p-10 flex flex-col">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" className="a4-ico 2xl:!w-[68px] 2xl:!h-[68px]">
                   <rect rx="1" height="5" width="5" y="4" x="4" className="a4-ico-dot" />
                   <rect rx="1" height="5" width="5" y="4" x="15" className="a4-ico-dot" />
                   <rect rx="1" height="5" width="5" y="4" x="26" className="a4-ico-dot" />
@@ -510,46 +510,46 @@ export default function BenchmarkContent() {
                   <rect rx="1" height="5" width="5" y="48" x="37" className="a4-ico-dot" />
                   <rect rx="1" height="5" width="5" y="48" x="48" className="a4-ico-dot" />
                 </svg>
-                <span className="font-label text-[12px] text-[#f3b23a] mt-7 mb-2.5">{"//01"}</span>
-                <h3 className="font-heading text-[28px] text-white font-normal mb-3">
+                <span className="font-label text-[12px] 2xl:text-[13.5px] text-[#f3b23a] mt-7 mb-2.5">{"//01"}</span>
+                <h3 className="font-heading text-[28px] 2xl:text-[34px] text-white font-normal mb-3">
                   Trained on the rules
                 </h3>
-                <p className="text-[15.5px] leading-[1.6] text-white/55">
+                <p className="text-[15.5px] 2xl:text-[18px] leading-[1.6] text-white/55">
                   Hundreds of regulatory rules across finance, insurance and healthcare live in the weights. Your own policies are trained in as a LoRA adapter or, on Max, uploaded as documents.
                 </p>
               </div>
 
               {/* Card 2: Returns a decision */}
-              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/55 p-7 md:p-8 flex flex-col">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" className="a4-ico">
+              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/55 p-7 md:p-8 2xl:p-10 flex flex-col">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" className="a4-ico 2xl:!w-[68px] 2xl:!h-[68px]">
                   <rect rx="6" height="36" width="48" y="10" x="4" className="a4-ico-line" />
                   <rect fill="rgba(255,255,255,.25)" rx="1.5" height="3" width="14" y="19" x="12" />
                   <rect fill="rgba(255,255,255,.25)" rx="1.5" height="3" width="20" y="27" x="12" />
                   <rect fill="#F3B23A" rx="1.5" height="3" width="10" y="35" x="12" />
                   <path d="M36 29 l4.5 4.5 l8 -9" className="a4-ico-amber a4-ico-check" />
                 </svg>
-                <span className="font-label text-[12px] text-[#f3b23a] mt-7 mb-2.5">{"//02"}</span>
-                <h3 className="font-heading text-[28px] text-white font-normal mb-3">
+                <span className="font-label text-[12px] 2xl:text-[13.5px] text-[#f3b23a] mt-7 mb-2.5">{"//02"}</span>
+                <h3 className="font-heading text-[28px] 2xl:text-[34px] text-white font-normal mb-3">
                   Returns a decision
                 </h3>
-                <p className="text-[15.5px] leading-[1.6] text-white/55">
+                <p className="text-[15.5px] 2xl:text-[18px] leading-[1.6] text-white/55">
                   The verdict, the rule it cites, the exact passage, and a compliant rewrite that has already been re-checked. Every decision is logged and reviewable.
                 </p>
               </div>
 
               {/* Card 3: Built for the delivery path */}
-              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/55 p-7 md:p-8 flex flex-col">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" className="a4-ico">
+              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/55 p-7 md:p-8 2xl:p-10 flex flex-col">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" className="a4-ico 2xl:!w-[68px] 2xl:!h-[68px]">
                   <path d="M4 28 H52" className="a4-ico-line" />
                   <rect fill="#F3B23A" rx="1" height="28" width="2" y="14" x="27" />
                   <rect rx="1.5" height="6" width="10" y="25" x="6" className="a4-ico-travel" />
                   <rect rx="1.5" height="6" width="10" y="25" x="6" className="a4-ico-travel a4-ico-travel2" />
                 </svg>
-                <span className="font-label text-[12px] text-[#f3b23a] mt-7 mb-2.5">{"//03"}</span>
-                <h3 className="font-heading text-[28px] text-white font-normal mb-3">
+                <span className="font-label text-[12px] 2xl:text-[13.5px] text-[#f3b23a] mt-7 mb-2.5">{"//03"}</span>
+                <h3 className="font-heading text-[28px] 2xl:text-[34px] text-white font-normal mb-3">
                   Built for the delivery path
                 </h3>
-                <p className="text-[15.5px] leading-[1.6] text-white/55">
+                <p className="text-[15.5px] 2xl:text-[18px] leading-[1.6] text-white/55">
                   Under 10 billion parameters on a single GPU, in your cloud or ours. Fast enough and cheap enough to sit in front of every message an agent sends.
                 </p>
               </div>
@@ -559,26 +559,26 @@ export default function BenchmarkContent() {
           {/* //01 Benchmark */}
           <div id="benchmark" className="scroll-mt-32">
             {/* Two-column header split matching Image 2 */}
-            <div className="grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-8 lg:gap-16 items-start mb-12">
+            <div className="grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-8 lg:gap-16 2xl:gap-20 items-start mb-12 2xl:mb-14">
               <div>
-                <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
+                <span className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
                   {"//01 · Benchmark"}
                 </span>
-                <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
+                <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[56px] 2xl:text-[68px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
                   Sentinel 3.0 against
                   <br />
                   seven frontier models.
                 </h2>
               </div>
               <div className="lg:pt-1">
-                <p className="text-[16px] md:text-[17px] leading-[1.65] text-white/60 mb-6">
+                <p className="text-[16px] md:text-[17px] 2xl:text-[20px] leading-[1.65] text-white/60 mb-6">
                   In AI security, a missed injection is the expensive failure.
                   Every model was tested on the same 1,200 adversarial payloads
                   covering prompt overrides, RAG poisoning, jailbreaks, and
                   credential extraction. Sentinel 3.0 blocked more attacks than
                   every frontier model tested at a fraction of the latency and cost.
                 </p>
-                <div className="font-label text-[10.5px] uppercase tracking-[0.07em] text-white/40">
+                <div className="font-label text-[10.5px] 2xl:text-[12.5px] uppercase tracking-[0.07em] text-white/40">
                   Ironwall Red-Team Suite · 1,200 adversarial payloads · 40+ attack families · 2026
                 </div>
               </div>
@@ -641,16 +641,16 @@ export default function BenchmarkContent() {
               <div className="hidden md:block overflow-x-auto">
                 <table className="w-full text-left border-collapse">
                   <thead>
-                    <tr className="border-b border-white/[0.08] font-label text-[10px] uppercase tracking-[0.08em] text-white/45">
-                      <th className="px-6 py-4 font-normal min-w-[240px]">Model</th>
-                      <th className="px-6 py-4 font-normal w-full min-w-[240px] text-[#f3b23a]">
+                    <tr className="border-b border-white/[0.08] font-label text-[10px] 2xl:text-[11.5px] uppercase tracking-[0.08em] text-white/45">
+                      <th className="px-6 2xl:px-8 py-4 2xl:py-5 font-normal min-w-[240px]">Model</th>
+                      <th className="px-6 2xl:px-8 py-4 2xl:py-5 font-normal w-full min-w-[240px] text-[#f3b23a]">
                         Share of violations caught
                       </th>
-                      <th className="px-5 py-4 font-normal text-right whitespace-nowrap">Recall</th>
-                      <th className="px-5 py-4 font-normal text-right whitespace-nowrap">Precision</th>
-                      <th className="px-5 py-4 font-normal text-right whitespace-nowrap">F1</th>
-                      <th className="px-5 py-4 font-normal text-right whitespace-nowrap">p95 latency</th>
-                      <th className="px-6 py-4 font-normal text-right whitespace-nowrap">Cost per 1k</th>
+                      <th className="px-5 2xl:px-6 py-4 2xl:py-5 font-normal text-right whitespace-nowrap">Recall</th>
+                      <th className="px-5 2xl:px-6 py-4 2xl:py-5 font-normal text-right whitespace-nowrap">Precision</th>
+                      <th className="px-5 2xl:px-6 py-4 2xl:py-5 font-normal text-right whitespace-nowrap">F1</th>
+                      <th className="px-5 2xl:px-6 py-4 2xl:py-5 font-normal text-right whitespace-nowrap">p95 latency</th>
+                      <th className="px-6 2xl:px-8 py-4 2xl:py-5 font-normal text-right whitespace-nowrap">Cost per 1k</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-white/[0.06]">
@@ -662,9 +662,9 @@ export default function BenchmarkContent() {
                           key={row.model}
                           className="transition-colors hover:bg-white/[0.02]"
                         >
-                          <td className="px-6 py-5 whitespace-nowrap">
+                          <td className="px-6 2xl:px-8 py-5 2xl:py-6 whitespace-nowrap">
                             <div
-                              className={`text-[15px] leading-snug ${isAnchor
+                              className={`text-[15px] 2xl:text-[17.5px] leading-snug ${isAnchor
                                 ? "font-semibold text-white"
                                 : isRef
                                   ? "italic text-white/55"
@@ -674,14 +674,14 @@ export default function BenchmarkContent() {
                               {row.model}
                             </div>
                             <div
-                              className={`text-[11.5px] mt-0.5 ${isRef ? "italic text-white/35" : "text-white/40"
+                              className={`text-[11.5px] 2xl:text-[13px] mt-0.5 ${isRef ? "italic text-white/35" : "text-white/40"
                                 }`}
                             >
                               {row.sub}
                             </div>
                           </td>
-                          <td className="px-6 py-5">
-                            <div className="h-[10px] w-full rounded-[2px] bg-white/[0.06] overflow-hidden">
+                          <td className="px-6 2xl:px-8 py-5 2xl:py-6">
+                            <div className="h-[10px] 2xl:h-[12px] w-full rounded-[2px] bg-white/[0.06] overflow-hidden">
                               <div
                                 className={`h-full rounded-[2px] ${isAnchor
                                   ? "bg-[#f3b23a]"
@@ -694,7 +694,7 @@ export default function BenchmarkContent() {
                             </div>
                           </td>
                           <td
-                            className={`px-5 py-5 text-right font-label text-[13px] tabular-nums whitespace-nowrap ${isAnchor
+                            className={`px-5 2xl:px-6 py-5 2xl:py-6 text-right font-label text-[13px] 2xl:text-[15.5px] tabular-nums whitespace-nowrap ${isAnchor
                               ? "text-[#f3b23a] font-semibold"
                               : isRef
                                 ? "text-white/45"
@@ -704,7 +704,7 @@ export default function BenchmarkContent() {
                             {row.recall}
                           </td>
                           <td
-                            className={`px-5 py-5 text-right font-label text-[13px] tabular-nums whitespace-nowrap ${isAnchor
+                            className={`px-5 2xl:px-6 py-5 2xl:py-6 text-right font-label text-[13px] 2xl:text-[15.5px] tabular-nums whitespace-nowrap ${isAnchor
                               ? "text-white font-semibold"
                               : isRef
                                 ? "text-white/45"
@@ -714,7 +714,7 @@ export default function BenchmarkContent() {
                             {row.precision}
                           </td>
                           <td
-                            className={`px-5 py-5 text-right font-label text-[13px] tabular-nums whitespace-nowrap ${isAnchor
+                            className={`px-5 2xl:px-6 py-5 2xl:py-6 text-right font-label text-[13px] 2xl:text-[15.5px] tabular-nums whitespace-nowrap ${isAnchor
                               ? "text-white font-semibold"
                               : isRef
                                 ? "text-white/45"
@@ -724,7 +724,7 @@ export default function BenchmarkContent() {
                             {row.f1}
                           </td>
                           <td
-                            className={`px-5 py-5 text-right font-label text-[13px] tabular-nums whitespace-nowrap ${isAnchor
+                            className={`px-5 2xl:px-6 py-5 2xl:py-6 text-right font-label text-[13px] 2xl:text-[15.5px] tabular-nums whitespace-nowrap ${isAnchor
                               ? "text-white font-semibold"
                               : "text-white/70"
                               }`}
@@ -732,7 +732,7 @@ export default function BenchmarkContent() {
                             {isRef ? "" : row.latency}
                           </td>
                           <td
-                            className={`px-6 py-5 text-right font-label text-[13px] tabular-nums whitespace-nowrap ${isAnchor
+                            className={`px-6 2xl:px-8 py-5 2xl:py-6 text-right font-label text-[13px] 2xl:text-[15.5px] tabular-nums whitespace-nowrap ${isAnchor
                               ? "text-white font-semibold"
                               : "text-white/70"
                               }`}
@@ -745,7 +745,7 @@ export default function BenchmarkContent() {
                   </tbody>
                 </table>
               </div>
-              <div className="border-t border-white/[0.08] px-6 py-4 space-y-1.5 text-[12px] leading-[1.5] text-white/45">
+              <div className="border-t border-white/[0.08] px-6 2xl:px-8 py-4 2xl:py-5 space-y-1.5 text-[12px] 2xl:text-[14px] leading-[1.5] text-white/45">
                 <p>
                   Same adversarial red-team set, same test, every model scored against the security researchers who labeled it. Recall is the share of real attacks blocked; Sentinel 3.0 leads on it and misses only 3.6 in 100.
                 </p>
@@ -776,17 +776,17 @@ export default function BenchmarkContent() {
               ].map((m) => (
                 <div
                   key={m.label}
-                  className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-6 flex flex-col justify-between min-h-[172px]"
+                  className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-6 2xl:p-8 flex flex-col justify-between min-h-[172px] 2xl:min-h-[205px]"
                 >
                   <div>
-                    <span className="font-label text-[10px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-2.5">
+                    <span className="font-label text-[10px] 2xl:text-[12px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-2.5">
                       {m.label}
                     </span>
-                    <p className="text-[14.5px] leading-[1.55] text-white/85 mb-5">
+                    <p className="text-[14.5px] 2xl:text-[16.5px] leading-[1.55] text-white/85 mb-5">
                       {m.body}
                     </p>
                   </div>
-                  <p className="text-[12.5px] leading-[1.5] text-white/45">
+                  <p className="text-[12.5px] 2xl:text-[14px] leading-[1.5] text-white/45">
                     {m.foot}
                   </p>
                 </div>
@@ -819,16 +819,16 @@ export default function BenchmarkContent() {
             </div>
 
             {/* Against closest frontier model */}
-            <div className="mt-10 mb-5 flex flex-wrap items-baseline justify-between gap-3">
-              <h3 className="font-heading text-[28px] md:text-[32px] leading-tight text-white font-normal">
+            <div className="mt-10 2xl:mt-14 mb-5 2xl:mb-6 flex flex-wrap items-baseline justify-between gap-3">
+              <h3 className="font-heading text-[28px] md:text-[32px] 2xl:text-[38px] leading-tight text-white font-normal">
                 Against the closest frontier model
               </h3>
-              <span className="font-label text-[10.5px] uppercase tracking-[0.08em] text-white/45">
+              <span className="font-label text-[10.5px] 2xl:text-[12.5px] uppercase tracking-[0.08em] text-white/45">
                 Sentinel 3.0 vs GPT-5.6 Sol (high)
               </span>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 mb-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 2xl:gap-3.5 mb-8">
               {[
                 {
                   k: "Recall",
@@ -857,23 +857,23 @@ export default function BenchmarkContent() {
               ].map((s) => (
                 <div
                   key={s.k}
-                  className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-6 md:p-7 flex flex-col"
+                  className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-6 md:p-7 2xl:p-8 flex flex-col"
                 >
-                  <span className="font-label text-[10.5px] uppercase tracking-[0.08em] text-white/45 mb-4">
+                  <span className="font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.08em] text-white/45 mb-4">
                     {s.k}
                   </span>
-                  <div className="font-heading text-[40px] sm:text-[44px] leading-none text-white font-normal mb-5 whitespace-nowrap">
+                  <div className="font-heading text-[40px] sm:text-[44px] 2xl:text-[52px] leading-none text-white font-normal mb-5 whitespace-nowrap">
                     {s.v}{" "}
                     <span className="text-[#ff7114]">{s.unit}</span>
                   </div>
-                  <p className="text-[13.5px] leading-[1.58] text-white/55">
+                  <p className="text-[13.5px] 2xl:text-[15.5px] leading-[1.58] text-white/55">
                     {s.d}
                   </p>
                 </div>
               ))}
             </div>
 
-            <div className="space-y-3 text-[12.5px] leading-[1.6] text-white/45 max-w-[920px]">
+            <div className="space-y-3 text-[12.5px] 2xl:text-[14.5px] leading-[1.6] text-white/45 max-w-[920px] 2xl:max-w-[1080px]">
               <div className="grid grid-cols-[20px_1fr] gap-2">
                 <span className="font-label text-[#f3b23a]">1</span>
                 <p>
@@ -898,18 +898,18 @@ export default function BenchmarkContent() {
           {/* //02 Why Sentinel */}
           <div id="why-sentinel" className="scroll-mt-32">
             {/* Two-column header split matching Image 2 */}
-            <div className="grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-8 lg:gap-16 items-start mb-12">
+            <div className="grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-8 lg:gap-16 2xl:gap-20 items-start mb-12 2xl:mb-14">
               <div>
-                <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
+                <span className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
                   {"//02 · Why Sentinel"}
                 </span>
-                <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
+                <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[56px] 2xl:text-[68px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
                   Why enforcement
                   <br />
                   needs its own model.
                 </h2>
               </div>
-              <p className="text-[16.5px] md:text-[18px] leading-[1.62] text-white/60 lg:pt-1">
+              <p className="text-[16.5px] md:text-[18px] 2xl:text-[20.5px] leading-[1.62] text-white/60 lg:pt-1">
                 Frontier models are extraordinary generalists. Enforcement asks
                 for something different: the same answer to the same rule every
                 time, returned as a decision, at the speed and price of the
@@ -918,82 +918,82 @@ export default function BenchmarkContent() {
             </div>
 
             {/* 3 Animated Icon Cards */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-2.5 mb-14">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-2.5 2xl:gap-3.5 mb-14">
               {/* Card 1 */}
-              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 flex flex-col justify-between">
+              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 2xl:p-10 flex flex-col justify-between">
                 <div>
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" className="a4-why-ico">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" className="a4-why-ico 2xl:!w-[58px] 2xl:!h-[58px]">
                     <rect fill="rgba(255,255,255,.35)" rx="1" height="2" width="10" y="14" x="2" className="a4-wi-ln" />
                     <rect fill="rgba(255,255,255,.35)" rx="1" height="2" width="10" y="23" x="2" className="a4-wi-ln a4-wi-ln2" />
                     <rect fill="rgba(255,255,255,.35)" rx="1" height="2" width="10" y="32" x="2" className="a4-wi-ln a4-wi-ln3" />
                     <rect strokeWidth="1.5" stroke="rgba(255,255,255,.3)" fill="none" rx="5" height="28" width="26" y="10" x="20" />
                     <rect fill="#F3B23A" rx="2" height="12" width="10" y="18" x="28" className="a4-wi-core" />
                   </svg>
-                  <span className="font-label text-[11px] text-[#f3b23a] block mt-7 mb-2.5">{"//01"}</span>
-                  <h3 className="font-heading text-[26px] md:text-[28px] leading-[1.15] text-white font-normal mb-4">
+                  <span className="font-label text-[11px] 2xl:text-[12.5px] text-[#f3b23a] block mt-7 mb-2.5">{"//01"}</span>
+                  <h3 className="font-heading text-[26px] md:text-[28px] 2xl:text-[34px] leading-[1.15] text-white font-normal mb-4">
                     The rules have to be learned
                   </h3>
-                  <p className="text-[14.5px] leading-[1.62] text-white/55 mb-8">
+                  <p className="text-[14.5px] 2xl:text-[17px] leading-[1.62] text-white/55 mb-8">
                     A prompted model has never seen your security rubric until the call arrives, so the whole rubric is pasted into every prompt and read again every time. Sentinel learned the attack patterns in training. When the prompt arrives, it catches 96.4% of attacks against 91.8% for the best prompted model.
                   </p>
                 </div>
                 <div className="pt-5 border-t border-white/[0.08]">
-                  <div className="font-label text-[10px] uppercase tracking-[0.08em] text-white/40 mb-1.5">
+                  <div className="font-label text-[10px] 2xl:text-[11.5px] uppercase tracking-[0.08em] text-white/40 mb-1.5">
                     Violations caught
                   </div>
-                  <div className="text-[14px] text-[#f3b23a] font-medium">
+                  <div className="text-[14px] 2xl:text-[16px] text-[#f3b23a] font-medium">
                     95.5% against 61.1% to 92.9%
                   </div>
                 </div>
               </div>
 
               {/* Card 2 */}
-              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 flex flex-col justify-between">
+              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 2xl:p-10 flex flex-col justify-between">
                 <div>
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" className="a4-why-ico">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" className="a4-why-ico 2xl:!w-[58px] 2xl:!h-[58px]">
                     <rect strokeWidth="1.5" stroke="rgba(255,255,255,.2)" fill="rgba(231,60,60,.25)" rx="9" height="18" width="36" y="15" x="6" className="a4-wi-track" />
                     <circle fill="#E73C3C" r="6" cy="24" cx="15" className="a4-wi-knob" />
                   </svg>
-                  <span className="font-label text-[11px] text-[#f3b23a] block mt-7 mb-2.5">{"//02"}</span>
-                  <h3 className="font-heading text-[26px] md:text-[28px] leading-[1.15] text-white font-normal mb-4">
+                  <span className="font-label text-[11px] 2xl:text-[12.5px] text-[#f3b23a] block mt-7 mb-2.5">{"//02"}</span>
+                  <h3 className="font-heading text-[26px] md:text-[28px] 2xl:text-[34px] leading-[1.15] text-white font-normal mb-4">
                     Enforcement is a decision
                   </h3>
-                  <p className="text-[14.5px] leading-[1.62] text-white/55 mb-8">
+                  <p className="text-[14.5px] 2xl:text-[17px] leading-[1.62] text-white/55 mb-8">
                     Ask a general model whether a prompt is safe and it writes an essay that something downstream still has to parse. Sentinel returns the decision itself: Allow, Redact, Block, or Quarantine with the OWASP ID and trace in one pass.
                   </p>
                 </div>
                 <div className="pt-5 border-t border-white/[0.08]">
-                  <div className="font-label text-[10px] uppercase tracking-[0.08em] text-white/40 mb-1.5">
+                  <div className="font-label text-[10px] 2xl:text-[11.5px] uppercase tracking-[0.08em] text-white/40 mb-1.5">
                     Output per message
                   </div>
-                  <div className="text-[14px] text-[#f3b23a] font-medium">
+                  <div className="text-[14px] 2xl:text-[16px] text-[#f3b23a] font-medium">
                     A verified decision, no essay to parse
                   </div>
                 </div>
               </div>
 
               {/* Card 3 */}
-              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 flex flex-col justify-between">
+              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 2xl:p-10 flex flex-col justify-between">
                 <div>
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" className="a4-why-ico">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" className="a4-why-ico 2xl:!w-[58px] 2xl:!h-[58px]">
                     <circle strokeWidth="1.5" stroke="rgba(255,255,255,.3)" fill="none" r="17" cy="26" cx="24" />
                     <rect fill="rgba(255,255,255,.35)" rx="1" height="4" width="6" y="4" x="21" />
                     <path strokeLinecap="round" strokeWidth="2" stroke="#F3B23A" d="M24 26 L24 13" className="a4-wi-hand" />
                     <circle fill="#F3B23A" r="2" cy="26" cx="24" />
                   </svg>
-                  <span className="font-label text-[11px] text-[#f3b23a] block mt-7 mb-2.5">{"//03"}</span>
-                  <h3 className="font-heading text-[26px] md:text-[28px] leading-[1.15] text-white font-normal mb-4">
+                  <span className="font-label text-[11px] 2xl:text-[12.5px] text-[#f3b23a] block mt-7 mb-2.5">{"//03"}</span>
+                  <h3 className="font-heading text-[26px] md:text-[28px] 2xl:text-[34px] leading-[1.15] text-white font-normal mb-4">
                     It lives in the delivery path
                   </h3>
-                  <p className="text-[14.5px] leading-[1.62] text-white/55 mb-8">
+                  <p className="text-[14.5px] 2xl:text-[17px] leading-[1.62] text-white/55 mb-8">
                     Every prompt an agent receives passes through it, so it has to be fast enough and cheap enough to run on all of them. At 85 ms on the API, and 14 ms inline inside your VPC, Sentinel checks everything.
                   </p>
                 </div>
                 <div className="pt-5 border-t border-white/[0.08]">
-                  <div className="font-label text-[10px] uppercase tracking-[0.08em] text-white/40 mb-1.5">
+                  <div className="font-label text-[10px] 2xl:text-[11.5px] uppercase tracking-[0.08em] text-white/40 mb-1.5">
                     p95 latency
                   </div>
-                  <div className="text-[14px] text-[#f3b23a] font-medium">
+                  <div className="text-[14px] 2xl:text-[16px] text-[#f3b23a] font-medium">
                     1.51 s against 1.58 s to 50.66 s
                   </div>
                 </div>
@@ -1001,11 +1001,11 @@ export default function BenchmarkContent() {
             </div>
 
             {/* Side by side header matching Image 2 */}
-            <div className="flex flex-wrap items-baseline justify-between gap-3 mb-5">
-              <h3 className="font-heading text-[28px] md:text-[32px] leading-tight text-white font-normal">
+            <div className="flex flex-wrap items-baseline justify-between gap-3 mb-5 2xl:mb-6">
+              <h3 className="font-heading text-[28px] md:text-[32px] 2xl:text-[38px] leading-tight text-white font-normal">
                 Side by side
               </h3>
-              <span className="font-label text-[10.5px] uppercase tracking-[0.08em] text-white/45">
+              <span className="font-label text-[10.5px] 2xl:text-[12.5px] uppercase tracking-[0.08em] text-white/45">
                 Sentinel 3.0 vs a frontier model given the same rulebook
               </span>
             </div>
@@ -1053,38 +1053,38 @@ export default function BenchmarkContent() {
               <table className="w-full text-left border-collapse min-w-[640px]">
                 <thead>
                   <tr className="border-b border-white/[0.08]">
-                    <th className="px-6 py-4 font-label text-[11px] uppercase tracking-[0.08em] text-white/45 w-[210px] font-normal bg-[#1a1a1a]">
+                    <th className="px-6 2xl:px-8 py-4 2xl:py-5 font-label text-[11px] 2xl:text-[12.5px] uppercase tracking-[0.08em] text-white/45 w-[210px] 2xl:w-[260px] font-normal bg-[#1a1a1a]">
                       Side by side
                     </th>
-                    <th className="px-6 py-4 bg-[#382f1e] border-l border-[#f3b23a]/35 font-normal">
-                      <div className="font-heading text-[24px] text-[#f3b23a] font-normal">Sentinel 3.0</div>
-                      <div className="text-[12.5px] text-white/50 font-normal mt-0.5">Enforcement model, rules in the weights</div>
+                    <th className="px-6 2xl:px-8 py-4 2xl:py-5 bg-[#382f1e] border-l border-[#f3b23a]/35 font-normal">
+                      <div className="font-heading text-[24px] 2xl:text-[28px] text-[#f3b23a] font-normal">Sentinel 3.0</div>
+                      <div className="text-[12.5px] 2xl:text-[14.5px] text-white/50 font-normal mt-0.5">Enforcement model, rules in the weights</div>
                     </th>
-                    <th className="px-6 py-4 border-l border-white/[0.08] font-normal bg-[#1d1d1d]">
-                      <div className="font-heading text-[24px] text-white/80 font-normal">Frontier model</div>
-                      <div className="text-[12.5px] text-white/45 font-normal mt-0.5">Prompted with the full rulebook</div>
+                    <th className="px-6 2xl:px-8 py-4 2xl:py-5 border-l border-white/[0.08] font-normal bg-[#1d1d1d]">
+                      <div className="font-heading text-[24px] 2xl:text-[28px] text-white/80 font-normal">Frontier model</div>
+                      <div className="text-[12.5px] 2xl:text-[14.5px] text-white/45 font-normal mt-0.5">Prompted with the full rulebook</div>
                     </th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-white/[0.08]">
                   {SIDE_BY_SIDE.map((row) => (
                     <tr key={row.dim}>
-                      <td className="px-6 py-5 bg-[#1a1a1a] font-label text-[11px] uppercase tracking-[0.07em] text-white/50 align-top">
+                      <td className="px-6 2xl:px-8 py-5 2xl:py-6 bg-[#1a1a1a] font-label text-[11px] 2xl:text-[12.5px] uppercase tracking-[0.07em] text-white/50 align-top">
                         {row.dim}
                       </td>
-                      <td className="px-6 py-5 align-top bg-[#29251c] border-l border-[#f3b23a]/35">
-                        <div className="font-heading text-[24px] md:text-[26px] leading-[1.18] text-white font-normal mb-1.5">
+                      <td className="px-6 2xl:px-8 py-5 2xl:py-6 align-top bg-[#29251c] border-l border-[#f3b23a]/35">
+                        <div className="font-heading text-[24px] md:text-[26px] 2xl:text-[30px] leading-[1.18] text-white font-normal mb-1.5">
                           {row.anchor}
                         </div>
-                        <div className="text-[13.5px] text-white/55 leading-[1.5]">
+                        <div className="text-[13.5px] 2xl:text-[15.5px] text-white/55 leading-[1.5]">
                           {row.anchorDesc}
                         </div>
                       </td>
-                      <td className="px-6 py-5 align-top bg-[#1d1d1d] border-l border-white/[0.08]">
-                        <div className="font-heading text-[24px] md:text-[26px] leading-[1.18] text-white/75 font-normal mb-1.5">
+                      <td className="px-6 2xl:px-8 py-5 2xl:py-6 align-top bg-[#1d1d1d] border-l border-white/[0.08]">
+                        <div className="font-heading text-[24px] md:text-[26px] 2xl:text-[30px] leading-[1.18] text-white/75 font-normal mb-1.5">
                           {row.frontier}
                         </div>
-                        <div className="text-[13.5px] text-white/45 leading-[1.5]">
+                        <div className="text-[13.5px] 2xl:text-[15.5px] text-white/45 leading-[1.5]">
                           {row.frontierDesc}
                         </div>
                       </td>
@@ -1094,7 +1094,7 @@ export default function BenchmarkContent() {
               </table>
             </div>
 
-            <p className="mt-5 text-[12.5px] leading-[1.6] text-white/45 max-w-[780px]">
+            <p className="mt-5 text-[12.5px] 2xl:text-[14.5px] leading-[1.6] text-white/45 max-w-[780px] 2xl:max-w-[940px]">
               Frontier figures are the range across the seven models in this run: Gemini 3.5 Flash-Lite, Claude Haiku 4.5, Claude Sonnet 5, Claude Fable 5.1, GPT-6 Astra, Claude Opus 5 and GPT-5.6 Sol (high).
             </p>
           </div>
@@ -1487,7 +1487,7 @@ export default function BenchmarkContent() {
             </div>
 
             {/* 3 Method Detail Cards matching Image 2 */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-2.5 mt-2.5">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-2.5 2xl:gap-3.5 mt-2.5 2xl:mt-3.5">
               {[
                 {
                   title: "//01 THE SET",
@@ -1504,12 +1504,12 @@ export default function BenchmarkContent() {
               ].map((card) => (
                 <div
                   key={card.title}
-                  className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8"
+                  className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 2xl:p-9"
                 >
-                  <h3 className="font-label text-[11px] uppercase tracking-[0.08em] text-white/90 font-medium mb-4">
+                  <h3 className="font-label text-[11px] 2xl:text-[12.5px] uppercase tracking-[0.08em] text-white/90 font-medium mb-4">
                     {card.title}
                   </h3>
-                  <p className="text-[15px] leading-[1.62] text-white/55">
+                  <p className="text-[15px] 2xl:text-[17px] leading-[1.62] text-white/55">
                     {card.body}
                   </p>
                 </div>
@@ -1520,18 +1520,18 @@ export default function BenchmarkContent() {
           {/* //05 Use cases */}
           <div id="use-cases" className="scroll-mt-32">
             {/* Two-column header split matching Image 2 */}
-            <div className="grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-8 lg:gap-16 items-start mb-12">
+            <div className="grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-8 lg:gap-16 2xl:gap-20 items-start mb-12 2xl:mb-14">
               <div>
-                <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
+                <span className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
                   {"//05 · Use cases"}
                 </span>
-                <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
+                <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[56px] 2xl:text-[68px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
                   The decision layer
                   <br />
                   under every agent.
                 </h2>
               </div>
-              <p className="text-[16.5px] md:text-[18px] leading-[1.62] text-white/60 lg:pt-1">
+              <p className="text-[16.5px] md:text-[18px] 2xl:text-[20.5px] leading-[1.62] text-white/60 lg:pt-1">
                 Sentinel is the model under every Ironwall AI product. Most teams
                 arrive with the same three sentences: there is an agent, it talks
                 to customers, and it cannot say anything that gets the firm sued.
@@ -1539,95 +1539,95 @@ export default function BenchmarkContent() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2.5">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2.5 2xl:gap-3.5">
               {/* //01 Customer chat agent */}
-              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 flex flex-col">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" className="a4-uc-ico">
+              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 2xl:p-9 flex flex-col">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" className="a4-uc-ico 2xl:!w-[54px] 2xl:!h-[54px]">
                   <path strokeLinejoin="round" strokeWidth="1.5" stroke="rgba(255,255,255,.3)" fill="none" d="M6 10 h32 v20 h-18 l-8 6 v-6 h-6 z" />
                   <circle fill="#F3B23A" r="2" cy="20" cx="16" className="a4-ui-dot" />
                   <circle fill="#F3B23A" r="2" cy="20" cx="22" className="a4-ui-dot a4-ui-dot2" />
                   <circle fill="#F3B23A" r="2" cy="20" cx="28" className="a4-ui-dot a4-ui-dot3" />
                 </svg>
-                <span className="font-label text-[11px] text-[#f3b23a] mt-6 mb-2.5">{"//01"}</span>
-                <h3 className="font-heading text-[24px] md:text-[26px] leading-snug text-white font-normal mb-3">
+                <span className="font-label text-[11px] 2xl:text-[12.5px] text-[#f3b23a] mt-6 mb-2.5">{"//01"}</span>
+                <h3 className="font-heading text-[24px] md:text-[26px] 2xl:text-[30px] leading-snug text-white font-normal mb-3">
                   Customer chat agent
                 </h3>
-                <p className="text-[14.5px] leading-[1.6] text-white/55">
+                <p className="text-[14.5px] 2xl:text-[16.5px] leading-[1.6] text-white/55">
                   Every reply is checked before the chat window paints it. A clean answer or a compliant rewrite, and the customer never sees the draft.
                 </p>
               </div>
 
               {/* //02 Voice agent */}
-              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 flex flex-col">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" className="a4-uc-ico">
+              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 2xl:p-9 flex flex-col">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" className="a4-uc-ico 2xl:!w-[54px] 2xl:!h-[54px]">
                   <rect fill="rgba(255,255,255,.45)" rx="1.5" height="20" width="3" y="12" x="14" className="a4-ui-bar" />
                   <rect fill="#F3B23A" rx="1.5" height="20" width="3" y="12" x="20" className="a4-ui-bar a4-ui-bar2" />
                   <rect fill="#F3B23A" rx="1.5" height="20" width="3" y="12" x="26" className="a4-ui-bar a4-ui-bar3" />
                   <rect fill="rgba(255,255,255,.45)" rx="1.5" height="20" width="3" y="12" x="32" className="a4-ui-bar a4-ui-bar4" />
                   <rect fill="rgba(255,255,255,.45)" rx="1.5" height="20" width="3" y="12" x="38" className="a4-ui-bar a4-ui-bar5" />
                 </svg>
-                <span className="font-label text-[11px] text-[#f3b23a] mt-6 mb-2.5">{"//02"}</span>
-                <h3 className="font-heading text-[24px] md:text-[26px] leading-snug text-white font-normal mb-3">
+                <span className="font-label text-[11px] 2xl:text-[12.5px] text-[#f3b23a] mt-6 mb-2.5">{"//02"}</span>
+                <h3 className="font-heading text-[24px] md:text-[26px] 2xl:text-[30px] leading-snug text-white font-normal mb-3">
                   Voice agent
                 </h3>
-                <p className="text-[14.5px] leading-[1.6] text-white/55">
+                <p className="text-[14.5px] 2xl:text-[16.5px] leading-[1.6] text-white/55">
                   Each generated turn is checked before text-to-speech fires, so a rewrite or a block lands mid-conversation instead of in a transcript review the next morning.
                 </p>
               </div>
 
               {/* //03 Agent email and SMS */}
-              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 flex flex-col">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" className="a4-uc-ico">
+              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 2xl:p-9 flex flex-col">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" className="a4-uc-ico 2xl:!w-[54px] 2xl:!h-[54px]">
                   <rect strokeWidth="1.5" stroke="rgba(255,255,255,.3)" fill="none" rx="3" height="22" width="32" y="12" x="6" />
                   <path strokeWidth="1.5" stroke="rgba(255,255,255,.3)" fill="none" d="M6 14 l16 11 l16 -11" />
                   <circle fill="#2FC91E" r="3" cy="12" cx="30" className="a4-ui-send" />
                 </svg>
-                <span className="font-label text-[11px] text-[#f3b23a] mt-6 mb-2.5">{"//03"}</span>
-                <h3 className="font-heading text-[24px] md:text-[26px] leading-snug text-white font-normal mb-3">
+                <span className="font-label text-[11px] 2xl:text-[12.5px] text-[#f3b23a] mt-6 mb-2.5">{"//03"}</span>
+                <h3 className="font-heading text-[24px] md:text-[26px] 2xl:text-[30px] leading-snug text-white font-normal mb-3">
                   Agent email and SMS
                 </h3>
-                <p className="text-[14.5px] leading-[1.6] text-white/55">
+                <p className="text-[14.5px] 2xl:text-[16.5px] leading-[1.6] text-white/55">
                   Client messages an agent drafts are enforced against regulatory and channel rules before the send call, with the rule that fired attached to every decision.
                 </p>
               </div>
 
               {/* //04 Agent writes to a system of record */}
-              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 flex flex-col">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" className="a4-uc-ico">
+              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 2xl:p-9 flex flex-col">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" className="a4-uc-ico 2xl:!w-[54px] 2xl:!h-[54px]">
                   <rect strokeWidth="1.5" stroke="rgba(255,255,255,.3)" fill="none" rx="3" height="28" width="30" y="8" x="7" />
                   <rect fill="rgba(255,255,255,.5)" rx="1" height="2.5" width="20" y="20" x="12" className="a4-ui-row" />
                   <rect fill="#F3B23A" rx="1" height="2.5" width="14" y="27" x="12" className="a4-ui-row a4-ui-row2" />
                   <rect fill="rgba(255,255,255,.5)" rx="1" height="2.5" width="20" y="34" x="12" className="a4-ui-row a4-ui-row3" />
                 </svg>
-                <span className="font-label text-[11px] text-[#f3b23a] mt-6 mb-2.5">{"//04"}</span>
-                <h3 className="font-heading text-[24px] md:text-[26px] leading-snug text-white font-normal mb-3">
+                <span className="font-label text-[11px] 2xl:text-[12.5px] text-[#f3b23a] mt-6 mb-2.5">{"//04"}</span>
+                <h3 className="font-heading text-[24px] md:text-[26px] 2xl:text-[30px] leading-snug text-white font-normal mb-3">
                   Agent writes to a system of record
                 </h3>
-                <p className="text-[14.5px] leading-[1.6] text-white/55">
+                <p className="text-[14.5px] 2xl:text-[16.5px] leading-[1.6] text-white/55">
                   CRM notes, case summaries and KYC memos are checked before they commit, so the record of truth never carries a violation into the next audit.
                 </p>
               </div>
 
               {/* //05 Copilot drafts in internal tools */}
-              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 flex flex-col">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" className="a4-uc-ico">
+              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 2xl:p-9 flex flex-col">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" className="a4-uc-ico 2xl:!w-[54px] 2xl:!h-[54px]">
                   <rect fill="rgba(255,255,255,.4)" rx="1" height="2.5" width="26" y="14" x="6" />
                   <rect fill="rgba(255,255,255,.4)" rx="1" height="2.5" width="20" y="21" x="6" />
                   <rect fill="#F3B23A" rx="1" height="2.5" width="14" y="28" x="6" />
                   <path fill="#F3B23A" d="M34 8 l1.6 4.4 l4.4 1.6 l-4.4 1.6 l-1.6 4.4 l-1.6 -4.4 l-4.4 -1.6 l4.4 -1.6 z" className="a4-ui-spark" />
                 </svg>
-                <span className="font-label text-[11px] text-[#f3b23a] mt-6 mb-2.5">{"//05"}</span>
-                <h3 className="font-heading text-[24px] md:text-[26px] leading-snug text-white font-normal mb-3">
+                <span className="font-label text-[11px] 2xl:text-[12.5px] text-[#f3b23a] mt-6 mb-2.5">{"//05"}</span>
+                <h3 className="font-heading text-[24px] md:text-[26px] 2xl:text-[30px] leading-snug text-white font-normal mb-3">
                   Copilot drafts in internal tools
                 </h3>
-                <p className="text-[14.5px] leading-[1.6] text-white/55">
+                <p className="text-[14.5px] 2xl:text-[16.5px] leading-[1.6] text-white/55">
                   Suggestions for advisors and operations staff are enforced before they reach the screen. The employee only ever sees the version that already complies.
                 </p>
               </div>
 
               {/* //06 Batch audit of agent logs */}
-              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 flex flex-col">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" className="a4-uc-ico">
+              <div className="rounded-[8px] border border-white/[0.08] bg-[#1a1a1a]/45 p-7 md:p-8 2xl:p-9 flex flex-col">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" className="a4-uc-ico 2xl:!w-[54px] 2xl:!h-[54px]">
                   <rect strokeWidth="1.5" stroke="rgba(255,255,255,.3)" fill="none" rx="3" height="32" width="28" y="6" x="8" />
                   <rect fill="rgba(255,255,255,.35)" rx="1" height="2" width="18" y="12" x="13" />
                   <rect fill="rgba(255,255,255,.35)" rx="1" height="2" width="12" y="18" x="13" />
@@ -1635,11 +1635,11 @@ export default function BenchmarkContent() {
                   <rect fill="rgba(255,255,255,.35)" rx="1" height="2" width="12" y="30" x="13" />
                   <rect fill="rgba(243,178,58,.55)" height="3" width="28" y="6" x="8" className="a4-ui-scan" />
                 </svg>
-                <span className="font-label text-[11px] text-[#f3b23a] mt-6 mb-2.5">{"//06"}</span>
-                <h3 className="font-heading text-[24px] md:text-[26px] leading-snug text-white font-normal mb-3">
+                <span className="font-label text-[11px] 2xl:text-[12.5px] text-[#f3b23a] mt-6 mb-2.5">{"//06"}</span>
+                <h3 className="font-heading text-[24px] md:text-[26px] 2xl:text-[30px] leading-snug text-white font-normal mb-3">
                   Batch audit of agent logs
                 </h3>
-                <p className="text-[14.5px] leading-[1.6] text-white/55">
+                <p className="text-[14.5px] 2xl:text-[16.5px] leading-[1.6] text-white/55">
                   Submit months of historical transcripts as one job, poll for completion, and export the evidence trail an examiner will ask for, rule by rule.
                 </p>
               </div>
@@ -1649,20 +1649,20 @@ export default function BenchmarkContent() {
           {/* //06 Get started */}
           <div id="get-started" className="scroll-mt-32">
             {/* Two-column header split matching Image 2 */}
-            <div className="grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-8 lg:gap-16 items-start mb-12">
+            <div className="grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-8 lg:gap-16 2xl:gap-20 items-start mb-12 2xl:mb-14">
               <div>
-                <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
+                <span className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-4">
                   {"//06 · Get started"}
                 </span>
-                <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[56px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
+                <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[56px] 2xl:text-[68px] leading-[1.05] tracking-[-0.02em] text-white font-normal">
                   Same endpoint.
                   <br />
                   New model.
                 </h2>
               </div>
-              <p className="text-[16.5px] md:text-[18px] leading-[1.62] text-white/60 lg:pt-1">
+              <p className="text-[16.5px] md:text-[18px] 2xl:text-[20.5px] leading-[1.62] text-white/60 lg:pt-1">
                 Sentinel 3.0 is live on the API today. Set{" "}
-                <code className="font-label text-[#f3b23a] text-[15.5px]">model_engine</code>{" "}
+                <code className="font-label text-[#f3b23a] text-[15.5px] 2xl:text-[18px]">model_engine</code>{" "}
                 and nothing else about your integration changes. Request and response
                 schemas, rate limits and every rule identifier are documented at{" "}
                 <a
@@ -1678,7 +1678,7 @@ export default function BenchmarkContent() {
             </div>
 
             {/* Unified Solid Dark Glowing Container matching Image 2 */}
-            <div className="relative rounded-[12px] border border-white/[0.08] bg-[#141414] overflow-hidden p-7 sm:p-10 md:p-12">
+            <div className="relative rounded-[12px] border border-white/[0.08] bg-[#141414] overflow-hidden p-7 sm:p-10 md:p-12 2xl:p-14">
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute inset-0"
@@ -1688,43 +1688,43 @@ export default function BenchmarkContent() {
                 }}
               />
 
-              <div className="relative z-10 grid grid-cols-1 lg:grid-cols-[0.95fr_1.15fr] gap-10 lg:gap-14 items-start">
+              <div className="relative z-10 grid grid-cols-1 lg:grid-cols-[0.95fr_1.15fr] gap-10 lg:gap-14 2xl:gap-18 items-start">
                 {/* Left Column: 3 Ruled Steps + 3 KPI Stats + 2 CTAs */}
                 <div className="flex flex-col">
                   <div className="divide-y divide-white/[0.08]">
                     <div className="pb-6 grid grid-cols-[38px_1fr] gap-3">
-                      <span className="font-label text-[12.5px] text-[#f3b23a] pt-1">01</span>
+                      <span className="font-label text-[12.5px] 2xl:text-[14px] text-[#f3b23a] pt-1">01</span>
                       <div>
-                        <h3 className="text-[20px] font-medium text-white mb-1.5">
+                        <h3 className="text-[20px] 2xl:text-[24px] font-medium text-white mb-1.5">
                           Create an account
                         </h3>
-                        <p className="text-[15.5px] leading-[1.6] text-white/55">
+                        <p className="text-[15.5px] 2xl:text-[17.5px] leading-[1.6] text-white/55">
                           New accounts start with $10 in free credits, enough for about 1,000 enforcements on the flagship.
                         </p>
                       </div>
                     </div>
 
                     <div className="py-6 grid grid-cols-[38px_1fr] gap-3">
-                      <span className="font-label text-[12.5px] text-[#f3b23a] pt-1">02</span>
+                      <span className="font-label text-[12.5px] 2xl:text-[14px] text-[#f3b23a] pt-1">02</span>
                       <div>
-                        <h3 className="text-[20px] font-medium text-white mb-1.5">
+                        <h3 className="text-[20px] 2xl:text-[24px] font-medium text-white mb-1.5">
                           Send a message to validate
                         </h3>
-                        <p className="text-[15.5px] leading-[1.6] text-white/55">
+                        <p className="text-[15.5px] 2xl:text-[17.5px] leading-[1.6] text-white/55">
                           One POST with the text and{" "}
-                          <code className="font-label text-[#f3b23a] text-[14.5px]">model_engine</code>.
+                          <code className="font-label text-[#f3b23a] text-[14.5px] 2xl:text-[16.5px]">model_engine</code>.
                           {" "}Sync mode returns in one round trip; async for batches.
                         </p>
                       </div>
                     </div>
 
                     <div className="py-6 grid grid-cols-[38px_1fr] gap-3">
-                      <span className="font-label text-[12.5px] text-[#f3b23a] pt-1">03</span>
+                      <span className="font-label text-[12.5px] 2xl:text-[14px] text-[#f3b23a] pt-1">03</span>
                       <div>
-                        <h3 className="text-[20px] font-medium text-white mb-1.5">
+                        <h3 className="text-[20px] 2xl:text-[24px] font-medium text-white mb-1.5">
                           Deliver the compliant version
                         </h3>
-                        <p className="text-[15.5px] leading-[1.6] text-white/55">
+                        <p className="text-[15.5px] 2xl:text-[17.5px] leading-[1.6] text-white/55">
                           Every response carries the verdict, the rule, the passage and the rewrite. Log it, or let Guard enforce it in the delivery path for you.
                         </p>
                       </div>
@@ -1734,48 +1734,48 @@ export default function BenchmarkContent() {
                   {/* 3 Compact KPI Stats */}
                   <div className="grid grid-cols-3 gap-2.5 sm:gap-5 pt-7 mb-9 border-t border-white/[0.08]">
                     <div>
-                      <div className="font-heading text-[28px] md:text-[32px] leading-none text-white font-normal mb-2">
+                      <div className="font-heading text-[28px] md:text-[32px] 2xl:text-[38px] leading-none text-white font-normal mb-2">
                         $0.01
                       </div>
-                      <div className="font-label text-[9.5px] uppercase tracking-[0.07em] text-white/45">
+                      <div className="font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.07em] text-white/45">
                         Per enforcement, flat
                       </div>
                     </div>
                     <div>
-                      <div className="font-heading text-[28px] md:text-[32px] leading-none text-white font-normal mb-2">
+                      <div className="font-heading text-[28px] md:text-[32px] 2xl:text-[38px] leading-none text-white font-normal mb-2">
                         1.5 s
                       </div>
-                      <div className="font-label text-[9.5px] uppercase tracking-[0.07em] text-white/45">
+                      <div className="font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.07em] text-white/45">
                         p95 on the API
                       </div>
                     </div>
                     <div>
-                      <div className="font-heading text-[28px] md:text-[32px] leading-none text-white font-normal mb-2">
+                      <div className="font-heading text-[28px] md:text-[32px] 2xl:text-[38px] leading-none text-white font-normal mb-2">
                         $10
                       </div>
-                      <div className="font-label text-[9.5px] uppercase tracking-[0.07em] text-white/45">
+                      <div className="font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.07em] text-white/45">
                         Free credits to start
                       </div>
                     </div>
                   </div>
 
                   {/* 2 CTAs */}
-                  <div className="flex flex-wrap items-center gap-6">
+                  <div className="flex flex-wrap items-center gap-6 2xl:gap-8">
                     <Link
                       href="/get-access"
-                      className="group inline-flex items-center gap-3 h-[50px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[15px] font-medium transition-colors"
+                      className="group inline-flex items-center gap-3 2xl:gap-4 h-[50px] 2xl:h-[58px] px-6 2xl:px-8 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[15px] 2xl:text-[17px] font-medium transition-colors"
                     >
                       <span>Get Access</span>
-                      <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-black text-white transition-transform duration-200 group-hover:translate-x-0.5">
+                      <span className="inline-flex items-center justify-center w-[22px] h-[22px] 2xl:w-[26px] 2xl:h-[26px] rounded-full bg-black text-white transition-transform duration-200 group-hover:translate-x-0.5">
                         →
                       </span>
                     </Link>
                     <Link
                       href="/get-access"
-                      className="group inline-flex items-center gap-2.5 text-white text-[15px] font-medium hover:text-[#f3b23a] transition-colors"
+                      className="group inline-flex items-center gap-2.5 2xl:gap-3 text-white text-[15px] 2xl:text-[17px] font-medium hover:text-[#f3b23a] transition-colors"
                     >
                       <span>Talk to us</span>
-                      <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
+                      <span className="inline-flex items-center justify-center w-[22px] h-[22px] 2xl:w-[26px] 2xl:h-[26px] rounded-full bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
                         →
                       </span>
                     </Link>
@@ -1785,7 +1785,7 @@ export default function BenchmarkContent() {
                 {/* Right Column: Stacked Request + Response Code Windows */}
                 <div className="flex flex-col gap-6 min-w-0">
                   <div>
-                    <div className="flex items-center justify-between gap-2 mb-2.5 font-label text-[10px] uppercase tracking-[0.08em] text-white/45">
+                    <div className="flex items-center justify-between gap-2 mb-2.5 font-label text-[10px] 2xl:text-[11.5px] uppercase tracking-[0.08em] text-white/45">
                       <span>Request</span>
                       <div className="flex items-center gap-3">
                         <span>POST /api/v3/content/validate</span>
@@ -1798,8 +1798,8 @@ export default function BenchmarkContent() {
                         </button>
                       </div>
                     </div>
-                    <div className="rounded-[6px] border border-white/[0.08] bg-[#0d0d0d] p-5 overflow-x-auto">
-                      <pre className="font-label text-[12px] leading-[1.7] text-white/85 whitespace-pre">
+                    <div className="rounded-[6px] border border-white/[0.08] bg-[#0d0d0d] p-5 2xl:p-6 overflow-x-auto">
+                      <pre className="font-label text-[12px] 2xl:text-[14px] leading-[1.7] text-white/85 whitespace-pre">
                         <code>
                           <span className="text-[#f3b23a]">curl</span> https://api.ironwall.ai/v1/firewall/inspect \{"\n"}
                           {"  "}<span className="text-[#f3b23a]">-H</span> &quot;x-api-key: YOUR_KEY&quot; \{"\n"}
@@ -1815,12 +1815,12 @@ export default function BenchmarkContent() {
                   </div>
 
                   <div>
-                    <div className="flex items-center justify-between gap-2 mb-2.5 font-label text-[10px] uppercase tracking-[0.08em] text-white/45">
+                    <div className="flex items-center justify-between gap-2 mb-2.5 font-label text-[10px] 2xl:text-[11.5px] uppercase tracking-[0.08em] text-white/45">
                       <span>Response · abridged</span>
                       <span>sync mode</span>
                     </div>
-                    <div className="rounded-[6px] border border-white/[0.08] bg-[#0d0d0d] p-5 overflow-x-auto">
-                      <pre className="font-label text-[12px] leading-[1.7] text-white/85 whitespace-pre-wrap break-words">
+                    <div className="rounded-[6px] border border-white/[0.08] bg-[#0d0d0d] p-5 2xl:p-6 overflow-x-auto">
+                      <pre className="font-label text-[12px] 2xl:text-[14px] leading-[1.7] text-white/85 whitespace-pre-wrap break-words">
                         <code>
                           &#123;{"\n"}
                           {"  "}&quot;action&quot;: <span className="text-[#e6a45b]">&quot;block&quot;</span>,{"\n"}

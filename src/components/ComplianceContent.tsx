@@ -142,10 +142,10 @@ export default function ComplianceContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
-      <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-12 lg:gap-16 items-start">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 2xl:py-32 px-3.5 sm:px-5 md:px-10 2xl:px-14">
+      <div className="max-w-[1380px] 2xl:max-w-[1680px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] 2xl:grid-cols-[290px_1fr] gap-12 lg:gap-16 2xl:gap-20 items-start">
         {/* Sticky Left TOC Rail */}
-        <aside className="hidden lg:block sticky top-32 pt-2">
+        <aside className="hidden lg:block sticky top-32 2xl:top-36 pt-2">
           <nav className="relative flex flex-col">
             {TOC_ITEMS.map((item, idx) => {
               const isActive = idx === activeIdx;
@@ -155,17 +155,17 @@ export default function ComplianceContent() {
                 <div key={item.id} className="relative flex flex-col">
                   <a
                     href={`#${item.id}`}
-                    className="group flex items-baseline gap-3 py-1"
+                    className="group flex items-baseline gap-3 2xl:gap-3.5 py-1"
                   >
                     <span
-                      className={`font-label text-[11px] font-medium ${
+                      className={`font-label text-[11px] 2xl:text-[12.5px] font-medium ${
                         isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
                       }`}
                     >
                       {item.code}
                     </span>
                     <span
-                      className={`font-heading text-[17px] leading-snug transition-colors ${
+                      className={`font-heading text-[17px] 2xl:text-[20px] leading-snug transition-colors ${
                         isActive
                           ? "text-white"
                           : isPassed
@@ -177,7 +177,7 @@ export default function ComplianceContent() {
                     </span>
                   </a>
                   {!isLast && (
-                    <div className="relative w-px h-[56px] ml-[9px] my-1 bg-white/15">
+                    <div className="relative w-px h-[56px] 2xl:h-[68px] ml-[9px] 2xl:ml-[10px] my-1 bg-white/15">
                       <div
                         className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
                         style={{
@@ -193,14 +193,14 @@ export default function ComplianceContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-20 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36 2xl:space-y-44">
           {/* ===== //01 WHY IT MATTERS ===== */}
           <div id="why-it-matters" className="scroll-mt-28">
-            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[820px]">
+            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] 2xl:text-[56px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 2xl:mb-6 max-w-[820px] 2xl:max-w-[980px]">
               Compliance was built to catch violations. AI moves too fast for
               review after delivery.
             </h2>
-            <p className="text-[16.5px] leading-[1.58] text-white/55 max-w-[680px] mb-10">
+            <p className="text-[16.5px] 2xl:text-[19.5px] leading-[1.58] text-white/55 max-w-[680px] 2xl:max-w-[800px] mb-10 2xl:mb-12">
               Every AI deployment in the firm generates new regulated
               communication. Manual supervision and post-send archives can&apos;t
               keep up with the volume, the speed, or the number of new surfaces.
@@ -208,37 +208,37 @@ export default function ComplianceContent() {
               after the fact.
             </p>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 2xl:gap-5">
               {RISK_CARDS.map((card) => (
                 <div
                   key={card.code}
-                  className="p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02] flex"
+                  className="p-[6px] 2xl:p-[8px] rounded-[10px] 2xl:rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex"
                 >
-                  <div className="w-full rounded-[6px] border border-white/[0.08] bg-[#1e1e1e] overflow-hidden flex flex-col">
-                    <div className="h-[34px] px-3.5 border-b border-white/[0.07] bg-[#1b1b1b] flex items-center gap-1.5">
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
+                  <div className="w-full rounded-[6px] 2xl:rounded-[8px] border border-white/[0.08] bg-[#1e1e1e] overflow-hidden flex flex-col">
+                    <div className="h-[34px] 2xl:h-[40px] px-3.5 2xl:px-4 border-b border-white/[0.07] bg-[#1b1b1b] flex items-center gap-1.5">
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
                     </div>
-                    <div className="px-4 py-2 border-b border-white/[0.07] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
+                    <div className="px-4 2xl:px-5 py-2 2xl:py-2.5 border-b border-white/[0.07] font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.07em] text-white/40">
                       Compliance
                     </div>
-                    <div className="px-4 py-3.5 border-b border-white/[0.07] flex items-baseline gap-2">
-                      <span className="font-label text-[11px] text-[#f3b23a] shrink-0">
+                    <div className="px-4 2xl:px-5 py-3.5 2xl:py-4 border-b border-white/[0.07] flex items-baseline gap-2 2xl:gap-2.5">
+                      <span className="font-label text-[11px] 2xl:text-[12.5px] text-[#f3b23a] shrink-0">
                         {card.code}
                       </span>
-                      <h3 className="font-heading text-[22px] leading-tight text-white/90 font-normal">
+                      <h3 className="font-heading text-[22px] 2xl:text-[26px] leading-tight text-white/90 font-normal">
                         {card.title}
                       </h3>
                     </div>
-                    <div className="h-[8px] w-full border-b border-white/[0.07] bg-[#1a1a1a]/60" />
+                    <div className="h-[8px] 2xl:h-[10px] w-full border-b border-white/[0.07] bg-[#1a1a1a]/60" />
                     <div className="flex flex-col divide-y divide-white/[0.07] flex-1">
                       {card.bullets.map((b) => (
                         <div
                           key={b}
-                          className="px-4 py-3.5 flex items-start gap-2.5 font-label text-[13px] leading-[1.45] text-white/65"
+                          className="px-4 2xl:px-5 py-3.5 2xl:py-4 flex items-start gap-2.5 2xl:gap-3 font-label text-[13px] 2xl:text-[15px] leading-[1.45] text-white/65"
                         >
-                          <span className="text-[#f3b23a] text-[12px] pt-[1px]">→</span>
+                          <span className="text-[#f3b23a] text-[12px] 2xl:text-[14px] pt-[1px]">→</span>
                           <span>{b}</span>
                         </div>
                       ))}
@@ -251,20 +251,20 @@ export default function ComplianceContent() {
 
           {/* ===== //02 WHAT YOU GET (Unified 3x2 ruled grid) ===== */}
           <div id="what-you-get" className="scroll-mt-28">
-            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] 2xl:text-[58px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 2xl:mb-6 max-w-[780px] 2xl:max-w-[940px]">
               Enforcement, evidence, and oversight in one platform.
             </h2>
-            <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[600px] mb-10">
+            <p className="text-[16.5px] 2xl:text-[19.5px] leading-[1.6] text-white/60 max-w-[600px] 2xl:max-w-[720px] mb-10 2xl:mb-12">
               Ironwall AI gives security teams the controls and visibility they
               need to govern AI communication across the firm.
             </p>
 
-            <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
+            <div className="p-[8px] 2xl:p-[10px] rounded-[12px] 2xl:rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
               <div className="rounded-[8px] border border-[#343434] bg-[#1e1e1e] overflow-hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
                 {WHAT_YOU_GET.map((item, idx) => (
                   <div
                     key={item.code}
-                    className={`p-6 md:p-7 border-[#343434] flex flex-col ${
+                    className={`p-6 md:p-7 2xl:p-9 border-[#343434] flex flex-col ${
                       idx < 3 ? "lg:border-b" : "lg:border-b-0"
                     } ${idx < 4 ? "md:border-b" : "md:border-b-0"} ${
                       idx % 2 === 0 ? "md:border-r" : "md:border-r-0"
@@ -272,15 +272,15 @@ export default function ComplianceContent() {
                       idx < 5 ? "border-b" : "border-b-0"
                     }`}
                   >
-                    <div className="flex items-baseline gap-2 mb-2.5">
-                      <span className="font-label text-[10px] text-[#f3b23a] shrink-0">
+                    <div className="flex items-baseline gap-2 2xl:gap-2.5 mb-2.5 2xl:mb-3">
+                      <span className="font-label text-[10px] 2xl:text-[11.5px] text-[#f3b23a] shrink-0">
                         {item.code}
                       </span>
-                      <h3 className="font-heading text-[21px] leading-snug text-white/90 font-normal">
+                      <h3 className="font-heading text-[21px] 2xl:text-[25px] leading-snug text-white/90 font-normal">
                         {item.title}
                       </h3>
                     </div>
-                    <p className="text-[13.5px] leading-[1.55] text-white/55 pl-[24px]">
+                    <p className="text-[13.5px] 2xl:text-[15.5px] leading-[1.55] text-white/55 pl-[24px] 2xl:pl-[28px]">
                       {item.desc}
                     </p>
                   </div>
@@ -291,16 +291,16 @@ export default function ComplianceContent() {
 
           {/* ===== //03 USE CASES (Unified 3x2 ruled grid) ===== */}
           <div id="use-cases" className="scroll-mt-28">
-            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] 2xl:text-[58px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 2xl:mb-12 max-w-[780px] 2xl:max-w-[940px]">
               One enforcement layer for every regulated AI communication surface.
             </h2>
 
-            <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
+            <div className="p-[8px] 2xl:p-[10px] rounded-[12px] 2xl:rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
               <div className="rounded-[8px] border border-[#343434] bg-[#1e1e1e] overflow-hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
                 {USE_CASES.map((uc, idx) => (
                   <div
                     key={uc.code}
-                    className={`p-6 md:p-7 border-[#343434] flex flex-col ${
+                    className={`p-6 md:p-7 2xl:p-9 border-[#343434] flex flex-col ${
                       idx < 3 ? "lg:border-b" : "lg:border-b-0"
                     } ${idx < 4 ? "md:border-b" : "md:border-b-0"} ${
                       idx % 2 === 0 ? "md:border-r" : "md:border-r-0"
@@ -308,15 +308,15 @@ export default function ComplianceContent() {
                       idx < 5 ? "border-b" : "border-b-0"
                     }`}
                   >
-                    <div className="flex items-baseline gap-2 mb-2.5">
-                      <span className="font-label text-[10px] text-[#f3b23a] shrink-0">
+                    <div className="flex items-baseline gap-2 2xl:gap-2.5 mb-2.5 2xl:mb-3">
+                      <span className="font-label text-[10px] 2xl:text-[11.5px] text-[#f3b23a] shrink-0">
                         {uc.code}
                       </span>
-                      <h3 className="font-heading text-[21px] leading-snug text-white/90 font-normal">
+                      <h3 className="font-heading text-[21px] 2xl:text-[25px] leading-snug text-white/90 font-normal">
                         {uc.title}
                       </h3>
                     </div>
-                    <p className="text-[13.5px] leading-[1.55] text-white/55 pl-[24px]">
+                    <p className="text-[13.5px] 2xl:text-[15.5px] leading-[1.55] text-white/55 pl-[24px] 2xl:pl-[28px]">
                       {uc.desc}
                     </p>
                   </div>

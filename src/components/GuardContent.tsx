@@ -236,29 +236,29 @@ const PROVIDERS = [
 
 function GlossaryCallout({ text, href }: { text: string; href: string }) {
   return (
-    <div className="max-w-[640px] p-[8px] rounded-[12px] border border-white/[0.06] bg-[#262626]">
+    <div className="max-w-[640px] 2xl:max-w-[780px] p-[8px] rounded-[12px] border border-white/[0.06] bg-[#262626]">
       <div className="rounded-[8px] border border-[#343434] bg-[#222222] overflow-hidden">
         <div className="h-[8px] w-full border-b border-[#343434]" />
         <Link
           href={href}
           className="group grid grid-cols-1 sm:grid-cols-[1fr_8px_auto] items-stretch"
         >
-          <div className="flex items-start gap-2.5 px-6 sm:pl-7 sm:pr-5 py-5 sm:border-r border-[#343434] transition-colors group-hover:bg-white/[0.02]">
+          <div className="flex items-start gap-2.5 2xl:gap-3 px-6 sm:pl-7 sm:pr-5 2xl:pl-8 2xl:pr-6 py-5 2xl:py-6 sm:border-r border-[#343434] transition-colors group-hover:bg-white/[0.02]">
             <img
               src="/images/ironwall-mark.png"
               alt=""
               aria-hidden="true"
-              className="w-3 h-3 object-contain shrink-0 mt-[6px]"
+              className="w-3 h-3 2xl:w-4 2xl:h-4 object-contain shrink-0 mt-[6px]"
             />
-            <h3 className="font-heading text-[18px] sm:text-[20px] leading-[1.25] text-white font-normal">
+            <h3 className="font-heading text-[18px] sm:text-[20px] 2xl:text-[23px] leading-[1.25] text-white font-normal">
               {text}
             </h3>
           </div>
           <div className="hidden sm:block w-[8px] bg-[#222222] border-r border-[#343434]" />
-          <div className="flex items-center justify-start sm:justify-center px-6 sm:px-4 py-4 sm:py-3 bg-[#262626] border-t sm:border-t-0 border-[#343434]">
-            <span className="inline-flex items-center justify-center w-[40px] h-[40px] rounded-[4px] bg-[#ff7114] shadow-[inset_0_2px_8px_rgba(255,255,255,0.2)] group-hover:shadow-[inset_0_2px_24px_rgba(255,255,255,0.32)] transition-shadow">
-              <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-[6px] bg-[#111111] text-white transition-transform duration-200 group-hover:translate-x-0.5">
-                <svg viewBox="0 0 12 12" fill="none" className="w-3 h-3" aria-hidden="true">
+          <div className="flex items-center justify-start sm:justify-center px-6 sm:px-4 2xl:px-5 py-4 sm:py-3 bg-[#262626] border-t sm:border-t-0 border-[#343434]">
+            <span className="inline-flex items-center justify-center w-[40px] h-[40px] 2xl:w-[48px] 2xl:h-[48px] rounded-[4px] bg-[#ff7114] shadow-[inset_0_2px_8px_rgba(255,255,255,0.2)] group-hover:shadow-[inset_0_2px_24px_rgba(255,255,255,0.32)] transition-shadow">
+              <span className="inline-flex items-center justify-center w-[20px] h-[20px] 2xl:w-[24px] 2xl:h-[24px] rounded-[6px] bg-[#111111] text-white transition-transform duration-200 group-hover:translate-x-0.5">
+                <svg viewBox="0 0 12 12" fill="none" className="w-3 h-3 2xl:w-3.5 2xl:h-3.5" aria-hidden="true">
                   <path
                     d="M9.875 5.86279L2.375 5.86279"
                     stroke="currentColor"
@@ -373,8 +373,8 @@ export default function GuardContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-6 md:px-10">
-      <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[260px_1fr] gap-12 lg:gap-16 items-start">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 2xl:py-32 px-3.5 sm:px-6 md:px-10 2xl:px-14">
+      <div className="max-w-[1380px] 2xl:max-w-[1680px] mx-auto grid grid-cols-1 lg:grid-cols-[260px_1fr] 2xl:grid-cols-[310px_1fr] gap-12 lg:gap-16 2xl:gap-20 items-start">
         {/* ===== LEFT STICKY TOC RAIL ===== */}
         <aside className="hidden lg:block sticky top-32 pt-2">
           <nav className="relative flex flex-col">
@@ -391,7 +391,7 @@ export default function GuardContent() {
                     className="group flex items-baseline gap-3 py-1 transition-colors"
                   >
                     <span
-                      className={`font-label text-[11px] font-medium leading-none shrink-0 transition-colors ${
+                      className={`font-label text-[11px] 2xl:text-[12.5px] font-medium leading-none shrink-0 transition-colors ${
                         isActive || isPassed
                           ? "text-[#f3b23a]"
                           : "text-white/35"
@@ -400,7 +400,7 @@ export default function GuardContent() {
                       {item.code}
                     </span>
                     <span
-                      className={`font-heading text-[16.5px] leading-snug transition-colors ${
+                      className={`font-heading text-[16.5px] 2xl:text-[19px] leading-snug transition-colors ${
                         isActive
                           ? "text-white"
                           : isPassed
@@ -413,7 +413,7 @@ export default function GuardContent() {
                   </a>
 
                   {!isLast && (
-                    <div className="relative w-px h-[78px] ml-[9px] my-1 bg-white/15">
+                    <div className="relative w-px h-[78px] 2xl:h-[90px] ml-[9px] my-1 bg-white/15">
                       <div
                         className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top will-change-transform"
                         style={{
@@ -429,39 +429,39 @@ export default function GuardContent() {
         </aside>
 
         {/* ===== RIGHT CONTINUOUS CONTENT COLUMN ===== */}
-        <div className="min-w-0 w-full space-y-20 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36 2xl:space-y-44">
           {/* //01 Runtime Enforcement Flow */}
           <div id="runtime-enforcement-flow" className="scroll-mt-32">
-            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[700px]">
+            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[48px] 2xl:text-[60px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 2xl:mb-12 max-w-[700px] 2xl:max-w-[860px]">
               One security layer between attackers and your models.
             </h2>
 
             {/* 4-Node Horizontal Flow Diagram */}
-            <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] mb-8">
+            <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] mb-8 2xl:mb-10">
               <div className="grid grid-cols-1 md:grid-cols-[1fr_auto_1fr_auto_1fr_auto_1fr] items-stretch rounded-[8px] overflow-hidden border border-white/[0.07] bg-[#212121]">
                 {FLOW_NODES.map((node, idx) => (
                   <React.Fragment key={node.code}>
                     <div className="flex flex-col">
-                      <div className="px-5 py-3 border-b border-white/[0.07] bg-[#242424]">
-                        <span className="font-label text-[10.5px] font-medium text-[#f3b23a]">
+                      <div className="px-5 2xl:px-6 py-3 2xl:py-3.5 border-b border-white/[0.07] bg-[#242424]">
+                        <span className="font-label text-[10.5px] 2xl:text-[12px] font-medium text-[#f3b23a]">
                           {node.code}
                         </span>
                       </div>
-                      <div className="px-5 py-6 flex-1 flex items-center">
-                        <h3 className="font-heading text-[19px] leading-[1.2] text-white/90 font-normal whitespace-pre-line">
+                      <div className="px-5 2xl:px-6 py-6 2xl:py-8 flex-1 flex items-center">
+                        <h3 className="font-heading text-[19px] 2xl:text-[23px] leading-[1.2] text-white/90 font-normal whitespace-pre-line">
                           {node.title}
                         </h3>
                       </div>
                     </div>
 
                     {idx < FLOW_NODES.length - 1 && (
-                      <div className="flex items-center justify-center px-3 py-3 md:py-0 border-y md:border-y-0 md:border-x border-white/[0.07] bg-[#1d1d1d]">
-                        <span className="w-7 h-7 rounded-[4px] border border-white/[0.08] bg-[#222222] flex items-center justify-center rotate-90 md:rotate-0">
+                      <div className="flex items-center justify-center px-3 2xl:px-4 py-3 md:py-0 border-y md:border-y-0 md:border-x border-white/[0.07] bg-[#1d1d1d]">
+                        <span className="w-7 h-7 2xl:w-9 2xl:h-9 rounded-[4px] border border-white/[0.08] bg-[#222222] flex items-center justify-center rotate-90 md:rotate-0">
                           <img loading="lazy" decoding="async"
                             src="/images/assets/Arrow---Right.svg"
                             alt=""
                             aria-hidden="true"
-                            className="w-3 h-3 object-contain opacity-80"
+                            className="w-3 h-3 2xl:w-3.5 2xl:h-3.5 object-contain opacity-80"
                           />
                         </span>
                       </div>
@@ -471,7 +471,7 @@ export default function GuardContent() {
               </div>
             </div>
 
-            <p className="text-[17px] sm:text-[18px] leading-[1.55] text-white/60 max-w-[640px] mb-10">
+            <p className="text-[17px] sm:text-[18px] 2xl:text-[20.5px] leading-[1.55] text-white/60 max-w-[640px] 2xl:max-w-[760px] mb-10 2xl:mb-12">
               Firewall sits directly on the request path, inspecting every
               prompt before it reaches your LLM and every output before it hits
               users. Clean requests pass straight through; threats are redacted,
@@ -479,23 +479,23 @@ export default function GuardContent() {
             </p>
 
             {/* 4-Row Legend Table */}
-            <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] mb-10">
+            <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] mb-10 2xl:mb-12">
               <div className="rounded-[8px] overflow-hidden border border-white/[0.07] bg-[#212121] divide-y divide-white/[0.07]">
                 {FLOW_LEGEND.map((item) => (
                   <div
                     key={item.code}
-                    className="grid grid-cols-1 md:grid-cols-[240px_1fr] items-stretch"
+                    className="grid grid-cols-1 md:grid-cols-[240px_1fr] 2xl:grid-cols-[300px_1fr] items-stretch"
                   >
-                    <div className="px-6 py-5 md:border-r border-white/[0.07] bg-[#222222] flex items-start gap-2.5">
-                      <span className="font-label text-[10.5px] font-medium text-[#f3b23a] shrink-0 pt-[3px]">
+                    <div className="px-6 2xl:px-8 py-5 2xl:py-6 md:border-r border-white/[0.07] bg-[#222222] flex items-start gap-2.5">
+                      <span className="font-label text-[10.5px] 2xl:text-[12px] font-medium text-[#f3b23a] shrink-0 pt-[3px]">
                         {item.code}
                       </span>
-                      <h3 className="font-heading text-[19px] leading-tight text-white/90 font-normal">
+                      <h3 className="font-heading text-[19px] 2xl:text-[23px] leading-tight text-white/90 font-normal">
                         {item.title}
                       </h3>
                     </div>
-                    <div className="px-6 py-5 flex items-center">
-                      <p className="font-label text-[14px] leading-[1.5] text-white/60">
+                    <div className="px-6 2xl:px-8 py-5 2xl:py-6 flex items-center">
+                      <p className="font-label text-[14px] 2xl:text-[16.5px] leading-[1.5] text-white/60">
                         {item.desc}
                       </p>
                     </div>
@@ -512,10 +512,10 @@ export default function GuardContent() {
 
           {/* //02 What Firewall Stops */}
           <div id="what-guard-enforces" className="scroll-mt-32">
-            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[48px] 2xl:text-[60px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 2xl:mb-6">
               Defense-in-depth at runtime.
             </h2>
-            <p className="text-[17px] sm:text-[18px] leading-[1.55] text-white/60 max-w-[620px] mb-10">
+            <p className="text-[17px] sm:text-[18px] 2xl:text-[20.5px] leading-[1.55] text-white/60 max-w-[620px] 2xl:max-w-[740px] mb-10 2xl:mb-12">
               Firewall stops adversarial prompts, jailbreaks, secret leaks, and
               unsafe agent tool calls before they can touch your data or systems.
             </p>
@@ -526,18 +526,18 @@ export default function GuardContent() {
                 {ENFORCE_CONTROLS.map((card) => (
                   <div
                     key={card.code}
-                    className="grid grid-cols-1 md:grid-cols-[280px_1fr] items-stretch"
+                    className="grid grid-cols-1 md:grid-cols-[280px_1fr] 2xl:grid-cols-[340px_1fr] items-stretch"
                   >
-                    <div className="px-6 py-5 md:py-6 md:border-r border-white/[0.07] flex items-start gap-2.5 bg-[#222222]">
-                      <span className="font-label text-[10.5px] font-medium text-[#f3b23a] shrink-0 pt-[3px]">
+                    <div className="px-6 2xl:px-8 py-5 md:py-6 2xl:py-7 md:border-r border-white/[0.07] flex items-start gap-2.5 bg-[#222222]">
+                      <span className="font-label text-[10.5px] 2xl:text-[12px] font-medium text-[#f3b23a] shrink-0 pt-[3px]">
                         {card.code}
                       </span>
-                      <h3 className="font-heading text-[21px] leading-[1.15] text-white/85 font-normal">
+                      <h3 className="font-heading text-[21px] 2xl:text-[25px] leading-[1.15] text-white/85 font-normal">
                         {card.title}
                       </h3>
                     </div>
-                    <div className="px-6 py-5 md:py-6 flex items-center">
-                      <p className="font-label text-[14.5px] leading-[1.5] text-white/60">
+                    <div className="px-6 2xl:px-8 py-5 md:py-6 2xl:py-7 flex items-center">
+                      <p className="font-label text-[14.5px] 2xl:text-[17px] leading-[1.5] text-white/60">
                         {card.desc}
                       </p>
                     </div>
@@ -549,35 +549,35 @@ export default function GuardContent() {
 
           {/* //03 Example Verdict */}
           <div id="example-verdict" className="scroll-mt-32">
-            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[48px] 2xl:text-[60px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 2xl:mb-6">
               Structured verdicts your code can act on.
             </h2>
-            <p className="text-[17px] sm:text-[18px] leading-[1.55] text-white/60 max-w-[640px] mb-10">
+            <p className="text-[17px] sm:text-[18px] 2xl:text-[20.5px] leading-[1.55] text-white/60 max-w-[640px] 2xl:max-w-[760px] mb-10 2xl:mb-12">
               This example shows Ironwall catching a direct prompt injection
               against the OWASP LLM Top 10 pack and returning a clear block
               decision with trace metadata in 14ms.
             </p>
 
             {/* Staggered Overlapping cURL + JSON Windows with Curved Dashed Amber Connectors (exact match to reference) */}
-            <div className="relative max-w-[980px] mb-12 pt-2">
+            <div className="relative max-w-[980px] 2xl:max-w-[1160px] mb-12 2xl:mb-14 pt-2">
               {/* Top-left cURL Window */}
-              <div className="relative z-20 w-full md:w-[500px] p-[8px] rounded-[12px] border border-white/[0.06] bg-[#262626]">
+              <div className="relative z-20 w-full md:w-[500px] 2xl:w-[600px] p-[8px] rounded-[12px] border border-white/[0.06] bg-[#262626]">
                 <div className="rounded-[8px] overflow-hidden border border-[#343434] bg-[#222222]">
-                  <div className="h-[34px] px-3.5 border-b border-[#343434] bg-[#242424] flex items-center justify-between">
+                  <div className="h-[34px] 2xl:h-[40px] px-3.5 2xl:px-4 border-b border-[#343434] bg-[#242424] flex items-center justify-between">
                     <div className="flex items-center gap-1.5">
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
                     </div>
                     <button
                       type="button"
                       onClick={handleCopy}
-                      className="font-label text-[9.5px] uppercase tracking-[0.06em] text-white/40 hover:text-[#f3b23a] transition-colors cursor-pointer"
+                      className="font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.06em] text-white/40 hover:text-[#f3b23a] transition-colors cursor-pointer"
                     >
                       {copiedCurl ? "Copied" : "Copy"}
                     </button>
                   </div>
-                  <pre className="p-4 sm:p-5 font-label text-[11px] leading-[1.65] text-white/80 whitespace-pre-wrap break-words">
+                  <pre className="p-4 sm:p-5 2xl:p-6 font-label text-[11px] 2xl:text-[13.5px] leading-[1.65] text-white/80 whitespace-pre-wrap break-words">
                     <code>
                       <span className="text-[#f3b23a]">curl</span> -X POST https://api.ironwall.ai/v1/firewall/inspect \{"\n"}
                       -H &quot;x-api-key: YOUR_API_KEY&quot; \{"\n"}
@@ -596,7 +596,7 @@ export default function GuardContent() {
                 aria-hidden="true"
                 viewBox="0 0 110 175"
                 fill="none"
-                className="hidden md:block pointer-events-none absolute left-[499px] top-[128px] w-[108px] h-[174px] z-20"
+                className="hidden md:block pointer-events-none absolute left-[499px] 2xl:left-[599px] top-[128px] 2xl:top-[145px] w-[108px] 2xl:w-[125px] h-[174px] 2xl:h-[200px] z-20"
               >
                 <path
                   d="M0 10 H68 Q84 10 84 26 V164"
@@ -620,7 +620,7 @@ export default function GuardContent() {
                 aria-hidden="true"
                 viewBox="0 0 100 100"
                 fill="none"
-                className="hidden md:block pointer-events-none absolute left-[62px] top-[274px] w-[90px] h-[90px] z-20"
+                className="hidden md:block pointer-events-none absolute left-[62px] 2xl:left-[75px] top-[274px] 2xl:top-[325px] w-[90px] 2xl:w-[105px] h-[90px] 2xl:h-[105px] z-20"
               >
                 <path
                   d="M10 0 V56 Q10 72 26 72 H92"
@@ -640,23 +640,23 @@ export default function GuardContent() {
               </svg>
 
               {/* Bottom-Right Overlapping JSON Window */}
-              <div className="relative z-10 mt-6 md:mt-[12px] md:ml-[150px] p-[8px] rounded-[12px] border border-white/[0.06] bg-[#262626]">
+              <div className="relative z-10 mt-6 md:mt-[12px] md:ml-[150px] 2xl:ml-[180px] p-[8px] rounded-[12px] border border-white/[0.06] bg-[#262626]">
                 <div className="relative rounded-[8px] overflow-hidden border border-[#343434] bg-[#222222]">
-                  <div className="h-[34px] px-3.5 border-b border-[#343434] bg-[#242424] flex items-center justify-between">
+                  <div className="h-[34px] 2xl:h-[40px] px-3.5 2xl:px-4 border-b border-[#343434] bg-[#242424] flex items-center justify-between">
                     <div className="flex items-center gap-1.5">
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.15]" />
                     </div>
                     <button
                       type="button"
                       onClick={handleCopyJson}
-                      className="font-label text-[9.5px] uppercase tracking-[0.06em] text-white/40 hover:text-[#f3b23a] transition-colors cursor-pointer"
+                      className="font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.06em] text-white/40 hover:text-[#f3b23a] transition-colors cursor-pointer"
                     >
                       {copiedJson ? "Copied" : "Copy"}
                     </button>
                   </div>
-                  <pre className="p-5 sm:p-6 pb-10 font-label text-[11px] leading-[1.7] text-white/80 whitespace-pre-wrap break-words">
+                  <pre className="p-5 sm:p-6 2xl:p-7 pb-10 2xl:pb-12 font-label text-[11px] 2xl:text-[13.5px] leading-[1.7] text-white/80 whitespace-pre-wrap break-words">
                     <code>
                       &#123;{"\n"}
                       {"  "}<span className="text-[#f3b23a]">&quot;trace_id&quot;</span>:&quot;trc_8f4a2c&quot;,{"\n"}
@@ -678,7 +678,7 @@ export default function GuardContent() {
 
                   {/* Tiny Ironwall mark bottom-right corner */}
                   <span className="pointer-events-none absolute right-4 bottom-3.5 opacity-60">
-                    <IronwallMark className="w-3.5 h-3.5 text-white" />
+                    <IronwallMark className="w-3.5 h-3.5 2xl:w-4 2xl:h-4 text-white" />
                   </span>
                 </div>
               </div>
@@ -692,12 +692,12 @@ export default function GuardContent() {
 
           {/* //04 Model Compatibility */}
           <div id="provider-compatibility" className="scroll-mt-32">
-            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5">
+            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[48px] 2xl:text-[60px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 2xl:mb-6">
               Works with every LLM stack
               <br />
               your team runs today.
             </h2>
-            <p className="text-[17px] sm:text-[18px] leading-[1.55] text-white/60 max-w-[600px] mb-10">
+            <p className="text-[17px] sm:text-[18px] 2xl:text-[20.5px] leading-[1.55] text-white/60 max-w-[600px] 2xl:max-w-[740px] mb-10 2xl:mb-12">
               Drop Firewall in front of frontier APIs, fine-tuned weights, or
               self-hosted inference clusters. Swap one base URL and you are
               protected.
@@ -707,15 +707,15 @@ export default function GuardContent() {
             <div className="p-[8px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
               <div className="rounded-[8px] overflow-hidden border border-[#343434] bg-[#1e1e1e]">
                 {/* Window Header Dots */}
-                <div className="h-[34px] px-4 border-b border-[#343434] bg-[#222222] flex items-center gap-1.5">
-                  <span className="w-[10px] h-[10px] rounded-full border border-white/[0.14]" />
-                  <span className="w-[10px] h-[10px] rounded-full border border-white/[0.14]" />
-                  <span className="w-[10px] h-[10px] rounded-full border border-white/[0.14]" />
+                <div className="h-[34px] 2xl:h-[40px] px-4 2xl:px-5 border-b border-[#343434] bg-[#222222] flex items-center gap-1.5">
+                  <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.14]" />
+                  <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.14]" />
+                  <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.14]" />
                 </div>
 
                 {/* Grid Stage */}
                 <div
-                  className="relative py-14 sm:py-16 px-6 sm:px-10"
+                  className="relative py-14 sm:py-16 2xl:py-20 px-6 sm:px-10 2xl:px-14"
                   style={{
                     backgroundImage:
                       "linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px)",
@@ -732,22 +732,22 @@ export default function GuardContent() {
                     }}
                   />
 
-                  <div className="relative z-10 max-w-[700px] mx-auto grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                  <div className="relative z-10 max-w-[700px] 2xl:max-w-[860px] mx-auto grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 2xl:gap-6">
                     {PROVIDERS.map((prov) => (
                       <div
                         key={prov.title}
                         className="p-[6px] rounded-[10px] border border-white/[0.06] bg-[#262626]/70 flex"
                       >
                         <div className="w-full rounded-[6px] border border-[#343434] bg-[#212121] flex flex-col overflow-hidden">
-                          <div className="h-[118px] flex items-center justify-center border-b border-[#343434]">
+                          <div className="h-[118px] 2xl:h-[144px] flex items-center justify-center border-b border-[#343434]">
                             <img
                               src={prov.icon}
                               alt={prov.title}
-                              className="w-10 h-10 object-contain opacity-90"
+                              className="w-10 h-10 2xl:w-12 2xl:h-12 object-contain opacity-90"
                             />
                           </div>
-                          <div className="px-3 py-4 min-h-[56px] flex items-center justify-center text-center bg-[#1f1f1f]">
-                            <span className="font-label text-[11px] leading-[1.35] uppercase tracking-[0.04em] text-white/75">
+                          <div className="px-3 2xl:px-4 py-4 2xl:py-5 min-h-[56px] 2xl:min-h-[66px] flex items-center justify-center text-center bg-[#1f1f1f]">
+                            <span className="font-label text-[11px] 2xl:text-[13px] leading-[1.35] uppercase tracking-[0.04em] text-white/75">
                               {prov.title}
                             </span>
                           </div>
