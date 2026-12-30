@@ -34,10 +34,10 @@ export default function ApiReferencePage() {
             />
           </div>
 
-          <div className="relative z-10 w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[560px] md:min-h-[700px] 2xl:min-h-[780px]">
+          <div className="relative z-10 w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[560px] md:min-h-[700px] 2xl:min-h-[920px]">
             <div className="hidden lg:block" />
             <div className="hidden lg:block border-x border-white/[0.08]" />
-            <div className="flex flex-col justify-end px-6 md:px-10 2xl:px-14 pb-20 md:pb-24 2xl:pb-28 pt-52 md:pt-72 2xl:pt-80">
+            <div className="flex flex-col justify-end px-6 md:px-10 2xl:px-14 pb-20 md:pb-24 2xl:pb-32 pt-52 md:pt-72 2xl:pt-96">
               <div className="flex items-center gap-2 font-label text-[11px] 2xl:text-[13px] font-medium uppercase tracking-[0.06em] mb-2 2xl:mb-3">
                 <Link
                   href="/docs"

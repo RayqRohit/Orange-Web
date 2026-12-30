@@ -34,14 +34,14 @@ export default function PricingPage() {
             />
           </div>
 
-          <div className="relative z-10 w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[460px] lg:min-h-[700px]">
+          <div className="relative z-10 w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[460px] lg:min-h-[700px] 2xl:min-h-[920px]">
             <div className="hidden lg:block" />
             <div className="hidden lg:block border-x border-white/[0.08]" />
-            <div className="flex flex-col justify-end px-5 sm:px-6 md:px-10 pb-16 lg:pb-24 pt-52 lg:pt-72">
-              <div className="flex items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-2">
+            <div className="flex flex-col justify-end px-5 sm:px-6 md:px-10 2xl:px-14 pb-16 lg:pb-24 2xl:pb-32 pt-52 lg:pt-72 2xl:pt-96">
+              <div className="flex items-center gap-2 font-label text-[11px] 2xl:text-[13px] font-medium uppercase tracking-[0.06em] mb-2 2xl:mb-3">
                 <span className="text-[#ff7114]">Pricing</span>
               </div>
-              <h1 className="font-heading text-[38px] sm:text-[62px] md:text-[74px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[920px]">
+              <h1 className="font-heading text-[38px] sm:text-[62px] md:text-[74px] 2xl:text-[98px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[920px] 2xl:max-w-[1140px]">
                 Every prompt your team sends,
                 <br />
                 defended in real time.

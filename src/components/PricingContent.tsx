@@ -104,25 +104,25 @@ const RULEPACKS = [
 
 export default function PricingContent() {
   return (
-    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
-      <div className="max-w-[1380px] mx-auto space-y-16 md:space-y-32">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 2xl:py-32 px-3.5 sm:px-5 md:px-10 2xl:px-14">
+      <div className="max-w-[1380px] 2xl:max-w-[1680px] mx-auto space-y-16 md:space-y-32 2xl:space-y-40">
         {/* ===== PLANS ===== */}
         <div>
-          <div className="mb-12">
-            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[54px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-4">
+          <div className="mb-12 2xl:mb-14">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[54px] 2xl:text-[64px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-4 2xl:mb-5">
               Plans.
             </h2>
-            <p className="text-[17px] leading-[1.55] text-white/60 max-w-[600px]">
+            <p className="text-[17px] 2xl:text-[20px] leading-[1.55] text-white/60 max-w-[600px] 2xl:max-w-[720px]">
               Pick a plan by monthly or annual scan volume. Every plan starts
               with a free 30-day trial.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 items-stretch">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 2xl:gap-6 items-stretch">
             {PLANS.map((plan) => (
               <div
                 key={plan.name}
-                className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex"
+                className="p-[6px] 2xl:p-[8px] rounded-[14px] 2xl:rounded-[16px] border border-white/[0.06] bg-white/[0.02] flex"
               >
                 <div
                   className={`w-full rounded-[9px] border overflow-hidden flex flex-col ${
@@ -132,17 +132,17 @@ export default function PricingContent() {
                   }`}
                 >
                   {/* Header (consistent min-height so spec rows align across all 3 cards) */}
-                  <div className="p-6 md:p-7 border-b border-white/[0.08] lg:min-h-[214px] flex flex-col">
-                    <div className="font-label text-[11px] uppercase tracking-[0.08em] text-white/50 mb-4">
+                  <div className="p-6 md:p-7 2xl:p-9 border-b border-white/[0.08] lg:min-h-[214px] 2xl:min-h-[250px] flex flex-col">
+                    <div className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-white/50 mb-4 2xl:mb-5">
                       {plan.name}
                     </div>
-                    <h3 className="font-heading text-[36px] md:text-[40px] leading-[1.06] text-white font-normal mb-2">
+                    <h3 className="font-heading text-[36px] md:text-[40px] 2xl:text-[48px] leading-[1.06] text-white font-normal mb-2">
                       {plan.price}
                     </h3>
-                    <div className="font-label text-[12px] text-white/45 mb-5">
+                    <div className="font-label text-[12px] 2xl:text-[13.5px] text-white/45 mb-5 2xl:mb-6">
                       {plan.billing}
                     </div>
-                    <p className="text-[14.5px] leading-[1.55] text-white/80">
+                    <p className="text-[14.5px] 2xl:text-[17px] leading-[1.55] text-white/80">
                       {plan.desc}
                     </p>
                   </div>
@@ -152,7 +152,7 @@ export default function PricingContent() {
                     {plan.specs.map((spec) => (
                       <div
                         key={spec.label}
-                        className="px-6 md:px-7 py-4 flex items-center justify-between gap-4 font-label text-[12.5px]"
+                        className="px-6 md:px-7 2xl:px-9 py-4 2xl:py-5 flex items-center justify-between gap-4 font-label text-[12.5px] 2xl:text-[14.5px]"
                       >
                         <span className="text-white/45">{spec.label}</span>
                         <span className="text-white/95 font-medium">
@@ -163,17 +163,17 @@ export default function PricingContent() {
                   </div>
 
                   {/* Includes */}
-                  <div className="p-6 md:p-7 flex-1 flex flex-col">
-                    <div className="font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a] mb-5">
+                  <div className="p-6 md:p-7 2xl:p-9 flex-1 flex flex-col">
+                    <div className="font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.08em] text-[#f3b23a] mb-5 2xl:mb-6">
                       {plan.includesTitle}
                     </div>
-                    <ul className="space-y-3.5 mb-8 flex-1">
+                    <ul className="space-y-3.5 2xl:space-y-4 mb-8 2xl:mb-10 flex-1">
                       {plan.includes.map((item) => (
                         <li
                           key={item}
-                          className="flex items-start gap-2.5 text-[14px] leading-[1.45] text-white/80"
+                          className="flex items-start gap-2.5 2xl:gap-3 text-[14px] 2xl:text-[16.5px] leading-[1.45] text-white/80"
                         >
-                          <span className="text-[#f3b23a] font-label text-[12px] pt-[1px] shrink-0">
+                          <span className="text-[#f3b23a] font-label text-[12px] 2xl:text-[14px] pt-[1px] shrink-0">
                             →
                           </span>
                           <span>{item}</span>
@@ -183,7 +183,7 @@ export default function PricingContent() {
 
                     <Link
                       href={plan.href}
-                      className={`group w-full h-[50px] rounded-[4px] inline-flex items-center justify-center gap-2 font-label text-[15px] font-medium transition-colors ${
+                      className={`group w-full h-[50px] 2xl:h-[58px] rounded-[4px] inline-flex items-center justify-center gap-2 font-label text-[15px] 2xl:text-[17px] font-medium transition-colors ${
                         plan.featured
                           ? "bg-[#ff7114] hover:bg-[#ff8330] text-black"
                           : "border border-white/[0.16] bg-[#1e1e1e] hover:bg-white/[0.07] text-white"
@@ -202,25 +202,25 @@ export default function PricingContent() {
         </div>
 
         {/* ===== WHAT IS COVERED ===== */}
-        <div className="space-y-12">
+        <div className="space-y-12 2xl:space-y-14">
           <div>
-            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[54px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-4">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[54px] 2xl:text-[64px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-4 2xl:mb-5">
               What is covered.
             </h2>
-            <p className="text-[17px] leading-[1.55] text-white/60 max-w-[600px]">
+            <p className="text-[17px] 2xl:text-[20px] leading-[1.55] text-white/60 max-w-[600px] 2xl:max-w-[720px]">
               Every runtime surface and OWASP detection pack below is included
               on every plan.
             </p>
           </div>
 
           {/* Surfaces (14) */}
-          <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+          <div className="p-[6px] 2xl:p-[8px] rounded-[14px] 2xl:rounded-[16px] border border-white/[0.06] bg-white/[0.02]">
             <div className="rounded-[9px] border border-[#343434] bg-[#1a1a1a] overflow-hidden">
-              <div className="px-6 py-4 border-b border-[#2e2e2e] bg-[#202020] flex flex-wrap items-baseline justify-between gap-2">
-                <h3 className="font-heading text-[24px] text-white font-normal">
+              <div className="px-6 2xl:px-8 py-4 2xl:py-5 border-b border-[#2e2e2e] bg-[#202020] flex flex-wrap items-baseline justify-between gap-2">
+                <h3 className="font-heading text-[24px] 2xl:text-[28px] text-white font-normal">
                   Surfaces
                 </h3>
-                <span className="font-label text-[11.5px] text-white/45">
+                <span className="font-label text-[11.5px] 2xl:text-[13px] text-white/45">
                   New AI surfaces and gateways are added continuously
                 </span>
               </div>
@@ -228,7 +228,7 @@ export default function PricingContent() {
                 {SURFACES.map((s, idx) => (
                   <div
                     key={s.name}
-                    className={`p-3.5 sm:p-5 border-[#2e2e2e] flex flex-col items-center justify-center gap-2.5 sm:gap-3 text-center hover:bg-white/[0.02] transition-colors border-b ${
+                    className={`p-3.5 sm:p-5 2xl:p-7 border-[#2e2e2e] flex flex-col items-center justify-center gap-2.5 sm:gap-3 2xl:gap-3.5 text-center hover:bg-white/[0.02] transition-colors border-b ${
                       idx >= 7 ? "lg:border-b-0" : "lg:border-b"
                     } ${(idx + 1) % 3 !== 0 ? "border-r md:border-r-0" : "border-r-0"} ${
                       (idx + 1) % 4 !== 0 ? "md:border-r" : "md:border-r-0"
@@ -237,9 +237,9 @@ export default function PricingContent() {
                     <img
                       src={s.icon}
                       alt={s.name}
-                      className="w-[30px] h-[30px] sm:w-[34px] sm:h-[34px] object-contain"
+                      className="w-[30px] h-[30px] sm:w-[34px] sm:h-[34px] 2xl:w-[42px] 2xl:h-[42px] object-contain"
                     />
-                    <span className="font-label text-[11px] sm:text-[12px] text-white/80">
+                    <span className="font-label text-[11px] sm:text-[12px] 2xl:text-[14px] text-white/80">
                       {s.name}
                     </span>
                   </div>
@@ -250,29 +250,29 @@ export default function PricingContent() {
 
           {/* Rulepacks (13 live + Your own policies) */}
           <div>
-            <div className="pb-3.5 mb-5 border-b border-[#343434] flex flex-wrap items-center justify-between gap-2">
-              <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a]">
+            <div className="pb-3.5 2xl:pb-4 mb-5 2xl:mb-6 border-b border-[#343434] flex flex-wrap items-center justify-between gap-2">
+              <span className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a]">
                 Detection Packs
               </span>
-              <span className="font-label text-[12px] text-white/55">
+              <span className="font-label text-[12px] 2xl:text-[13.5px] text-white/55">
                 13 live · 40+ attack families · auto-updated
               </span>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 2xl:gap-4">
               {RULEPACKS.map((rp) => {
                 const isCustom = Boolean(rp.custom);
                 return (
                   <div
                     key={rp.title}
-                    className={`rounded-[8px] border p-4 flex flex-col gap-3 transition-colors ${
+                    className={`rounded-[8px] 2xl:rounded-[10px] border p-4 2xl:p-5 flex flex-col gap-3 2xl:gap-3.5 transition-colors ${
                       isCustom
                         ? "border-white/[0.12] bg-black hover:border-[#f3b23a]/40"
                         : "border-white/[0.07] bg-[#1a1a1a] hover:border-white/[0.14]"
                     }`}
                   >
                     <span
-                      className={`font-label text-[9.5px] uppercase tracking-[0.07em] ${
+                      className={`font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.07em] ${
                         isCustom ? "text-[#f3b23a]" : "text-white/40"
                       }`}
                     >
@@ -280,20 +280,20 @@ export default function PricingContent() {
                     </span>
 
                     <div
-                      className={`h-[46px] rounded-[5px] border flex items-center justify-center ${
+                      className={`h-[46px] 2xl:h-[54px] rounded-[5px] border flex items-center justify-center ${
                         isCustom
-                          ? "border-white/[0.08] bg-[#0b0b0b] font-label text-[18px] text-white/85"
-                          : "border-white/[0.05] bg-[#242424] font-heading text-[21px] text-white/95"
+                          ? "border-white/[0.08] bg-[#0b0b0b] font-label text-[18px] 2xl:text-[21px] text-white/85"
+                          : "border-white/[0.05] bg-[#242424] font-heading text-[21px] 2xl:text-[25px] text-white/95"
                       }`}
                     >
                       {rp.code}
                     </div>
 
                     <div className="pt-0.5">
-                      <h4 className="text-[13.5px] font-medium leading-snug text-white/90 mb-1">
+                      <h4 className="text-[13.5px] 2xl:text-[16px] font-medium leading-snug text-white/90 mb-1">
                         {rp.title}
                       </h4>
-                      <div className="font-label text-[9.5px] uppercase tracking-[0.06em] text-white/40">
+                      <div className="font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.06em] text-white/40">
                         {rp.detail}
                       </div>
                     </div>

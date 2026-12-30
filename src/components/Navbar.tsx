@@ -429,7 +429,7 @@ export default function Navbar() {
             <div className="w-full px-2 sm:px-4 bg-[#1a1a1a] rounded-b-[16px] flex items-center justify-center">
               <a
                 href="/about/press"
-                className="group w-full max-w-[1100px] 2xl:max-w-[1320px] inline-flex items-center justify-between sm:justify-center gap-3 px-2 sm:px-3 py-3 sm:py-4 text-white text-[12.5px] sm:text-[13.5px] 2xl:text-[15.5px] hover:opacity-95 transition-opacity"
+                className="group w-full max-w-[1100px] 2xl:max-w-[1320px] min-[1950px]:max-w-[1480px] inline-flex items-center justify-between sm:justify-center gap-3 px-2 sm:px-3 py-3 sm:py-4 text-white text-[12.5px] sm:text-[13.5px] 2xl:text-[15.5px] min-[1950px]:text-[17px] hover:opacity-95 transition-opacity"
               >
                 <TechCrunchIcon className="w-[20px] sm:w-[22px] h-[14px] shrink-0" />
                 <span className="font-semibold tracking-[-0.01em] leading-[1.35] sm:truncate">
@@ -475,18 +475,18 @@ export default function Navbar() {
           {/* Left Logo Card */}
           <Link
             href="/"
-            className="h-[40px] lg:h-[58px] 2xl:h-[68px] px-3 lg:px-6 2xl:px-7 py-1 rounded-[7px] lg:rounded-[8px] bg-black flex items-center justify-center hover:bg-[#0c0c0c] transition-colors shrink-0"
+            className="h-[40px] lg:h-[58px] 2xl:h-[68px] min-[1950px]:h-[78px] px-3 lg:px-6 2xl:px-7 min-[1950px]:px-9 py-1 rounded-[7px] lg:rounded-[8px] bg-black flex items-center justify-center hover:bg-[#0c0c0c] transition-colors shrink-0"
             aria-label="Ironwall AI Homepage"
           >
-            <IronwallLogo className="!h-[18px] lg:!h-6 2xl:!h-[30px]" />
+            <IronwallLogo className="!h-[18px] lg:!h-6 2xl:!h-[30px] min-[1950px]:!h-[35px]" />
           </Link>
 
           {/* Right Desktop Nav Container */}
           <div
-            className="hidden lg:flex items-center h-[58px] 2xl:h-[68px] bg-black rounded-[8px] p-1 relative"
+            className="hidden lg:flex items-center h-[58px] 2xl:h-[68px] min-[1950px]:h-[78px] bg-black rounded-[8px] p-1 relative"
             onMouseLeave={() => setOpenDropdown(null)}
           >
-            <nav className="flex items-center gap-0.5 px-2">
+            <nav className="flex items-center gap-0.5 px-2 min-[1950px]:px-3">
               {NAV_ITEMS.map((item) =>
                 item.hasDropdown ? (
                   <div
@@ -500,7 +500,7 @@ export default function Navbar() {
                       onClick={() =>
                         setOpenDropdown(openDropdown === item.label ? null : item.label)
                       }
-                      className="group flex items-center gap-[4px] px-[12px] 2xl:px-[16px] py-[8px] text-[17.5px] 2xl:text-[19.5px] font-medium leading-[18px] tracking-[-0.02rem] text-white/80 hover:text-white rounded-[4px] transition-colors cursor-pointer"
+                      className="group flex items-center gap-[4px] min-[1950px]:gap-[6px] px-[12px] 2xl:px-[16px] min-[1950px]:px-[20px] py-[8px] text-[17.5px] 2xl:text-[19.5px] min-[1950px]:text-[22px] font-medium leading-[18px] tracking-[-0.02rem] text-white/80 hover:text-white rounded-[4px] transition-colors cursor-pointer"
                     >
                       <NavPrefixArrow />
                       <span data-ab-nav-label="" className="whitespace-nowrap">{item.label}</span>
@@ -513,10 +513,10 @@ export default function Navbar() {
                         style={{ visibility: "hidden", pointerEvents: "none" }}
                         className={`absolute top-full left-0 pt-[20px] ${
                           item.label === "Teams"
-                            ? "min-w-[36rem] 2xl:min-w-[44rem]"
+                            ? "min-w-[36rem] 2xl:min-w-[44rem] min-[1950px]:min-w-[48rem]"
                             : item.label === "Product"
-                            ? "min-w-[29rem] 2xl:min-w-[36rem]"
-                            : "min-w-[16.5rem] 2xl:min-w-[21rem]"
+                            ? "min-w-[29rem] 2xl:min-w-[36rem] min-[1950px]:min-w-[40rem]"
+                            : "min-w-[16.5rem] 2xl:min-w-[21rem] min-[1950px]:min-w-[24rem]"
                         }`}
                       >
                         {item.label === "Teams" ? (
@@ -663,7 +663,7 @@ export default function Navbar() {
                     data-ab-nav=""
                     key={item.label}
                     href={item.href}
-                    className="group flex items-center gap-[4px] px-[12px] 2xl:px-[16px] py-[8px] text-[17.5px] 2xl:text-[19.5px] font-medium leading-[18px] tracking-[-0.02rem] text-white/80 hover:text-white rounded-[4px] transition-colors"
+                    className="group flex items-center gap-[4px] min-[1950px]:gap-[6px] px-[12px] 2xl:px-[16px] min-[1950px]:px-[20px] py-[8px] text-[17.5px] 2xl:text-[19.5px] min-[1950px]:text-[22px] font-medium leading-[18px] tracking-[-0.02rem] text-white/80 hover:text-white rounded-[4px] transition-colors"
                   >
                     <NavPrefixArrow />
                     <span data-ab-nav-label="" className="whitespace-nowrap">{item.label}</span>
@@ -676,14 +676,14 @@ export default function Navbar() {
               <a
                 data-ab-button=""
                 href="/get-access"
-                className="h-full px-7 2xl:px-9 rounded-[6px] bg-white text-black text-[16.5px] 2xl:text-[18.5px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-white/90 transition-colors"
+                className="h-full px-7 2xl:px-9 min-[1950px]:px-11 rounded-[6px] bg-white text-black text-[16.5px] 2xl:text-[18.5px] min-[1950px]:text-[21px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-white/90 transition-colors"
               >
                 <span>Get Access</span>
               </a>
               <a
                 data-ab-button=""
                 href="/login"
-                className="h-full px-7 2xl:px-9 rounded-[6px] bg-[#2a2a2a] text-white text-[16.5px] 2xl:text-[18.5px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-[#343434] transition-colors"
+                className="h-full px-7 2xl:px-9 min-[1950px]:px-11 rounded-[6px] bg-[#2a2a2a] text-white text-[16.5px] 2xl:text-[18.5px] min-[1950px]:text-[21px] font-medium tracking-[-0.01rem] flex items-center justify-center hover:bg-[#343434] transition-colors"
               >
                 <span>Log in</span>
               </a>
