@@ -317,7 +317,7 @@ export default function AiAgentsCopilotsContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-5 md:px-10">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
       <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-12 lg:gap-16 items-start">
         {/* Sticky Left TOC Rail */}
         <aside className="hidden lg:block sticky top-32 pt-2">
@@ -368,7 +368,7 @@ export default function AiAgentsCopilotsContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-28 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36">
           {/* ===== //01 WHY IT MATTERS ===== */}
           <div id="why-it-matters" className="scroll-mt-28">
             <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[820px]">
@@ -424,7 +424,7 @@ export default function AiAgentsCopilotsContent() {
 
           {/* ===== //02 WHERE IRONWALL SITS (3 stacked horizontal cards with 9 amber arrows) ===== */}
           <div id="where-ironwall-sits" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
               One enforcement layer between AI output and delivery.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[660px] mb-10">
@@ -491,7 +491,7 @@ export default function AiAgentsCopilotsContent() {
 
           {/* ===== //03 CONTROLS (Unified 3x2 ruled grid) ===== */}
           <div id="controls" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
               Controls for high-volume AI output.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[600px] mb-10">
@@ -531,7 +531,7 @@ export default function AiAgentsCopilotsContent() {
 
           {/* ===== //04 DEVELOPER IMPLEMENTATION (Staggered non-overlapping cURL + JSON windows) ===== */}
           <div id="developer-implementation" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
               Add enforcement without rebuilding your AI stack.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[660px] mb-7">
@@ -651,16 +651,16 @@ export default function AiAgentsCopilotsContent() {
             {/* Before / After strip */}
             <div className="mt-10 p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
               <div className="rounded-[8px] border border-[#343434] bg-[#1e1e1e] grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#2e2e2e]">
-                <div className="p-5 font-label text-[12.5px]">
+                <div className="p-4 sm:p-5 font-label text-[11.5px] sm:text-[12.5px] min-w-0">
                   <div className="text-white/40 mb-2">// Before</div>
-                  <div className="text-white/75">
+                  <div className="text-white/75 break-all">
                     <span className="text-[#f3b23a]">curl</span>{" "}
                     https://api.openai.com/v1/chat/completions
                   </div>
                 </div>
-                <div className="p-5 font-label text-[12.5px]">
+                <div className="p-4 sm:p-5 font-label text-[11.5px] sm:text-[12.5px] min-w-0">
                   <div className="text-[#f3b23a] mb-2">// After</div>
-                  <div className="text-white/85">
+                  <div className="text-white/85 break-all">
                     <span className="text-[#f3b23a]">curl</span>{" "}
                     https://gateway.ironwall.ai/v1/chat/completions
                   </div>
@@ -679,7 +679,7 @@ export default function AiAgentsCopilotsContent() {
 
           {/* ===== //05 WORKFLOW EXAMPLES (Unified 3x2 ruled grid) ===== */}
           <div id="workflows" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
               Designed for the AI workflows enterprises are putting into production.
             </h2>
 
@@ -715,7 +715,7 @@ export default function AiAgentsCopilotsContent() {
 
           {/* ===== //06 PRODUCTS USED (Unified 2x2 double-bordered table + compliance badges strip) ===== */}
           <div id="products-used" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
               The Ironwall AI platform for AI agents and copilots.
             </h2>
 
@@ -784,7 +784,7 @@ export default function AiAgentsCopilotsContent() {
 
           {/* ===== //07 BUILT FOR EVERY TEAM (2x2 ruled grid) ===== */}
           <div id="built-for-teams" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
               Built for Every Team That Owns AI
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[600px] mb-10">

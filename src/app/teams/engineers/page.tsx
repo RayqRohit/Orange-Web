@@ -35,10 +35,10 @@ export default function EngineeringPage() {
           </div>
 
           <div className="relative z-10 w-full">
-            <div className="w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[380px] md:min-h-[430px]">
+            <div className="w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[460px] lg:min-h-[430px]">
               <div className="hidden lg:block" />
               <div className="hidden lg:block border-x border-white/[0.08]" />
-              <div className="flex flex-col justify-end px-6 md:px-10 pb-10 md:pb-12 pt-36 md:pt-44">
+              <div className="flex flex-col justify-end px-5 sm:px-6 md:px-10 pb-16 lg:pb-12 pt-52 lg:pt-44">
                 <div className="flex items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-2">
                   <Link
                     href="/teams"
@@ -69,7 +69,7 @@ export default function EngineeringPage() {
         </section>
 
         {/* Straddling Enforcement API Before / After Window */}
-        <div className="relative z-20 w-full pt-8 lg:pt-0 lg:-mt-[166px] pl-2 sm:pl-4 lg:pl-[19%] pr-2 sm:pr-4 lg:pr-8">
+        <div className="relative z-20 w-full pt-4 lg:pt-0 lg:-mt-[166px] pl-1 sm:pl-4 lg:pl-[19%] pr-1 sm:pr-4 lg:pr-8">
           <EngineeringHeroVisual />
         </div>
       </div>
@@ -78,7 +78,7 @@ export default function EngineeringPage() {
 
       {/* ===== FINAL CTA ===== */}
       <section className="relative w-full bg-[#222222] px-2 pt-4 pb-8">
-        <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
+        <div className="relative z-10 w-full min-h-[420px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
           <video
             muted
             loop
@@ -89,18 +89,18 @@ export default function EngineeringPage() {
             <source src="/videos/cta-wave.mp4" type="video/mp4" />
           </video>
 
-          <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
+          <div className="relative z-10 w-full min-h-[420px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
             <div className="hidden md:block md:col-span-7 border-b border-white/25" />
             <div className="hidden md:block md:col-span-7 z-20 border-b border-white/25" />
             <div className="hidden md:block" />
             <div className="hidden md:block border-x border-white/25" />
-            <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
-              <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
+            <div className="flex items-center px-6 sm:px-10 md:px-12 pt-12 pb-8 md:py-10">
+              <h2 className="font-heading text-[34px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
                 Integrate the firewall in under five minutes.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
-            <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
+            <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-12 md:py-10">
               <Link
                 href="/get-access"
                 className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors"

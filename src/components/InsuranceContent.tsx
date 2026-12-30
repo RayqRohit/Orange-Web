@@ -123,7 +123,7 @@ export default function InsuranceContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-5 md:px-10">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
       <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-12 lg:gap-16 items-start">
         {/* Sticky Left TOC Rail */}
         <aside className="hidden lg:block sticky top-32 pt-2">
@@ -174,7 +174,7 @@ export default function InsuranceContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-28 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36">
           {/* ===== //01 WHY IT MATTERS ===== */}
           <div id="why-it-matters" className="scroll-mt-28">
             <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[820px]">
@@ -232,7 +232,7 @@ export default function InsuranceContent() {
 
           {/* ===== //02 REGULATORY COVERAGE ===== */}
           <div id="regulatory-coverage" className="scroll-mt-28">
-            <h2 className="font-heading text-[38px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[680px]">
+            <h2 className="font-heading text-[34px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[680px]">
               Built for the standards that govern insurance communication.
             </h2>
             <p className="text-[17px] leading-[1.6] text-white/60 max-w-[600px] mb-10">
@@ -287,7 +287,7 @@ export default function InsuranceContent() {
 
           {/* ===== //03 USE CASES (Unified 3x2 ruled grid) ===== */}
           <div id="use-cases" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
               One platform for every AI communication surface in insurance.
             </h2>
 

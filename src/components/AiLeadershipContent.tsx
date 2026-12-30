@@ -142,7 +142,7 @@ export default function AiLeadershipContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-5 md:px-10">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
       <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-12 lg:gap-16 items-start">
         {/* Sticky Left TOC Rail */}
         <aside className="hidden lg:block sticky top-32 pt-2">
@@ -193,7 +193,7 @@ export default function AiLeadershipContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-28 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36">
           {/* ===== //01 WHY IT MATTERS ===== */}
           <div id="why-it-matters" className="scroll-mt-28">
             <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[820px]">
@@ -250,7 +250,7 @@ export default function AiLeadershipContent() {
 
           {/* ===== //02 WHAT YOU GET (Unified 3x2 ruled grid) ===== */}
           <div id="what-you-get" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
               A communication governance platform for every AI system in the firm.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[660px] mb-10">
@@ -291,7 +291,7 @@ export default function AiLeadershipContent() {
 
           {/* ===== //03 USE CASES (Unified 3x2 ruled grid) ===== */}
           <div id="use-cases" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
               Govern every AI communication surface in production.
             </h2>
 

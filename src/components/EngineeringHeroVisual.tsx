@@ -76,19 +76,19 @@ function GlitchText({
 
 export default function EngineeringHeroVisual() {
   return (
-    <div className="relative rounded-t-[16px] bg-gradient-to-b from-[#1a1a1a] via-[#1c1c1c] to-[#222222] p-6 sm:p-8 lg:p-10 pb-8">
-      <div className="grid grid-cols-1 lg:grid-cols-[0.72fr_1.28fr] gap-8 lg:gap-10 items-center">
+    <div className="relative rounded-t-[16px] bg-gradient-to-b from-[#1a1a1a] via-[#1c1c1c] to-[#222222] p-2.5 sm:p-8 lg:p-10 pb-6 sm:pb-8">
+      <div className="grid grid-cols-1 lg:grid-cols-[0.72fr_1.28fr] gap-5 sm:gap-8 lg:gap-10 items-center">
         {/* Left: Enforcement API Stage Card */}
-        <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
+        <div className="p-[4px] sm:p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02]">
           <div
-            className="rounded-[8px] border border-white/[0.08] bg-[#191919] px-6 sm:px-8 py-14 sm:py-16 flex items-center justify-center"
+            className="rounded-[8px] border border-white/[0.08] bg-[#191919] px-3.5 sm:px-8 py-8 sm:py-16 flex items-center justify-center"
             style={{
               backgroundImage:
                 "linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px)",
               backgroundSize: "14px 14px",
             }}
           >
-            <div className="w-full max-w-[320px] rounded-[10px] border border-white/[0.09] bg-[#1d1d1d]/95 p-6 sm:p-7 flex flex-col items-center text-center shadow-[0_12px_40px_rgba(0,0,0,0.45)]">
+            <div className="w-full max-w-[320px] rounded-[10px] border border-white/[0.09] bg-[#1d1d1d]/95 p-4 sm:p-7 flex flex-col items-center text-center shadow-[0_12px_40px_rgba(0,0,0,0.45)]">
               <div className="flex items-center justify-center gap-2.5 mb-5">
                 <img
                   src="/images/ironwall-mark.png"

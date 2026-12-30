@@ -358,7 +358,7 @@ export default function AiPlatformsVendorsContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-5 md:px-10">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
       <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-12 lg:gap-16 items-start">
         {/* Sticky Left TOC Rail */}
         <aside className="hidden lg:block sticky top-32 pt-2">
@@ -409,13 +409,13 @@ export default function AiPlatformsVendorsContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-28 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36">
           {/* ===== //01 WHY IT MATTERS ===== */}
           <div id="why-it-matters" className="scroll-mt-28">
             <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
               Why It Matters
             </span>
-            <h2 className="font-heading text-[38px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
               The hardest procurement question, answered.
             </h2>
 
@@ -462,7 +462,7 @@ export default function AiPlatformsVendorsContent() {
 
           {/* ===== //02 HOW IT WORKS (Exact stacked horizontal cards + 9 amber down arrows matching Image 2) ===== */}
           <div id="how-it-works" className="scroll-mt-28">
-            <h2 className="font-heading text-[38px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[600px]">
+            <h2 className="font-heading text-[34px] sm:text-[46px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[600px]">
               One enforcement layer inside your product
             </h2>
 
@@ -528,7 +528,7 @@ export default function AiPlatformsVendorsContent() {
             <span className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] block mb-3">
               Why Ironwall AI Enforces
             </span>
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-4 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-4 max-w-[780px]">
               Controls for high-volume AI output.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[600px] mb-10">
@@ -568,7 +568,7 @@ export default function AiPlatformsVendorsContent() {
 
           {/* ===== //04 DEVELOPER IMPLEMENTATION (Exact staggered windows + glitch typing matching Image 2) ===== */}
           <div id="developer-api" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[44px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal max-w-[640px] mb-6">
+            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal max-w-[640px] mb-6">
               Add enforcement without rebuilding your AI stack.
             </h2>
             <Link
@@ -728,7 +728,7 @@ export default function AiPlatformsVendorsContent() {
 
           {/* ===== //05 BUILT FOR YOU ===== */}
           <div id="built-for-you" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
               Built for the AI products regulated buyers are evaluating.
             </h2>
 
