@@ -184,7 +184,7 @@ export default function SentinelAndIndustries() {
 
         <div className="relative z-10 max-w-[1160px] mx-auto">
           {/* Centered Heading with Orange Selection Bounding Box around "Sentinel." */}
-          <div className="text-center mb-10 md:mb-16">
+          <div data-ab-anim="1" className="text-center mb-10 md:mb-16">
             <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.025em] text-white font-normal inline-flex flex-wrap items-center justify-center gap-x-3">
               <span>Introducing</span>
               <span className="relative inline-block px-2 border border-[#ff7114]/75">
@@ -225,7 +225,12 @@ export default function SentinelAndIndustries() {
               }}
             />
             {/* Left Floating Card Stack (//01 & //02) */}
-            <div className="order-2 lg:order-none relative z-10 lg:justify-self-end lg:w-[270px] lg:mt-24 rounded-[8px] border border-white/[0.06] bg-[#141414]/92 divide-y divide-white/[0.06] overflow-hidden">
+            <div
+              data-ab-disable="tablet"
+              data-ab-anim="5"
+              data-ab-delay="0.4"
+              className="order-2 lg:order-none relative z-10 lg:justify-self-end lg:w-[270px] lg:mt-24 rounded-[8px] border border-white/[0.06] bg-[#141414]/92 divide-y divide-white/[0.06] overflow-hidden"
+            >
               {LEFT_PILLARS.map((item) => (
                 <div key={item.code} className="px-6 py-8">
                   <div className="flex items-start gap-2.5">
@@ -246,7 +251,10 @@ export default function SentinelAndIndustries() {
             </div>
 
             {/* Center Elevated macOS Spec Window (with subtle outer double-border frame) */}
-            <div className="order-1 lg:order-none relative z-20 p-[6px] sm:p-[10px] rounded-[14px] border border-white/[0.07] bg-[#161616]">
+            <div
+              data-ab-anim="3"
+              className="order-1 lg:order-none relative z-20 p-[6px] sm:p-[10px] rounded-[14px] border border-white/[0.07] bg-[#161616]"
+            >
               <div className="rounded-[8px] border border-white/[0.1] bg-[#1c1c1c] overflow-hidden">
                 {/* Top Window Bar with 3 Hollow Dots */}
                 <div className="h-[36px] px-4 bg-[#202020] border-b border-white/[0.08] flex items-center gap-1.5">
@@ -295,7 +303,12 @@ export default function SentinelAndIndustries() {
             </div>
 
             {/* Right Floating Card Stack (//03 & //04) */}
-            <div className="order-3 lg:order-none relative z-10 lg:justify-self-start lg:w-[270px] lg:mt-24 rounded-[8px] border border-white/[0.06] bg-[#141414]/92 divide-y divide-white/[0.06] overflow-hidden">
+            <div
+              data-ab-disable="tablet"
+              data-ab-anim="4"
+              data-ab-delay="0.4"
+              className="order-3 lg:order-none relative z-10 lg:justify-self-start lg:w-[270px] lg:mt-24 rounded-[8px] border border-white/[0.06] bg-[#141414]/92 divide-y divide-white/[0.06] overflow-hidden"
+            >
               {RIGHT_PILLARS.map((item) => (
                 <div key={item.code} className="px-6 py-8">
                   <div className="flex items-start gap-2.5">
@@ -319,11 +332,15 @@ export default function SentinelAndIndustries() {
           {/* Bottom Centered CTA (exact match to Image 2: dark bordered button + orange rounded-square arrow) */}
           <div className="mt-12 flex justify-center">
             <a
+              data-ab-button=""
               href="/get-access"
               className="group inline-flex items-center gap-3.5 h-[58px] px-9 rounded-[6px] bg-[#1f1f1f] hover:bg-[#282828] border border-white/[0.12] text-white text-[15.5px] font-semibold tracking-[-0.01em] transition-colors"
             >
               <span>Inspect Sentinel Specs</span>
-              <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
+              <span
+                data-ab-arrow=""
+                className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
+              >
                 <svg
                   viewBox="0 0 12 12"
                   fill="none"
@@ -352,7 +369,10 @@ export default function SentinelAndIndustries() {
         <div className="max-w-[960px] mx-auto">
           {/* Centered Heading + Subtitle */}
           <div className="text-center mb-14 md:mb-16">
-            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.04] tracking-[-0.02em] text-white font-normal">
+            <h2
+              data-ab-anim="1"
+              className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.04] tracking-[-0.02em] text-white font-normal"
+            >
               Built for teams that
               <br />
               can&apos;t afford an AI breach.
@@ -364,7 +384,7 @@ export default function SentinelAndIndustries() {
           </div>
 
           {/* 2x2 Asymmetric Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2">
+          <div data-ab-anim="6" className="grid grid-cols-1 md:grid-cols-2">
             <IndustryCard
               item={INDUSTRIES[0]}
               className="rounded-t-[6px] md:rounded-tr-none md:rounded-bl-[6px] md:border-r-0"

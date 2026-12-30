@@ -166,16 +166,6 @@ export default function InvestorsAndRuntime() {
     const section = runtimeRef.current;
     if (!section) return;
 
-    // Ensure step 2 & step 3 blocks are always visible (never stuck hidden by old/stale transforms)
-    const fadeEls = Array.from(
-      section.querySelectorAll<HTMLElement>("[data-fw-fade]")
-    );
-    for (const el of fadeEls) {
-      el.style.opacity = "1";
-      el.style.visibility = "visible";
-      el.style.transform = "none";
-    }
-
     const line1 = section.querySelector<HTMLElement>("[data-fw-line-1]");
     const line2 = section.querySelector<HTMLElement>("[data-fw-line-fill]");
     let rafId = 0;
@@ -203,10 +193,33 @@ export default function InvestorsAndRuntime() {
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll, { passive: true });
 
+    const ctx = gsap.context(() => {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      section.querySelectorAll<HTMLElement>("[data-fw-fade]").forEach((inner) => {
+        gsap.fromTo(
+          inner,
+          { scale: 0.92, filter: "blur(14px)", autoAlpha: 0 },
+          {
+            scale: 1,
+            filter: "blur(0px)",
+            autoAlpha: 1,
+            duration: 1.1,
+            ease: "power2.out",
+            scrollTrigger: {
+              trigger: inner,
+              start: "top 85%",
+              toggleActions: "play none none reverse",
+            },
+          }
+        );
+      });
+    }, section);
+
     return () => {
       cancelAnimationFrame(rafId);
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
+      ctx.revert();
     };
   }, []);
 
@@ -230,7 +243,10 @@ export default function InvestorsAndRuntime() {
           <div className="grid grid-cols-1 lg:grid-cols-[40%_60%] gap-8 sm:gap-12 lg:gap-10 items-center">
             {/* Left Copy Column */}
             <div className="max-w-[400px]">
-              <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal">
+              <h2
+                data-ab-anim="1"
+                className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal"
+              >
                 Backed by leading
                 <br />
                 security &amp; AI

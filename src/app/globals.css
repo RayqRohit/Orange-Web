@@ -962,3 +962,28 @@ body::-webkit-scrollbar,
   mix-blend-mode: screen;
   animation: ctaBeamSweepB 9.5s ease-in-out infinite;
 }
+
+/* ===== Reference GSAP Animation Helpers ===== */
+.split-word {
+  display: inline-block !important;
+  white-space: nowrap !important;
+}
+
+[data-ab-button] .ab-char {
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+  vertical-align: middle;
+  line-height: inherit;
+}
+
+[data-ab-button] .ab-char-face {
+  display: block;
+  will-change: transform;
+}
+
+[data-ab-button] .ab-char-face.is-clone {
+  position: absolute;
+  left: 0;
+  top: 0;
+}

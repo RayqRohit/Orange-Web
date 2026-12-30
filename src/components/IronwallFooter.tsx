@@ -112,7 +112,10 @@ export default function IronwallFooter() {
         <div className="max-w-[960px] mx-auto">
           {/* Centered Heading + Subtitle */}
           <div className="text-center mb-16 md:mb-20">
-            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.04] tracking-[-0.02em] text-white font-normal">
+            <h2
+              data-ab-anim="1"
+              className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.04] tracking-[-0.02em] text-white font-normal"
+            >
               Put a firewall in front
               <br />
               of your stack in minutes.
@@ -127,7 +130,7 @@ export default function IronwallFooter() {
           {/* Staggered Overlapping Double Terminal Windows */}
           <div className="relative max-w-[780px] mx-auto">
             {/* Top-Left cURL Window + Right Dashed Curved Connector */}
-            <div className="relative flex items-start">
+            <div data-ab-anim="3" className="relative flex items-start">
               <div className="relative z-10 w-full max-w-[500px] p-[6px] rounded-[10px] border border-white/[0.08] bg-[#2a2a2a]/60">
                 <div className="rounded-[6px] border border-white/[0.1] bg-[#1b1b1b] overflow-hidden">
                   <div className="h-[34px] px-4 border-b border-white/[0.07] flex items-center gap-1.5 bg-[#202020]">
@@ -312,13 +315,17 @@ export default function IronwallFooter() {
                     {/* Footer CTA Row */}
                     <div className="px-5 py-5">
                       <a
+                        data-ab-button=""
                         href={item.href}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="group inline-flex items-center gap-2.5 text-[15.5px] font-medium text-white/85 hover:text-white transition-colors"
                       >
                         <span>Read Coverage</span>
-                        <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
+                        <span
+                          data-ab-arrow=""
+                          className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
+                        >
                           <svg
                             viewBox="0 0 12 12"
                             fill="none"
@@ -358,7 +365,10 @@ export default function IronwallFooter() {
       >
         {/* Centered Heading + Subtitle */}
         <div className="max-w-[760px] mx-auto px-6 text-center mb-16 md:mb-20">
-          <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal">
+          <h2
+            data-ab-anim="1"
+            className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal"
+          >
             Built for security-first enterprises.
           </h2>
           <p className="text-[16px] sm:text-[18px] leading-[1.45] text-white/55 max-w-[440px] mx-auto mt-4">
@@ -432,11 +442,15 @@ export default function IronwallFooter() {
           <div className="flex justify-center">
             <div className="w-full max-w-[30rem] py-8 px-6 border-x border-b border-[#2b2b2b] rounded-b-[12px] bg-[#222222] flex items-center justify-center">
               <a
+                data-ab-button=""
                 href="/about/trust"
                 className="group inline-flex items-center justify-center gap-3 h-[52px] px-7 rounded-[6px] bg-[#1f1f1f] hover:bg-[#2a2a2a] border border-white/[0.12] text-white text-[15px] font-semibold tracking-[-0.01em] transition-colors"
               >
                 <span>Open Security Hub</span>
-                <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
+                <span
+                  data-ab-arrow=""
+                  className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
+                >
                   <svg
                     viewBox="0 0 12 12"
                     fill="none"

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect, useRef } from "react";
+import gsap from "gsap";
 import { IronwallMark } from "./Icons";
 
 interface TabData {
@@ -54,11 +55,27 @@ const TABS: TabData[] = [
 export default function PlatformTabs() {
   const [activeId, setActiveId] = useState("anchor");
   const active = TABS.find((t) => t.id === activeId) ?? TABS[0];
+  const sectionRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const ctx = gsap.context(() => {
+      const panels = el.querySelectorAll<HTMLElement>("[data-tab-panel-anim]");
+      if (!panels.length) return;
+      gsap.fromTo(
+        panels,
+        { opacity: 0, y: 14 },
+        { opacity: 1, y: 0, duration: 0.42, stagger: 0.06, ease: "power2.out", clearProps: "transform" }
+      );
+    }, el);
+    return () => ctx.revert();
+  }, [activeId]);
 
   const renderTabPanel = (tab: (typeof TABS)[number]) => (
     <div className="min-w-0 bg-[#141414] p-5 sm:p-10 md:p-12 flex flex-col justify-between gap-8 sm:gap-10">
       {/* Top Heading + Description + Learn More CTA */}
-      <div>
+      <div data-tab-panel-anim="">
         <div className="flex items-start gap-2.5 mb-4 sm:mb-5">
           <span className="font-mono-zd text-[10px] text-[#f3b23a] pt-1.5 sm:pt-2 shrink-0">
             {tab.code}
@@ -77,11 +94,15 @@ export default function PlatformTabs() {
           </p>
 
           <a
+            data-ab-button=""
             href="/get-access"
             className="group inline-flex items-center gap-2.5 mt-6 sm:mt-7 text-[14.5px] sm:text-[15px] font-medium text-white hover:text-[#ff7114] transition-colors"
           >
             <span>{tab.cta}</span>
-            <span className="inline-flex items-center justify-center w-5 h-5 rounded-[4px] bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5">
+            <span
+              data-ab-arrow=""
+              className="inline-flex items-center justify-center w-5 h-5 rounded-[4px] bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5"
+            >
               <svg
                 viewBox="0 0 12 12"
                 fill="none"
@@ -102,7 +123,7 @@ export default function PlatformTabs() {
       </div>
 
       {/* Bottom Interactive Code/Diff Preview Cards */}
-      <div className="pl-0 sm:pl-9">
+      <div data-tab-panel-anim="" className="pl-0 sm:pl-9">
         {tab.id === "anchor" && (
                   <div className="grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] gap-4 items-center">
                     {/* Left: AI AGENT Blocked Card */}
@@ -356,6 +377,7 @@ export default function PlatformTabs() {
 
   return (
     <section
+      ref={sectionRef}
       id="platform"
       className="w-full text-white py-16 md:py-36 px-3.5 sm:px-10 md:px-14"
       style={{
