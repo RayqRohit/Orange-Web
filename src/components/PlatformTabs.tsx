@@ -73,40 +73,40 @@ export default function PlatformTabs() {
   }, [activeId]);
 
   const renderTabPanel = (tab: (typeof TABS)[number]) => (
-    <div className="min-w-0 bg-[#141414] p-5 sm:p-10 md:p-12 flex flex-col justify-between gap-8 sm:gap-10">
+    <div className="min-w-0 bg-[#141414] p-5 sm:p-10 md:p-12 2xl:p-16 flex flex-col justify-between gap-8 sm:gap-10 2xl:gap-12">
       {/* Top Heading + Description + Learn More CTA */}
       <div data-tab-panel-anim="">
         <div className="flex items-start gap-2.5 mb-4 sm:mb-5">
-          <span className="font-mono-zd text-[10px] text-[#f3b23a] pt-1.5 sm:pt-2 shrink-0">
+          <span className="font-mono-zd text-[10px] 2xl:text-[12px] text-[#f3b23a] pt-1.5 sm:pt-2 shrink-0">
             {tab.code}
           </span>
-          <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.04] tracking-[-0.02em] text-white font-normal">
+          <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] 2xl:text-[64px] leading-[1.04] tracking-[-0.02em] text-white font-normal">
             {tab.title}
           </h2>
         </div>
 
-        <div className="pl-0 sm:pl-9 max-w-[540px]">
-          <p className="text-[16px] sm:text-[18px] font-normal text-white leading-[1.4]">
+        <div className="pl-0 sm:pl-9 2xl:pl-11 max-w-[540px] 2xl:max-w-[660px]">
+          <p className="text-[16px] sm:text-[18px] 2xl:text-[21px] font-normal text-white leading-[1.4]">
             {tab.subtitle}
           </p>
-          <p className="text-[16px] sm:text-[18px] font-normal text-white/50 leading-[1.4] mt-1.5 sm:mt-1">
+          <p className="text-[16px] sm:text-[18px] 2xl:text-[21px] font-normal text-white/50 leading-[1.4] mt-1.5 sm:mt-1">
             {tab.description}
           </p>
 
           <a
             data-ab-button=""
             href="/get-access"
-            className="group inline-flex items-center gap-2.5 mt-6 sm:mt-7 text-[14.5px] sm:text-[15px] font-medium text-white hover:text-[#ff7114] transition-colors"
+            className="group inline-flex items-center gap-2.5 mt-6 sm:mt-7 2xl:mt-9 text-[14.5px] sm:text-[15px] 2xl:text-[17.5px] font-medium text-white hover:text-[#ff7114] transition-colors"
           >
             <span>{tab.cta}</span>
             <span
               data-ab-arrow=""
-              className="inline-flex items-center justify-center w-5 h-5 rounded-[4px] bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5"
+              className="inline-flex items-center justify-center w-5 h-5 2xl:w-6 2xl:h-6 rounded-[4px] bg-[#ff7114] text-black transition-transform duration-200 group-hover:translate-x-0.5"
             >
               <svg
                 viewBox="0 0 12 12"
                 fill="none"
-                className="w-3 h-3"
+                className="w-3 h-3 2xl:w-3.5 2xl:h-3.5"
                 aria-hidden="true"
               >
                 <path
@@ -123,7 +123,7 @@ export default function PlatformTabs() {
       </div>
 
       {/* Bottom Interactive Code/Diff Preview Cards */}
-      <div data-tab-panel-anim="" className="pl-0 sm:pl-9">
+      <div data-tab-panel-anim="" className="pl-0 sm:pl-9 2xl:pl-11 2xl:text-[13px]">
         {tab.id === "anchor" && (
                   <div className="grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] gap-4 items-center">
                     {/* Left: AI AGENT Blocked Card */}
@@ -385,15 +385,15 @@ export default function PlatformTabs() {
           "linear-gradient(180deg, #101010 0%, #0c0c0c 28%, #070707 60%, #030303 82%, #000000 100%)",
       }}
     >
-      <div className="max-w-[1100px] mx-auto">
+      <div className="max-w-[1100px] 2xl:max-w-[1360px] mx-auto">
         {/* macOS-style Dark App Window Container (with matching double-border outer frame) */}
         <div className="p-[6px] sm:p-[10px] rounded-[14px] border border-white/[0.07] bg-[#161616] shadow-2xl">
           <div className="rounded-[8px] border border-white/[0.1] bg-[#161616] overflow-hidden">
             {/* Top Window Title Bar with 3 Hollow Dots */}
-            <div className="h-[38px] sm:h-[42px] px-4 bg-[#1a1a1a] border-b border-white/[0.08] flex items-center gap-2">
-              <span className="w-[10px] h-[10px] rounded-full border border-white/15" />
-              <span className="w-[10px] h-[10px] rounded-full border border-white/15" />
-              <span className="w-[10px] h-[10px] rounded-full border border-white/15" />
+            <div className="h-[38px] sm:h-[42px] 2xl:h-[48px] px-4 2xl:px-5 bg-[#1a1a1a] border-b border-white/[0.08] flex items-center gap-2">
+              <span className="w-[10px] h-[10px] 2xl:w-[12px] 2xl:h-[12px] rounded-full border border-white/15" />
+              <span className="w-[10px] h-[10px] 2xl:w-[12px] 2xl:h-[12px] rounded-full border border-white/15" />
+              <span className="w-[10px] h-[10px] 2xl:w-[12px] 2xl:h-[12px] rounded-full border border-white/15" />
             </div>
 
             {/* Mobile Full-Width Accordion (< lg) */}
@@ -444,7 +444,7 @@ export default function PlatformTabs() {
             </div>
 
             {/* Desktop Split Layout (>= lg): Left Sidebar Tabs | Right Content & Preview */}
-            <div className="hidden lg:grid lg:grid-cols-[270px_1fr] min-h-[540px]">
+            <div className="hidden lg:grid lg:grid-cols-[270px_1fr] 2xl:grid-cols-[340px_1fr] min-h-[540px] 2xl:min-h-[660px]">
               {/* Left Vertical Tab Sidebar */}
               <div className="bg-[#090909] border-r border-white/[0.08] flex flex-col">
                 {TABS.map((tab) => {
@@ -454,20 +454,20 @@ export default function PlatformTabs() {
                       key={tab.id}
                       type="button"
                       onClick={() => setActiveId(tab.id)}
-                      className={`text-left px-5 py-5 border-b border-white/[0.08] transition-colors cursor-pointer ${
+                      className={`text-left px-5 2xl:px-7 py-5 2xl:py-6 border-b border-white/[0.08] transition-colors cursor-pointer ${
                         isActive ? "bg-[#1a1a1a]" : "bg-[#090909] hover:bg-[#121212]"
                       }`}
                     >
                       <div className="flex items-start gap-2 mb-1">
                         <span
-                          className={`font-mono-zd text-[9px] leading-none pt-[2px] shrink-0 ${
+                          className={`font-mono-zd text-[9px] 2xl:text-[11px] leading-none pt-[2px] shrink-0 ${
                             isActive ? "text-[#f3b23a]" : "text-white/40"
                           }`}
                         >
                           {tab.code}
                         </span>
                         <span
-                          className={`font-label text-[12.5px] font-medium uppercase tracking-[0.03em] leading-none ${
+                          className={`font-label text-[12.5px] 2xl:text-[14.5px] font-medium uppercase tracking-[0.03em] leading-none ${
                             isActive ? "text-white" : "text-white/55"
                           }`}
                         >
@@ -475,7 +475,7 @@ export default function PlatformTabs() {
                         </span>
                       </div>
                       <p
-                        className={`font-label text-[12px] leading-[1.35] pl-[31px] mt-1.5 ${
+                        className={`font-label text-[12px] 2xl:text-[14px] leading-[1.35] pl-[31px] 2xl:pl-[36px] mt-1.5 ${
                           isActive ? "text-white/75" : "text-white/35"
                         }`}
                       >

@@ -109,18 +109,18 @@ export default function IronwallFooter() {
         id="developers"
         className="w-full bg-[#222222] text-white py-16 sm:py-24 md:py-32 px-2.5 sm:px-4 md:px-7 overflow-hidden"
       >
-        <div className="max-w-[960px] mx-auto">
+        <div className="max-w-[960px] 2xl:max-w-[1200px] mx-auto">
           {/* Centered Heading + Subtitle */}
-          <div className="text-center mb-16 md:mb-20">
+          <div className="text-center mb-16 md:mb-20 2xl:mb-24">
             <h2
               data-ab-anim="1"
-              className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.04] tracking-[-0.02em] text-white font-normal"
+              className="font-heading text-[34px] sm:text-[48px] md:text-[52px] 2xl:text-[66px] leading-[1.04] tracking-[-0.02em] text-white font-normal"
             >
               Put a firewall in front
               <br />
               of your stack in minutes.
             </h2>
-            <p className="text-[16px] sm:text-[18px] leading-[1.45] text-white/55 max-w-[400px] mx-auto mt-5">
+            <p className="text-[16px] sm:text-[18px] 2xl:text-[21px] leading-[1.45] text-white/55 max-w-[400px] 2xl:max-w-[500px] mx-auto mt-5">
               One API. Send any prompt or model output, get an instant threat
               verdict. Works with OpenAI, Anthropic, Gemini, and self-hosted
               models.
@@ -128,17 +128,17 @@ export default function IronwallFooter() {
           </div>
 
           {/* Staggered Overlapping Double Terminal Windows */}
-          <div className="relative max-w-[780px] mx-auto">
+          <div className="relative max-w-[780px] 2xl:max-w-[980px] mx-auto">
             {/* Top-Left cURL Window + Right Dashed Curved Connector */}
             <div data-ab-anim="3" className="relative flex items-start">
-              <div className="relative z-10 w-full max-w-[500px] p-[6px] rounded-[10px] border border-white/[0.08] bg-[#2a2a2a]/60">
+              <div className="relative z-10 w-full max-w-[500px] 2xl:max-w-[630px] p-[6px] rounded-[10px] border border-white/[0.08] bg-[#2a2a2a]/60">
                 <div className="rounded-[6px] border border-white/[0.1] bg-[#1b1b1b] overflow-hidden">
-                  <div className="h-[34px] px-4 border-b border-white/[0.07] flex items-center gap-1.5 bg-[#202020]">
-                    <span className="w-[8px] h-[8px] rounded-full border border-white/15" />
-                    <span className="w-[8px] h-[8px] rounded-full border border-white/15" />
-                    <span className="w-[8px] h-[8px] rounded-full border border-white/15" />
+                  <div className="h-[34px] 2xl:h-[40px] px-4 border-b border-white/[0.07] flex items-center gap-1.5 bg-[#202020]">
+                    <span className="w-[8px] h-[8px] 2xl:w-[10px] 2xl:h-[10px] rounded-full border border-white/15" />
+                    <span className="w-[8px] h-[8px] 2xl:w-[10px] 2xl:h-[10px] rounded-full border border-white/15" />
+                    <span className="w-[8px] h-[8px] 2xl:w-[10px] 2xl:h-[10px] rounded-full border border-white/15" />
                   </div>
-                  <pre className="p-5 pb-6 font-mono-zd text-[11px] leading-[1.7] text-white/70 whitespace-pre-wrap break-words">
+                  <pre className="p-5 pb-6 2xl:p-7 2xl:pb-8 font-mono-zd text-[11px] 2xl:text-[13px] leading-[1.7] text-white/70 whitespace-pre-wrap break-words">
                     <code>
                       <span className="text-[#f3b23a]">curl</span>{" "}
                       <span className="text-white/85">-X POST https://api.ironwall.ai/v1/firewall/inspect \</span>
@@ -163,7 +163,7 @@ export default function IronwallFooter() {
                 aria-hidden="true"
                 viewBox="0 0 96 196"
                 fill="none"
-                className="hidden md:block pointer-events-none absolute left-[499px] top-[110px] w-[96px] h-[196px] z-0 text-[#f3b23a]/65"
+                className="hidden md:block pointer-events-none absolute left-[499px] 2xl:left-[629px] top-[110px] 2xl:top-[130px] w-[96px] 2xl:w-[116px] h-[196px] 2xl:h-[220px] z-0 text-[#f3b23a]/65"
               >
                 <path
                   d="M0 1 H75 Q95 1 95 21 V196"
@@ -181,7 +181,7 @@ export default function IronwallFooter() {
                 aria-hidden="true"
                 viewBox="0 0 152 145"
                 fill="none"
-                className="hidden md:block pointer-events-none absolute left-[72px] -top-[25px] w-[152px] h-[145px] z-0 text-[#f3b23a]/65"
+                className="hidden md:block pointer-events-none absolute left-[72px] 2xl:left-[92px] -top-[25px] w-[152px] 2xl:w-[180px] h-[145px] 2xl:h-[170px] z-0 text-[#f3b23a]/65"
               >
                 <path
                   d="M1 0 V124 Q1 144 21 144 H152"
@@ -191,14 +191,14 @@ export default function IronwallFooter() {
                 />
               </svg>
 
-              <div className="relative z-10 w-full max-w-[560px] md:ml-auto p-[6px] rounded-[10px] border border-white/[0.08] bg-[#2a2a2a]/70">
+              <div className="relative z-10 w-full max-w-[560px] 2xl:max-w-[690px] md:ml-auto p-[6px] rounded-[10px] border border-white/[0.08] bg-[#2a2a2a]/70">
                 <div className="rounded-[6px] border border-white/[0.1] bg-[#1b1b1b] overflow-hidden">
-                  <div className="h-[34px] px-4 border-b border-white/[0.07] flex items-center gap-1.5 bg-[#202020]">
-                    <span className="w-[8px] h-[8px] rounded-full border border-white/15" />
-                    <span className="w-[8px] h-[8px] rounded-full border border-white/15" />
-                    <span className="w-[8px] h-[8px] rounded-full border border-white/15" />
+                  <div className="h-[34px] 2xl:h-[40px] px-4 border-b border-white/[0.07] flex items-center gap-1.5 bg-[#202020]">
+                    <span className="w-[8px] h-[8px] 2xl:w-[10px] 2xl:h-[10px] rounded-full border border-white/15" />
+                    <span className="w-[8px] h-[8px] 2xl:w-[10px] 2xl:h-[10px] rounded-full border border-white/15" />
+                    <span className="w-[8px] h-[8px] 2xl:w-[10px] 2xl:h-[10px] rounded-full border border-white/15" />
                   </div>
-                  <pre className="p-5 font-mono-zd text-[11px] leading-[1.68] text-white/75 whitespace-pre-wrap break-words">
+                  <pre className="p-5 2xl:p-7 font-mono-zd text-[11px] 2xl:text-[13px] leading-[1.68] text-white/75 whitespace-pre-wrap break-words">
                     <code>
                       {"{\n"}
                       {"  "}
@@ -229,17 +229,17 @@ export default function IronwallFooter() {
           </div>
 
           {/* Centered CTA Button */}
-          <div className="mt-14 flex justify-center">
+          <div className="mt-14 2xl:mt-16 flex justify-center">
             <a
               href="/get-access"
-              className="group inline-flex items-center gap-3 h-[50px] px-7 rounded-[6px] bg-[#1a1a1a] hover:bg-[#282828] border border-white/[0.12] text-white text-[14.5px] font-semibold transition-colors"
+              className="group inline-flex items-center gap-3 h-[50px] 2xl:h-[58px] px-7 2xl:px-9 rounded-[6px] bg-[#1a1a1a] hover:bg-[#282828] border border-white/[0.12] text-white text-[14.5px] 2xl:text-[16.5px] font-semibold transition-colors"
             >
               <span>Start Integration</span>
-              <span className="inline-flex items-center justify-center w-5 h-5 rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
+              <span className="inline-flex items-center justify-center w-5 h-5 2xl:w-6 2xl:h-6 rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
                 <svg
                   viewBox="0 0 12 12"
                   fill="none"
-                  className="w-3 h-3"
+                  className="w-3 h-3 2xl:w-3.5 2xl:h-3.5"
                   aria-hidden="true"
                 >
                   <path
@@ -256,9 +256,9 @@ export default function IronwallFooter() {
         </div>
 
         {/* In the Press: Wider 3-Column macOS-Style Card Grid */}
-        <div className="max-w-[1440px] mx-auto mt-16 sm:mt-24">
-          <div className="p-2.5 sm:p-8 md:p-10 rounded-[14px] bg-[#181818]/90 border border-white/[0.04]">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-7">
+        <div className="max-w-[1440px] 2xl:max-w-[1780px] mx-auto mt-16 sm:mt-24">
+          <div className="p-2.5 sm:p-8 md:p-10 2xl:p-12 rounded-[14px] bg-[#181818]/90 border border-white/[0.04]">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-7 2xl:gap-9">
               {PRESS_ITEMS.map((item) => (
                 <div
                   key={item.name}
@@ -266,46 +266,46 @@ export default function IronwallFooter() {
                 >
                   <div className="rounded-[5px] bg-[#222222] border border-[#3d3d3d] flex flex-col flex-1 min-w-0 overflow-hidden">
                     {/* Window Dots Bar */}
-                    <div className="h-[40px] px-5 border-b border-[#353535] bg-[#1c1c1c] flex items-center gap-2">
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/20" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/20" />
-                      <span className="w-[10px] h-[10px] rounded-full border border-white/20" />
+                    <div className="h-[40px] 2xl:h-[46px] px-5 2xl:px-6 border-b border-[#353535] bg-[#1c1c1c] flex items-center gap-2">
+                      <span className="w-[10px] h-[10px] 2xl:w-[12px] 2xl:h-[12px] rounded-full border border-white/20" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[12px] 2xl:h-[12px] rounded-full border border-white/20" />
+                      <span className="w-[10px] h-[10px] 2xl:w-[12px] 2xl:h-[12px] rounded-full border border-white/20" />
                     </div>
 
                     {/* Subhead */}
-                    <div className="px-5 py-2.5 border-b border-[#353535] bg-black/10">
-                      <span className="font-label text-[11.5px] font-medium uppercase tracking-[0.06em] text-white/45">
+                    <div className="px-5 2xl:px-6 py-2.5 2xl:py-3.5 border-b border-[#353535] bg-black/10">
+                      <span className="font-label text-[11.5px] 2xl:text-[13px] font-medium uppercase tracking-[0.06em] text-white/45">
                         In the Press
                       </span>
                     </div>
 
                     {/* Logo Row */}
-                    <div className="px-5 py-4 border-b border-[#353535] flex items-center">
+                    <div className="px-5 2xl:px-6 py-4 2xl:py-5 border-b border-[#353535] flex items-center">
                       <div className="p-1.5 rounded-[8px] bg-white/[0.02] border border-white/[0.05]">
                         <img
                           src={item.logo}
                           alt={item.name}
-                          className="w-[168px] aspect-[16/9] object-cover rounded-[4px] bg-white block"
+                          className="w-[168px] 2xl:w-[204px] aspect-[16/9] object-cover rounded-[4px] bg-white block"
                         />
                       </div>
                     </div>
 
                     {/* Quote Row */}
-                    <div className="px-5 py-6 border-b border-[#353535] flex items-start gap-3 flex-1">
-                      <span className="text-[#f3b23a] text-[12px] font-medium leading-none pt-[6px] shrink-0">
+                    <div className="px-5 2xl:px-6 py-6 2xl:py-8 border-b border-[#353535] flex items-start gap-3 flex-1">
+                      <span className="text-[#f3b23a] text-[12px] 2xl:text-[14px] font-medium leading-none pt-[6px] shrink-0">
                         →
                       </span>
-                      <p className="font-label text-[15.5px] sm:text-[16px] leading-[1.55] text-white/85">
+                      <p className="font-label text-[15.5px] sm:text-[16px] 2xl:text-[18.5px] leading-[1.55] text-white/85">
                         {item.quote}
                       </p>
                     </div>
 
                     {/* Attribution Row */}
-                    <div className="px-5 py-5 border-b border-[#353535] flex items-start gap-3">
-                      <span className="text-[#f3b23a] text-[12px] font-medium leading-none pt-[3px] shrink-0">
+                    <div className="px-5 2xl:px-6 py-5 2xl:py-6 border-b border-[#353535] flex items-start gap-3">
+                      <span className="text-[#f3b23a] text-[12px] 2xl:text-[14px] font-medium leading-none pt-[3px] shrink-0">
                         →
                       </span>
-                      <p className="font-label text-[12.5px] sm:text-[13px] leading-[1.5] uppercase tracking-[0.025em] text-white/75">
+                      <p className="font-label text-[12.5px] sm:text-[13px] 2xl:text-[14.5px] leading-[1.5] uppercase tracking-[0.025em] text-white/75">
                         {item.authorLine1}
                         <br />
                         {item.authorLine2}
@@ -313,23 +313,23 @@ export default function IronwallFooter() {
                     </div>
 
                     {/* Footer CTA Row */}
-                    <div className="px-5 py-5">
+                    <div className="px-5 2xl:px-6 py-5 2xl:py-6">
                       <a
                         data-ab-button=""
                         href={item.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group inline-flex items-center gap-2.5 text-[15.5px] font-medium text-white/85 hover:text-white transition-colors"
+                        className="group inline-flex items-center gap-2.5 text-[15.5px] 2xl:text-[17.5px] font-medium text-white/85 hover:text-white transition-colors"
                       >
                         <span>Read Coverage</span>
                         <span
                           data-ab-arrow=""
-                          className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
+                          className="inline-flex items-center justify-center w-[22px] h-[22px] 2xl:w-[26px] 2xl:h-[26px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
                         >
                           <svg
                             viewBox="0 0 12 12"
                             fill="none"
-                            className="w-3 h-3"
+                            className="w-3 h-3 2xl:w-3.5 2xl:h-3.5"
                             aria-hidden="true"
                           >
                             <path
@@ -364,14 +364,14 @@ export default function IronwallFooter() {
         className="relative w-full bg-[#222222] text-white overflow-x-clip py-24 md:py-32"
       >
         {/* Centered Heading + Subtitle */}
-        <div className="max-w-[760px] mx-auto px-6 text-center mb-16 md:mb-20">
+        <div className="max-w-[760px] 2xl:max-w-[960px] mx-auto px-6 text-center mb-16 md:mb-20 2xl:mb-24">
           <h2
             data-ab-anim="1"
-            className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.02em] text-white font-normal"
+            className="font-heading text-[34px] sm:text-[48px] md:text-[52px] 2xl:text-[66px] leading-[1.06] tracking-[-0.02em] text-white font-normal"
           >
             Built for security-first enterprises.
           </h2>
-          <p className="text-[16px] sm:text-[18px] leading-[1.45] text-white/55 max-w-[440px] mx-auto mt-4">
+          <p className="text-[16px] sm:text-[18px] 2xl:text-[21px] leading-[1.45] text-white/55 max-w-[440px] 2xl:max-w-[540px] mx-auto mt-4">
             Zero-retention inspection, encryption, and deployment controls for
             teams running sensitive AI workloads.
           </p>
@@ -385,7 +385,7 @@ export default function IronwallFooter() {
 
             {/* Middle Badge Row with Subtle Grid */}
             <div
-              className="relative w-full py-6 px-6 flex items-center justify-center flex-wrap gap-x-6 gap-y-3"
+              className="relative w-full py-6 2xl:py-8 px-6 flex items-center justify-center flex-wrap gap-x-6 2xl:gap-x-8 gap-y-3"
               style={{
                 backgroundImage:
                   "linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px)",
@@ -396,13 +396,13 @@ export default function IronwallFooter() {
                   "linear-gradient(to right, transparent 0%, black 22%, black 78%, transparent 100%)",
               }}
             >
-              <span className="text-[#f3b23a] text-[12px] leading-none">•</span>
+              <span className="text-[#f3b23a] text-[12px] 2xl:text-[14px] leading-none">•</span>
               {COMPLIANCE_BADGES.map((badge) => (
                 <React.Fragment key={badge}>
-                  <span className="font-label text-[13px] font-normal tracking-[-0.015em] text-white whitespace-nowrap">
+                  <span className="font-label text-[13px] 2xl:text-[15.5px] font-normal tracking-[-0.015em] text-white whitespace-nowrap">
                     {badge}
                   </span>
-                  <span className="text-[#f3b23a] text-[12px] leading-none">
+                  <span className="text-[#f3b23a] text-[12px] 2xl:text-[14px] leading-none">
                     •
                   </span>
                 </React.Fragment>
@@ -415,23 +415,23 @@ export default function IronwallFooter() {
         </div>
 
         {/* Two Connected Dark Feature Cards + Hanging CTA Tab */}
-        <div className="max-w-[920px] mx-auto px-6">
+        <div className="max-w-[920px] 2xl:max-w-[1160px] mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 rounded-[12px] overflow-hidden border border-[#2b2b2b] bg-[#1a1a1a]">
-            <div className="p-8 md:p-9 flex items-start gap-2.5 border-b md:border-b-0 md:border-r border-[#2b2b2b]">
-              <span className="text-[#f3b23a] text-[18px] leading-[1.2] shrink-0">
+            <div className="p-8 md:p-9 2xl:p-12 flex items-start gap-2.5 border-b md:border-b-0 md:border-r border-[#2b2b2b]">
+              <span className="text-[#f3b23a] text-[18px] 2xl:text-[21px] leading-[1.2] shrink-0">
                 •
               </span>
-              <p className="text-[18px] sm:text-[19px] leading-[1.38] text-white/60">
+              <p className="text-[18px] sm:text-[19px] 2xl:text-[22px] leading-[1.38] text-white/60">
                 Zero-retention proxy inspection - raw prompts and secrets never
                 touch our storage or training pipelines.
               </p>
             </div>
 
-            <div className="p-8 md:p-9 flex items-start gap-2.5">
-              <span className="text-[#f3b23a] text-[18px] leading-[1.2] shrink-0">
+            <div className="p-8 md:p-9 2xl:p-12 flex items-start gap-2.5">
+              <span className="text-[#f3b23a] text-[18px] 2xl:text-[21px] leading-[1.2] shrink-0">
                 •
               </span>
-              <p className="text-[18px] sm:text-[19px] leading-[1.38] text-white/60">
+              <p className="text-[18px] sm:text-[19px] 2xl:text-[22px] leading-[1.38] text-white/60">
                 Run Sentinel in your own VPC, Kubernetes cluster, or air-gapped
                 environment with BYOK encryption.
               </p>
@@ -440,21 +440,21 @@ export default function IronwallFooter() {
 
           {/* Hanging Center Tab with Visit the Trust Center CTA */}
           <div className="flex justify-center">
-            <div className="w-full max-w-[30rem] py-8 px-6 border-x border-b border-[#2b2b2b] rounded-b-[12px] bg-[#222222] flex items-center justify-center">
+            <div className="w-full max-w-[30rem] 2xl:max-w-[36rem] py-8 2xl:py-10 px-6 border-x border-b border-[#2b2b2b] rounded-b-[12px] bg-[#222222] flex items-center justify-center">
               <a
                 data-ab-button=""
                 href="/about/trust"
-                className="group inline-flex items-center justify-center gap-3 h-[52px] px-7 rounded-[6px] bg-[#1f1f1f] hover:bg-[#2a2a2a] border border-white/[0.12] text-white text-[15px] font-semibold tracking-[-0.01em] transition-colors"
+                className="group inline-flex items-center justify-center gap-3 h-[52px] 2xl:h-[60px] px-7 2xl:px-9 rounded-[6px] bg-[#1f1f1f] hover:bg-[#2a2a2a] border border-white/[0.12] text-white text-[15px] 2xl:text-[17.5px] font-semibold tracking-[-0.01em] transition-colors"
               >
                 <span>Open Security Hub</span>
                 <span
                   data-ab-arrow=""
-                  className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
+                  className="inline-flex items-center justify-center w-[22px] h-[22px] 2xl:w-[26px] 2xl:h-[26px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
                 >
                   <svg
                     viewBox="0 0 12 12"
                     fill="none"
-                    className="w-3 h-3"
+                    className="w-3 h-3 2xl:w-3.5 2xl:h-3.5"
                     aria-hidden="true"
                   >
                     <path

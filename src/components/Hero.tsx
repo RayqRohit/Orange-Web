@@ -79,20 +79,25 @@ export default function Hero({
             />
           </div>
 
-          {/* Architectural 5-Track CSS Grid (full viewport height, exact match to main page "/") */}
-          <div className="relative z-10 flex-1 w-full pt-[92px] lg:pt-0 grid grid-cols-1 lg:grid-cols-[34.5%_16px_1fr_16px_22.5%] lg:grid-rows-[1fr_16px_minmax(325px,375px)_16px_185px]">
+          {/* Architectural CSS Grid: 5-track on lg/xl, 7-track with outer rails + bottom band ONLY on 2xl (extra-large >= 1536px) */}
+          <div className="relative z-10 flex-1 w-full pt-[92px] lg:pt-0 grid grid-cols-1 lg:grid-cols-[34.5%_16px_1fr_16px_22.5%] lg:grid-rows-[1fr_16px_minmax(325px,375px)_16px_185px] 2xl:grid-cols-[6.5%_30%_16px_1fr_16px_21%_6.5%] 2xl:grid-rows-[1fr_16px_minmax(340px,410px)_16px_210px_52px]">
             {/* ===== ROW 1: Top Empty Row (behind navbar) ===== */}
+            <div className="hidden 2xl:block border-r border-b border-white/[0.055]" />
             <div className="hidden lg:block border-r border-b border-white/[0.055]" />
             <div className="hidden lg:block border-b border-white/[0.055]" />
             <div className="hidden lg:block border-x border-b border-white/[0.055]" />
             <div className="hidden lg:block border-b border-white/[0.055]" />
             <div className="hidden lg:block border-l border-b border-white/[0.055]" />
+            <div className="hidden 2xl:block border-l border-b border-white/[0.055]" />
 
             {/* ===== ROW 2: Clean 16px Horizontal Band (NO vertical lines inside!) ===== */}
-            <div className="hidden lg:block lg:col-span-5" />
+            <div className="hidden lg:block lg:col-span-5 2xl:col-span-7" />
+
+            {/* ===== EXTRA-LARGE (2XL) FAR-LEFT RAIL (ROWS 3–5) ===== */}
+            <div className="hidden 2xl:block 2xl:row-span-3 border-t border-r border-white/[0.055]" />
 
             {/* ===== COL 1 (ROWS 3–5): Video Thumbnail Card (bottom on mobile, Col 1 on desktop) ===== */}
-            <div className="order-4 lg:order-none lg:row-span-3 p-3 lg:p-3.5 border-t border-r border-white/[0.055] flex items-end">
+            <div className="order-4 lg:order-none lg:row-span-3 p-3 lg:p-3.5 2xl:p-4 border-t border-r border-white/[0.055] flex items-end">
               <div
                 style={{ animationDelay: "100ms" }}
                 className="hero-enter relative w-full h-[280px] sm:h-[360px] lg:h-full max-h-[585px] rounded-[6px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] group cursor-pointer"
@@ -120,9 +125,9 @@ export default function Hero({
 
                 {/* Center Frosted Glass "Click to play" Pill */}
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="h-[54px] px-8 rounded-[6px] bg-white/20 hover:bg-white/30 backdrop-blur-[16px] border border-white/25 inline-flex items-center gap-3 text-white text-[14.5px] font-medium tracking-[-0.01em] transition-all duration-200 group-hover:scale-[1.02]">
+                  <span className="h-[54px] 2xl:h-[64px] px-8 2xl:px-10 rounded-[6px] bg-white/20 hover:bg-white/30 backdrop-blur-[16px] border border-white/25 inline-flex items-center gap-3 text-white text-[14.5px] 2xl:text-[17px] font-medium tracking-[-0.01em] transition-all duration-200 group-hover:scale-[1.02]">
                     <span>Watch Overview</span>
-                    <PlayIcon className="w-[20px] h-[20px]" />
+                    <PlayIcon className="w-[20px] h-[20px] 2xl:w-[26px] 2xl:h-[26px]" />
                   </span>
                 </div>
               </div>
@@ -149,8 +154,8 @@ export default function Hero({
                 style={{ animationDelay: "40ms" }}
                 className={`hero-enter font-heading leading-[0.98] tracking-[-0.025em] text-white font-normal ${
                   wideTitle
-                    ? "text-[44px] sm:text-[58px] xl:text-[72px]"
-                    : "text-[48px] sm:text-[64px] xl:text-[78px]"
+                    ? "text-[44px] sm:text-[58px] xl:text-[72px] 2xl:text-[88px]"
+                    : "text-[48px] sm:text-[64px] xl:text-[78px] 2xl:text-[96px]"
                 }`}
               >
                 {titleLine1}
@@ -170,13 +175,13 @@ export default function Hero({
                   <a
                     data-ab-button=""
                     href={ctaHref}
-                    className="group w-auto lg:min-w-[172px] h-[52px] px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[14.5px] font-semibold inline-flex items-center justify-between gap-4 whitespace-nowrap transition-colors duration-200"
+                    className="group w-auto lg:min-w-[172px] 2xl:min-w-[220px] h-[52px] 2xl:h-[64px] px-6 2xl:px-8 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8230] text-black text-[14.5px] 2xl:text-[17.5px] font-semibold inline-flex items-center justify-between gap-4 whitespace-nowrap transition-colors duration-200"
                   >
                     <span>Get Access</span>
                     <span data-ab-arrow="" className="inline-flex">
                       <ArrowRightCircle
                         bgClass="bg-black text-white"
-                        sizeClass="w-[22px] h-[22px]"
+                        sizeClass="w-[22px] h-[22px] 2xl:w-[28px] 2xl:h-[28px]"
                       />
                     </span>
                   </a>
@@ -191,7 +196,7 @@ export default function Hero({
             <div className="order-2 lg:order-none py-7 lg:py-10 px-5 lg:px-6 border-x border-t border-white/[0.055] flex items-center">
               <p
                 style={{ animationDelay: "150ms" }}
-                className="hero-enter text-[16.5px] sm:text-[18px] leading-[1.45] text-[#c2bbb3] max-w-[460px] font-normal"
+                className="hero-enter text-[16.5px] sm:text-[18px] 2xl:text-[21px] leading-[1.45] text-[#c2bbb3] max-w-[460px] 2xl:max-w-[580px] font-normal"
               >
                 {description}
               </p>
@@ -220,6 +225,12 @@ export default function Hero({
                 </a>
               )}
             </div>
+
+            {/* ===== EXTRA-LARGE (2XL) FAR-RIGHT RAIL (ROWS 3–5) ===== */}
+            <div className="hidden 2xl:block 2xl:col-start-7 2xl:row-start-3 2xl:row-span-3 border-t border-l border-white/[0.055]" />
+
+            {/* ===== EXTRA-LARGE (2XL) BOTTOM BREATHING BAND (ROW 6) ===== */}
+            <div className="hidden 2xl:block 2xl:col-span-7 border-t border-white/[0.055]" />
           </div>
         </div>
       </section>

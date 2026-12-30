@@ -121,33 +121,33 @@ function IndustryCard({
       className={`bg-[#262626] border border-white/[0.08] flex flex-col justify-between ${className}`}
     >
       {/* Header Row */}
-      <div className="px-7 py-5 border-b border-white/[0.07] flex items-start gap-2">
-        <span className="font-mono-zd text-[8.5px] text-[#f3b23a] pt-[5px] shrink-0">
+      <div className="px-7 2xl:px-9 py-5 2xl:py-6 border-b border-white/[0.07] flex items-start gap-2">
+        <span className="font-mono-zd text-[8.5px] 2xl:text-[10.5px] text-[#f3b23a] pt-[5px] shrink-0">
           {item.code}
         </span>
-        <h3 className="font-heading text-[22px] leading-[1.15] text-white font-normal">
+        <h3 className="font-heading text-[22px] 2xl:text-[26px] leading-[1.15] text-white font-normal">
           {item.title}
         </h3>
       </div>
 
       {/* Body Row */}
-      <div className="px-7 py-7 bg-[#1d1d1d] border-b border-white/[0.07] text-[15.5px] leading-[1.6] text-white/65 space-y-2.5 flex-1">
+      <div className="px-7 2xl:px-9 py-7 2xl:py-9 bg-[#1d1d1d] border-b border-white/[0.07] text-[15.5px] 2xl:text-[17.5px] leading-[1.6] text-white/65 space-y-2.5 flex-1">
         <p>{item.line1}</p>
         <p>{item.line2}</p>
       </div>
 
       {/* Footer CTA Row */}
-      <div className="px-7 py-5 bg-[#1d1d1d]">
+      <div className="px-7 2xl:px-9 py-5 2xl:py-6 bg-[#1d1d1d]">
         <a
           href="/get-access"
-          className="group inline-flex items-center gap-2.5 text-[15.5px] font-medium text-white hover:text-[#ff7114] transition-colors"
+          className="group inline-flex items-center gap-2.5 text-[15.5px] 2xl:text-[17.5px] font-medium text-white hover:text-[#ff7114] transition-colors"
         >
           <span>View Defenses</span>
-          <span className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-[4px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
+          <span className="inline-flex items-center justify-center w-[22px] h-[22px] 2xl:w-[26px] 2xl:h-[26px] rounded-[4px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
             <svg
               viewBox="0 0 12 12"
               fill="none"
-              className="w-3 h-3"
+              className="w-3 h-3 2xl:w-3.5 2xl:h-3.5"
               aria-hidden="true"
             >
               <path
@@ -182,10 +182,10 @@ export default function SentinelAndIndustries() {
           }}
         />
 
-        <div className="relative z-10 max-w-[1160px] mx-auto">
+        <div className="relative z-10 max-w-[1160px] 2xl:max-w-[1440px] mx-auto">
           {/* Centered Heading with Orange Selection Bounding Box around "Sentinel." */}
-          <div data-ab-anim="1" className="text-center mb-10 md:mb-16">
-            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.06] tracking-[-0.025em] text-white font-normal inline-flex flex-wrap items-center justify-center gap-x-3">
+          <div data-ab-anim="1" className="text-center mb-10 md:mb-16 2xl:mb-20">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[52px] 2xl:text-[68px] leading-[1.06] tracking-[-0.025em] text-white font-normal inline-flex flex-wrap items-center justify-center gap-x-3">
               <span>Introducing</span>
               <span className="relative inline-block px-2 border border-[#ff7114]/75">
                 Sentinel.
@@ -197,7 +197,7 @@ export default function SentinelAndIndustries() {
               </span>
             </h2>
 
-            <p className="text-[16px] sm:text-[18px] leading-[1.45] text-white/55 max-w-[540px] mx-auto mt-6">
+            <p className="text-[16px] sm:text-[18px] 2xl:text-[21px] leading-[1.45] text-white/55 max-w-[540px] 2xl:max-w-[660px] mx-auto mt-6">
               Meet Sentinel 3.0. A purpose-built security SLM engineered for one
               mission: stopping prompt injections, jailbreaks, and secret leaks
               across every AI agent in real time.
@@ -205,7 +205,7 @@ export default function SentinelAndIndustries() {
           </div>
 
           {/* 3-Column Composition: Narrow Left Stack | Center Elevated Spec Window | Narrow Right Stack */}
-          <div className="relative grid grid-cols-1 lg:grid-cols-[1fr_470px_1fr] items-start gap-6 lg:gap-0">
+          <div className="relative grid grid-cols-1 lg:grid-cols-[1fr_470px_1fr] 2xl:grid-cols-[1fr_560px_1fr] items-start gap-6 lg:gap-0">
             {/* Crisp radial-masked vector square grid ABOVE section gradient (z-0, behind cards z-10 & window z-20) */}
             <div
               aria-hidden="true"
@@ -229,19 +229,19 @@ export default function SentinelAndIndustries() {
               data-ab-disable="tablet"
               data-ab-anim="5"
               data-ab-delay="0.4"
-              className="order-2 lg:order-none relative z-10 lg:justify-self-end lg:w-[270px] lg:mt-24 rounded-[8px] border border-white/[0.06] bg-[#141414]/92 divide-y divide-white/[0.06] overflow-hidden"
+              className="order-2 lg:order-none relative z-10 lg:justify-self-end lg:w-[270px] 2xl:w-[340px] lg:mt-24 rounded-[8px] border border-white/[0.06] bg-[#141414]/92 divide-y divide-white/[0.06] overflow-hidden"
             >
               {LEFT_PILLARS.map((item) => (
-                <div key={item.code} className="px-6 py-8">
+                <div key={item.code} className="px-6 2xl:px-8 py-8 2xl:py-10">
                   <div className="flex items-start gap-2.5">
-                    <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
+                    <span className="font-mono-zd text-[9px] 2xl:text-[11px] text-[#f3b23a] pt-[5px] shrink-0">
                       {item.code}
                     </span>
                     <div>
-                      <h3 className="font-heading text-[18px] leading-[1.28] text-white/85 font-normal mb-2.5">
+                      <h3 className="font-heading text-[18px] 2xl:text-[21px] leading-[1.28] text-white/85 font-normal mb-2.5">
                         {item.title}
                       </h3>
-                      <p className="text-[13.5px] leading-[1.5] text-white/50">
+                      <p className="text-[13.5px] 2xl:text-[15.5px] leading-[1.5] text-white/50">
                         {item.desc}
                       </p>
                     </div>
@@ -257,41 +257,41 @@ export default function SentinelAndIndustries() {
             >
               <div className="rounded-[8px] border border-white/[0.1] bg-[#1c1c1c] overflow-hidden">
                 {/* Top Window Bar with 3 Hollow Dots */}
-                <div className="h-[36px] px-4 bg-[#202020] border-b border-white/[0.08] flex items-center gap-1.5">
-                  <span className="w-[9px] h-[9px] rounded-full border border-white/15" />
-                  <span className="w-[9px] h-[9px] rounded-full border border-white/15" />
-                  <span className="w-[9px] h-[9px] rounded-full border border-white/15" />
+                <div className="h-[36px] 2xl:h-[42px] px-4 2xl:px-5 bg-[#202020] border-b border-white/[0.08] flex items-center gap-1.5">
+                  <span className="w-[9px] h-[9px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/15" />
+                  <span className="w-[9px] h-[9px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/15" />
+                  <span className="w-[9px] h-[9px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/15" />
                 </div>
 
                 {/* Spec Header */}
-                <div className="px-5 py-4 border-b border-white/[0.08] flex items-center gap-2.5 bg-[#1a1a1a]">
+                <div className="px-5 2xl:px-6 py-4 2xl:py-5 border-b border-white/[0.08] flex items-center gap-2.5 bg-[#1a1a1a]">
                   <img
                     src="/images/ironwall-mark.png"
                     alt=""
                     aria-hidden="true"
-                    className="w-6 h-6 object-contain shrink-0"
+                    className="w-6 h-6 2xl:w-7 2xl:h-7 object-contain shrink-0"
                   />
-                  <h3 className="font-heading text-[20px] leading-none text-white font-normal">
+                  <h3 className="font-heading text-[20px] 2xl:text-[23px] leading-none text-white font-normal">
                     Sentinel Model Specifications
                   </h3>
                 </div>
 
                 {/* Grouped Spec Rows */}
-                <div className="font-label text-[12.5px]">
+                <div className="font-label text-[12.5px] 2xl:text-[14.5px]">
                   {SPEC_GROUPS.map((group) => (
                     <div key={group.heading}>
-                      <div className="px-5 py-2 bg-[#161616] border-b border-white/[0.06] font-mono-zd text-[8.5px] uppercase tracking-[0.1em] text-white/40">
+                      <div className="px-5 2xl:px-6 py-2 2xl:py-2.5 bg-[#161616] border-b border-white/[0.06] font-mono-zd text-[8.5px] 2xl:text-[10.5px] uppercase tracking-[0.1em] text-white/40">
                         {group.heading}
                       </div>
                       {group.rows.map((row) => (
                         <div
                           key={row.label}
-                          className="grid grid-cols-[124px_1fr] border-b border-white/[0.06] last:border-b-0"
+                          className="grid grid-cols-[124px_1fr] 2xl:grid-cols-[150px_1fr] border-b border-white/[0.06] last:border-b-0"
                         >
-                          <div className="px-5 py-3.5 text-white/45 border-r border-white/[0.06] leading-[1.4]">
+                          <div className="px-5 2xl:px-6 py-3.5 2xl:py-4 text-white/45 border-r border-white/[0.06] leading-[1.4]">
                             {row.label}
                           </div>
-                          <div className="px-4 py-3.5 text-white/80 leading-[1.45]">
+                          <div className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/80 leading-[1.45]">
                             {row.value}
                           </div>
                         </div>
@@ -307,19 +307,19 @@ export default function SentinelAndIndustries() {
               data-ab-disable="tablet"
               data-ab-anim="4"
               data-ab-delay="0.4"
-              className="order-3 lg:order-none relative z-10 lg:justify-self-start lg:w-[270px] lg:mt-24 rounded-[8px] border border-white/[0.06] bg-[#141414]/92 divide-y divide-white/[0.06] overflow-hidden"
+              className="order-3 lg:order-none relative z-10 lg:justify-self-start lg:w-[270px] 2xl:w-[340px] lg:mt-24 rounded-[8px] border border-white/[0.06] bg-[#141414]/92 divide-y divide-white/[0.06] overflow-hidden"
             >
               {RIGHT_PILLARS.map((item) => (
-                <div key={item.code} className="px-6 py-8">
+                <div key={item.code} className="px-6 2xl:px-8 py-8 2xl:py-10">
                   <div className="flex items-start gap-2.5">
-                    <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
+                    <span className="font-mono-zd text-[9px] 2xl:text-[11px] text-[#f3b23a] pt-[5px] shrink-0">
                       {item.code}
                     </span>
                     <div>
-                      <h3 className="font-heading text-[18px] leading-[1.28] text-white/85 font-normal mb-2.5">
+                      <h3 className="font-heading text-[18px] 2xl:text-[21px] leading-[1.28] text-white/85 font-normal mb-2.5">
                         {item.title}
                       </h3>
-                      <p className="text-[13.5px] leading-[1.5] text-white/50">
+                      <p className="text-[13.5px] 2xl:text-[15.5px] leading-[1.5] text-white/50">
                         {item.desc}
                       </p>
                     </div>
@@ -330,21 +330,21 @@ export default function SentinelAndIndustries() {
           </div>
 
           {/* Bottom Centered CTA (exact match to Image 2: dark bordered button + orange rounded-square arrow) */}
-          <div className="mt-12 flex justify-center">
+          <div className="mt-12 2xl:mt-16 flex justify-center">
             <a
               data-ab-button=""
               href="/get-access"
-              className="group inline-flex items-center gap-3.5 h-[58px] px-9 rounded-[6px] bg-[#1f1f1f] hover:bg-[#282828] border border-white/[0.12] text-white text-[15.5px] font-semibold tracking-[-0.01em] transition-colors"
+              className="group inline-flex items-center gap-3.5 h-[58px] 2xl:h-[64px] px-9 2xl:px-10 rounded-[6px] bg-[#1f1f1f] hover:bg-[#282828] border border-white/[0.12] text-white text-[15.5px] 2xl:text-[17.5px] font-semibold tracking-[-0.01em] transition-colors"
             >
               <span>Inspect Sentinel Specs</span>
               <span
                 data-ab-arrow=""
-                className="inline-flex items-center justify-center w-[22px] h-[22px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
+                className="inline-flex items-center justify-center w-[22px] h-[22px] 2xl:w-[26px] 2xl:h-[26px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
               >
                 <svg
                   viewBox="0 0 12 12"
                   fill="none"
-                  className="w-3.5 h-3.5"
+                  className="w-3.5 h-3.5 2xl:w-4 2xl:h-4"
                   aria-hidden="true"
                 >
                   <path
@@ -366,18 +366,18 @@ export default function SentinelAndIndustries() {
         id="industries"
         className="w-full bg-[#222222] text-white py-24 md:py-32 px-4 md:px-7"
       >
-        <div className="max-w-[960px] mx-auto">
+        <div className="max-w-[960px] 2xl:max-w-[1220px] mx-auto">
           {/* Centered Heading + Subtitle */}
-          <div className="text-center mb-14 md:mb-16">
+          <div className="text-center mb-14 md:mb-16 2xl:mb-20">
             <h2
               data-ab-anim="1"
-              className="font-heading text-[34px] sm:text-[48px] md:text-[52px] leading-[1.04] tracking-[-0.02em] text-white font-normal"
+              className="font-heading text-[34px] sm:text-[48px] md:text-[52px] 2xl:text-[66px] leading-[1.04] tracking-[-0.02em] text-white font-normal"
             >
               Built for teams that
               <br />
               can&apos;t afford an AI breach.
             </h2>
-            <p className="text-[16px] sm:text-[18px] leading-[1.45] text-white/55 max-w-[490px] mx-auto mt-5">
+            <p className="text-[16px] sm:text-[18px] 2xl:text-[21px] leading-[1.45] text-white/55 max-w-[490px] 2xl:max-w-[600px] mx-auto mt-5">
               Hardened defenses for high-stakes industries deploying autonomous
               agents, copilots, and customer-facing LLMs at scale.
             </p>
@@ -397,15 +397,15 @@ export default function SentinelAndIndustries() {
             {/* Bottom-Left Subtle Grid Tile with White Ironwall Emblem */}
             <div className="hidden md:flex justify-end items-start">
               <div
-                className="relative w-[176px] h-[176px] border-l border-b border-white/[0.08] flex items-center justify-center bg-[#252525]"
+                className="relative w-[176px] h-[176px] 2xl:w-[216px] 2xl:h-[216px] border-l border-b border-white/[0.08] flex items-center justify-center bg-[#252525]"
                 style={{
                   backgroundImage:
                     "linear-gradient(to right, rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.05) 1px, transparent 1px)",
                   backgroundSize: "22px 22px",
                 }}
               >
-                <div className="w-[54px] h-[54px] rounded-[4px] bg-[#2c2c2c] border border-white/[0.1] flex items-center justify-center">
-                  <IronwallMark className="w-6 h-6 text-white" />
+                <div className="w-[54px] h-[54px] 2xl:w-[66px] 2xl:h-[66px] rounded-[4px] bg-[#2c2c2c] border border-white/[0.1] flex items-center justify-center">
+                  <IronwallMark className="w-6 h-6 2xl:w-7 2xl:h-7 text-white" />
                 </div>
               </div>
             </div>
