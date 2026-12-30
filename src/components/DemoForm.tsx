@@ -61,7 +61,7 @@ export default function DemoForm() {
 
   if (submitted) {
     return (
-      <div className="rounded-[12px] border border-white/[0.08] bg-[#161616]/95 p-8 sm:p-10 flex flex-col items-start gap-5">
+      <div className="rounded-[12px] border border-white/[0.08] bg-[#161616]/95 p-5 sm:p-10 flex flex-col items-start gap-5">
         <div className="inline-flex items-center gap-2 font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a]">
           <span>→</span>
           <span>Request Received</span>
@@ -97,7 +97,7 @@ export default function DemoForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="rounded-[16px] border border-white/[0.06] bg-gradient-to-b from-[#1a1a1a] to-[#222222] p-5 sm:p-8 sm:pb-12 space-y-5 sm:space-y-6"
+      className="rounded-[16px] border border-white/[0.06] bg-gradient-to-b from-[#1a1a1a] to-[#222222] p-3.5 sm:p-8 sm:pb-12 space-y-5 sm:space-y-6"
     >
       {/* Work email */}
       <div className="space-y-2">

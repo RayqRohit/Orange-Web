@@ -265,7 +265,7 @@ export default function GlossaryContent() {
   }, []);
 
   return (
-    <section className="relative w-full bg-[#222222] text-white pt-12 pb-20 md:pt-12 md:pb-24 px-5 md:px-10 overflow-x-clip">
+    <section className="relative w-full bg-[#222222] text-white pt-10 pb-20 md:pt-12 md:pb-24 px-2.5 sm:px-5 md:px-10 overflow-x-clip">
       {/* Exact reference background image (.glossary-bg) */}
       <div
         aria-hidden="true"
@@ -282,7 +282,7 @@ export default function GlossaryContent() {
         <div className="grid grid-cols-1 lg:grid-cols-[230px_1fr] gap-12 lg:gap-14 items-start">
           <div className="hidden lg:block" />
           <div className="space-y-6">
-            <div className="relative p-3 sm:p-6 md:p-7 rounded-[16px] bg-[#191919]/95 border border-white/[0.06]">
+            <div className="relative p-2 sm:p-4 md:p-7 rounded-[16px] bg-[#191919]/95 border border-white/[0.06]">
               <Link
                 href="/glossary/what-is-an-ai-firewall-runtime"
                 className="relative z-10 group w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col"

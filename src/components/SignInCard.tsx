@@ -39,17 +39,17 @@ export default function SignInCard() {
         </div>
 
         {/* Label strip */}
-        <div className="px-6 py-2.5 bg-[#1c1c1c] border-b border-[#2e2e2e] font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a]">
+        <div className="px-4 sm:px-6 py-2.5 bg-[#1c1c1c] border-b border-[#2e2e2e] font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a]">
           {mode === "signin" ? "// Log In" : "// Password Reset"}
         </div>
 
-        <div className="p-6 sm:p-7 space-y-6">
+        <div className="p-4 sm:p-7 space-y-5 sm:space-y-6">
           {/* Heading */}
           <div className="space-y-1.5">
-            <h1 className="font-heading text-[32px] sm:text-[36px] leading-[1.08] text-white font-normal">
+            <h1 className="font-heading text-[26px] sm:text-[36px] leading-[1.08] text-white font-normal">
               {mode === "signin" ? "Log in to Ironwall AI" : "Reset your password"}
             </h1>
-            <p className="text-[14.5px] leading-[1.5] text-white/60">
+            <p className="text-[13.5px] sm:text-[14.5px] leading-[1.5] text-white/60">
               {mode === "signin"
                 ? "Manage firewall rules, live alerts, and red-team scans."
                 : "Enter your work email and we will send you a reset link."}
@@ -82,7 +82,7 @@ export default function SignInCard() {
                   setStatusMessage(null);
                 }}
                 placeholder="name@company.com"
-                className="w-full h-[48px] px-4 rounded-[4px] border border-white/[0.1] bg-[#1a1a1a] text-[15px] text-white placeholder:text-white/40 focus:outline-none focus:border-[#f3b23a]/60 transition-colors"
+                className="w-full h-[48px] px-4 rounded-[4px] border border-white/[0.1] bg-[#1a1a1a] text-[14px] sm:text-[15px] text-white placeholder:text-white/40 focus:outline-none focus:border-[#f3b23a]/60 transition-colors"
               />
             </div>
 
@@ -119,7 +119,7 @@ export default function SignInCard() {
                       setStatusMessage(null);
                     }}
                     placeholder="Enter your password"
-                    className="w-full h-[48px] px-4 pr-16 rounded-[4px] border border-white/[0.1] bg-[#1a1a1a] text-[15px] text-white placeholder:text-white/40 focus:outline-none focus:border-[#f3b23a]/60 transition-colors"
+                    className="w-full h-[48px] px-4 pr-16 rounded-[4px] border border-white/[0.1] bg-[#1a1a1a] text-[14px] sm:text-[15px] text-white placeholder:text-white/40 focus:outline-none focus:border-[#f3b23a]/60 transition-colors"
                   />
                   <button
                     type="button"
@@ -135,7 +135,7 @@ export default function SignInCard() {
             {/* Submit button */}
             <button
               type="submit"
-              className="group w-full h-[50px] rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[15px] font-medium flex items-center justify-center gap-2.5 transition-colors cursor-pointer mt-2"
+              className="group w-full h-[50px] rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] sm:text-[15px] font-medium flex items-center justify-center gap-2.5 transition-colors cursor-pointer mt-2"
             >
               <span>
                 {mode === "signin" ? "Log in" : "Reset Password"}
@@ -227,7 +227,7 @@ export default function SignInCard() {
         </div>
 
         {/* Bottom bar */}
-        <div className="px-6 py-4 bg-[#1c1c1c] border-t border-[#2e2e2e] flex items-center justify-between gap-3 text-[13px]">
+        <div className="px-4 sm:px-6 py-3.5 sm:py-4 bg-[#1c1c1c] border-t border-[#2e2e2e] flex items-center justify-between gap-3 text-[13px]">
           <span className="text-white/50">New to Ironwall AI?</span>
           <Link
             href="/get-access"

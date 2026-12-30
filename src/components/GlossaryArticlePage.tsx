@@ -113,7 +113,7 @@ export default function GlossaryArticlePage({
             <div className="hidden lg:block lg:col-span-5 h-[16px] border-b border-white/[0.08]" />
 
             {/* Row 3 Left (spanning Title + Description rows): Reference Index Card */}
-            <div className="lg:row-span-3 p-4 lg:p-5 flex items-stretch pt-28 lg:pt-5">
+            <div className="order-3 lg:order-none lg:row-span-3 px-4 py-2 lg:p-5 flex items-stretch">
               <div className="w-full rounded-[10px] border border-white/[0.12] bg-[#161616]/85 backdrop-blur-md p-6 flex flex-col justify-between gap-6">
                 <div>
                   <div className="font-label text-[10px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
@@ -165,7 +165,7 @@ export default function GlossaryArticlePage({
             <div className="hidden lg:block lg:row-span-3 border-x border-white/[0.08]" />
 
             {/* Row 3 Right: Breadcrumb + H1 Title */}
-            <div className="lg:col-span-3 px-6 md:px-10 py-10 lg:py-14 flex flex-col justify-center border-b border-white/[0.08]">
+            <div className="order-1 lg:order-none lg:col-span-3 px-5 sm:px-6 md:px-10 pt-28 pb-6 lg:py-14 flex flex-col justify-center border-b border-white/[0.08]">
               <div className="flex flex-wrap items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-3">
                 <Link
                   href="/glossary/ai-security-glossary"
@@ -185,7 +185,7 @@ export default function GlossaryArticlePage({
             <div className="hidden lg:block lg:col-span-3 h-[16px] border-b border-white/[0.08]" />
 
             {/* Row 5 Middle: Description */}
-            <div className="px-6 md:px-10 py-8 lg:py-10 flex items-center">
+            <div className="order-2 lg:order-none px-5 sm:px-6 md:px-10 py-5 lg:py-10 flex items-center">
               <p className="text-[16px] leading-[1.6] text-white/70 max-w-[540px]">
                 {data.heroSubtitle ||
                   "Clear definitions behind prompt-injection defense, red-teaming, and the Ironwall AI firewall runtime."}
@@ -196,10 +196,10 @@ export default function GlossaryArticlePage({
             <div className="hidden lg:block border-x border-white/[0.08]" />
 
             {/* Row 5 Right: CTA Buttons */}
-            <div className="px-6 pb-10 lg:px-6 lg:py-10 flex flex-col items-start lg:items-center justify-center gap-3">
+            <div className="order-4 lg:order-none px-5 sm:px-6 pt-3 pb-8 lg:px-6 lg:py-10 flex flex-col items-start lg:items-center justify-center gap-3">
               <Link
                 href="/get-access"
-                className="group w-full max-w-[208px] inline-flex items-center justify-center gap-2.5 h-[50px] px-5 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors whitespace-nowrap"
+                className="group w-full lg:max-w-[208px] inline-flex items-center justify-center gap-2.5 h-[50px] px-5 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors whitespace-nowrap"
               >
                 <span>Get Access</span>
                 <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-[#ff7114] text-[11px] transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
@@ -208,7 +208,7 @@ export default function GlossaryArticlePage({
               </Link>
               <Link
                 href="/blog"
-                className="w-full max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium whitespace-nowrap transition-colors"
+                className="w-full lg:max-w-[208px] inline-flex items-center justify-center h-[44px] px-5 rounded-[4px] border border-white/15 bg-black/35 hover:bg-white/10 text-white/85 text-[13.5px] font-medium whitespace-nowrap transition-colors"
               >
                 Read Blog
               </Link>
@@ -218,7 +218,7 @@ export default function GlossaryArticlePage({
       </div>
 
       {/* ===== MAIN CONTENT ===== */}
-      <section className="relative w-full bg-[#222222] text-white py-12 sm:py-16 md:py-24 px-3.5 sm:px-5 md:px-10 overflow-x-clip">
+      <section className="relative w-full bg-[#222222] text-white py-10 sm:py-16 md:py-24 px-2.5 sm:px-5 md:px-10 overflow-x-clip">
         {/* Exact /glossary/ai-security-glossary background image (.glossary-bg) */}
         <div
           aria-hidden="true"
@@ -235,7 +235,7 @@ export default function GlossaryArticlePage({
           <div className="grid grid-cols-1 lg:grid-cols-[230px_1fr] gap-12 lg:gap-14 items-start">
             <div className="hidden lg:block" />
             <div id="definition" className="scroll-mt-28">
-              <div className="relative p-6 md:p-7 rounded-[16px] bg-[#191919]/95 border border-white/[0.06]">
+              <div className="relative p-2 sm:p-4 md:p-7 rounded-[16px] bg-[#191919]/95 border border-white/[0.06]">
                 <Link
                   href="#how-it-works"
                   className="relative z-10 group w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col"
@@ -254,8 +254,8 @@ export default function GlossaryArticlePage({
                     <div className="bg-[#242424] border-l border-[#2e2e2e] ml-[6px]" />
                   </div>
                   <div className="h-[6px] w-full border-y border-[#2e2e2e] bg-[#161616]/60" />
-                  <div className="grid grid-cols-[1fr_86px] items-stretch">
-                    <div className="px-6 py-6 md:py-7 flex flex-col justify-center gap-4 border-r border-[#2e2e2e]">
+                  <div className="grid grid-cols-1 md:grid-cols-[1fr_86px] items-stretch">
+                    <div className="px-5 py-5 md:px-6 md:py-7 flex flex-col justify-center gap-4 md:border-r md:border-[#2e2e2e]">
                       {(() => {
                         const splitIdx = data.defBody.indexOf(". ");
                         if (splitIdx === -1) {
@@ -279,7 +279,15 @@ export default function GlossaryArticlePage({
                         );
                       })()}
                     </div>
-                    <div className="flex items-center justify-center p-4 bg-[#1a1a1a]/50 border-l border-[#2e2e2e] ml-[6px]">
+                    <div className="md:hidden border-t border-[#2e2e2e] px-5 py-4">
+                      <span className="inline-flex items-center gap-2.5 h-[36px] px-3.5 rounded-[4px] bg-[#ff7114] group-hover:bg-[#ff8330] text-black text-[12.5px] font-medium transition-colors">
+                        <span>Learn more</span>
+                        <span className="w-[18px] h-[18px] rounded-full bg-black text-white flex items-center justify-center text-[10px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
+                          →
+                        </span>
+                      </span>
+                    </div>
+                    <div className="hidden md:flex items-center justify-center p-4 bg-[#1a1a1a]/50 border-l border-[#2e2e2e] ml-[6px]">
                       <span className="w-[36px] h-[36px] rounded-[6px] bg-[#ff7114] group-hover:bg-[#ff8330] transition-colors flex items-center justify-center">
                         <span className="w-[18px] h-[18px] rounded-full bg-black text-white flex items-center justify-center text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
                           →
@@ -290,7 +298,7 @@ export default function GlossaryArticlePage({
                 </Link>
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute -inset-x-[1px] -bottom-[1px] h-[96px] z-30"
+                  className="hidden md:block pointer-events-none absolute -inset-x-[1px] -bottom-[1px] h-[96px] z-30"
                   style={{
                     background:
                       "linear-gradient(to bottom, rgba(34,34,34,0) 0%, rgba(34,34,34,0.35) 35%, rgba(34,34,34,0.85) 75%, #222222 100%)",
@@ -574,7 +582,35 @@ export default function GlossaryArticlePage({
         </div>
 
         {/* Full-width Learn more strip */}
-        <div className="max-w-[1380px] mx-auto pt-24 md:pt-32 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-center">
+        {/* Mobile: architectural bordered card list */}
+        <div className="sm:hidden max-w-[1380px] mx-auto pt-14">
+          <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+            <div className="rounded-[9px] border border-[#343434] bg-[#1a1a1a] divide-y divide-[#2e2e2e] overflow-hidden">
+              <div className="px-4 py-3 bg-[#161616] font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a]">
+                // Explore more
+              </div>
+              {[
+                { href: "/product/overview", label: "Product Overview" },
+                { href: "/security/sentinel", label: "Sentinel 3.0" },
+                { href: "/product/firewall", label: "Firewall" },
+              ].map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="group px-4 py-3.5 flex items-center justify-between gap-3 text-[15px] font-medium text-white/90 hover:bg-[#222222] transition-colors"
+                >
+                  <span>{item.label}</span>
+                  <span className="w-[24px] h-[24px] rounded-[5px] bg-[#ff7114] text-black flex items-center justify-center text-[12px] font-bold leading-none transition-transform duration-200 group-hover:translate-x-0.5 shrink-0">
+                    →
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Desktop / Tablet: original horizontal strip */}
+        <div className="hidden sm:grid max-w-[1380px] mx-auto pt-24 md:pt-32 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-center">
           <span className="font-heading text-[18px] text-white/40 font-normal">
             Explore more:
           </span>

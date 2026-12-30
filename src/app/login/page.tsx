@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function SignInPage() {
   return (
-    <main className="min-h-screen w-full bg-[#222222] text-white p-[10px] flex flex-col">
+    <main className="min-h-screen w-full bg-[#222222] text-white p-[6px] sm:p-[10px] flex flex-col">
       <section
         className="relative isolate flex-1 w-full rounded-[24px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] flex flex-col"
         style={{
@@ -54,7 +54,7 @@ export default function SignInPage() {
         </header>
 
         {/* Centered Sign In Card */}
-        <div className="relative z-10 flex-1 flex items-center justify-center px-4 sm:px-6 py-12">
+        <div className="relative z-10 flex-1 flex items-center justify-center px-2.5 sm:px-6 py-6 sm:py-12">
           <SignInCard />
         </div>
 

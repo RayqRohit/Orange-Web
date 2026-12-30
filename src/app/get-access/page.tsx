@@ -15,9 +15,9 @@ export default function DemoPage() {
       <Navbar />
 
       {/* ===== DEMO HERO (Exact folder responsive CSS: mobile / tablet / lg / xl) ===== */}
-      <div className="relative w-full bg-[#222222] p-[10px] pb-16 lg:pb-[10px]">
+      <div className="relative w-full bg-[#222222] p-[6px] sm:p-[10px] pb-12 sm:pb-16 lg:pb-[10px]">
         <section
-          className="relative isolate z-10 w-full rounded-[24px] bg-[#1a1a1a] border border-white/[0.06] grid grid-cols-1 lg:grid-cols-[1fr_38rem] items-start gap-8 lg:gap-20 px-3 pt-24 pb-3 md:px-6 md:pt-44 md:pb-6 lg:pt-28 lg:pb-16 lg:px-[max(2.5rem,calc(50%-50rem))]"
+          className="relative isolate z-10 w-full rounded-[24px] bg-[#1a1a1a] border border-white/[0.06] grid grid-cols-1 lg:grid-cols-[1fr_38rem] items-start gap-6 sm:gap-8 lg:gap-20 px-2 pt-20 pb-2 sm:px-3 sm:pt-24 sm:pb-3 md:px-6 md:pt-44 md:pb-6 lg:pt-28 lg:pb-16 lg:px-[max(2.5rem,calc(50%-50rem))]"
           style={{
             overflow: "clip",
           }}
