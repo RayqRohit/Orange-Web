@@ -192,7 +192,7 @@ export default function ContactPage() {
                       Office
                     </div>
                     <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.06] text-white font-normal">
-                      New York HQ
+                      San Francisco HQ
                     </h2>
                   </div>
 
@@ -203,7 +203,7 @@ export default function ContactPage() {
                     <address className="not-italic text-[16px] leading-[1.65] text-white/80">
                       548 Market Street
                       <br />
-                      150 Greenwich Street, 29th Floor
+                      Suite 41200
                       <br />
                       San Francisco, CA 94104
                     </address>
