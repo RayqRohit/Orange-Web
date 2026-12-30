@@ -189,7 +189,7 @@ export default function ResourcesContent() {
               <span className="text-white/40">// {featured.date}</span>
               <span className="text-white/40">// {featured.readTime}</span>
             </div>
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[46px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[520px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[46px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[520px]">
               <Link
                 href={`/blog/${featured.slug}`}
                 className="hover:text-[#f3b23a] transition-colors"
@@ -279,7 +279,7 @@ export default function ResourcesContent() {
               <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
                 → Latest
               </div>
-              <h2 className="font-heading text-[36px] sm:text-[42px] leading-[1.06] text-white font-normal">
+              <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.06] text-white font-normal">
                 All Articles.
               </h2>
             </div>

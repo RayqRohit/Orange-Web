@@ -138,7 +138,7 @@ export default function CompanyPage() {
       </div>
 
       {/* ===== COMPANY HIGHLIGHTS & HQ STRIP (Exact company.html reference) ===== */}
-      <div className="relative z-20 w-full bg-[#222222] pt-8 md:pt-12 pl-2 sm:pl-4 lg:pl-[19%] pr-2 sm:pr-4 lg:pr-8">
+      <div className="relative z-20 w-full bg-[#222222] pt-8 md:pt-12 pl-2 sm:pl-4 lg:pl-[19%] pr-1 sm:pr-4 lg:pr-8">
         <div className="rounded-[14px] bg-[#1a1a1a] border border-white/[0.06] p-5 sm:p-6">
           <div className="grid grid-cols-1 lg:grid-cols-[1.08fr_0.92fr] gap-5 items-stretch">
             {/* Left framed box with 4 corner dots */}
@@ -223,7 +223,7 @@ export default function CompanyPage() {
 
       {/* ===== FINAL CTA ===== */}
       <section className="relative w-full bg-[#222222] px-2 pt-4 pb-8">
-        <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
+        <div className="relative z-10 w-full min-h-[420px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
           <video
             muted
             loop
@@ -234,18 +234,18 @@ export default function CompanyPage() {
             <source src="/videos/cta-wave.mp4" type="video/mp4" />
           </video>
 
-          <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
+          <div className="relative z-10 w-full min-h-[420px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
             <div className="hidden md:block md:col-span-7 border-b border-white/25" />
             <div className="hidden md:block md:col-span-7 z-20 border-b border-white/25" />
             <div className="hidden md:block" />
             <div className="hidden md:block border-x border-white/25" />
-            <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
-              <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
+            <div className="flex items-center px-6 sm:px-10 md:px-12 pt-12 pb-8 md:py-10">
+              <h2 className="font-heading text-[34px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
                 Ship AI faster with security built in.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
-            <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
+            <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-12 md:py-10">
               <Link
                 href="/get-access"
                 className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium whitespace-nowrap transition-colors"

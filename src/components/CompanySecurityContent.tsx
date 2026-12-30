@@ -80,7 +80,7 @@ export default function CompanySecurityContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-5 md:px-10">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
       <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-12 lg:gap-16 items-start">
         {/* Sticky Left TOC Rail */}
         <aside className="hidden lg:block sticky top-32 pt-2">
@@ -131,13 +131,13 @@ export default function CompanySecurityContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-28 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36">
           {/* ===== //01 SECURITY PILLARS ===== */}
           <div id="security-pillars" className="scroll-mt-28">
             <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
               Security Pillars
             </div>
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
               Security controls for production AI.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[680px] mb-10">
@@ -180,7 +180,7 @@ export default function CompanySecurityContent() {
             <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
               Trust Center
             </div>
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
               Inspect Ironwall AI&apos;s security posture.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[680px] mb-10">

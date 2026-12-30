@@ -268,7 +268,7 @@ export default function GlossaryContent() {
         <img
           src="/images/glossary-bg.png"
           alt=""
-          className="w-full min-w-[480px] max-w-none h-auto"
+          className="w-full md:min-w-[480px] max-w-none h-auto"
         />
       </div>
       <div className="relative z-10 max-w-[1380px] mx-auto space-y-24 md:space-y-44">

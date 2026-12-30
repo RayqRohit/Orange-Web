@@ -160,7 +160,7 @@ export default function CompanyContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-5 md:px-10">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
       <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[220px_1fr] gap-12 lg:gap-16 items-start">
         {/* Sticky Left TOC Rail */}
         <aside className="hidden lg:block sticky top-32 pt-2">
@@ -209,13 +209,13 @@ export default function CompanyContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-28 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36">
           {/* ===== //01 STORY ===== */}
           <div id="story" className="scroll-mt-28">
             <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
               Logs Catch Breaches. Ironwall Stops Them.
             </div>
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-6">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-6">
               Traditional security logged AI failures after the fact. We built
               Ironwall AI to block them live.
             </h2>
@@ -315,7 +315,7 @@ export default function CompanyContent() {
             <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
               Team
             </div>
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-4">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-4">
               The team building Ironwall AI.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[600px] mb-10">
@@ -395,7 +395,7 @@ export default function CompanyContent() {
             <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
               Investors
             </div>
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10">
               Backed by leading AI venture funds.
             </h2>
 
@@ -431,7 +431,7 @@ export default function CompanyContent() {
 
           {/* ===== //04 CAREERS / OPEN ROLES (Exact company#open-roles reference) ===== */}
           <div id="open-roles" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-3">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-3">
               Open roles
             </h2>
             <p className="text-[16.5px] text-white/55 mb-10">
