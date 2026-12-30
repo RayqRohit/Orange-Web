@@ -7,6 +7,10 @@ export const metadata: Metadata = {
   title: "Log In",
   description:
     "Log in to the Ironwall AI console to configure firewall rules, inspect live alerts, and manage red-team scans.",
+  robots: {
+    index: false,
+    follow: false,
+  },
 };
 
 export default function SignInPage() {
