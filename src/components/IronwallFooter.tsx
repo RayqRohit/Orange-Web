@@ -509,24 +509,24 @@ export function FooterSection() {
           />
         </div>
 
-        <div className="relative z-10 w-full px-6 sm:px-10 lg:px-12 pt-14 pb-8">
+        <div className="relative z-10 w-full px-6 sm:px-10 lg:px-12 2xl:px-16 pt-14 2xl:pt-16 pb-8">
           {/* Top Row: Ironwall Logo (left) | Tagline + 3 Cert Badges (right) */}
-          <div className="flex flex-wrap items-center justify-between gap-6 pb-20 lg:pb-24">
+          <div className="flex flex-wrap items-center justify-between gap-6 pb-20 lg:pb-24 2xl:pb-28">
             <Link href="/" className="inline-flex">
-              <IronwallLogo className="!h-[28px]" />
+              <IronwallLogo className="!h-[28px] 2xl:!h-[34px]" />
             </Link>
 
             <div className="flex flex-wrap items-center gap-5">
-              <span className="font-heading text-[18px] sm:text-[20px] leading-none text-[#f3b23a]">
+              <span className="font-heading text-[18px] sm:text-[20px] 2xl:text-[24px] leading-none text-[#f3b23a]">
                 Defense for the AI Era.
               </span>
-              <div className="flex items-center gap-3">
+              <div className="flex items-center gap-3 2xl:gap-4">
                 {FOOTER_BADGES.map((badge) => (
                   <img
                     key={badge.alt}
                     src={badge.src}
                     alt={badge.alt}
-                    className="w-8 h-8 object-contain opacity-90"
+                    className="w-8 h-8 2xl:w-10 2xl:h-10 object-contain opacity-90"
                   />
                 ))}
               </div>
@@ -534,23 +534,23 @@ export function FooterSection() {
           </div>
 
           {/* Footer Nav Grid (exact 2-row 4-column structure from Images 2 & 3) */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-14 pb-20 lg:pb-24">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-8 2xl:gap-x-10 gap-y-14 2xl:gap-y-16 pb-20 lg:pb-24 2xl:pb-28">
             {/* Row 1, Col 1: //01 Platform */}
             <div>
               <div className="flex items-start gap-2 mb-4">
-                <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
+                <span className="font-mono-zd text-[9px] 2xl:text-[11px] text-[#f3b23a] pt-[5px] shrink-0">
                     //01
                 </span>
-                <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
+                <h3 className="font-heading text-[19px] 2xl:text-[23px] leading-[1.1] text-white font-normal">
                   Product
                 </h3>
               </div>
-              <ul className="space-y-1.5 pl-[31px]">
+              <ul className="space-y-1.5 pl-[31px] 2xl:pl-[36px]">
                 {FOOTER_PLATFORM.map((item) => (
                   <li key={item.label}>
                     <Link
                       href={item.href}
-                      className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
+                      className="font-label text-[14.5px] 2xl:text-[17px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                     >
                       {item.label}
                     </Link>
@@ -562,17 +562,17 @@ export function FooterSection() {
             {/* Row 1, Cols 2–4: //03 Teams */}
             <div className="col-span-2 lg:col-span-3">
               <div className="flex items-start gap-2 mb-3">
-                <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
+                <span className="font-mono-zd text-[9px] 2xl:text-[11px] text-[#f3b23a] pt-[5px] shrink-0">
                     //03
                 </span>
-                <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
+                <h3 className="font-heading text-[19px] 2xl:text-[23px] leading-[1.1] text-white font-normal">
                   Teams
                 </h3>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-x-8 gap-y-8 pl-[31px]">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-x-8 gap-y-8 pl-[31px] 2xl:pl-[36px]">
                 <div>
-                  <div className="font-mono-zd text-[8.5px] uppercase tracking-[0.08em] text-white/40 mb-2.5">
+                  <div className="font-mono-zd text-[8.5px] 2xl:text-[10.5px] uppercase tracking-[0.08em] text-white/40 mb-2.5">
                     By Industry
                   </div>
                   <ul className="space-y-1.5">
@@ -580,7 +580,7 @@ export function FooterSection() {
                       <li key={item.label}>
                         <Link
                           href={item.href}
-                          className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
+                          className="font-label text-[14.5px] 2xl:text-[17px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                         >
                           {item.label}
                         </Link>
@@ -590,7 +590,7 @@ export function FooterSection() {
                 </div>
 
                 <div>
-                  <div className="font-mono-zd text-[8.5px] uppercase tracking-[0.08em] text-white/40 mb-2.5">
+                  <div className="font-mono-zd text-[8.5px] 2xl:text-[10.5px] uppercase tracking-[0.08em] text-white/40 mb-2.5">
                     By Role
                   </div>
                   <ul className="space-y-1.5">
@@ -598,7 +598,7 @@ export function FooterSection() {
                       <li key={item.label}>
                         <Link
                           href={item.href}
-                          className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
+                          className="font-label text-[14.5px] 2xl:text-[17px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                         >
                           {item.label}
                         </Link>
@@ -608,7 +608,7 @@ export function FooterSection() {
                 </div>
 
                 <div>
-                  <div className="font-mono-zd text-[8.5px] uppercase tracking-[0.08em] text-white/40 mb-2.5">
+                  <div className="font-mono-zd text-[8.5px] 2xl:text-[10.5px] uppercase tracking-[0.08em] text-white/40 mb-2.5">
                     By Tool
                   </div>
                   <ul className="space-y-1.5">
@@ -616,7 +616,7 @@ export function FooterSection() {
                       <li key={item.label}>
                         <Link
                           href={item.href}
-                          className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
+                          className="font-label text-[14.5px] 2xl:text-[17px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                         >
                           {item.label}
                         </Link>
@@ -630,19 +630,19 @@ export function FooterSection() {
             {/* Row 2, Col 1: //02 Security */}
             <div>
               <div className="flex items-start gap-2 mb-4">
-                <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
+                <span className="font-mono-zd text-[9px] 2xl:text-[11px] text-[#f3b23a] pt-[5px] shrink-0">
                     //02
                 </span>
-                <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
+                <h3 className="font-heading text-[19px] 2xl:text-[23px] leading-[1.1] text-white font-normal">
                   Security
                 </h3>
               </div>
-              <ul className="space-y-1.5 pl-[31px]">
+              <ul className="space-y-1.5 pl-[31px] 2xl:pl-[36px]">
                 {FOOTER_MODELS.map((item) => (
                   <li key={item.label}>
                     <Link
                       href={item.href}
-                      className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
+                      className="font-label text-[14.5px] 2xl:text-[17px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                     >
                       {item.label}
                     </Link>
@@ -654,19 +654,19 @@ export function FooterSection() {
             {/* Row 2, Col 2: //04 Docs */}
             <div>
               <div className="flex items-start gap-2 mb-4">
-                <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
+                <span className="font-mono-zd text-[9px] 2xl:text-[11px] text-[#f3b23a] pt-[5px] shrink-0">
                     //04
                 </span>
-                <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
+                <h3 className="font-heading text-[19px] 2xl:text-[23px] leading-[1.1] text-white font-normal">
                   Docs
                 </h3>
               </div>
-              <ul className="space-y-1.5 pl-[31px]">
+              <ul className="space-y-1.5 pl-[31px] 2xl:pl-[36px]">
                 {FOOTER_DEVELOPERS.map((item) => (
                   <li key={item.label}>
                     <Link
                       href={item.href}
-                      className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
+                      className="font-label text-[14.5px] 2xl:text-[17px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                     >
                       {item.label}
                     </Link>
@@ -678,19 +678,19 @@ export function FooterSection() {
             {/* Row 2, Col 3: //05 Pricing */}
             <div>
               <div className="flex items-start gap-2 mb-4">
-                <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
+                <span className="font-mono-zd text-[9px] 2xl:text-[11px] text-[#f3b23a] pt-[5px] shrink-0">
                     //05
                 </span>
-                <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
+                <h3 className="font-heading text-[19px] 2xl:text-[23px] leading-[1.1] text-white font-normal">
                   Pricing
                 </h3>
               </div>
-              <ul className="space-y-1.5 pl-[31px]">
+              <ul className="space-y-1.5 pl-[31px] 2xl:pl-[36px]">
                 {FOOTER_PRICING.map((item) => (
                   <li key={item.label}>
                     <Link
                       href={item.href}
-                      className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
+                      className="font-label text-[14.5px] 2xl:text-[17px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                     >
                       {item.label}
                     </Link>
@@ -702,19 +702,19 @@ export function FooterSection() {
             {/* Row 2, Col 4: //06 About */}
             <div>
               <div className="flex items-start gap-2 mb-4">
-                <span className="font-mono-zd text-[9px] text-[#f3b23a] pt-[5px] shrink-0">
+                <span className="font-mono-zd text-[9px] 2xl:text-[11px] text-[#f3b23a] pt-[5px] shrink-0">
                     //06
                 </span>
-                <h3 className="font-heading text-[19px] leading-[1.1] text-white font-normal">
+                <h3 className="font-heading text-[19px] 2xl:text-[23px] leading-[1.1] text-white font-normal">
                   About
                 </h3>
               </div>
-              <ul className="space-y-1.5 pl-[31px]">
+              <ul className="space-y-1.5 pl-[31px] 2xl:pl-[36px]">
                 {FOOTER_COMPANY.map((item) => (
                   <li key={item.label}>
                     <Link
                       href={item.href}
-                      className="font-label text-[14.5px] leading-[1.6] text-white/65 hover:text-white transition-colors"
+                      className="font-label text-[14.5px] 2xl:text-[17px] leading-[1.6] text-white/65 hover:text-white transition-colors"
                     >
                       {item.label}
                     </Link>
@@ -729,7 +729,7 @@ export function FooterSection() {
         <div className="relative z-10 w-full border-y border-white/[0.06]">
           <div className="h-3 border-b border-white/[0.05]" />
           <div
-            className="py-5 px-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-2"
+            className="py-5 2xl:py-6 px-6 flex flex-wrap items-center justify-center gap-x-8 2xl:gap-x-10 gap-y-2"
             style={{
               backgroundImage:
                 "linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px)",
@@ -740,13 +740,13 @@ export function FooterSection() {
                 "linear-gradient(to right, transparent 0%, black 22%, black 78%, transparent 100%)",
             }}
           >
-            <span className="text-[#f3b23a] text-[12px] leading-none">•</span>
+            <span className="text-[#f3b23a] text-[12px] 2xl:text-[14px] leading-none">•</span>
             {FOOTER_STRIP_BADGES.map((badge) => (
               <React.Fragment key={badge}>
-                <span className="font-label text-[12px] font-normal tracking-[-0.01em] text-white/90 whitespace-nowrap">
+                <span className="font-label text-[12px] 2xl:text-[14.5px] font-normal tracking-[-0.01em] text-white/90 whitespace-nowrap">
                   {badge}
                 </span>
-                <span className="text-[#f3b23a] text-[12px] leading-none">
+                <span className="text-[#f3b23a] text-[12px] 2xl:text-[14px] leading-none">
                   •
                 </span>
               </React.Fragment>
@@ -756,9 +756,9 @@ export function FooterSection() {
         </div>
 
         {/* Bottom Legal Links Row + Copyright/Address Row + Giant Outlined Wordmark */}
-        <div className="relative z-10 w-full px-6 sm:px-10 lg:px-12 pt-12 pb-6">
+        <div className="relative z-10 w-full px-6 sm:px-10 lg:px-12 2xl:px-16 pt-12 pb-6">
           {/* Legal Links (4 equal columns) */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 pb-8 border-b border-white/[0.08] font-label text-[13.5px] text-white/75">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 pb-8 border-b border-white/[0.08] font-label text-[13.5px] 2xl:text-[15.5px] text-white/75">
             <Link href="/legal/privacy-statement" className="hover:text-white transition-colors">
               Privacy Statement
             </Link>
@@ -774,7 +774,7 @@ export function FooterSection() {
           </div>
 
           {/* Copyright & Address Row */}
-          <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 py-8 font-label text-[13px] text-white/70">
+          <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 py-8 font-label text-[13px] 2xl:text-[15px] text-white/70">
             <div>© 2026 Ironwall AI, Inc.</div>
             <div>All rights reserved.</div>
             <div className="sm:col-span-2">
