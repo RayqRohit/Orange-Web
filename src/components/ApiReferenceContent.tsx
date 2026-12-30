@@ -337,11 +337,11 @@ export default function ApiReferenceContent() {
   ];
 
   return (
-    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-24 px-3.5 sm:px-5 md:px-10">
-      <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[220px_1fr] gap-12 lg:gap-14 items-start">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-24 2xl:py-28 px-3.5 sm:px-5 md:px-10 2xl:px-14">
+      <div className="max-w-[1380px] 2xl:max-w-[1680px] mx-auto grid grid-cols-1 lg:grid-cols-[220px_1fr] 2xl:grid-cols-[270px_1fr] gap-12 lg:gap-14 2xl:gap-20 items-start">
         {/* Sticky Left TOC Rail */}
-        <aside className="hidden lg:block sticky top-32 pt-2">
-          <div className="font-label text-[11.5px] uppercase tracking-[0.08em] text-white/35 mb-4">
+        <aside className="hidden lg:block sticky top-32 2xl:top-36 pt-2">
+          <div className="font-label text-[11.5px] 2xl:text-[13px] uppercase tracking-[0.08em] text-white/35 mb-4">
             API Docs
           </div>
           <nav className="relative flex flex-col">
@@ -353,17 +353,17 @@ export default function ApiReferenceContent() {
                 <div key={item.id} className="relative flex flex-col">
                   <a
                     href={`#${item.id}`}
-                    className="group flex items-baseline gap-3 py-1"
+                    className="group flex items-baseline gap-3 2xl:gap-3.5 py-1"
                   >
                     <span
-                      className={`font-label text-[12.5px] font-medium ${
+                      className={`font-label text-[12.5px] 2xl:text-[14px] font-medium ${
                         isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
                       }`}
                     >
                       {item.code}
                     </span>
                     <span
-                      className={`font-heading text-[17px] leading-snug transition-colors ${
+                      className={`font-heading text-[17px] 2xl:text-[20px] leading-snug transition-colors ${
                         isActive
                           ? "text-white"
                           : isPassed
@@ -375,7 +375,7 @@ export default function ApiReferenceContent() {
                     </span>
                   </a>
                   {!isLast && (
-                    <div className="relative w-px h-[44px] ml-[9px] my-1 bg-white/15">
+                    <div className="relative w-px h-[44px] 2xl:h-[56px] ml-[9px] 2xl:ml-[10px] my-1 bg-white/15">
                       <div
                         className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
                         style={{
@@ -391,26 +391,26 @@ export default function ApiReferenceContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-24">
+        <div className="min-w-0 w-full space-y-24 2xl:space-y-32">
           {/* ===== //01 INTRODUCTION ===== */}
           <div id="introduction" className="scroll-mt-28">
-            <div className="flex flex-wrap items-center gap-2.5 mb-6">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 font-label text-[12px] uppercase tracking-[0.06em] text-emerald-400">
+            <div className="flex flex-wrap items-center gap-2.5 2xl:gap-3 mb-6">
+              <span className="inline-flex items-center gap-1.5 px-3 2xl:px-3.5 py-1 2xl:py-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 font-label text-[12px] 2xl:text-[13.5px] uppercase tracking-[0.06em] text-emerald-400">
                 <span className="w-[6px] h-[6px] rounded-full bg-emerald-400" />
                 20 Endpoints
               </span>
-              <span className="px-3 py-1 rounded-full border border-white/10 bg-[#1a1a1a] font-label text-[12px] uppercase tracking-[0.06em] text-white/60">
+              <span className="px-3 2xl:px-3.5 py-1 2xl:py-1.5 rounded-full border border-white/10 bg-[#1a1a1a] font-label text-[12px] 2xl:text-[13.5px] uppercase tracking-[0.06em] text-white/60">
                 v3 REST API
               </span>
-              <span className="px-3 py-1 rounded-full border border-white/10 bg-[#1a1a1a] font-label text-[12px] uppercase tracking-[0.06em] text-white/60">
+              <span className="px-3 2xl:px-3.5 py-1 2xl:py-1.5 rounded-full border border-white/10 bg-[#1a1a1a] font-label text-[12px] 2xl:text-[13.5px] uppercase tracking-[0.06em] text-white/60">
                 OpenAPI 3.1
               </span>
             </div>
 
-            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[50px] 2xl:text-[60px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 2xl:mb-6 max-w-[780px] 2xl:max-w-[940px]">
               Ironwall AI Firewall API Docs.
             </h2>
-            <p className="text-[18px] leading-[1.6] text-white/60 max-w-[680px] mb-8">
+            <p className="text-[18px] 2xl:text-[21px] leading-[1.6] text-white/60 max-w-[680px] 2xl:max-w-[820px] mb-8 2xl:mb-10">
               Every endpoint accepts and returns JSON over HTTPS. Generate a
               typed client in Python, TypeScript, Go, or Java, or test any route
               directly in the interactive explorer below.
@@ -552,10 +552,10 @@ export default function ApiReferenceContent() {
 
           {/* ===== //02 AUTHENTICATION ===== */}
           <div id="authentication" className="scroll-mt-28">
-            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-4">
+            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] 2xl:text-[54px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-4 2xl:mb-5">
               Authentication.
             </h2>
-            <p className="text-[17.5px] leading-[1.6] text-white/60 max-w-[660px] mb-8">
+            <p className="text-[17.5px] 2xl:text-[20px] leading-[1.6] text-white/60 max-w-[660px] 2xl:max-w-[780px] mb-8 2xl:mb-10">
               Authenticate every request with your{" "}
               <code className="font-label text-[#f3b23a] bg-[#f3b23a]/10 px-1.5 py-0.5 rounded-[3px] text-[14.5px]">
                 x-api-key
@@ -580,12 +580,12 @@ export default function ApiReferenceContent() {
 
           {/* ===== //03 INTERACTIVE ENDPOINT EXPLORER ===== */}
           <div id="explorer" className="scroll-mt-28">
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 2xl:mb-8">
               <div>
-                <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal">
+                <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] 2xl:text-[54px] leading-[1.08] tracking-[-0.02em] text-white font-normal">
                   Endpoint Explorer.
                 </h2>
-                <p className="text-[16.5px] text-white/55 mt-2">
+                <p className="text-[16.5px] 2xl:text-[19px] text-white/55 mt-2">
                   Filter routes and click any endpoint to inspect its live cURL
                   request and sample response.
                 </p>
@@ -742,10 +742,10 @@ export default function ApiReferenceContent() {
 
           {/* ===== //04 RESPONSE SCHEMA ===== */}
           <div id="response-schema" className="scroll-mt-28">
-            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-8">
+            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] 2xl:text-[54px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-8 2xl:mb-10">
               Response Schema.
             </h2>
-            <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+            <div className="p-[6px] 2xl:p-[8px] rounded-[14px] 2xl:rounded-[16px] border border-white/[0.06] bg-white/[0.02]">
               <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] divide-y divide-[#343434] overflow-hidden">
                 {[
                   { field: "action", type: "string", req: true, desc: "Decision returned: allow, redact, block, or quarantine." },
@@ -756,25 +756,25 @@ export default function ApiReferenceContent() {
                 ].map((f) => (
                   <div
                     key={f.field}
-                    className="grid grid-cols-1 sm:grid-cols-[210px_110px_1fr] divide-y sm:divide-y-0 sm:divide-x divide-[#343434] items-stretch"
+                    className="grid grid-cols-1 sm:grid-cols-[210px_110px_1fr] 2xl:grid-cols-[240px_130px_1fr] divide-y sm:divide-y-0 sm:divide-x divide-[#343434] items-stretch"
                   >
-                    <div className="px-6 py-4 flex items-center gap-2">
-                      <code className="font-label text-[14px] text-[#f3b23a]">
+                    <div className="px-6 2xl:px-7 py-4 2xl:py-5 flex items-center gap-2">
+                      <code className="font-label text-[14px] 2xl:text-[16px] text-[#f3b23a]">
                         {f.field}
                       </code>
                       {f.req && (
-                        <span className="font-label text-[10.5px] uppercase text-white/35 border border-white/10 px-1.5 py-0.5 rounded-[3px]">
+                        <span className="font-label text-[10.5px] 2xl:text-[12px] uppercase text-white/35 border border-white/10 px-1.5 py-0.5 rounded-[3px]">
                           req
                         </span>
                       )}
                     </div>
-                    <div className="px-6 py-4 flex items-center">
-                      <span className="font-label text-[12.5px] text-emerald-400/80">
+                    <div className="px-6 2xl:px-7 py-4 2xl:py-5 flex items-center">
+                      <span className="font-label text-[12.5px] 2xl:text-[14.5px] text-emerald-400/80">
                         {f.type}
                       </span>
                     </div>
-                    <div className="px-6 py-4 flex items-center">
-                      <span className="text-[15px] text-white/65">{f.desc}</span>
+                    <div className="px-6 2xl:px-7 py-4 2xl:py-5 flex items-center">
+                      <span className="text-[15px] 2xl:text-[17px] text-white/65">{f.desc}</span>
                     </div>
                   </div>
                 ))}
@@ -784,25 +784,25 @@ export default function ApiReferenceContent() {
 
           {/* ===== //05 ERROR CODES ===== */}
           <div id="errors" className="scroll-mt-28">
-            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-8">
+            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] 2xl:text-[54px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-8 2xl:mb-10">
               Error Codes.
             </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 2xl:gap-4">
               {ERROR_CODES.map((e) => (
                 <div
                   key={e.code}
-                  className="p-5 rounded-[10px] border border-[#343434] bg-[#1a1a1a] flex flex-col gap-2"
+                  className="p-5 2xl:p-7 rounded-[10px] 2xl:rounded-[12px] border border-[#343434] bg-[#1a1a1a] flex flex-col gap-2 2xl:gap-2.5"
                 >
                   <div className="flex items-center justify-between">
-                    <code className="font-label text-[16.5px] font-semibold text-white">
+                    <code className="font-label text-[16.5px] 2xl:text-[19px] font-semibold text-white">
                       {e.code}
                     </code>
-                    <span className={`w-[8px] h-[8px] rounded-full ${e.dot}`} />
+                    <span className={`w-[8px] h-[8px] 2xl:w-[10px] 2xl:h-[10px] rounded-full ${e.dot}`} />
                   </div>
-                  <div className="font-label text-[13.5px] text-white/85">
+                  <div className="font-label text-[13.5px] 2xl:text-[15.5px] text-white/85">
                     {e.name}
                   </div>
-                  <p className="text-[14px] leading-[1.5] text-white/50">
+                  <p className="text-[14px] 2xl:text-[16px] leading-[1.5] text-white/50">
                     {e.desc}
                   </p>
                 </div>

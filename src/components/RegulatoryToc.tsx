@@ -49,7 +49,7 @@ export default function RegulatoryToc({ items }: { items: TocItem[] }) {
   }, [items]);
 
   return (
-    <aside className="hidden lg:block sticky top-32 pt-2">
+    <aside className="hidden lg:block sticky top-32 2xl:top-36 pt-2">
       <nav className="relative flex flex-col">
         {items.map((item, idx) => {
           const isActive = idx === activeIdx;
@@ -59,10 +59,10 @@ export default function RegulatoryToc({ items }: { items: TocItem[] }) {
             <div key={item.id} className="relative flex flex-col">
               <a
                 href={`#${item.id}`}
-                className="group flex items-baseline gap-3 py-1"
+                className="group flex items-baseline gap-3 2xl:gap-3.5 py-1"
               >
                 <span
-                  className={`font-label text-[11px] font-medium transition-colors ${
+                  className={`font-label text-[11px] 2xl:text-[12.5px] font-medium transition-colors ${
                     isActive || isPassed
                       ? "text-[#f3b23a]"
                       : "text-white/35 group-hover:text-white/60"
@@ -71,7 +71,7 @@ export default function RegulatoryToc({ items }: { items: TocItem[] }) {
                   {item.code}
                 </span>
                 <span
-                  className={`font-heading text-[20px] leading-snug transition-colors ${
+                  className={`font-heading text-[20px] 2xl:text-[23px] leading-snug transition-colors ${
                     isActive
                       ? "text-white"
                       : isPassed
@@ -83,7 +83,7 @@ export default function RegulatoryToc({ items }: { items: TocItem[] }) {
                 </span>
               </a>
               {!isLast && (
-                <div className="relative ml-[14px] my-1.5 w-px h-[56px] bg-white/15 overflow-hidden">
+                <div className="relative ml-[14px] 2xl:ml-[16px] my-1.5 w-px h-[56px] 2xl:h-[68px] bg-white/15 overflow-hidden">
                   <div
                     className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
                     style={{

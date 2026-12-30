@@ -180,11 +180,11 @@ export default function QuickstartContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-24 px-3.5 sm:px-5 md:px-10">
-      <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[230px_1fr] gap-12 lg:gap-16 items-start">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-24 2xl:py-28 px-3.5 sm:px-5 md:px-10 2xl:px-14">
+      <div className="max-w-[1380px] 2xl:max-w-[1680px] mx-auto grid grid-cols-1 lg:grid-cols-[230px_1fr] 2xl:grid-cols-[280px_1fr] gap-12 lg:gap-16 2xl:gap-20 items-start">
         {/* Sticky Left TOC Rail */}
-        <aside className="hidden lg:block sticky top-32 pt-2">
-          <div className="font-label text-[11.5px] uppercase tracking-[0.08em] text-white/35 mb-4">
+        <aside className="hidden lg:block sticky top-32 2xl:top-36 pt-2">
+          <div className="font-label text-[11.5px] 2xl:text-[13px] uppercase tracking-[0.08em] text-white/35 mb-4">
             On this page
           </div>
           <nav className="relative flex flex-col">
@@ -196,17 +196,17 @@ export default function QuickstartContent() {
                 <div key={item.id} className="relative flex flex-col">
                   <a
                     href={`#${item.id}`}
-                    className="group flex items-baseline gap-3 py-1"
+                    className="group flex items-baseline gap-3 2xl:gap-3.5 py-1"
                   >
                     <span
-                      className={`font-label text-[12.5px] font-medium ${
+                      className={`font-label text-[12.5px] 2xl:text-[14px] font-medium ${
                         isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
                       }`}
                     >
                       {item.code}
                     </span>
                     <span
-                      className={`font-heading text-[17px] leading-snug transition-colors ${
+                      className={`font-heading text-[17px] 2xl:text-[20px] leading-snug transition-colors ${
                         isActive
                           ? "text-white"
                           : isPassed
@@ -218,7 +218,7 @@ export default function QuickstartContent() {
                     </span>
                   </a>
                   {!isLast && (
-                    <div className="relative w-px h-[44px] ml-[9px] my-1 bg-white/15">
+                    <div className="relative w-px h-[44px] 2xl:h-[56px] ml-[9px] 2xl:ml-[10px] my-1 bg-white/15">
                       <div
                         className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
                         style={{
@@ -234,27 +234,27 @@ export default function QuickstartContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-24">
+        <div className="min-w-0 w-full space-y-24 2xl:space-y-32">
           {/* ===== //01 OVERVIEW ===== */}
           <div id="overview" className="scroll-mt-28">
             {/* Compact Status Strip */}
-            <div className="flex flex-wrap items-center gap-2.5 mb-6">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-[#f3b23a]/30 bg-[#f3b23a]/10 font-label text-[12px] uppercase tracking-[0.06em] text-[#f3b23a]">
+            <div className="flex flex-wrap items-center gap-2.5 2xl:gap-3 mb-6">
+              <span className="inline-flex items-center gap-1.5 px-3 2xl:px-3.5 py-1 2xl:py-1.5 rounded-full border border-[#f3b23a]/30 bg-[#f3b23a]/10 font-label text-[12px] 2xl:text-[13.5px] uppercase tracking-[0.06em] text-[#f3b23a]">
                 <span className="w-[6px] h-[6px] rounded-full bg-[#f3b23a]" />
                 ~5 min setup
               </span>
-              <span className="px-3 py-1 rounded-full border border-white/10 bg-[#1a1a1a] font-label text-[12px] uppercase tracking-[0.06em] text-white/60">
+              <span className="px-3 2xl:px-3.5 py-1 2xl:py-1.5 rounded-full border border-white/10 bg-[#1a1a1a] font-label text-[12px] 2xl:text-[13.5px] uppercase tracking-[0.06em] text-white/60">
                 REST / JSON
               </span>
-              <span className="px-3 py-1 rounded-full border border-white/10 bg-[#1a1a1a] font-label text-[12px] uppercase tracking-[0.06em] text-white/60">
+              <span className="px-3 2xl:px-3.5 py-1 2xl:py-1.5 rounded-full border border-white/10 bg-[#1a1a1a] font-label text-[12px] 2xl:text-[13.5px] uppercase tracking-[0.06em] text-white/60">
                 OpenAPI 3.1
               </span>
             </div>
 
-            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[50px] 2xl:text-[60px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 2xl:mb-6 max-w-[780px] 2xl:max-w-[940px]">
               First protected prompt in minutes.
             </h2>
-            <p className="text-[18px] leading-[1.6] text-white/60 max-w-[680px] mb-10">
+            <p className="text-[18px] 2xl:text-[21px] leading-[1.6] text-white/60 max-w-[680px] 2xl:max-w-[820px] mb-10 2xl:mb-12">
               The Ironwall AI Firewall API acts as a low-latency inline shield
               for your LLMs and agents. Send any prompt or tool call and get back
               an action with OWASP tags and a SIEM-ready trace ID.
@@ -384,10 +384,10 @@ export default function QuickstartContent() {
           {/* ===== //02 GET YOUR API KEY ===== */}
           <div id="api-key" className="scroll-mt-28">
             <StepBadge num="01" />
-            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-4 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] 2xl:text-[54px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-4 2xl:mb-5 max-w-[780px] 2xl:max-w-[940px]">
               Provision and configure your API key.
             </h2>
-            <p className="text-[17.5px] leading-[1.6] text-white/60 max-w-[660px] mb-8">
+            <p className="text-[17.5px] 2xl:text-[20px] leading-[1.6] text-white/60 max-w-[660px] 2xl:max-w-[780px] mb-8 2xl:mb-10">
               Log in to Ironwall Dashboard, navigate to{" "}
               <span className="text-white/95 font-medium">
                 Developers → API Keys
@@ -424,10 +424,10 @@ export default function QuickstartContent() {
           {/* ===== //03 SEND YOUR FIRST REQUEST (Side-by-side live console) ===== */}
           <div id="first-request" className="scroll-mt-28">
             <StepBadge num="02" />
-            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-4 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] 2xl:text-[54px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-4 2xl:mb-5 max-w-[780px] 2xl:max-w-[940px]">
               Send your first validation request.
             </h2>
-            <p className="text-[17.5px] leading-[1.6] text-white/60 max-w-[680px] mb-8">
+            <p className="text-[17.5px] 2xl:text-[20px] leading-[1.6] text-white/60 max-w-[680px] 2xl:max-w-[800px] mb-8 2xl:mb-10">
               Make a synchronous{" "}
               <code className="font-label text-[#f3b23a] bg-[#f3b23a]/10 px-1.5 py-0.5 rounded-[3px] text-[14.5px]">
                 POST
@@ -512,52 +512,52 @@ export default function QuickstartContent() {
           {/* ===== //04 INTERPRET THE VERDICT (2x2 Interactive Cards) ===== */}
           <div id="verdicts" className="scroll-mt-28">
             <StepBadge num="03" />
-            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-8 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] 2xl:text-[54px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-8 2xl:mb-10 max-w-[780px] 2xl:max-w-[940px]">
               Interpret the verdict.
             </h2>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 2xl:gap-5">
               {VERDICT_TYPES.map((v) => (
                 <div
                   key={v.verdict}
-                  className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex"
+                  className="p-[6px] 2xl:p-[8px] rounded-[14px] 2xl:rounded-[16px] border border-white/[0.06] bg-white/[0.02] flex"
                 >
                   <div
                     className={`w-full rounded-[9px] border border-[#343434] bg-[#181818] ${v.accent} transition-colors overflow-hidden flex flex-col justify-between`}
                     style={{ backgroundImage: v.glow }}
                   >
-                    <div className="px-5 py-4 border-b border-[#2c2c2c] flex items-center justify-between gap-3">
-                      <div className="flex items-center gap-3 min-w-0">
-                        <span className="w-[40px] h-[40px] rounded-[8px] border border-white/[0.09] bg-[#202020]/90 flex items-center justify-center shrink-0">
+                    <div className="px-5 2xl:px-6 py-4 2xl:py-5 border-b border-[#2c2c2c] flex items-center justify-between gap-3">
+                      <div className="flex items-center gap-3 2xl:gap-3.5 min-w-0">
+                        <span className="w-[40px] h-[40px] 2xl:w-[46px] 2xl:h-[46px] rounded-[8px] border border-white/[0.09] bg-[#202020]/90 flex items-center justify-center shrink-0">
                           <img
                             src={v.icon}
                             alt=""
-                            className="w-[20px] h-[20px] object-contain"
+                            className="w-[20px] h-[20px] 2xl:w-[24px] 2xl:h-[24px] object-contain"
                           />
                         </span>
                         <div className="min-w-0">
-                          <h3 className="font-heading text-[22px] leading-tight text-white truncate">
+                          <h3 className="font-heading text-[22px] 2xl:text-[26px] leading-tight text-white truncate">
                             {v.label}
                           </h3>
-                          <code className="font-label text-[12px] text-white/45">
+                          <code className="font-label text-[12px] 2xl:text-[13.5px] text-white/45">
                             {v.verdict}
                           </code>
                         </div>
                       </div>
                       <span
-                        className={`px-2.5 py-1 rounded-[4px] border font-label text-[11px] uppercase tracking-[0.05em] whitespace-nowrap shrink-0 ${v.badge}`}
+                        className={`px-2.5 2xl:px-3 py-1 rounded-[4px] border font-label text-[11px] 2xl:text-[12.5px] uppercase tracking-[0.05em] whitespace-nowrap shrink-0 ${v.badge}`}
                       >
                         {v.action}
                       </span>
                     </div>
 
-                    <div className="px-5 py-4 flex-1">
-                      <p className="text-[15.5px] leading-[1.55] text-white/65">
+                    <div className="px-5 2xl:px-6 py-4 2xl:py-5 flex-1">
+                      <p className="text-[15.5px] 2xl:text-[17.5px] leading-[1.55] text-white/65">
                         {v.desc}
                       </p>
                     </div>
 
-                    <div className="px-5 py-3 border-t border-[#2c2c2c] bg-[#141414]/80 font-label text-[12.5px] text-white/55 truncate">
+                    <div className="px-5 2xl:px-6 py-3 2xl:py-3.5 border-t border-[#2c2c2c] bg-[#141414]/80 font-label text-[12.5px] 2xl:text-[14px] text-white/55 truncate">
                       <code className="text-white/75">{v.snippet}</code>
                     </div>
                   </div>
@@ -568,31 +568,31 @@ export default function QuickstartContent() {
 
           {/* ===== //05 MODEL ENGINES ===== */}
           <div id="models" className="scroll-mt-28">
-            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-8 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] 2xl:text-[54px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-8 2xl:mb-10 max-w-[780px] 2xl:max-w-[940px]">
               Choose a model engine.
             </h2>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div className="p-[6px] rounded-[14px] border border-[#f3b23a]/25 bg-[#f3b23a]/[0.03]">
-                <div className="h-full rounded-[8px] border border-[#f3b23a]/35 bg-[#1a1a1a] p-6 flex flex-col gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 2xl:gap-5">
+              <div className="p-[6px] 2xl:p-[8px] rounded-[14px] 2xl:rounded-[16px] border border-[#f3b23a]/25 bg-[#f3b23a]/[0.03]">
+                <div className="h-full rounded-[8px] border border-[#f3b23a]/35 bg-[#1a1a1a] p-6 2xl:p-8 flex flex-col gap-4 2xl:gap-5">
                   <div className="flex items-center justify-between">
-                    <code className="font-label text-[14.5px] text-[#f3b23a]">
+                    <code className="font-label text-[14.5px] 2xl:text-[16.5px] text-[#f3b23a]">
                       sentinel_3_0
                     </code>
-                    <span className="font-label text-[11px] uppercase tracking-[0.06em] px-2.5 py-0.5 rounded-[3px] border border-[#f3b23a]/35 bg-[#f3b23a]/10 text-[#f3b23a]">
+                    <span className="font-label text-[11px] 2xl:text-[12.5px] uppercase tracking-[0.06em] px-2.5 py-0.5 rounded-[3px] border border-[#f3b23a]/35 bg-[#f3b23a]/10 text-[#f3b23a]">
                       Flagship
                     </span>
                   </div>
                   <div>
-                    <h3 className="font-heading text-[26px] text-white mb-2">
+                    <h3 className="font-heading text-[26px] 2xl:text-[30px] text-white mb-2">
                       Sentinel 3.0
                     </h3>
-                    <p className="text-[15.5px] leading-[1.55] text-white/60">
+                    <p className="text-[15.5px] 2xl:text-[17.5px] leading-[1.55] text-white/60">
                       Fastest inline security model for OWASP LLM Top 10, prompt
                       injections, jailbreaks, and secret exfiltration.
                     </p>
                   </div>
-                  <div className="pt-4 mt-auto border-t border-white/[0.07] grid grid-cols-2 gap-3 font-label text-[12.5px]">
+                  <div className="pt-4 mt-auto border-t border-white/[0.07] grid grid-cols-2 gap-3 font-label text-[12.5px] 2xl:text-[14px]">
                     <div>
                       <div className="text-white/35 uppercase mb-0.5">Latency</div>
                       <div className="text-white/90">Ultra-low (sync)</div>
@@ -605,26 +605,26 @@ export default function QuickstartContent() {
                 </div>
               </div>
 
-              <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
-                <div className="h-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] p-6 flex flex-col gap-4">
+              <div className="p-[6px] 2xl:p-[8px] rounded-[14px] 2xl:rounded-[16px] border border-white/[0.06] bg-white/[0.02]">
+                <div className="h-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] p-6 2xl:p-8 flex flex-col gap-4 2xl:gap-5">
                   <div className="flex items-center justify-between">
-                    <code className="font-label text-[14.5px] text-white/85">
+                    <code className="font-label text-[14.5px] 2xl:text-[16.5px] text-white/85">
                       sentinel_3_0_max
                     </code>
-                    <span className="font-label text-[11px] uppercase tracking-[0.06em] px-2.5 py-0.5 rounded-[3px] border border-white/15 text-white/55">
+                    <span className="font-label text-[11px] 2xl:text-[12.5px] uppercase tracking-[0.06em] px-2.5 py-0.5 rounded-[3px] border border-white/15 text-white/55">
                       Agent Firewall
                     </span>
                   </div>
                   <div>
-                    <h3 className="font-heading text-[26px] text-white mb-2">
+                    <h3 className="font-heading text-[26px] 2xl:text-[30px] text-white mb-2">
                       Sentinel 3.0 Max
                     </h3>
-                    <p className="text-[15.5px] leading-[1.55] text-white/60">
+                    <p className="text-[15.5px] 2xl:text-[17.5px] leading-[1.55] text-white/60">
                       Extended reasoning engine for multi-turn agent histories,
                       complex tool schemas, and custom security playbooks.
                     </p>
                   </div>
-                  <div className="pt-4 mt-auto border-t border-white/[0.07] grid grid-cols-2 gap-3 font-label text-[12.5px]">
+                  <div className="pt-4 mt-auto border-t border-white/[0.07] grid grid-cols-2 gap-3 font-label text-[12.5px] 2xl:text-[14px]">
                     <div>
                       <div className="text-white/35 uppercase mb-0.5">Adapters</div>
                       <div className="text-white/90">Custom policy ready</div>
@@ -641,11 +641,11 @@ export default function QuickstartContent() {
 
           {/* ===== //06 NEXT STEPS ===== */}
           <div id="next-steps" className="scroll-mt-28">
-            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-8">
+            <h2 className="font-heading text-[34px] sm:text-[40px] md:text-[44px] 2xl:text-[54px] leading-[1.08] tracking-[-0.02em] text-white font-normal mb-8 2xl:mb-10">
               Next steps.
             </h2>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 2xl:gap-5">
               {[
                 {
                   code: "//01",
@@ -669,20 +669,20 @@ export default function QuickstartContent() {
                 <Link
                   key={card.code}
                   href={card.href}
-                  className="group p-6 rounded-[12px] border border-[#343434] bg-[#1a1a1a] hover:border-[#f3b23a]/50 hover:bg-[#1f1d19] transition-colors flex flex-col justify-between min-h-[168px]"
+                  className="group p-6 2xl:p-8 rounded-[12px] 2xl:rounded-[14px] border border-[#343434] bg-[#1a1a1a] hover:border-[#f3b23a]/50 hover:bg-[#1f1d19] transition-colors flex flex-col justify-between min-h-[168px] 2xl:min-h-[196px]"
                 >
                   <div>
-                    <div className="font-label text-[12px] text-[#f3b23a] mb-2">
+                    <div className="font-label text-[12px] 2xl:text-[13.5px] text-[#f3b23a] mb-2">
                       {card.code}
                     </div>
-                    <h3 className="font-heading text-[23px] text-white mb-2">
+                    <h3 className="font-heading text-[23px] 2xl:text-[27px] text-white mb-2">
                       {card.title}
                     </h3>
-                    <p className="text-[15px] leading-[1.55] text-white/55">
+                    <p className="text-[15px] 2xl:text-[17px] leading-[1.55] text-white/55">
                       {card.desc}
                     </p>
                   </div>
-                  <div className="mt-5 font-label text-[12.5px] uppercase tracking-[0.06em] text-white/45 group-hover:text-[#f3b23a] transition-colors">
+                  <div className="mt-5 font-label text-[12.5px] 2xl:text-[14px] uppercase tracking-[0.06em] text-white/45 group-hover:text-[#f3b23a] transition-colors">
                     Explore →
                   </div>
                 </Link>
