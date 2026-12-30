@@ -232,6 +232,7 @@ export default function PlatformOverviewPage() {
         <div className="relative w-full min-h-[420px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
           {/* Animated gradient video background */}
           <video
+            preload="metadata"
             muted
             loop
             playsInline

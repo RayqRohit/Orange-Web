@@ -244,6 +244,7 @@ export default function FinancialServicesPage() {
       <section className="relative w-full bg-[#222222] px-2 pt-4 pb-8">
         <div className="relative z-10 w-full min-h-[420px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
           <video
+            preload="metadata"
             muted
             loop
             playsInline

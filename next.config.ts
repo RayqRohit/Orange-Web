@@ -7,16 +7,17 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   async headers() {
-    return [
+    const cacheHeaders = [
       {
-        source: "/(fonts|images|assets|videos)/:path*",
-        headers: [
-          {
-            key: "Cache-Control",
-            value: "public, max-age=31536000, immutable",
-          },
-        ],
+        key: "Cache-Control",
+        value: "public, max-age=31536000, immutable",
       },
+    ];
+    return [
+      { source: "/fonts/:path*", headers: cacheHeaders },
+      { source: "/images/:path*", headers: cacheHeaders },
+      { source: "/assets/:path*", headers: cacheHeaders },
+      { source: "/videos/:path*", headers: cacheHeaders },
     ];
   },
   turbopack: {
