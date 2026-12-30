@@ -964,6 +964,41 @@ body::-webkit-scrollbar,
 }
 
 /* ===== Reference GSAP Animation Helpers ===== */
+@keyframes heroFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-enter {
+  animation: heroFadeUp 0.72s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Apply the exact same zero-flash frame-0 Hero entrance across every subpage */
+main > div:first-of-type > section h1:not(.hero-enter),
+main > section:first-of-type h1:not(.hero-enter) {
+  animation: heroFadeUp 0.72s cubic-bezier(0.22, 1, 0.36, 1) 40ms both;
+}
+
+main > div:first-of-type > section p:not(.hero-enter),
+main > section:first-of-type p:not(.hero-enter) {
+  animation: heroFadeUp 0.72s cubic-bezier(0.22, 1, 0.36, 1) 140ms both;
+}
+
+main > div:first-of-type > section a[href="/get-access"]:not(.hero-enter),
+main > div:first-of-type > section a[href="/blog"]:not(.hero-enter),
+main > div:first-of-type > section a[href="/docs"]:not(.hero-enter),
+main > section:first-of-type a[href="/get-access"]:not(.hero-enter),
+main > section:first-of-type a[href="/blog"]:not(.hero-enter),
+main > section:first-of-type a[href="/docs"]:not(.hero-enter) {
+  animation: heroFadeUp 0.72s cubic-bezier(0.22, 1, 0.36, 1) 220ms both;
+}
+
 .split-word {
   display: inline-block !important;
   white-space: nowrap !important;

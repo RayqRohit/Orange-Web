@@ -302,8 +302,14 @@ export default function GlobalAnimations() {
         }
       }, 450);
 
+      // Safety fallback: never leave FOUC elements hidden if fonts stall
+      const safetyTimer = window.setTimeout(() => {
+        document.documentElement.classList.add("gsap-loaded");
+      }, 1500);
+
       cleanups.push(() => {
         window.clearTimeout(startTimer);
+        window.clearTimeout(safetyTimer);
         cancelAnimationFrame(btnRaf);
         observer?.disconnect();
       });
@@ -314,7 +320,7 @@ export default function GlobalAnimations() {
       ctx.add(() => {
         // Explicit [data-ab-anim="1"]: SplitText words rise + fade
         document.querySelectorAll<HTMLElement>('[data-ab-anim="1"]').forEach((el) => {
-          if (abDisabled(el) || !isVisible(el)) return;
+          if (el.dataset.heroAnimated === "1" || abDisabled(el) || !isVisible(el)) return;
           const split = new SplitText(el, { type: "words", wordsClass: "split-word" });
           const delay = parseFloat(el.dataset.abDelay || "0");
           gsap.from(
@@ -338,7 +344,7 @@ export default function GlobalAnimations() {
 
         // Explicit [data-ab-anim="2"]: SplitText words fade
         document.querySelectorAll<HTMLElement>('[data-ab-anim="2"]').forEach((el) => {
-          if (abDisabled(el) || !isVisible(el)) return;
+          if (el.dataset.heroAnimated === "1" || abDisabled(el) || !isVisible(el)) return;
           const split = new SplitText(el, { type: "words", wordsClass: "split-word" });
           const delay = parseFloat(el.dataset.abDelay || "0");
           gsap.from(
@@ -360,7 +366,7 @@ export default function GlobalAnimations() {
 
         // Explicit [data-ab-anim="3"]: Fade + slide up
         document.querySelectorAll<HTMLElement>('[data-ab-anim="3"]').forEach((el) => {
-          if (abDisabled(el) || !isVisible(el)) return;
+          if (el.dataset.heroAnimated === "1" || abDisabled(el) || !isVisible(el)) return;
           const delay = parseFloat(el.dataset.abDelay || "0");
           gsap.from(
             el,
@@ -423,7 +429,7 @@ export default function GlobalAnimations() {
 
         // Explicit [data-ab-anim="6"]: Stagger children up
         document.querySelectorAll<HTMLElement>('[data-ab-anim="6"]').forEach((parent) => {
-          if (abDisabled(parent) || !isVisible(parent)) return;
+          if (parent.dataset.heroAnimated === "1" || abDisabled(parent) || !isVisible(parent)) return;
           const delay = parseFloat(parent.dataset.abDelay || "0");
           const items = parent.children;
           if (!items.length) return;
@@ -445,28 +451,7 @@ export default function GlobalAnimations() {
           );
         });
 
-        // Automatic site-wide heading reveals on all subpages (h1 immediate, h2 on scroll)
-        document.querySelectorAll<HTMLElement>("main h1").forEach((h1) => {
-          if (
-            h1.hasAttribute("data-ab-anim") ||
-            h1.closest("[data-ab-anim]") ||
-            !isVisible(h1)
-          ) {
-            return;
-          }
-          const split = new SplitText(h1, { type: "words", wordsClass: "split-word" });
-          gsap.from(split.words, {
-            opacity: 0,
-            y: 20,
-            duration: 0.6,
-            stagger: 0.04,
-            delay: 0.08,
-            ease: "power2.out",
-            clearProps: "transform",
-          });
-          cleanups.push(() => split.revert());
-        });
-
+        // Below-the-fold heading reveals on all subpages (h2 on scroll, no above-the-fold flash)
         document.querySelectorAll<HTMLElement>("main h2").forEach((h2) => {
           if (
             h2.hasAttribute("data-ab-anim") ||

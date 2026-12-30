@@ -34,8 +34,10 @@ export default function Hero({
   const sectionRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
-    const targets = sectionRef.current?.querySelectorAll("[data-hero-reveal]");
-    if (!targets?.length) return;
+    const section = sectionRef.current;
+    if (!section) return;
+    const targets = section.querySelectorAll("[data-hero-reveal]");
+    if (!targets.length) return;
     const ctx = gsap.context(() => {
       gsap.from(targets, {
         y: 22,
@@ -92,10 +94,8 @@ export default function Hero({
             {/* ===== COL 1 (ROWS 3–5): Video Thumbnail Card (bottom on mobile, Col 1 on desktop) ===== */}
             <div className="order-4 lg:order-none lg:row-span-3 p-3 lg:p-3.5 border-t border-r border-white/[0.055] flex items-end">
               <div
-                data-ab-anim="3"
-                data-ab-fouc=""
-                data-ab-delay="0.25"
-                className="relative w-full h-[280px] sm:h-[360px] lg:h-full max-h-[585px] rounded-[6px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] group cursor-pointer"
+                style={{ animationDelay: "100ms" }}
+                className="hero-enter relative w-full h-[280px] sm:h-[360px] lg:h-full max-h-[585px] rounded-[6px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] group cursor-pointer"
                 onClick={() => setLightboxOpen(true)}
                 role="button"
                 tabIndex={0}
@@ -146,10 +146,8 @@ export default function Hero({
                 </span>
               )}
               <h1
-                data-ab-anim="1"
-                data-ab-fouc=""
-                data-ab-delay="0.1"
-                className={`font-heading leading-[0.98] tracking-[-0.025em] text-white font-normal ${
+                style={{ animationDelay: "40ms" }}
+                className={`hero-enter font-heading leading-[0.98] tracking-[-0.025em] text-white font-normal ${
                   wideTitle
                     ? "text-[44px] sm:text-[58px] xl:text-[72px]"
                     : "text-[48px] sm:text-[64px] xl:text-[78px]"
@@ -166,10 +164,8 @@ export default function Hero({
               <>
                 <div className="hidden lg:block border-t border-b border-white/[0.055]" />
                 <div
-                  data-ab-anim="6"
-                  data-ab-fouc=""
-                  data-ab-delay="0.5"
-                  className="order-3 lg:order-none py-6 lg:py-12 px-5 lg:pl-7 border-l border-t border-b border-white/[0.055] flex items-center lg:justify-start"
+                  style={{ animationDelay: "240ms" }}
+                  className="hero-enter order-3 lg:order-none py-6 lg:py-12 px-5 lg:pl-7 border-l border-t border-b border-white/[0.055] flex items-center lg:justify-start"
                 >
                   <a
                     data-ab-button=""
@@ -194,10 +190,8 @@ export default function Hero({
             {/* ===== ROW 5, COL 3: Subtext ===== */}
             <div className="order-2 lg:order-none py-7 lg:py-10 px-5 lg:px-6 border-x border-t border-white/[0.055] flex items-center">
               <p
-                data-ab-anim="2"
-                data-ab-fouc=""
-                data-ab-delay="0.3"
-                className="text-[16.5px] sm:text-[18px] leading-[1.45] text-[#c2bbb3] max-w-[460px] font-normal"
+                style={{ animationDelay: "150ms" }}
+                className="hero-enter text-[16.5px] sm:text-[18px] leading-[1.45] text-[#c2bbb3] max-w-[460px] font-normal"
               >
                 {description}
               </p>
