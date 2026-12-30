@@ -12,7 +12,14 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    "orange-website-alternative/**",
   ]),
+  {
+    rules: {
+      // Intentional monospace "//01" / "// Label" design prefixes in JSX
+      "react/jsx-no-comment-textnodes": "off",
+    },
+  },
 ]);
 
 export default eslintConfig;

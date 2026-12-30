@@ -430,7 +430,7 @@ export default function PolicyContent() {
                       className="flex items-center justify-between px-8 py-5"
                     >
                       {Array.from({ length: 9 }).map((_, aIdx) => (
-                        <img
+                        <img loading="lazy" decoding="async"
                           key={aIdx}
                           src="/images/assets/arrow-down.svg"
                           alt=""

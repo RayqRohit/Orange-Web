@@ -25,7 +25,7 @@ export default function NotFound() {
         aria-hidden="true"
         className="pointer-events-none fixed inset-0 z-0 flex items-start justify-center w-full opacity-90"
       >
-        <img
+        <img loading="lazy" decoding="async"
           src="/images/glossary-bg.png"
           alt=""
           className="w-full md:min-w-[480px] max-w-none h-auto"

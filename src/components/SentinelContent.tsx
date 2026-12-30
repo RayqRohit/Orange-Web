@@ -313,7 +313,7 @@ export default function SentinelContent() {
                         <span className="w-[10px] h-[10px] rounded-full border border-white/[0.15]" />
                       </div>
                       <div className="px-4 py-2.5 border-b border-[#343434] flex items-center gap-2">
-                        <img
+                        <img loading="lazy" decoding="async"
                           src="/images/assets/ai-scan.svg"
                           alt=""
                           aria-hidden="true"

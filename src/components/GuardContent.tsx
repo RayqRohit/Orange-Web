@@ -457,7 +457,7 @@ export default function GuardContent() {
                     {idx < FLOW_NODES.length - 1 && (
                       <div className="flex items-center justify-center px-3 py-3 md:py-0 border-y md:border-y-0 md:border-x border-white/[0.07] bg-[#1d1d1d]">
                         <span className="w-7 h-7 rounded-[4px] border border-white/[0.08] bg-[#222222] flex items-center justify-center rotate-90 md:rotate-0">
-                          <img
+                          <img loading="lazy" decoding="async"
                             src="/images/assets/Arrow---Right.svg"
                             alt=""
                             aria-hidden="true"

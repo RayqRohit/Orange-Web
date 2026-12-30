@@ -112,7 +112,7 @@ export function NavPrefixArrow() {
 export function NavChevron({ open = false }: { open?: boolean }) {
   return (
     <span className="w-[19.2px] h-[19.2px] rounded-[2px] bg-white/10 flex items-center justify-center shrink-0">
-      <img
+      <img loading="lazy" decoding="async"
         src="/images/assets/Caret-Down-MD.svg"
         alt=""
         className={`w-4 h-4 object-contain transition-transform duration-200 ${

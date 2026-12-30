@@ -352,7 +352,7 @@ export default function OverviewContent() {
 
             {/* Visual Diagram: Desktop horizontal image | Mobile vertical step cards */}
             <div className="mb-10">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/images/assets/from-to-delivery.avif"
                 alt="From raw prompt to verified execution"
                 className="hidden md:block w-full h-auto"
