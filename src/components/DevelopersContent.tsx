@@ -421,7 +421,7 @@ export default function DevelopersContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-5 md:px-10">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
       <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-12 lg:gap-16 items-start">
         {/* Sticky Left TOC Rail */}
         <aside className="hidden lg:block sticky top-32 pt-2">
@@ -470,13 +470,13 @@ export default function DevelopersContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-28 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36">
           {/* ===== //01 ONE API, ANY LANGUAGE ===== */}
           <div id="one-api" className="scroll-mt-28">
             <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
               One API, Any Language
             </div>
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
               One API. Any language.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[660px] mb-10">
@@ -587,7 +587,7 @@ export default function DevelopersContent() {
 
           {/* ===== //02 ENFORCEMENT API EXAMPLE ===== */}
           <div id="api-example" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
               One call to validate regulated communication.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[640px] mb-10">
@@ -703,7 +703,7 @@ export default function DevelopersContent() {
 
           {/* ===== //03 RUNTIME GATEWAY ===== */}
           <div id="runtime-gateway" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
               Put the AI Security Firewall in front of AI outputs.
             </h2>
             <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[660px] mb-10">
@@ -795,16 +795,16 @@ export default function DevelopersContent() {
             {/* // Before / // After */}
             <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] mb-6">
               <div className="rounded-[8px] border border-[#343434] bg-[#1e1e1e] grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#343434]">
-                <div className="p-5 font-label text-[12.5px]">
+                <div className="p-4 sm:p-5 font-label text-[11.5px] sm:text-[12.5px] min-w-0">
                   <div className="text-white/40 mb-2">// Before</div>
-                  <div className="text-white/75">
+                  <div className="text-white/75 break-all">
                     <span className="text-[#f3b23a]">curl</span>{" "}
                     https://api.openai.com/v1/chat/completions
                   </div>
                 </div>
-                <div className="p-5 font-label text-[12.5px]">
+                <div className="p-4 sm:p-5 font-label text-[11.5px] sm:text-[12.5px] min-w-0">
                   <div className="text-[#f3b23a] mb-2">// After</div>
-                  <div className="text-white/90">
+                  <div className="text-white/90 break-all">
                     <span className="text-[#f3b23a]">curl</span>{" "}
                     https://gateway.ironwall.ai/v1/chat/completions
                   </div>
@@ -812,8 +812,28 @@ export default function DevelopersContent() {
               </div>
             </div>
 
-            {/* 4-stage pipeline */}
-            <div className="grid grid-cols-1 md:grid-cols-[1fr_24px_1fr_24px_1fr_24px_1fr] gap-2 md:gap-0 items-center mb-6">
+            {/* 4-stage pipeline: Mobile unified double-bordered stack | Desktop 4-col with arrows */}
+            <div className="md:hidden p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] mb-6">
+              <div className="rounded-[8px] border border-[#343434] bg-[#1c1c1c] divide-y divide-[#2e2e2e] overflow-hidden">
+                {[
+                  { code: "//A", label: "User Prompt" },
+                  { code: "//B", label: "LLM Generation" },
+                  { code: "//C", label: "Ironwall AI Firewall" },
+                  { code: "//D", label: "Safe Output or Block" },
+                ].map((st) => (
+                  <div key={st.code}>
+                    <div className="px-4 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] text-white/45">
+                      {st.code}
+                    </div>
+                    <div className="px-4 py-5 font-heading text-[21px] text-white/80 leading-[1.2]">
+                      {st.label}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="hidden md:grid md:grid-cols-[1fr_24px_1fr_24px_1fr_24px_1fr] gap-0 items-center mb-6">
               {[
                 { code: "//A", label: "User Prompt" },
                 { code: "//B", label: "LLM Generation" },
@@ -851,7 +871,7 @@ export default function DevelopersContent() {
 
           {/* ===== //04 WHAT DEVELOPERS CAN BUILD ===== */}
           <div id="what-you-build" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
               Compliance enforcement for the AI products you are already shipping.
             </h2>
 
@@ -895,7 +915,7 @@ export default function DevelopersContent() {
 
           {/* ===== //05 VERDICTS ===== */}
           <div id="verdicts" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10">
               Every check returns an actionable decision.
             </h2>
 
@@ -933,14 +953,14 @@ export default function DevelopersContent() {
 
                 {/* Right: 5 official compliance badges on radial-faded dark grid */}
                 <div
-                  className="rounded-[8px] border border-[#343434] bg-[#191919] flex items-center justify-center p-8 min-h-[240px] mt-4 lg:mt-0"
+                  className="rounded-[8px] border border-[#343434] bg-[#191919] flex items-center justify-center p-4 sm:p-8 min-h-[104px] lg:min-h-[240px] mt-2 lg:mt-0"
                   style={{
                     backgroundImage:
                       "radial-gradient(ellipse 65% 65% at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 75%), linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px)",
                     backgroundSize: "100% 100%, 14px 14px, 14px 14px",
                   }}
                 >
-                  <div className="flex flex-wrap items-center justify-center gap-4">
+                  <div className="grid grid-cols-5 gap-2 sm:flex sm:flex-wrap sm:items-center sm:justify-center sm:gap-4 w-full sm:w-auto">
                     {[
                       "/images/assets/AICPA.svg",
                       "/images/assets/ISO.svg",
@@ -950,7 +970,7 @@ export default function DevelopersContent() {
                     ].map((src) => (
                       <div
                         key={src}
-                        className="w-[48px] h-[48px] rounded-[6px] border border-white/[0.09] bg-[#1e1e1e]/95 flex items-center justify-center p-2"
+                        className="w-full max-w-[48px] aspect-square sm:w-[48px] sm:h-[48px] mx-auto rounded-[6px] border border-white/[0.09] bg-[#1e1e1e]/95 flex items-center justify-center p-2"
                       >
                         <img
                           src={src}
@@ -967,7 +987,7 @@ export default function DevelopersContent() {
 
           {/* ===== //06 API SURFACE ===== */}
           <div id="api-surface" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[820px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[820px]">
               Start with validation.
               <br />
               Extend into custom policy enforcement.
@@ -1034,7 +1054,7 @@ export default function DevelopersContent() {
 
           {/* ===== //07 BUILT FOR PLATFORM TEAMS ===== */}
           <div id="platform-teams" className="scroll-mt-28">
-            <h2 className="font-heading text-[36px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[48px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 max-w-[780px]">
               The controls enterprise developers need.
             </h2>
 

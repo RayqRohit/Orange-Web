@@ -34,14 +34,14 @@ export default function DevelopersPage() {
           </div>
 
           <div className="relative z-10 w-full">
-            <div className="w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[380px] md:min-h-[430px]">
+            <div className="w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[460px] lg:min-h-[430px]">
               <div className="hidden lg:block" />
               <div className="hidden lg:block border-x border-white/[0.08]" />
-              <div className="flex flex-col justify-end px-6 md:px-10 pb-10 md:pb-12 pt-36 md:pt-44">
+              <div className="flex flex-col justify-end px-5 sm:px-6 md:px-10 pb-16 lg:pb-12 pt-52 lg:pt-44">
                 <div className="flex items-center gap-2 font-label text-[11px] font-medium uppercase tracking-[0.06em] mb-2">
                   <span className="text-[#ff7114]">Docs</span>
                 </div>
-                <h1 className="font-heading text-[48px] sm:text-[60px] md:text-[70px] leading-[1.02] tracking-[-0.025em] text-white font-normal max-w-[960px]">
+                <h1 className="font-heading text-[34px] sm:text-[60px] md:text-[70px] leading-[1.04] tracking-[-0.025em] text-white font-normal max-w-[960px]">
                   Ship secure AI products
                   <br />
                   without building your own firewall.
@@ -61,8 +61,8 @@ export default function DevelopersPage() {
         </section>
 
         {/* Straddling Developer Platform Architectural Diagram */}
-        <div className="relative z-20 w-full pt-8 lg:pt-0 lg:-mt-[166px] pl-2 sm:pl-4 lg:pl-[19%] pr-2 sm:pr-4 lg:pr-8">
-          <div className="relative rounded-t-[16px] bg-gradient-to-b from-[#1a1a1a] via-[#1c1c1c] to-[#222222] p-6 sm:p-8 pb-8">
+        <div className="relative z-20 w-full pt-4 lg:pt-0 lg:-mt-[166px] pl-1 sm:pl-4 lg:pl-[19%] pr-1 sm:pr-4 lg:pr-8">
+          <div className="relative rounded-t-[16px] bg-gradient-to-b from-[#1a1a1a] via-[#1c1c1c] to-[#222222] p-2.5 sm:p-8 pb-6 sm:pb-8">
             <div className="relative border border-white/[0.08] bg-[#1a1a1a]">
               {/* 4 subtle corner dots matching reference */}
               <span aria-hidden="true" className="hidden lg:block absolute -left-[3px] -top-[3px] w-[5px] h-[5px] rounded-full bg-white/30 z-20" />
@@ -74,7 +74,7 @@ export default function DevelopersPage() {
                 {/* Left + Middle Columns sharing exact grid rows so the 8px bar is ALWAYS flush */}
                 <div className="grid grid-cols-1 lg:grid-cols-[1fr_76px] lg:col-span-2 lg:grid-rows-[1fr_8px_1fr] lg:border-r lg:border-white/[0.08]">
                   {/* Top Left card */}
-                  <div className="p-5 sm:p-6 flex items-center lg:border-r lg:border-white/[0.08]">
+                  <div className="p-3 sm:p-6 flex items-center lg:border-r lg:border-white/[0.08]">
                     <div className="w-full p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02]">
                       <div className="rounded-[6px] border border-[#343434] bg-[#1c1c1c] overflow-hidden">
                         <div className="px-4 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
@@ -107,7 +107,7 @@ export default function DevelopersPage() {
                   <div className="lg:col-span-2 h-[8px] border-y border-white/[0.08] bg-[#171717]/60" />
 
                   {/* Bottom Left card */}
-                  <div className="p-5 sm:p-6 flex items-center lg:border-r lg:border-white/[0.08]">
+                  <div className="p-3 sm:p-6 flex items-center lg:border-r lg:border-white/[0.08]">
                     <div className="w-full p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02]">
                       <div className="rounded-[6px] border border-[#343434] bg-[#1c1c1c] overflow-hidden">
                         <div className="px-4 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
@@ -138,7 +138,7 @@ export default function DevelopersPage() {
                 </div>
 
                 {/* Right Column: Enforcement API + 9 ↓ arrows + 4-col ruled table */}
-                <div className="p-5 sm:p-6 flex flex-col justify-between">
+                <div className="p-3 sm:p-6 flex flex-col justify-between">
                   {/* Top card: //A Ironwall Enforcement API */}
                   <div className="p-[6px] rounded-[10px] border border-white/[0.06] bg-white/[0.02]">
                     <div className="rounded-[6px] border border-[#343434] bg-[#1c1c1c] overflow-hidden">
@@ -237,7 +237,7 @@ export default function DevelopersPage() {
 
       {/* ===== FINAL CTA ===== */}
       <section className="relative w-full bg-[#222222] px-2 pt-4 pb-8">
-        <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
+        <div className="relative z-10 w-full min-h-[420px] md:min-h-[680px] rounded-[16px] overflow-hidden bg-[#ff7114]">
           <video
             muted
             loop
@@ -248,18 +248,18 @@ export default function DevelopersPage() {
             <source src="/videos/cta-wave.mp4" type="video/mp4" />
           </video>
 
-          <div className="relative z-10 w-full min-h-[540px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
+          <div className="relative z-10 w-full min-h-[420px] md:min-h-[680px] grid grid-cols-1 md:grid-cols-[1fr_16px_minmax(0,50rem)_16px_minmax(0,22rem)_16px_1fr] md:grid-rows-[18fr_16px_64fr_16px_18fr]">
             <div className="hidden md:block md:col-span-7 border-b border-white/25" />
             <div className="hidden md:block md:col-span-7 z-20 border-b border-white/25" />
             <div className="hidden md:block" />
             <div className="hidden md:block border-x border-white/25" />
-            <div className="flex items-center px-6 sm:px-10 md:px-12 py-16 md:py-10">
-              <h2 className="font-heading text-[40px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
+            <div className="flex items-center px-6 sm:px-10 md:px-12 pt-12 pb-8 md:py-10">
+              <h2 className="font-heading text-[34px] sm:text-[52px] md:text-[64px] leading-[1.03] tracking-[-0.025em] text-black font-normal max-w-[660px]">
                 Drop the firewall into your stack in minutes.
               </h2>
             </div>
             <div className="hidden md:block border-x border-white/25" />
-            <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-16 md:py-10">
+            <div className="flex items-center justify-start md:justify-center px-6 sm:px-10 md:px-8 pb-12 md:py-10">
               <Link
                 href="/get-access"
                 className="group inline-flex items-center gap-3 h-[54px] px-7 rounded-[4px] bg-black hover:bg-[#141414] text-white text-[15px] font-medium transition-colors whitespace-nowrap"

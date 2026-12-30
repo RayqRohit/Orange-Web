@@ -180,7 +180,7 @@ export default function QuickstartContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-24 px-5 md:px-10">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-24 px-3.5 sm:px-5 md:px-10">
       <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[230px_1fr] gap-12 lg:gap-16 items-start">
         {/* Sticky Left TOC Rail */}
         <aside className="hidden lg:block sticky top-32 pt-2">
@@ -251,7 +251,7 @@ export default function QuickstartContent() {
               </span>
             </div>
 
-            <h2 className="font-heading text-[38px] sm:text-[44px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
+            <h2 className="font-heading text-[34px] sm:text-[44px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[780px]">
               First protected prompt in minutes.
             </h2>
             <p className="text-[18px] leading-[1.6] text-white/60 max-w-[680px] mb-10">

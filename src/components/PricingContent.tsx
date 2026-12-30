@@ -104,12 +104,12 @@ const RULEPACKS = [
 
 export default function PricingContent() {
   return (
-    <section className="w-full bg-[#222222] text-white py-20 md:py-28 px-5 md:px-10">
-      <div className="max-w-[1380px] mx-auto space-y-24 md:space-y-32">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
+      <div className="max-w-[1380px] mx-auto space-y-16 md:space-y-32">
         {/* ===== PLANS ===== */}
         <div>
           <div className="mb-12">
-            <h2 className="font-heading text-[40px] sm:text-[48px] md:text-[54px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-4">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[54px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-4">
               Plans.
             </h2>
             <p className="text-[17px] leading-[1.55] text-white/60 max-w-[600px]">
@@ -204,7 +204,7 @@ export default function PricingContent() {
         {/* ===== WHAT IS COVERED ===== */}
         <div className="space-y-12">
           <div>
-            <h2 className="font-heading text-[40px] sm:text-[48px] md:text-[54px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-4">
+            <h2 className="font-heading text-[34px] sm:text-[48px] md:text-[54px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-4">
               What is covered.
             </h2>
             <p className="text-[17px] leading-[1.55] text-white/60 max-w-[600px]">
@@ -224,22 +224,22 @@ export default function PricingContent() {
                   New AI surfaces and gateways are added continuously
                 </span>
               </div>
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7">
+              <div className="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-7">
                 {SURFACES.map((s, idx) => (
                   <div
                     key={s.name}
-                    className={`p-5 border-[#2e2e2e] flex flex-col items-center justify-center gap-3 text-center hover:bg-white/[0.02] transition-colors border-b ${
+                    className={`p-3.5 sm:p-5 border-[#2e2e2e] flex flex-col items-center justify-center gap-2.5 sm:gap-3 text-center hover:bg-white/[0.02] transition-colors border-b ${
                       idx >= 7 ? "lg:border-b-0" : "lg:border-b"
-                    } ${(idx + 1) % 7 !== 0 ? "lg:border-r" : "lg:border-r-0"} ${
-                      idx % 2 === 0 ? "border-r sm:border-r-0" : "border-r-0"
-                    }`}
+                    } ${(idx + 1) % 3 !== 0 ? "border-r md:border-r-0" : "border-r-0"} ${
+                      (idx + 1) % 4 !== 0 ? "md:border-r" : "md:border-r-0"
+                    } ${(idx + 1) % 7 !== 0 ? "lg:border-r" : "lg:border-r-0"}`}
                   >
                     <img
                       src={s.icon}
                       alt={s.name}
-                      className="w-[34px] h-[34px] object-contain"
+                      className="w-[30px] h-[30px] sm:w-[34px] sm:h-[34px] object-contain"
                     />
-                    <span className="font-label text-[12px] text-white/80">
+                    <span className="font-label text-[11px] sm:text-[12px] text-white/80">
                       {s.name}
                     </span>
                   </div>
