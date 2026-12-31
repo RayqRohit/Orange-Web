@@ -24,32 +24,32 @@ export default function SignInCard() {
   };
 
   return (
-    <div className="p-[6px] rounded-[16px] border border-white/[0.08] bg-white/[0.02] w-full max-w-[460px]">
+    <div className="p-[6px] 2xl:p-[8px] rounded-[16px] 2xl:rounded-[18px] border border-white/[0.08] bg-white/[0.02] w-full max-w-[460px] 2xl:max-w-[540px]">
       <div className="w-full rounded-[10px] border border-[#343434] bg-[#161616]/95 overflow-hidden">
         {/* macOS 3-dot top bar */}
-        <div className="h-[34px] px-3.5 border-b border-[#2e2e2e] flex items-center justify-between">
+        <div className="h-[34px] 2xl:h-[40px] px-3.5 2xl:px-4 border-b border-[#2e2e2e] flex items-center justify-between">
           <div className="flex items-center gap-1.5">
-            <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-            <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
-            <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
+            <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
+            <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
+            <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
           </div>
-          <span className="font-label text-[10px] uppercase tracking-[0.08em] text-white/35">
+          <span className="font-label text-[10px] 2xl:text-[11.5px] uppercase tracking-[0.08em] text-white/35">
             app.ironwall.ai
           </span>
         </div>
 
         {/* Label strip */}
-        <div className="px-4 sm:px-6 py-2.5 bg-[#1c1c1c] border-b border-[#2e2e2e] font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a]">
+        <div className="px-4 sm:px-6 2xl:px-7 py-2.5 2xl:py-3 bg-[#1c1c1c] border-b border-[#2e2e2e] font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.08em] text-[#f3b23a]">
           {mode === "signin" ? "// Log In" : "// Password Reset"}
         </div>
 
-        <div className="p-4 sm:p-7 space-y-5 sm:space-y-6">
+        <div className="p-4 sm:p-7 2xl:p-9 space-y-5 sm:space-y-6 2xl:space-y-7">
           {/* Heading */}
-          <div className="space-y-1.5">
-            <h1 className="font-heading text-[26px] sm:text-[36px] leading-[1.08] text-white font-normal">
+          <div className="space-y-1.5 2xl:space-y-2">
+            <h1 className="font-heading text-[26px] sm:text-[36px] 2xl:text-[44px] leading-[1.08] text-white font-normal">
               {mode === "signin" ? "Log in to Ironwall AI" : "Reset your password"}
             </h1>
-            <p className="text-[13.5px] sm:text-[14.5px] leading-[1.5] text-white/60">
+            <p className="text-[13.5px] sm:text-[14.5px] 2xl:text-[17px] leading-[1.5] text-white/60">
               {mode === "signin"
                 ? "Manage firewall rules, live alerts, and red-team scans."
                 : "Enter your work email and we will send you a reset link."}
@@ -57,17 +57,17 @@ export default function SignInCard() {
           </div>
 
           {statusMessage && (
-            <div className="rounded-[6px] border border-[#f3b23a]/35 bg-[#231d16] px-4 py-3 text-[13.5px] leading-[1.5] text-[#f6cf83]">
+            <div className="rounded-[6px] border border-[#f3b23a]/35 bg-[#231d16] px-4 py-3 text-[13.5px] 2xl:text-[15.5px] leading-[1.5] text-[#f6cf83]">
               {statusMessage}
             </div>
           )}
 
-          <form onSubmit={handleSubmit} className="space-y-4">
+          <form onSubmit={handleSubmit} className="space-y-4 2xl:space-y-5">
             {/* Work email */}
             <div className="space-y-2">
               <label
                 htmlFor="signin-email"
-                className="flex items-center gap-1.5 font-label text-[11.5px] font-medium uppercase tracking-[0.06em] text-white/85"
+                className="flex items-center gap-1.5 font-label text-[11.5px] 2xl:text-[13px] font-medium uppercase tracking-[0.06em] text-white/85"
               >
                 <span className="text-[#f3b23a]">→</span>
                 <span>Work email</span>
@@ -82,7 +82,7 @@ export default function SignInCard() {
                   setStatusMessage(null);
                 }}
                 placeholder="name@company.com"
-                className="w-full h-[48px] px-4 rounded-[4px] border border-white/[0.1] bg-[#1a1a1a] text-[14px] sm:text-[15px] text-white placeholder:text-white/40 focus:outline-none focus:border-[#f3b23a]/60 transition-colors"
+                className="w-full h-[48px] 2xl:h-[56px] px-4 2xl:px-5 rounded-[4px] border border-white/[0.1] bg-[#1a1a1a] text-[14px] sm:text-[15px] 2xl:text-[17px] text-white placeholder:text-white/40 focus:outline-none focus:border-[#f3b23a]/60 transition-colors"
               />
             </div>
 
@@ -92,7 +92,7 @@ export default function SignInCard() {
                 <div className="flex items-center justify-between gap-2">
                   <label
                     htmlFor="signin-password"
-                    className="flex items-center gap-1.5 font-label text-[11.5px] font-medium uppercase tracking-[0.06em] text-white/85"
+                    className="flex items-center gap-1.5 font-label text-[11.5px] 2xl:text-[13px] font-medium uppercase tracking-[0.06em] text-white/85"
                   >
                     <span className="text-[#f3b23a]">→</span>
                     <span>Password</span>
@@ -103,7 +103,7 @@ export default function SignInCard() {
                       setMode("forgot");
                       setStatusMessage(null);
                     }}
-                    className="font-label text-[11px] text-white/50 hover:text-[#f3b23a] transition-colors cursor-pointer"
+                    className="font-label text-[11px] 2xl:text-[12.5px] text-white/50 hover:text-[#f3b23a] transition-colors cursor-pointer"
                   >
                     Forgot password?
                   </button>
@@ -119,12 +119,12 @@ export default function SignInCard() {
                       setStatusMessage(null);
                     }}
                     placeholder="Enter your password"
-                    className="w-full h-[48px] px-4 pr-16 rounded-[4px] border border-white/[0.1] bg-[#1a1a1a] text-[14px] sm:text-[15px] text-white placeholder:text-white/40 focus:outline-none focus:border-[#f3b23a]/60 transition-colors"
+                    className="w-full h-[48px] 2xl:h-[56px] px-4 2xl:px-5 pr-16 rounded-[4px] border border-white/[0.1] bg-[#1a1a1a] text-[14px] sm:text-[15px] 2xl:text-[17px] text-white placeholder:text-white/40 focus:outline-none focus:border-[#f3b23a]/60 transition-colors"
                   />
                   <button
                     type="button"
                     onClick={() => setShowPassword((prev) => !prev)}
-                    className="absolute right-3 top-1/2 -translate-y-1/2 font-label text-[10.5px] uppercase tracking-[0.06em] text-white/45 hover:text-white/80 transition-colors cursor-pointer"
+                    className="absolute right-3 top-1/2 -translate-y-1/2 font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.06em] text-white/45 hover:text-white/80 transition-colors cursor-pointer"
                   >
                     {showPassword ? "Hide" : "Show"}
                   </button>
@@ -135,12 +135,12 @@ export default function SignInCard() {
             {/* Submit button */}
             <button
               type="submit"
-              className="group w-full h-[50px] rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] sm:text-[15px] font-medium flex items-center justify-center gap-2.5 transition-colors cursor-pointer mt-2"
+              className="group w-full h-[50px] 2xl:h-[58px] rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] sm:text-[15px] 2xl:text-[17px] font-medium flex items-center justify-center gap-2.5 transition-colors cursor-pointer mt-2"
             >
               <span>
                 {mode === "signin" ? "Log in" : "Reset Password"}
               </span>
-              <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-white text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
+              <span className="inline-flex items-center justify-center w-[20px] h-[20px] 2xl:w-[24px] 2xl:h-[24px] rounded-full bg-black text-white text-[11px] 2xl:text-[13px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
                 →
               </span>
             </button>
@@ -150,13 +150,13 @@ export default function SignInCard() {
             <>
               <div className="flex items-center gap-3">
                 <div className="flex-1 h-px bg-[#2e2e2e]" />
-                <span className="font-label text-[10px] uppercase tracking-[0.08em] text-white/35">
+                <span className="font-label text-[10px] 2xl:text-[11.5px] uppercase tracking-[0.08em] text-white/35">
                   Or continue with
                 </span>
                 <div className="flex-1 h-px bg-[#2e2e2e]" />
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 2xl:gap-3">
                 <button
                   type="button"
                   onClick={() =>
@@ -164,9 +164,9 @@ export default function SignInCard() {
                       "Google SSO is ready to be connected to your identity provider."
                     )
                   }
-                  className="h-[44px] px-4 rounded-[4px] border border-[#3a3a3a] bg-[#202020] hover:bg-[#2a2a2a] hover:border-white/25 text-white/90 text-[13.5px] font-medium flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                  className="h-[44px] 2xl:h-[50px] px-4 rounded-[4px] border border-[#3a3a3a] bg-[#202020] hover:bg-[#2a2a2a] hover:border-white/25 text-white/90 text-[13.5px] 2xl:text-[15.5px] font-medium flex items-center justify-center gap-2 transition-colors cursor-pointer"
                 >
-                  <svg viewBox="0 0 48 48" className="w-[16px] h-[16px] shrink-0" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" className="w-[16px] h-[16px] 2xl:w-[19px] 2xl:h-[19px] shrink-0" aria-hidden="true">
                     <path
                       fill="#FFC107"
                       d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 12.955 4 4 12.955 4 24s8.955 20 20 20 20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"
@@ -193,11 +193,11 @@ export default function SignInCard() {
                       "Enterprise SAML SSO is available for Business and Enterprise plans."
                     )
                   }
-                  className="h-[44px] px-4 rounded-[4px] border border-[#3a3a3a] bg-[#202020] hover:bg-[#2a2a2a] hover:border-white/25 text-white/90 text-[13.5px] font-medium flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                  className="h-[44px] 2xl:h-[50px] px-4 rounded-[4px] border border-[#3a3a3a] bg-[#202020] hover:bg-[#2a2a2a] hover:border-white/25 text-white/90 text-[13.5px] 2xl:text-[15.5px] font-medium flex items-center justify-center gap-2 transition-colors cursor-pointer"
                 >
                   <svg
                     viewBox="0 0 24 24"
-                    className="w-[15px] h-[15px] shrink-0 text-[#f3b23a]"
+                    className="w-[15px] h-[15px] 2xl:w-[18px] 2xl:h-[18px] shrink-0 text-[#f3b23a]"
                     fill="none"
                     stroke="currentColor"
                     strokeWidth="1.9"
@@ -227,7 +227,7 @@ export default function SignInCard() {
         </div>
 
         {/* Bottom bar */}
-        <div className="px-4 sm:px-6 py-3.5 sm:py-4 bg-[#1c1c1c] border-t border-[#2e2e2e] flex items-center justify-between gap-3 text-[13px]">
+        <div className="px-4 sm:px-6 2xl:px-7 py-3.5 sm:py-4 2xl:py-5 bg-[#1c1c1c] border-t border-[#2e2e2e] flex items-center justify-between gap-3 text-[13px] 2xl:text-[15px]">
           <span className="text-white/50">New to Ironwall AI?</span>
           <Link
             href="/get-access"

@@ -142,12 +142,12 @@ export default function ResourceArticlePage({
                     className="my-8 py-1 pl-6 border-l border-[#f3b23a] space-y-2"
                   >
                     {block.label && (
-                      <div className="text-[19px] leading-[1.4] tracking-[-0.01rem] text-[#f3b23a]">
+                      <div className="text-[19px] 2xl:text-[23px] leading-[1.4] tracking-[-0.01rem] text-[#f3b23a]">
                         {block.label}
                       </div>
                     )}
                     {block.text && (
-                      <p className="text-[18px] sm:text-[24px] leading-[1.45] text-[#d9d9d9]">
+                      <p className="text-[18px] sm:text-[24px] 2xl:text-[28px] leading-[1.45] text-[#d9d9d9]">
                         {block.text}
                       </p>
                     )}
@@ -163,19 +163,19 @@ export default function ResourceArticlePage({
                   >
                     <div className="rounded-[6px] border border-[#3d3d3d] bg-[#222222] overflow-hidden">
                       {/* macOS 3-dot bar */}
-                      <div className="h-[34px] px-3.5 border-b border-white/[0.06] flex items-center gap-1.5">
+                      <div className="h-[34px] 2xl:h-[40px] px-3.5 2xl:px-4 border-b border-white/[0.06] flex items-center gap-1.5">
                         <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
                         <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
                         <span className="w-[10px] h-[10px] rounded-full border border-white/[0.16]" />
                       </div>
                       {/* CODE eyebrow strip */}
-                      <div className="px-4 py-2 border-b border-[#353535] bg-black/[0.06] font-label text-[10px] uppercase tracking-[0.08em] text-white/45">
+                      <div className="px-4 2xl:px-5 py-2 2xl:py-2.5 border-b border-[#353535] bg-black/[0.06] font-label text-[10px] 2xl:text-[11.5px] uppercase tracking-[0.08em] text-white/45">
                         {block.label || "CODE"}
                       </div>
                       {/* Thin spacer strip */}
                       <div className="h-[6px] border-b border-[#353535] bg-black/[0.06]" />
                       {/* Code lines */}
-                      <pre className="p-3.5 sm:p-6 overflow-x-hidden sm:overflow-x-auto whitespace-pre-wrap break-words sm:whitespace-pre sm:break-normal font-mono text-[12px] sm:text-[13.5px] leading-[1.65] text-white/80">
+                      <pre className="p-3.5 sm:p-6 2xl:p-7 overflow-x-hidden sm:overflow-x-auto whitespace-pre-wrap break-words sm:whitespace-pre sm:break-normal font-mono text-[12px] sm:text-[13.5px] 2xl:text-[15.5px] leading-[1.65] text-white/80">
                         <code>
                           {formatted.split("\n").map((line, li) => (
                             <div key={li}>{renderHighlightedLine(line)}</div>
@@ -197,7 +197,7 @@ export default function ResourceArticlePage({
                       />
                     </div>
                     {block.caption && (
-                      <figcaption className="text-center text-[14.5px] italic leading-[1.5] text-white/55">
+                      <figcaption className="text-center text-[14.5px] 2xl:text-[16.5px] italic leading-[1.5] text-white/55">
                         {block.caption}
                       </figcaption>
                     )}
@@ -220,7 +220,7 @@ export default function ResourceArticlePage({
                       />
                     </div>
                     {block.caption && (
-                      <figcaption className="text-center text-[14.5px] italic leading-[1.5] text-white/55">
+                      <figcaption className="text-center text-[14.5px] 2xl:text-[16.5px] italic leading-[1.5] text-white/55">
                         {block.caption}
                       </figcaption>
                     )}
@@ -239,7 +239,7 @@ export default function ResourceArticlePage({
                       />
                     </div>
                     {block.caption && (
-                      <figcaption className="text-center text-[14.5px] italic leading-[1.5] text-white/55">
+                      <figcaption className="text-center text-[14.5px] 2xl:text-[16.5px] italic leading-[1.5] text-white/55">
                         {block.caption}
                       </figcaption>
                     )}
@@ -311,7 +311,7 @@ export default function ResourceArticlePage({
           <div className="pt-6 border-t border-white/[0.08]">
             <Link
               href="/blog"
-              className="group inline-flex items-center gap-2.5 h-[44px] px-5 rounded-[4px] border border-[#3a3a3a] bg-[#1c1c1c] hover:bg-[#262626] text-white text-[13.5px] font-medium transition-colors"
+              className="group inline-flex items-center gap-2.5 h-[44px] 2xl:h-[50px] px-5 2xl:px-6 rounded-[4px] border border-[#3a3a3a] bg-[#1c1c1c] hover:bg-[#262626] text-white text-[13.5px] 2xl:text-[15.5px] font-medium transition-colors"
             >
               <span className="text-[#f3b23a]">←</span>
               <span>Back to Blog</span>

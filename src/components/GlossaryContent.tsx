@@ -163,13 +163,13 @@ function TermCard({ item }: { item: Term }) {
     <div className="w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col">
       {/* Top row: icon+title | empty #242424 fill cell */}
       <div className="grid grid-cols-[auto_1fr] items-stretch">
-        <div className="px-5 py-3.5 flex items-center gap-2.5 border-r border-[#2e2e2e]">
+        <div className="px-5 2xl:px-6 py-3.5 2xl:py-4 flex items-center gap-2.5 2xl:gap-3 border-r border-[#2e2e2e]">
           <img
             src="/images/ironwall-mark.png"
             alt=""
-            className="w-[14px] h-[14px] object-contain shrink-0"
+            className="w-[14px] h-[14px] 2xl:w-[18px] 2xl:h-[18px] object-contain shrink-0"
           />
-          <h3 className="font-heading text-[24px] leading-[1.15] text-white/95 font-normal">
+          <h3 className="font-heading text-[24px] 2xl:text-[28px] leading-[1.15] text-white/95 font-normal">
             {item.term}
           </h3>
         </div>
@@ -182,15 +182,15 @@ function TermCard({ item }: { item: Term }) {
       {/* Bottom row: description | optional orange square arrow button */}
       <div
         className={`grid items-stretch flex-1 ${
-          item.href ? "grid-cols-1 md:grid-cols-[1fr_76px]" : "grid-cols-1"
+          item.href ? "grid-cols-1 md:grid-cols-[1fr_76px] 2xl:grid-cols-[1fr_88px]" : "grid-cols-1"
         }`}
       >
         <div
-          className={`px-5 sm:px-6 py-5 sm:py-6 flex items-center ${
+          className={`px-5 sm:px-6 2xl:px-7 py-5 sm:py-6 2xl:py-7 flex items-center ${
             item.href ? "md:border-r border-[#2e2e2e]" : ""
           }`}
         >
-          <p className="text-[15.5px] sm:text-[16px] leading-[1.55] text-white/65">{item.def}</p>
+          <p className="text-[15.5px] sm:text-[16px] 2xl:text-[18.5px] leading-[1.55] text-white/65">{item.def}</p>
         </div>
         {item.href && (
           <div className="flex items-center justify-start md:justify-center px-5 py-4 md:p-4 bg-[#1a1a1a]/50 border-t md:border-t-0 md:border-l border-[#2e2e2e] md:ml-[6px]">
@@ -200,8 +200,8 @@ function TermCard({ item }: { item: Term }) {
                 →
               </span>
             </span>
-            <span className="hidden md:flex w-[40px] h-[40px] rounded-[6px] bg-[#ff7114] group-hover:bg-[#ff8330] transition-colors items-center justify-center">
-              <span className="w-[18px] h-[18px] rounded-full bg-black text-white flex items-center justify-center text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
+            <span className="hidden md:flex w-[40px] h-[40px] 2xl:w-[46px] 2xl:h-[46px] rounded-[6px] bg-[#ff7114] group-hover:bg-[#ff8330] transition-colors items-center justify-center">
+              <span className="w-[18px] h-[18px] 2xl:w-[22px] 2xl:h-[22px] rounded-full bg-black text-white flex items-center justify-center text-[11px] 2xl:text-[13px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
                 →
               </span>
             </span>
@@ -212,7 +212,7 @@ function TermCard({ item }: { item: Term }) {
   );
 
   return (
-    <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex">
+    <div className="p-[6px] 2xl:p-[8px] rounded-[14px] 2xl:rounded-[16px] border border-white/[0.06] bg-white/[0.02] flex">
       {item.href ? (
         <Link href={item.href} className="group w-full flex">
           {card}
@@ -265,7 +265,7 @@ export default function GlossaryContent() {
   }, []);
 
   return (
-    <section className="relative w-full bg-[#222222] text-white pt-10 pb-20 md:pt-12 md:pb-24 px-2.5 sm:px-5 md:px-10 overflow-x-clip">
+    <section className="relative w-full bg-[#222222] text-white pt-10 pb-20 md:pt-12 md:pb-24 2xl:pt-14 2xl:pb-28 px-2.5 sm:px-5 md:px-10 2xl:px-14 overflow-x-clip">
       {/* Exact reference background image (.glossary-bg) */}
       <div
         aria-hidden="true"
@@ -277,25 +277,25 @@ export default function GlossaryContent() {
           className="w-full md:min-w-[480px] max-w-none h-auto"
         />
       </div>
-      <div className="relative z-10 max-w-[1380px] mx-auto space-y-24 md:space-y-44">
+      <div className="relative z-10 max-w-[1380px] 2xl:max-w-[1680px] mx-auto space-y-24 md:space-y-44 2xl:space-y-52">
         {/* Featured Definition Card (Exact architectural double-line reference aligned to content column) */}
-        <div className="grid grid-cols-1 lg:grid-cols-[230px_1fr] gap-12 lg:gap-14 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-[230px_1fr] 2xl:grid-cols-[280px_1fr] gap-12 lg:gap-14 2xl:gap-20 items-start">
           <div className="hidden lg:block" />
           <div className="space-y-6">
-            <div className="relative p-2 sm:p-4 md:p-7 rounded-[16px] bg-[#191919]/95 border border-white/[0.06]">
+            <div className="relative p-2 sm:p-4 md:p-7 2xl:p-9 rounded-[16px] 2xl:rounded-[18px] bg-[#191919]/95 border border-white/[0.06]">
               <Link
                 href="/glossary/what-is-an-ai-firewall-runtime"
                 className="relative z-10 group w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col"
               >
                 {/* Top row: icon+title | empty #242424 cell */}
                 <div className="grid grid-cols-[auto_1fr] items-stretch">
-                  <div className="px-4 sm:px-6 py-4 flex items-center gap-2.5 sm:gap-3 border-r border-[#2e2e2e]">
+                  <div className="px-4 sm:px-6 2xl:px-7 py-4 2xl:py-5 flex items-center gap-2.5 sm:gap-3 border-r border-[#2e2e2e]">
                     <img
                       src="/images/ironwall-mark.png"
                       alt=""
-                      className="w-[16px] h-[16px] sm:w-[18px] sm:h-[18px] object-contain shrink-0"
+                      className="w-[16px] h-[16px] sm:w-[18px] sm:h-[18px] 2xl:w-[22px] 2xl:h-[22px] object-contain shrink-0"
                     />
-                    <h2 className="font-heading text-[21px] sm:text-[29px] leading-tight text-white/95 font-normal">
+                    <h2 className="font-heading text-[21px] sm:text-[29px] 2xl:text-[36px] leading-tight text-white/95 font-normal">
                       What is an AI Firewall Runtime?
                     </h2>
                   </div>
@@ -306,9 +306,9 @@ export default function GlossaryContent() {
                 <div className="h-[6px] w-full border-y border-[#2e2e2e] bg-[#161616]/60" />
 
                 {/* Bottom row: description | orange square arrow button */}
-                <div className="grid grid-cols-1 md:grid-cols-[1fr_86px] items-stretch">
-                  <div className="px-5 sm:px-6 py-5 sm:py-6 flex items-center md:border-r border-[#2e2e2e]">
-                    <p className="text-[15.5px] sm:text-[17px] leading-[1.6] text-white/65 max-w-[780px]">
+                <div className="grid grid-cols-1 md:grid-cols-[1fr_86px] 2xl:grid-cols-[1fr_100px] items-stretch">
+                  <div className="px-5 sm:px-6 2xl:px-7 py-5 sm:py-6 2xl:py-7 flex items-center md:border-r border-[#2e2e2e]">
+                    <p className="text-[15.5px] sm:text-[17px] 2xl:text-[20px] leading-[1.6] text-white/65 max-w-[780px] 2xl:max-w-[920px]">
                       An AI firewall runtime sits directly in the path of your
                       LLMs and agents, inspecting every prompt, document, and
                       tool call to Allow, Redact, Block, or Quarantine threats
@@ -322,8 +322,8 @@ export default function GlossaryContent() {
                         →
                       </span>
                     </span>
-                    <span className="hidden md:flex w-[36px] h-[36px] rounded-[6px] bg-[#ff7114] group-hover:bg-[#ff8330] transition-colors items-center justify-center">
-                      <span className="w-[18px] h-[18px] rounded-full bg-black text-white flex items-center justify-center text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
+                    <span className="hidden md:flex w-[36px] h-[36px] 2xl:w-[44px] 2xl:h-[44px] rounded-[6px] bg-[#ff7114] group-hover:bg-[#ff8330] transition-colors items-center justify-center">
+                      <span className="w-[18px] h-[18px] 2xl:w-[22px] 2xl:h-[22px] rounded-full bg-black text-white flex items-center justify-center text-[11px] 2xl:text-[13px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
                         →
                       </span>
                     </span>
@@ -344,8 +344,8 @@ export default function GlossaryContent() {
         </div>
 
         {/* Sticky Left TOC + Terms */}
-        <div className="grid grid-cols-1 lg:grid-cols-[230px_1fr] gap-12 lg:gap-14 items-start">
-          <aside className="hidden lg:block sticky top-32 pt-2">
+        <div className="grid grid-cols-1 lg:grid-cols-[230px_1fr] 2xl:grid-cols-[280px_1fr] gap-12 lg:gap-14 2xl:gap-20 items-start">
+          <aside className="hidden lg:block sticky top-32 2xl:top-36 pt-2">
             <nav className="relative flex flex-col">
               {TOC_ITEMS.map((item, idx) => {
                 const isActive = idx === activeIdx;
@@ -355,16 +355,16 @@ export default function GlossaryContent() {
                   <div key={item.id} className="relative flex flex-col">
                     <a
                       href={`#${item.id}`}
-                      className="group flex items-baseline gap-3 py-1"
+                      className="group flex items-baseline gap-3 2xl:gap-3.5 py-1"
                     >
                       <span
-                        className={`font-label text-[11px] font-medium ${isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
+                        className={`font-label text-[11px] 2xl:text-[12.5px] font-medium ${isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
                           }`}
                       >
                         {item.code}
                       </span>
                       <span
-                        className={`font-heading text-[17px] leading-snug transition-colors ${isActive
+                        className={`font-heading text-[17px] 2xl:text-[20px] leading-snug transition-colors ${isActive
                           ? "text-white"
                           : isPassed
                             ? "text-white/75"
@@ -375,7 +375,7 @@ export default function GlossaryContent() {
                       </span>
                     </a>
                     {!isLast && (
-                      <div className="relative w-px h-[48px] ml-[9px] my-1 bg-white/15">
+                      <div className="relative w-px h-[48px] 2xl:h-[60px] ml-[9px] 2xl:ml-[10px] my-1 bg-white/15">
                         <div
                           className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
                           style={{
@@ -390,16 +390,16 @@ export default function GlossaryContent() {
             </nav>
           </aside>
 
-          <div className="min-w-0 w-full space-y-24">
+          <div className="min-w-0 w-full space-y-24 2xl:space-y-32">
             {/* //01 Ironwall Terms */}
             <div id="ironwall-terms" className="scroll-mt-28">
-              <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
+              <div className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
                 Ironwall AI Terms
               </div>
-              <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.06] text-white font-normal mb-8">
+              <h2 className="font-heading text-[34px] sm:text-[42px] 2xl:text-[52px] leading-[1.06] text-white font-normal mb-8 2xl:mb-10">
                 The platform, one term at a time.
               </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 2xl:gap-5">
                 {IRONWALL_TERMS.map((item) => (
                   <TermCard key={item.term} item={item} />
                 ))}
@@ -408,13 +408,13 @@ export default function GlossaryContent() {
 
             {/* //02 Threat Terms */}
             <div id="regulation-terms" className="scroll-mt-28">
-              <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
+              <div className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
                 Threat Terms
               </div>
-              <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.06] text-white font-normal mb-8">
+              <h2 className="font-heading text-[34px] sm:text-[42px] 2xl:text-[52px] leading-[1.06] text-white font-normal mb-8 2xl:mb-10">
                 The attacks and frameworks we cover.
               </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 2xl:gap-5">
                 {REGULATION_TERMS.map((item) => (
                   <TermCard key={item.term} item={item} />
                 ))}
@@ -423,13 +423,13 @@ export default function GlossaryContent() {
 
             {/* //03 AI Security Terms */}
             <div id="ai-terms" className="scroll-mt-28">
-              <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
+              <div className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
                 AI Security
               </div>
-              <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.06] text-white font-normal mb-8">
+              <h2 className="font-heading text-[34px] sm:text-[42px] 2xl:text-[52px] leading-[1.06] text-white font-normal mb-8 2xl:mb-10">
                 The vocabulary of runtime defense.
               </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 2xl:gap-5">
                 {AI_TERMS.map((item) => (
                   <TermCard key={item.term} item={item} />
                 ))}
@@ -438,25 +438,25 @@ export default function GlossaryContent() {
 
             {/* //04 Explore More Terms */}
             <div id="explore-more" className="scroll-mt-28">
-              <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
+              <div className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
                 Glossary Resources
               </div>
-              <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.06] text-white font-normal mb-8">
+              <h2 className="font-heading text-[34px] sm:text-[42px] 2xl:text-[52px] leading-[1.06] text-white font-normal mb-8 2xl:mb-10">
                 Explore More Terms
               </h2>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 2xl:gap-5">
                 {EXPLORE_MORE.map((item) => (
                   <Link
                     key={item.title}
                     href={item.href}
-                    className="group p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex"
+                    className="group p-[6px] 2xl:p-[8px] rounded-[12px] 2xl:rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex"
                   >
-                    <div className="w-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] group-hover:border-[#f3b23a]/40 transition-colors overflow-hidden grid grid-cols-1 md:grid-cols-[1fr_76px] items-stretch">
-                      <div className="px-5 sm:px-6 py-5 flex flex-row items-baseline gap-2.5 md:border-r border-[#2e2e2e]">
-                        <span className="font-label text-[10.5px] text-[#f3b23a] shrink-0">
+                    <div className="w-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] group-hover:border-[#f3b23a]/40 transition-colors overflow-hidden grid grid-cols-1 md:grid-cols-[1fr_76px] 2xl:grid-cols-[1fr_88px] items-stretch">
+                      <div className="px-5 sm:px-6 2xl:px-7 py-5 2xl:py-6 flex flex-row items-baseline gap-2.5 md:border-r border-[#2e2e2e]">
+                        <span className="font-label text-[10.5px] 2xl:text-[12px] text-[#f3b23a] shrink-0">
                           {item.code}
                         </span>
-                        <span className="font-heading text-[21px] sm:text-[22px] text-white font-normal leading-snug">
+                        <span className="font-heading text-[21px] sm:text-[22px] 2xl:text-[26px] text-white font-normal leading-snug">
                           {item.title}
                         </span>
                       </div>
@@ -467,8 +467,8 @@ export default function GlossaryContent() {
                             →
                           </span>
                         </span>
-                        <span className="hidden md:flex w-[34px] h-[34px] rounded-[6px] bg-[#ff7114] group-hover:bg-[#ff8330] transition-colors items-center justify-center shrink-0">
-                          <span className="w-[18px] h-[18px] rounded-full bg-black text-white flex items-center justify-center text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
+                        <span className="hidden md:flex w-[34px] h-[34px] 2xl:w-[40px] 2xl:h-[40px] rounded-[6px] bg-[#ff7114] group-hover:bg-[#ff8330] transition-colors items-center justify-center shrink-0">
+                          <span className="w-[18px] h-[18px] 2xl:w-[22px] 2xl:h-[22px] rounded-full bg-black text-white flex items-center justify-center text-[11px] 2xl:text-[13px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
                             →
                           </span>
                         </span>
