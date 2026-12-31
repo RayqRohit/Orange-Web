@@ -435,61 +435,58 @@ export default function Navbar() {
     <header ref={headerRef} className="fixed top-0 left-0 right-0 z-50">
       {/* Top TechCrunch Announcement Banner (homepage "/" only) */}
       {showBanner && (
-      <div
-        className={`grid w-full transition-[grid-template-rows,opacity] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
-          scrolled ? "grid-rows-[0fr] opacity-0 pointer-events-none" : "grid-rows-[1fr] opacity-100"
-        }`}
-      >
-        <div className="overflow-hidden">
-          <div
-            className={`w-full px-2 bg-[#222222] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
-              scrolled ? "-translate-y-full" : "translate-y-0"
+        <div
+          className={`grid w-full transition-[grid-template-rows,opacity] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${scrolled ? "grid-rows-[0fr] opacity-0 pointer-events-none" : "grid-rows-[1fr] opacity-100"
             }`}
-          >
-            <div className="w-full px-2 sm:px-4 bg-[#1a1a1a] rounded-b-[16px] flex items-center justify-center">
-              <a
-                href="/about/press"
-                className="group w-full max-w-[1100px] 2xl:max-w-[1320px] min-[1950px]:max-w-[1480px] inline-flex items-center justify-between sm:justify-center gap-3 px-2 sm:px-3 py-3 sm:py-4 text-white text-[12.5px] sm:text-[13.5px] 2xl:text-[15.5px] min-[1950px]:text-[17px] hover:opacity-95 transition-opacity"
-              >
-                <TechCrunchIcon className="w-[20px] sm:w-[22px] h-[14px] shrink-0" />
-                <span className="font-semibold tracking-[-0.01em] leading-[1.35] sm:truncate">
-                  Ironwall AI Raises $12M Seed Round to Stop Prompt Injections in Production
-                </span>
-                <span className="inline-flex items-center justify-center w-5 h-5 rounded-[6px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
-                  <svg
-                    viewBox="0 0 12 12"
-                    fill="none"
-                    className="w-3 h-3"
-                    aria-hidden="true"
-                  >
-                    <path
-                      d="M9.875 5.86279L2.375 5.86279"
-                      stroke="currentColor"
-                      strokeWidth="1.25"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                    <path
-                      d="M6.8501 2.8505L9.8751 5.8625L6.8501 8.875"
-                      stroke="currentColor"
-                      strokeWidth="1.25"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
-                </span>
-              </a>
+        >
+          <div className="overflow-hidden">
+            <div
+              className={`w-full px-2 bg-[#222222] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${scrolled ? "-translate-y-full" : "translate-y-0"
+                }`}
+            >
+              <div className="w-full px-2 sm:px-4 bg-[#1a1a1a] rounded-b-[16px] flex items-center justify-center">
+                <a
+                  href="/about/press"
+                  className="group w-full max-w-[1100px] 2xl:max-w-[1320px] min-[1950px]:max-w-[1480px] inline-flex items-center justify-between sm:justify-center gap-3 px-2 sm:px-3 py-3 sm:py-4 text-white text-[12.5px] sm:text-[13.5px] 2xl:text-[15.5px] min-[1950px]:text-[17px] hover:opacity-95 transition-opacity"
+                >
+                  <TechCrunchIcon className="w-[20px] sm:w-[22px] h-[14px] shrink-0" />
+                  <span className="font-semibold tracking-[-0.01em] leading-[1.35] sm:truncate">
+                    Ironwall AI Raises $12M Seed Round to Stop Prompt Injections in Production
+                  </span>
+                  <span className="inline-flex items-center justify-center w-5 h-5 rounded-[6px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
+                    <svg
+                      viewBox="0 0 12 12"
+                      fill="none"
+                      className="w-3 h-3"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M9.875 5.86279L2.375 5.86279"
+                        stroke="currentColor"
+                        strokeWidth="1.25"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                      <path
+                        d="M6.8501 2.8505L9.8751 5.8625L6.8501 8.875"
+                        stroke="currentColor"
+                        strokeWidth="1.25"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                    </svg>
+                  </span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
-      </div>
       )}
 
       {/* Main Floating Navbar */}
       <div
-        className={`w-full transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
-          scrolled ? "pt-4 px-4 md:px-6" : "pt-6 px-4 md:px-6"
-        }`}
+        className={`w-full transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${scrolled ? "pt-4 px-4 md:px-6" : "pt-6 px-4 md:px-6"
+          }`}
       >
         <div className="w-full flex items-center justify-between gap-2 sm:gap-4">
           {/* Left Logo Card */}
@@ -531,13 +528,12 @@ export default function Navbar() {
                       <div
                         data-nav-dropdown={item.label}
                         style={{ visibility: "hidden", pointerEvents: "none" }}
-                        className={`absolute top-full left-0 pt-[20px] ${
-                          item.label === "Teams"
-                            ? "min-w-[36rem] 2xl:min-w-[44rem] min-[1950px]:min-w-[48rem]"
-                            : item.label === "Product"
+                        className={`absolute top-full left-0 pt-[20px] ${item.label === "Teams"
+                          ? "min-w-[36rem] 2xl:min-w-[44rem] min-[1950px]:min-w-[48rem]"
+                          : item.label === "Product"
                             ? "min-w-[29rem] 2xl:min-w-[36rem] min-[1950px]:min-w-[40rem]"
                             : "min-w-[16.5rem] 2xl:min-w-[21rem] min-[1950px]:min-w-[24rem]"
-                        }`}
+                          }`}
                       >
                         {item.label === "Teams" ? (
                           <div className="bg-[#222222] border-t border-l border-[#2c2c2c] rounded-[4px] overflow-hidden shadow-2xl origin-top">
@@ -640,9 +636,8 @@ export default function Navbar() {
                           </div>
                         ) : (
                           <div
-                            className={`bg-[#222222] border-t border-l border-[#2c2c2c] rounded-[4px] grid overflow-hidden shadow-2xl origin-top ${
-                              item.label === "Product" ? "grid-cols-2" : "grid-cols-1"
-                            }`}
+                            className={`bg-[#222222] border-t border-l border-[#2c2c2c] rounded-[4px] grid overflow-hidden shadow-2xl origin-top ${item.label === "Product" ? "grid-cols-2" : "grid-cols-1"
+                              }`}
                           >
                             {DROPDOWNS[item.label].map((sub) => (
                               <a
