@@ -168,7 +168,7 @@ function IndustryCard({
 export default function SentinelAndIndustries() {
   return (
     <>
-      {/* Section 5: Introducing Anchor (exact Webflow .anchor_bg-gradient + experience-grid.png) */}
+      {/* Section 5: Introducing Sentinel 3.0 */}
       <section
         id="anchor"
         className="relative w-full bg-[#222222] text-white overflow-hidden py-24 md:py-32 px-4 md:px-7"

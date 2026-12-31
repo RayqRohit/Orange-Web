@@ -340,7 +340,7 @@ export default function Navbar() {
     return () => cleanups.forEach((fn) => fn());
   }, [pathname]);
 
-  // Desktop dropdown GSAP scaleY + link stagger animation (matches zerodrift.com)
+  // Desktop dropdown GSAP scaleY + link stagger animation
   useEffect(() => {
     const header = headerRef.current;
     if (!header) return;

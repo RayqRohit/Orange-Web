@@ -292,7 +292,7 @@ export default function InvestorsAndRuntime() {
                 </svg>
               ))}
 
-              {/* 3x2 Dark Logo Cards (auto-cycling all 9 investors like Webflow __AB_LOGO_LOOP_INIT__) */}
+              {/* 3x2 Dark Logo Cards (auto-cycling all 9 investors) */}
               <div className="relative z-10 grid grid-cols-3 gap-3 sm:gap-8 lg:gap-11 2xl:gap-12">
                 {visibleCards.map((card, i) => (
                   <div
