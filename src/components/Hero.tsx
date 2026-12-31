@@ -72,7 +72,9 @@ export default function Hero({
         <div className="relative flex-1 w-full rounded-[16px] bg-[#141414] overflow-hidden flex flex-col">
           {/* Exact Background Image (no dark overlay crushing the golden-orange glow) */}
           <div className="absolute inset-0 pointer-events-none select-none">
-            <img loading="lazy" decoding="async"
+            <img
+              fetchPriority="high"
+              decoding="sync"
               src="/assets/hero-bg.jpg"
               alt=""
               className="w-full h-full object-cover object-left-bottom"

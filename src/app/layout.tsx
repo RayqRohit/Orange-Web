@@ -135,9 +135,9 @@ export default function RootLayout({
         />
         <link
           rel="preload"
-          href="/images/hero-bg-opt.webp"
+          href="/assets/hero-bg.jpg"
           as="image"
-          type="image/webp"
+          type="image/jpeg"
           fetchPriority="high"
         />
         <script

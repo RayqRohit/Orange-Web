@@ -305,7 +305,7 @@ export default function GlobalAnimations() {
         } else {
           initSplits();
         }
-      }, 120);
+      }, 450);
 
       // Safety fallback: never leave FOUC elements hidden if fonts stall
       const safetyTimer = window.setTimeout(() => {

@@ -296,10 +296,12 @@ export default function InvestorsAndRuntime() {
               <div className="relative z-10 grid grid-cols-3 gap-3 sm:gap-8 lg:gap-11 2xl:gap-12">
                 {visibleCards.map((card, i) => (
                   <div
-                    key={`${card.name}-${i}`}
+                    key={i}
                     className="h-[88px] sm:h-[136px] 2xl:h-[168px] rounded-[4px] bg-[#262626] border border-white/[0.08] flex items-center justify-center px-2.5 sm:px-6 hover:bg-[#2d2d2d] transition-all duration-500"
                   >
-                    <img loading="lazy" decoding="async"
+                    <img
+                      loading="lazy"
+                      decoding="async"
                       src={card.src}
                       alt={card.name}
                       className="max-w-[85%] sm:max-w-[78%] 2xl:max-w-[82%] max-h-[48%] sm:max-h-[42%] 2xl:max-h-[46%] object-contain opacity-95 transition-opacity duration-500"
