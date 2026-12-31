@@ -86,10 +86,10 @@ export default function PressContent() {
   };
 
   return (
-    <section className="relative w-full bg-[#222222] text-white py-16 md:py-24 px-5 md:px-10">
-      <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[230px_1fr] gap-12 lg:gap-14 items-start">
+    <section className="relative w-full bg-[#222222] text-white py-16 md:py-24 2xl:py-28 px-5 md:px-10 2xl:px-14">
+      <div className="max-w-[1380px] 2xl:max-w-[1680px] mx-auto grid grid-cols-1 lg:grid-cols-[230px_1fr] 2xl:grid-cols-[280px_1fr] gap-12 lg:gap-14 2xl:gap-20 items-start">
         {/* Sticky Left Scroll-Progress TOC (Exact folder reference) */}
-        <aside className="hidden lg:block sticky top-32 pt-2">
+        <aside className="hidden lg:block sticky top-32 2xl:top-36 pt-2">
           <nav className="relative flex flex-col">
             {TOC_ITEMS.map((item, idx) => {
               const isActive = idx === activeIdx;
@@ -99,10 +99,10 @@ export default function PressContent() {
                 <div key={item.id} className="relative flex flex-col">
                   <a
                     href={`#${item.id}`}
-                    className="group flex items-baseline gap-3 py-1"
+                    className="group flex items-baseline gap-3 2xl:gap-3.5 py-1"
                   >
                     <span
-                      className={`font-label text-[11px] font-medium transition-colors ${
+                      className={`font-label text-[11px] 2xl:text-[12.5px] font-medium transition-colors ${
                         isActive || isPassed
                           ? "text-[#f3b23a]"
                           : "text-white/35 group-hover:text-white/60"
@@ -111,7 +111,7 @@ export default function PressContent() {
                       {item.code}
                     </span>
                     <span
-                      className={`font-heading text-[21px] leading-snug transition-colors ${
+                      className={`font-heading text-[21px] 2xl:text-[24px] leading-snug transition-colors ${
                         isActive
                           ? "text-white"
                           : isPassed
@@ -123,7 +123,7 @@ export default function PressContent() {
                     </span>
                   </a>
                   {!isLast && (
-                    <div className="relative ml-[14px] my-1.5 w-px h-[56px] bg-white/15 overflow-hidden">
+                    <div className="relative ml-[14px] 2xl:ml-[16px] my-1.5 w-px h-[56px] 2xl:h-[68px] bg-white/15 overflow-hidden">
                       <div
                         className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
                         style={{
@@ -139,14 +139,14 @@ export default function PressContent() {
         </aside>
 
         {/* Right Content Sections */}
-        <div className="min-w-0 w-full space-y-24">
+        <div className="min-w-0 w-full space-y-24 2xl:space-y-32">
           {/* //01 All Press */}
-          <div id="all-press" className="scroll-mt-28 space-y-6">
-            <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.06] text-white font-normal">
+          <div id="all-press" className="scroll-mt-28 space-y-6 2xl:space-y-8">
+            <h2 className="font-heading text-[34px] sm:text-[42px] 2xl:text-[52px] leading-[1.06] text-white font-normal">
               All Press
             </h2>
 
-            <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+            <div className="p-[6px] 2xl:p-[8px] rounded-[14px] 2xl:rounded-[16px] border border-white/[0.06] bg-white/[0.02]">
               <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden divide-y divide-[#2e2e2e]">
                 {ALL_PRESS.map((item) => (
                   <a
@@ -154,23 +154,23 @@ export default function PressContent() {
                     href={item.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group grid grid-cols-1 md:grid-cols-[1fr_140px_110px_56px] items-center hover:bg-[#222222] transition-colors"
+                    className="group grid grid-cols-1 md:grid-cols-[1fr_140px_110px_56px] 2xl:grid-cols-[1fr_170px_130px_68px] items-center hover:bg-[#222222] transition-colors"
                   >
-                    <div className="px-6 py-5 flex items-start gap-3 md:border-r border-[#2e2e2e]">
-                      <span className="font-label text-[12px] text-[#f3b23a] mt-1 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
+                    <div className="px-6 2xl:px-7 py-5 2xl:py-6 flex items-start gap-3 md:border-r border-[#2e2e2e]">
+                      <span className="font-label text-[12px] 2xl:text-[14px] text-[#f3b23a] mt-1 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
                         →
                       </span>
-                      <span className="text-[15.5px] leading-[1.45] text-white/90 group-hover:text-white transition-colors">
+                      <span className="text-[15.5px] 2xl:text-[18px] leading-[1.45] text-white/90 group-hover:text-white transition-colors">
                         {item.title}
                       </span>
                     </div>
-                    <div className="px-6 md:px-4 pb-2 md:py-5 font-label text-[12px] uppercase tracking-[0.05em] text-white/55 md:border-r border-[#2e2e2e]">
+                    <div className="px-6 md:px-4 2xl:px-6 pb-2 md:py-5 2xl:py-6 font-label text-[12px] 2xl:text-[14px] uppercase tracking-[0.05em] text-white/55 md:border-r border-[#2e2e2e]">
                       {item.source}
                     </div>
-                    <div className="px-6 md:px-4 pb-5 md:py-5 font-label text-[12px] text-white/45 md:border-r border-[#2e2e2e]">
+                    <div className="px-6 md:px-4 2xl:px-6 pb-5 md:py-5 2xl:py-6 font-label text-[12px] 2xl:text-[14px] text-white/45 md:border-r border-[#2e2e2e]">
                       {item.date}
                     </div>
-                    <div className="hidden md:flex items-center justify-center py-5 text-[#f3b23a] transition-transform duration-200 group-hover:translate-x-0.5">
+                    <div className="hidden md:flex items-center justify-center py-5 2xl:py-6 text-[#f3b23a] 2xl:text-[18px] transition-transform duration-200 group-hover:translate-x-0.5">
                       ↗
                     </div>
                   </a>
@@ -180,27 +180,27 @@ export default function PressContent() {
           </div>
 
           {/* //02 Boilerplate */}
-          <div id="boilerplate" className="scroll-mt-28 space-y-6">
-            <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.06] text-white font-normal">
+          <div id="boilerplate" className="scroll-mt-28 space-y-6 2xl:space-y-8">
+            <h2 className="font-heading text-[34px] sm:text-[42px] 2xl:text-[52px] leading-[1.06] text-white font-normal">
               Boilerplate
             </h2>
 
-            <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+            <div className="p-[6px] 2xl:p-[8px] rounded-[14px] 2xl:rounded-[16px] border border-white/[0.06] bg-white/[0.02]">
               <div className="rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden">
-                <div className="px-6 py-3 bg-[#1c1c1c] border-b border-[#2e2e2e] flex items-center justify-between gap-4">
-                  <span className="font-label text-[10.5px] uppercase tracking-[0.08em] text-white/45">
+                <div className="px-6 2xl:px-7 py-3 2xl:py-4 bg-[#1c1c1c] border-b border-[#2e2e2e] flex items-center justify-between gap-4">
+                  <span className="font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.08em] text-white/45">
                     About Ironwall AI
                   </span>
                   <button
                     type="button"
                     onClick={handleCopy}
-                    className="h-[34px] px-4 rounded-[4px] border border-[#3a3a3a] bg-[#222222] hover:bg-[#2a2a2a] hover:border-white/25 text-[12.5px] font-medium text-white/90 transition-colors cursor-pointer"
+                    className="h-[34px] 2xl:h-[40px] px-4 2xl:px-5 rounded-[4px] border border-[#3a3a3a] bg-[#222222] hover:bg-[#2a2a2a] hover:border-white/25 text-[12.5px] 2xl:text-[14.5px] font-medium text-white/90 transition-colors cursor-pointer"
                   >
                     {copied ? "Copied!" : "Copy Bio"}
                   </button>
                 </div>
-                <div className="p-6 md:p-8">
-                  <p className="text-[16.5px] leading-[1.7] text-white/80 w-full">
+                <div className="p-6 md:p-8 2xl:p-10">
+                  <p className="text-[16.5px] 2xl:text-[19px] leading-[1.7] text-white/80 w-full">
                     Ironwall AI is the real-time AI Firewall and Red-Teaming
                     Platform. Powered by Sentinel 3.0, it inspects prompts,
                     retrieved documents, model outputs, and agent tool calls to
@@ -224,34 +224,34 @@ export default function PressContent() {
           </div>
 
           {/* //03 Media */}
-          <div id="media" className="scroll-mt-28 space-y-6">
-            <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.06] text-white font-normal">
+          <div id="media" className="scroll-mt-28 space-y-6 2xl:space-y-8">
+            <h2 className="font-heading text-[34px] sm:text-[42px] 2xl:text-[52px] leading-[1.06] text-white font-normal">
               Media
             </h2>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5 2xl:gap-6">
               {/* //A Media Contact */}
-              <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex">
-                <div className="w-full rounded-[6px] border border-[#343434] bg-[#222222] overflow-hidden flex flex-col">
-                  <div className="px-5 py-2.5 bg-[#1c1c1c] border-b border-[#2e2e2e] font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a]">
+              <div className="p-[6px] 2xl:p-[8px] rounded-[12px] 2xl:rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex">
+                <div className="w-full rounded-[6px] 2xl:rounded-[8px] border border-[#343434] bg-[#222222] overflow-hidden flex flex-col">
+                  <div className="px-5 2xl:px-6 py-2.5 2xl:py-3 bg-[#1c1c1c] border-b border-[#2e2e2e] font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.08em] text-[#f3b23a]">
                     //A
                   </div>
-                  <div className="px-5 py-6 border-b border-[#2e2e2e] flex-1">
-                    <h3 className="font-heading text-[26px] leading-tight text-white font-normal">
+                  <div className="px-5 2xl:px-6 py-6 2xl:py-7 border-b border-[#2e2e2e] flex-1">
+                    <h3 className="font-heading text-[26px] 2xl:text-[31px] leading-tight text-white font-normal">
                       Media Contact
                     </h3>
-                    <p className="text-[14.5px] leading-[1.55] text-white/60 mt-2">
+                    <p className="text-[14.5px] 2xl:text-[17px] leading-[1.55] text-white/60 mt-2">
                       Press inquiries, interviews, and commentary from the
                       Ironwall AI team.
                     </p>
                   </div>
-                  <div className="px-5 py-5 bg-[#1c1c1c]">
+                  <div className="px-5 2xl:px-6 py-5 2xl:py-6 bg-[#1c1c1c]">
                     <a
                       href="mailto:press@ironwall.ai"
-                      className="group w-fit inline-flex items-center gap-2.5 h-[44px] px-5 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[13.5px] font-medium whitespace-nowrap transition-colors"
+                      className="group w-fit inline-flex items-center gap-2.5 h-[44px] 2xl:h-[50px] px-5 2xl:px-6 rounded-[4px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[13.5px] 2xl:text-[15.5px] font-medium whitespace-nowrap transition-colors"
                     >
                       <span>Email Press</span>
-                      <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-white text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
+                      <span className="inline-flex items-center justify-center w-[20px] h-[20px] 2xl:w-[24px] 2xl:h-[24px] rounded-full bg-black text-white text-[11px] 2xl:text-[13px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
                         →
                       </span>
                     </a>
@@ -260,25 +260,25 @@ export default function PressContent() {
               </div>
 
               {/* //B Logo Kit */}
-              <div className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex">
-                <div className="w-full rounded-[6px] border border-[#343434] bg-[#222222] overflow-hidden flex flex-col">
-                  <div className="px-5 py-2.5 bg-[#1c1c1c] border-b border-[#2e2e2e] font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a]">
+              <div className="p-[6px] 2xl:p-[8px] rounded-[12px] 2xl:rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex">
+                <div className="w-full rounded-[6px] 2xl:rounded-[8px] border border-[#343434] bg-[#222222] overflow-hidden flex flex-col">
+                  <div className="px-5 2xl:px-6 py-2.5 2xl:py-3 bg-[#1c1c1c] border-b border-[#2e2e2e] font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.08em] text-[#f3b23a]">
                     //B
                   </div>
-                  <div className="px-5 py-6 border-b border-[#2e2e2e] flex-1">
-                    <h3 className="font-heading text-[26px] leading-tight text-white font-normal">
+                  <div className="px-5 2xl:px-6 py-6 2xl:py-7 border-b border-[#2e2e2e] flex-1">
+                    <h3 className="font-heading text-[26px] 2xl:text-[31px] leading-tight text-white font-normal">
                       Logo Kit
                     </h3>
-                    <p className="text-[14.5px] leading-[1.55] text-white/60 mt-2">
+                    <p className="text-[14.5px] 2xl:text-[17px] leading-[1.55] text-white/60 mt-2">
                       Official Ironwall AI wordmarks, icons, and brand assets
                       for editorial use.
                     </p>
                   </div>
-                  <div className="px-5 py-5 bg-[#1c1c1c]">
+                  <div className="px-5 2xl:px-6 py-5 2xl:py-6 bg-[#1c1c1c]">
                     <a
                       href="/images/ironwall-logo.webp"
                       download="ironwall-logo.webp"
-                      className="w-fit inline-flex items-center justify-center gap-2 h-[44px] px-5 rounded-[4px] border border-[#3a3a3a] bg-[#222222] hover:bg-[#2a2a2a] hover:border-white/25 text-white text-[13.5px] font-medium whitespace-nowrap transition-colors"
+                      className="w-fit inline-flex items-center justify-center gap-2 h-[44px] 2xl:h-[50px] px-5 2xl:px-6 rounded-[4px] border border-[#3a3a3a] bg-[#222222] hover:bg-[#2a2a2a] hover:border-white/25 text-white text-[13.5px] 2xl:text-[15.5px] font-medium whitespace-nowrap transition-colors"
                     >
                       <span>Download Kit</span>
                       <span className="text-[#f3b23a]">↓</span>

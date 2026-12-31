@@ -160,10 +160,10 @@ export default function CompanyContent() {
   }, []);
 
   return (
-    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 px-3.5 sm:px-5 md:px-10">
-      <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-[220px_1fr] gap-12 lg:gap-16 items-start">
+    <section className="w-full bg-[#222222] text-white py-14 sm:py-20 md:py-28 2xl:py-32 px-3.5 sm:px-5 md:px-10 2xl:px-14">
+      <div className="max-w-[1380px] 2xl:max-w-[1680px] mx-auto grid grid-cols-1 lg:grid-cols-[220px_1fr] 2xl:grid-cols-[270px_1fr] gap-12 lg:gap-16 2xl:gap-20 items-start">
         {/* Sticky Left TOC Rail */}
-        <aside className="hidden lg:block sticky top-32 pt-2">
+        <aside className="hidden lg:block sticky top-32 2xl:top-36 pt-2">
           <nav className="relative flex flex-col">
             {TOC_ITEMS.map((item, idx) => {
               const isActive = idx === activeIdx;
@@ -173,16 +173,16 @@ export default function CompanyContent() {
                 <div key={item.id} className="relative flex flex-col">
                   <a
                     href={`#${item.id}`}
-                    className="group flex items-baseline gap-3 py-1"
+                    className="group flex items-baseline gap-3 2xl:gap-3.5 py-1"
                   >
                     <span
-                      className={`font-label text-[11px] font-medium ${isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
+                      className={`font-label text-[11px] 2xl:text-[12.5px] font-medium ${isActive || isPassed ? "text-[#f3b23a]" : "text-white/35"
                         }`}
                     >
                       {item.code}
                     </span>
                     <span
-                      className={`font-heading text-[17px] leading-snug transition-colors ${isActive
+                      className={`font-heading text-[17px] 2xl:text-[20px] leading-snug transition-colors ${isActive
                         ? "text-white"
                         : isPassed
                           ? "text-white/75"
@@ -193,7 +193,7 @@ export default function CompanyContent() {
                     </span>
                   </a>
                   {!isLast && (
-                    <div className="relative w-px h-[48px] ml-[9px] my-1 bg-white/15">
+                    <div className="relative w-px h-[48px] 2xl:h-[60px] ml-[9px] 2xl:ml-[10px] my-1 bg-white/15">
                       <div
                         className="absolute inset-x-0 top-0 bottom-0 bg-[#f3b23a] origin-top"
                         style={{
@@ -209,17 +209,17 @@ export default function CompanyContent() {
         </aside>
 
         {/* Right Content Column */}
-        <div className="min-w-0 w-full space-y-20 md:space-y-36">
+        <div className="min-w-0 w-full space-y-20 md:space-y-36 2xl:space-y-44">
           {/* ===== //01 STORY ===== */}
           <div id="story" className="scroll-mt-28">
-            <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
+            <div className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
               Logs Catch Breaches. Ironwall Stops Them.
             </div>
-            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-6">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[50px] 2xl:text-[60px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-6 2xl:mb-8">
               Traditional security logged AI failures after the fact. We built
               Ironwall AI to block them live.
             </h2>
-            <div className="space-y-4 text-[16.5px] leading-[1.62] text-white/60 mb-10">
+            <div className="space-y-4 text-[16.5px] 2xl:text-[19.5px] leading-[1.62] text-white/60 mb-10 2xl:mb-12">
               <p>
                 Every team that leaked an API key or shipped a jailbroken agent
                 already had monitoring in place. Those tools record the incident
@@ -238,8 +238,8 @@ export default function CompanyContent() {
             </div>
 
             {/* We Enforce Box */}
-            <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02] mb-12">
-              <div className="relative rounded-[9px] border border-[#343434] bg-[#181818] p-7 md:p-9 overflow-hidden">
+            <div className="p-[6px] 2xl:p-[8px] rounded-[14px] 2xl:rounded-[16px] border border-white/[0.06] bg-white/[0.02] mb-12 2xl:mb-14">
+              <div className="relative rounded-[9px] border border-[#343434] bg-[#181818] p-7 md:p-9 2xl:p-11 overflow-hidden">
                 {/* Smooth blurred amber glow orb */}
                 <div
                   aria-hidden="true"
@@ -262,13 +262,13 @@ export default function CompanyContent() {
                   <rect width="100%" height="100%" filter="url(#zd-dither-noise)" />
                 </svg>
                 <div className="relative z-10">
-                  <div className="font-label text-[10.5px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
+                  <div className="font-label text-[10.5px] 2xl:text-[12px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
                     Runtime Defense
                   </div>
-                  <h3 className="font-heading text-[28px] md:text-[34px] text-white font-normal mb-4">
+                  <h3 className="font-heading text-[28px] md:text-[34px] 2xl:text-[40px] text-white font-normal mb-4">
                     Inspect, redact, or block in milliseconds.
                   </h3>
-                  <p className="text-[15.5px] leading-[1.65] text-white/65 max-w-[760px]">
+                  <p className="text-[15.5px] 2xl:text-[18px] leading-[1.65] text-white/65 max-w-[760px] 2xl:max-w-[900px]">
                     A network firewall guards ports and packets. Ironwall AI
                     guards prompts, retrieved context, model outputs, and agent
                     tool calls. Sentinel 3.0 evaluates every request against
@@ -293,16 +293,16 @@ export default function CompanyContent() {
               <span aria-hidden="true" className="hidden lg:block absolute -left-[3px] -bottom-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
               <span aria-hidden="true" className="hidden lg:block absolute -right-[3px] -bottom-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
 
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-5">
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-5 2xl:gap-6">
                 {PEDIGREE_LOGOS.map((src) => (
                   <div
                     key={src}
-                    className="h-[68px] sm:h-[78px] rounded-[6px] border border-white/[0.07] bg-[#1f1f1f]/95 hover:border-white/[0.14] transition-colors flex items-center justify-center px-3.5 sm:px-6"
+                    className="h-[68px] sm:h-[78px] 2xl:h-[92px] rounded-[6px] border border-white/[0.07] bg-[#1f1f1f]/95 hover:border-white/[0.14] transition-colors flex items-center justify-center px-3.5 sm:px-6"
                   >
                     <img
                       src={src}
                       alt=""
-                      className="max-h-[26px] sm:max-h-[28px] max-w-[105px] sm:max-w-[126px] object-contain opacity-65 hover:opacity-95 transition-opacity brightness-0 invert"
+                      className="max-h-[26px] sm:max-h-[28px] 2xl:max-h-[34px] max-w-[105px] sm:max-w-[126px] 2xl:max-w-[150px] object-contain opacity-65 hover:opacity-95 transition-opacity brightness-0 invert"
                     />
                   </div>
                 ))}
@@ -312,25 +312,25 @@ export default function CompanyContent() {
 
           {/* ===== //02 TEAM ===== */}
           <div id="team" className="scroll-mt-28">
-            <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
+            <div className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
               Team
             </div>
-            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-4">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[50px] 2xl:text-[60px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-4">
               The team building Ironwall AI.
             </h2>
-            <p className="text-[16.5px] leading-[1.6] text-white/60 max-w-[600px] mb-10">
+            <p className="text-[16.5px] 2xl:text-[19.5px] leading-[1.6] text-white/60 max-w-[600px] 2xl:max-w-[720px] mb-10 2xl:mb-12">
               A focused team working at the intersection of AI security,
               adversarial red-teaming, and low-latency infrastructure.
             </p>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 2xl:gap-6">
               {TEAM_MEMBERS.map((member) => (
                 <div
                   key={member.name}
-                  className="p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex"
+                  className="p-[6px] 2xl:p-[8px] rounded-[12px] 2xl:rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex"
                 >
                   <div className="w-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] overflow-hidden flex flex-col">
-                    <div className="px-4 py-2 border-b border-[#2e2e2e] font-label text-[9.5px] uppercase tracking-[0.07em] text-white/40">
+                    <div className="px-4 2xl:px-5 py-2 2xl:py-2.5 border-b border-[#2e2e2e] font-label text-[9.5px] 2xl:text-[11px] uppercase tracking-[0.07em] text-white/40">
                       Ironwall AI Team
                     </div>
                     <div className="aspect-square w-full bg-[#151515] overflow-hidden border-b border-[#2e2e2e]">
@@ -340,15 +340,15 @@ export default function CompanyContent() {
                         className="w-full h-full object-cover object-top"
                       />
                     </div>
-                    <div className="p-5 flex-1 flex flex-col justify-between gap-4">
+                    <div className="p-5 2xl:p-6 flex-1 flex flex-col justify-between gap-4">
                       <div>
-                        <div className="font-heading text-[22px] text-white leading-tight mb-1">
+                        <div className="font-heading text-[22px] 2xl:text-[26px] text-white leading-tight mb-1">
                           {member.name}
                         </div>
-                        <div className="font-label text-[11px] text-[#f3b23a] mb-3">
+                        <div className="font-label text-[11px] 2xl:text-[12.5px] text-[#f3b23a] mb-3">
                           {member.role}
                         </div>
-                        <p className="font-label text-[11.5px] leading-[1.55] text-white/55">
+                        <p className="font-label text-[11.5px] 2xl:text-[13.5px] leading-[1.55] text-white/55">
                           {member.bio}
                         </p>
                       </div>
@@ -356,10 +356,10 @@ export default function CompanyContent() {
                         href="https://www.linkedin.com/"
                         target="_blank"
                         rel="noreferrer"
-                        className="group inline-flex items-center gap-2.5 text-[13.5px] font-medium text-white hover:opacity-90 transition-opacity w-fit"
+                        className="group inline-flex items-center gap-2.5 text-[13.5px] 2xl:text-[15.5px] font-medium text-white hover:opacity-90 transition-opacity w-fit"
                       >
                         <span>Connect</span>
-                        <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
+                        <span className="inline-flex items-center justify-center w-[20px] h-[20px] 2xl:w-[24px] 2xl:h-[24px] rounded-[5px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
                           <svg
                             viewBox="0 0 12 12"
                             fill="none"
@@ -392,15 +392,15 @@ export default function CompanyContent() {
 
           {/* ===== //03 INVESTORS ===== */}
           <div id="investors" className="scroll-mt-28">
-            <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
+            <div className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] mb-3">
               Investors
             </div>
-            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[50px] 2xl:text-[60px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-10 2xl:mb-12">
               Backed by leading AI venture funds.
             </h2>
 
             <div
-              className="relative border border-white/[0.08] bg-[#181818] px-3.5 py-7 sm:p-8 md:p-10"
+              className="relative border border-white/[0.08] bg-[#181818] px-3.5 py-7 sm:p-8 md:p-10 2xl:p-12"
               style={{
                 backgroundImage:
                   "linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px)",
@@ -412,16 +412,16 @@ export default function CompanyContent() {
               <span aria-hidden="true" className="hidden lg:block absolute -left-[3px] -bottom-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
               <span aria-hidden="true" className="hidden lg:block absolute -right-[3px] -bottom-[3px] w-[5px] h-[5px] rounded-full bg-white/30" />
 
-              <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-5">
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-5 2xl:gap-6">
                 {INVESTOR_LOGOS.map((src) => (
                   <div
                     key={src}
-                    className="h-[68px] sm:h-[78px] rounded-[6px] border border-white/[0.07] bg-[#1f1f1f]/95 hover:border-white/[0.14] transition-colors flex items-center justify-center px-3.5 sm:px-6"
+                    className="h-[68px] sm:h-[78px] 2xl:h-[92px] rounded-[6px] border border-white/[0.07] bg-[#1f1f1f]/95 hover:border-white/[0.14] transition-colors flex items-center justify-center px-3.5 sm:px-6"
                   >
                     <img
                       src={src}
                       alt=""
-                      className="max-h-[30px] max-w-[132px] object-contain opacity-75 hover:opacity-100 transition-opacity"
+                      className="max-h-[30px] 2xl:max-h-[36px] max-w-[132px] 2xl:max-w-[158px] object-contain opacity-75 hover:opacity-100 transition-opacity"
                     />
                   </div>
                 ))}
@@ -431,23 +431,23 @@ export default function CompanyContent() {
 
           {/* ===== //04 CAREERS / OPEN ROLES (Exact company#open-roles reference) ===== */}
           <div id="open-roles" className="scroll-mt-28">
-            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[50px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-3">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[50px] 2xl:text-[60px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-3">
               Open roles
             </h2>
-            <p className="text-[16.5px] text-white/55 mb-10">
+            <p className="text-[16.5px] 2xl:text-[19.5px] text-white/55 mb-10 2xl:mb-12">
               We&apos;re hiring in New York.
             </p>
 
-            <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
+            <div className="p-[6px] 2xl:p-[8px] rounded-[14px] 2xl:rounded-[16px] border border-white/[0.06] bg-white/[0.02]">
               <div className="rounded-[9px] border border-[#343434] bg-[#1a1a1a] overflow-hidden">
                 {/* Table Header */}
-                <div className="px-6 py-4 bg-[#1f1f1f] border-b border-[#2e2e2e] flex items-center gap-2.5">
+                <div className="px-6 2xl:px-7 py-4 2xl:py-5 bg-[#1f1f1f] border-b border-[#2e2e2e] flex items-center gap-2.5">
                   <img
                     src="/images/ironwall-mark.png"
                     alt=""
-                    className="w-[16px] h-[16px] object-contain shrink-0"
+                    className="w-[16px] h-[16px] 2xl:w-[20px] 2xl:h-[20px] object-contain shrink-0"
                   />
-                  <h3 className="font-heading text-[24px] text-white font-normal">
+                  <h3 className="font-heading text-[24px] 2xl:text-[28px] text-white font-normal">
                     Open Roles
                   </h3>
                 </div>
@@ -459,28 +459,28 @@ export default function CompanyContent() {
                     return (
                       <div key={role.title} className="bg-[#1a1a1a]">
                         {/* 3-col ruled header row */}
-                        <div className="grid grid-cols-1 md:grid-cols-[1fr_180px_140px] divide-y md:divide-y-0 md:divide-x divide-[#2e2e2e]">
+                        <div className="grid grid-cols-1 md:grid-cols-[1fr_180px_140px] 2xl:grid-cols-[1fr_210px_170px] divide-y md:divide-y-0 md:divide-x divide-[#2e2e2e]">
                           <button
                             type="button"
                             onClick={() => setOpenRole(isOpen ? null : idx)}
-                            className="px-6 py-4 flex items-center gap-3 text-left hover:bg-white/[0.02] transition-colors"
+                            className="px-6 2xl:px-7 py-4 2xl:py-5 flex items-center gap-3 text-left hover:bg-white/[0.02] transition-colors"
                           >
-                            <span className="text-[#f3b23a] font-label text-[12px] shrink-0">
+                            <span className="text-[#f3b23a] font-label text-[12px] 2xl:text-[14px] shrink-0">
                               →
                             </span>
-                            <span className="font-heading text-[21px] text-white/95 font-normal">
+                            <span className="font-heading text-[21px] 2xl:text-[25px] text-white/95 font-normal">
                               {role.title}
                             </span>
                           </button>
 
-                          <div className="px-6 py-4 flex items-center font-label text-[12.5px] text-white/55">
+                          <div className="px-6 2xl:px-7 py-4 2xl:py-5 flex items-center font-label text-[12.5px] 2xl:text-[14.5px] text-white/55">
                             {role.location}
                           </div>
 
-                          <div className="px-5 py-3.5 flex items-center justify-between md:justify-center gap-3">
+                          <div className="px-5 2xl:px-6 py-3.5 2xl:py-4 flex items-center justify-between md:justify-center gap-3">
                             <a
                               href="mailto:careers@ironwall.ai"
-                              className="group inline-flex items-center gap-2 text-[13.5px] font-medium text-white hover:opacity-90 transition-opacity whitespace-nowrap"
+                              className="group inline-flex items-center gap-2 text-[13.5px] 2xl:text-[15.5px] font-medium text-white hover:opacity-90 transition-opacity whitespace-nowrap"
                             >
                               <span>Apply Now</span>
                               <span className="inline-flex items-center justify-center w-[18px] h-[18px] rounded-[4px] bg-[#ff7114] text-black shrink-0 transition-transform duration-200 group-hover:translate-x-0.5">
@@ -527,8 +527,8 @@ export default function CompanyContent() {
                             }`}
                         >
                           <div className="overflow-hidden">
-                            <div className="px-6 py-5 border-t border-[#262626] bg-[#171717]">
-                              <p className="text-[14.5px] leading-[1.65] text-white/65">
+                            <div className="px-6 2xl:px-7 py-5 2xl:py-6 border-t border-[#262626] bg-[#171717]">
+                              <p className="text-[14.5px] 2xl:text-[17px] leading-[1.65] text-white/65">
                                 {role.summary}
                               </p>
                             </div>

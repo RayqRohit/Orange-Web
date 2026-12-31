@@ -166,13 +166,13 @@ export default function ResourcesContent() {
   };
 
   return (
-    <section className="w-full bg-[#222222] text-white py-16 md:py-24 px-5 md:px-10">
-      <div className="max-w-[1380px] mx-auto space-y-16 md:space-y-20">
+    <section className="w-full bg-[#222222] text-white py-16 md:py-24 2xl:py-28 px-5 md:px-10 2xl:px-14">
+      <div className="max-w-[1380px] 2xl:max-w-[1680px] mx-auto space-y-16 md:space-y-20 2xl:space-y-24">
         {/* ===== FEATURED ARTICLE (Exact borderless split reference) ===== */}
-        <div className="grid grid-cols-1 lg:grid-cols-[1.02fr_1fr] gap-8 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-[1.02fr_1fr] gap-8 lg:gap-14 2xl:gap-18 items-center">
           <Link
             href={`/blog/${featured.slug}`}
-            className="group p-[6px] rounded-[16px] border border-white/[0.08] bg-white/[0.02] block"
+            className="group p-[6px] 2xl:p-[8px] rounded-[16px] 2xl:rounded-[18px] border border-white/[0.08] bg-white/[0.02] block"
           >
             <div className="aspect-[16/10.5] w-full rounded-[11px] overflow-hidden border border-white/[0.08] bg-[#141414]">
               <img
@@ -184,12 +184,12 @@ export default function ResourcesContent() {
           </Link>
 
           <div className="flex flex-col justify-center">
-            <div className="flex flex-wrap items-center gap-3 font-label text-[11px] uppercase tracking-[0.06em] mb-4">
+            <div className="flex flex-wrap items-center gap-3 2xl:gap-4 font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.06em] mb-4 2xl:mb-5">
               <span className="text-[#f3b23a]">// {featured.category}</span>
               <span className="text-white/40">// {featured.date}</span>
               <span className="text-white/40">// {featured.readTime}</span>
             </div>
-            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[46px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 max-w-[520px]">
+            <h2 className="font-heading text-[34px] sm:text-[42px] md:text-[46px] 2xl:text-[58px] leading-[1.06] tracking-[-0.02em] text-white font-normal mb-5 2xl:mb-6 max-w-[520px] 2xl:max-w-[660px]">
               <Link
                 href={`/blog/${featured.slug}`}
                 className="hover:text-[#f3b23a] transition-colors"
@@ -197,16 +197,16 @@ export default function ResourcesContent() {
                 {featured.title}
               </Link>
             </h2>
-            <p className="text-[16px] leading-[1.6] text-white/60 mb-8 max-w-[500px]">
+            <p className="text-[16px] 2xl:text-[19px] leading-[1.6] text-white/60 mb-8 2xl:mb-10 max-w-[500px] 2xl:max-w-[620px]">
               {featured.excerpt}
             </p>
             <div>
               <Link
                 href={`/blog/${featured.slug}`}
-                className="group inline-flex items-center gap-3 h-[48px] px-6 rounded-[6px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14.5px] font-medium transition-colors"
+                className="group inline-flex items-center gap-3 h-[48px] 2xl:h-[54px] px-6 2xl:px-7 rounded-[6px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14.5px] 2xl:text-[16.5px] font-medium transition-colors"
               >
                 <span>Read Article</span>
-                <span className="inline-flex items-center justify-center w-[20px] h-[20px] rounded-full bg-black text-white text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
+                <span className="inline-flex items-center justify-center w-[20px] h-[20px] 2xl:w-[24px] 2xl:h-[24px] rounded-full bg-black text-white text-[11px] 2xl:text-[13px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
                   →
                 </span>
               </Link>
@@ -215,7 +215,7 @@ export default function ResourcesContent() {
         </div>
 
         {/* ===== 2 HIGHLIGHT CARDS (Exact architectural double-line reference) ===== */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 2xl:gap-6">
           {[
             {
               title: "The AI Security Glossary",
@@ -231,18 +231,18 @@ export default function ResourcesContent() {
             <Link
               key={card.title}
               href={card.href}
-              className="group p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex"
+              className="group p-[6px] 2xl:p-[8px] rounded-[12px] 2xl:rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex"
             >
               <div className="w-full rounded-[8px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col">
                 {/* Top row: icon+title | empty cell */}
                 <div className="grid grid-cols-[auto_1fr] items-stretch">
-                  <div className="px-5 py-4 flex items-center gap-2.5 border-r border-[#2e2e2e]">
+                  <div className="px-5 2xl:px-6 py-4 2xl:py-5 flex items-center gap-2.5 2xl:gap-3 border-r border-[#2e2e2e]">
                     <img
                       src="/images/ironwall-mark.png"
                       alt=""
-                      className="w-[15px] h-[15px] object-contain shrink-0"
+                      className="w-[15px] h-[15px] 2xl:w-[19px] 2xl:h-[19px] object-contain shrink-0"
                     />
-                    <h3 className="font-heading text-[21px] leading-tight text-white/95 font-normal whitespace-nowrap">
+                    <h3 className="font-heading text-[21px] 2xl:text-[26px] leading-tight text-white/95 font-normal whitespace-nowrap">
                       {card.title}
                     </h3>
                   </div>
@@ -253,15 +253,15 @@ export default function ResourcesContent() {
                 <div className="h-[6px] w-full border-y border-[#2e2e2e] bg-[#161616]/60" />
 
                 {/* Bottom row: description | orange square arrow button */}
-                <div className="grid grid-cols-[1fr_82px] items-stretch flex-1">
-                  <div className="px-5 py-5 flex items-center border-r border-[#2e2e2e]">
-                    <p className="text-[15.5px] leading-[1.55] text-white/65">
+                <div className="grid grid-cols-[1fr_82px] 2xl:grid-cols-[1fr_96px] items-stretch flex-1">
+                  <div className="px-5 2xl:px-6 py-5 2xl:py-6 flex items-center border-r border-[#2e2e2e]">
+                    <p className="text-[15.5px] 2xl:text-[18px] leading-[1.55] text-white/65">
                       {card.desc}
                     </p>
                   </div>
                   <div className="flex items-center justify-center p-4 bg-[#1a1a1a]/50">
-                    <span className="w-[34px] h-[34px] rounded-[6px] bg-[#ff7114] group-hover:bg-[#ff8330] transition-colors flex items-center justify-center">
-                      <span className="w-[18px] h-[18px] rounded-full bg-black text-white flex items-center justify-center text-[11px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
+                    <span className="w-[34px] h-[34px] 2xl:w-[40px] 2xl:h-[40px] rounded-[6px] bg-[#ff7114] group-hover:bg-[#ff8330] transition-colors flex items-center justify-center">
+                      <span className="w-[18px] h-[18px] 2xl:w-[22px] 2xl:h-[22px] rounded-full bg-black text-white flex items-center justify-center text-[11px] 2xl:text-[13px] leading-none transition-transform duration-200 group-hover:translate-x-0.5">
                         →
                       </span>
                     </span>
@@ -273,18 +273,18 @@ export default function ResourcesContent() {
         </div>
 
         {/* ===== LATEST ARTICLES + FILTER BAR ===== */}
-        <div id="latest" className="scroll-mt-28 space-y-8">
-          <div className="pb-5 border-b border-[#343434] flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div id="latest" className="scroll-mt-28 space-y-8 2xl:space-y-10">
+          <div className="pb-5 2xl:pb-6 border-b border-[#343434] flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div>
-              <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
+              <div className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
                 → Latest
               </div>
-              <h2 className="font-heading text-[34px] sm:text-[42px] leading-[1.06] text-white font-normal">
+              <h2 className="font-heading text-[34px] sm:text-[42px] 2xl:text-[52px] leading-[1.06] text-white font-normal">
                 All Articles.
               </h2>
             </div>
 
-            <div className="w-full md:w-auto flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-3">
+            <div className="w-full md:w-auto flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-3 2xl:gap-4">
               <div className="w-full sm:w-auto grid grid-cols-[auto_1fr_1fr] sm:inline-flex rounded-[7px] border border-[#343434] bg-[#181818] p-1">
                 {(["All", "Product Launch", "Security & Trust"] as Category[]).map(
                   (c) => (
@@ -292,7 +292,7 @@ export default function ResourcesContent() {
                       key={c}
                       type="button"
                       onClick={() => setCategory(c)}
-                      className={`px-3 sm:px-4 h-[38px] sm:h-[40px] rounded-[5px] font-label text-[12px] sm:text-[13px] transition-colors whitespace-nowrap cursor-pointer ${category === c
+                      className={`px-3 sm:px-4 2xl:px-5 h-[38px] sm:h-[40px] 2xl:h-[46px] rounded-[5px] font-label text-[12px] sm:text-[13px] 2xl:text-[14.5px] transition-colors whitespace-nowrap cursor-pointer ${category === c
                         ? "bg-[#2b2418] text-[#f3b23a]"
                         : "text-white/55 hover:text-white/90"
                         }`}
@@ -308,17 +308,17 @@ export default function ResourcesContent() {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search articles..."
-                className="h-[46px] sm:h-[48px] w-full sm:w-[250px] px-4 rounded-[7px] border border-[#343434] bg-[#181818] text-[14.5px] text-white placeholder:text-white/40 focus:outline-none focus:border-[#f3b23a]/50"
+                className="h-[46px] sm:h-[48px] 2xl:h-[54px] w-full sm:w-[250px] 2xl:w-[300px] px-4 rounded-[7px] border border-[#343434] bg-[#181818] text-[14.5px] 2xl:text-[16.5px] text-white placeholder:text-white/40 focus:outline-none focus:border-[#f3b23a]/50"
               />
             </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 2xl:gap-6">
             {filtered.map((art) => (
               <Link
                 key={art.slug}
                 href={`/blog/${art.slug}`}
-                className="group p-[6px] rounded-[12px] border border-white/[0.06] bg-white/[0.02] flex cursor-pointer"
+                className="group p-[6px] 2xl:p-[8px] rounded-[12px] 2xl:rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex cursor-pointer"
               >
                 <article className="w-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] group-hover:border-[#f3b23a]/40 transition-colors overflow-hidden flex flex-col">
                   <div className="aspect-[16/9.5] w-full bg-[#141414] overflow-hidden border-b border-[#2e2e2e]">
@@ -328,19 +328,19 @@ export default function ResourcesContent() {
                       className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
                     />
                   </div>
-                  <div className="p-5 flex-1 flex flex-col justify-between gap-4">
+                  <div className="p-5 2xl:p-7 flex-1 flex flex-col justify-between gap-4">
                     <div>
-                      <div className="flex flex-wrap items-center gap-2 font-label text-[10px] uppercase tracking-[0.06em] mb-3">
+                      <div className="flex flex-wrap items-center gap-2 font-label text-[10px] 2xl:text-[11.5px] uppercase tracking-[0.06em] mb-3 2xl:mb-3.5">
                         <span className="text-[#f3b23a]">
                           // {art.category}
                         </span>
                         <span className="text-white/35">// {art.date}</span>
                         <span className="text-white/35">// {art.readTime}</span>
                       </div>
-                      <h3 className="font-heading text-[21px] leading-[1.2] text-white group-hover:text-[#f3b23a] transition-colors font-normal mb-2.5">
+                      <h3 className="font-heading text-[21px] 2xl:text-[26px] leading-[1.2] text-white group-hover:text-[#f3b23a] transition-colors font-normal mb-2.5 2xl:mb-3">
                         {art.title}
                       </h3>
-                      <p className="text-[13.5px] leading-[1.55] text-white/55">
+                      <p className="text-[13.5px] 2xl:text-[16px] leading-[1.55] text-white/55">
                         {art.excerpt}
                       </p>
                     </div>
@@ -350,25 +350,25 @@ export default function ResourcesContent() {
             ))}
           </div>
           {filtered.length === 0 && (
-            <div className="p-10 rounded-[10px] border border-[#343434] bg-[#1a1a1a] text-center font-label text-[13px] text-white/45">
+            <div className="p-10 rounded-[10px] border border-[#343434] bg-[#1a1a1a] text-center font-label text-[13px] 2xl:text-[15px] text-white/45">
               No articles match &ldquo;{query}&rdquo;.
             </div>
           )}
         </div>
 
         {/* ===== NEWSLETTER ===== */}
-        <div className="p-[6px] rounded-[14px] border border-white/[0.06] bg-white/[0.02]">
-          <div className="relative rounded-[9px] border border-[#343434] bg-[#181818] p-5 sm:p-8 md:p-12 overflow-hidden">
+        <div className="p-[6px] 2xl:p-[8px] rounded-[14px] 2xl:rounded-[16px] border border-white/[0.06] bg-white/[0.02]">
+          <div className="relative rounded-[9px] border border-[#343434] bg-[#181818] p-5 sm:p-8 md:p-12 2xl:p-14 overflow-hidden">
             <div
               aria-hidden="true"
               className="pointer-events-none absolute -right-28 top-1/2 -translate-y-1/2 w-[480px] h-[480px] rounded-full bg-[#f3b23a]/14 blur-[140px]"
             />
-            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-5 sm:gap-8 items-center">
+            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-5 sm:gap-8 2xl:gap-12 items-center">
               <div>
-                <div className="font-label text-[11px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
+                <div className="font-label text-[11px] 2xl:text-[13px] uppercase tracking-[0.08em] text-[#f3b23a] mb-2">
                   // Newsletter
                 </div>
-                <h2 className="font-heading text-[26px] sm:text-[36px] leading-[1.12] text-white font-normal">
+                <h2 className="font-heading text-[26px] sm:text-[36px] 2xl:text-[44px] leading-[1.12] text-white font-normal">
                   New LLM attack vectors, firewall benchmarks, and release
                   notes. Zero fluff.
                 </h2>
@@ -376,13 +376,13 @@ export default function ResourcesContent() {
 
               <div>
                 {subscribed ? (
-                  <div className="p-4 rounded-[6px] border border-emerald-500/35 bg-emerald-500/10 font-label text-[13px] text-emerald-400">
+                  <div className="p-4 rounded-[6px] border border-emerald-500/35 bg-emerald-500/10 font-label text-[13px] 2xl:text-[15px] text-emerald-400">
                     Thank you! Your submission has been received.
                   </div>
                 ) : (
                   <form
                     onSubmit={handleSubscribe}
-                    className="flex flex-col sm:flex-row gap-2.5"
+                    className="flex flex-col sm:flex-row gap-2.5 2xl:gap-3"
                   >
                     <input
                       type="email"
@@ -390,17 +390,17 @@ export default function ResourcesContent() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="Your work email"
-                      className="w-full sm:flex-1 h-[48px] shrink-0 px-4 rounded-[5px] border border-white/[0.12] bg-[#121212] text-[14px] text-white placeholder:text-white/35 focus:outline-none focus:border-[#f3b23a]/50"
+                      className="w-full sm:flex-1 h-[48px] 2xl:h-[54px] shrink-0 px-4 rounded-[5px] border border-white/[0.12] bg-[#121212] text-[14px] 2xl:text-[16px] text-white placeholder:text-white/35 focus:outline-none focus:border-[#f3b23a]/50"
                     />
                     <button
                       type="submit"
-                      className="h-[48px] px-6 rounded-[5px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] font-medium transition-colors shrink-0 cursor-pointer whitespace-nowrap"
+                      className="h-[48px] 2xl:h-[54px] px-6 2xl:px-8 rounded-[5px] bg-[#ff7114] hover:bg-[#ff8330] text-black text-[14px] 2xl:text-[16px] font-medium transition-colors shrink-0 cursor-pointer whitespace-nowrap"
                     >
                       Join List
                     </button>
                   </form>
                 )}
-                <div className="font-label text-[10.5px] text-white/40 mt-2.5">
+                <div className="font-label text-[10.5px] 2xl:text-[12px] text-white/40 mt-2.5">
                   No spam. Unsubscribe anytime.
                 </div>
               </div>

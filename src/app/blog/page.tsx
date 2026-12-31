@@ -35,14 +35,14 @@ export default function ResourcesPage() {
           </div>
 
           <div className="relative z-10 w-full">
-            <div className="w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[460px] lg:min-h-[510px]">
+            <div className="w-full grid grid-cols-1 lg:grid-cols-[28.8%_16px_1fr] min-h-[460px] lg:min-h-[510px] 2xl:min-h-[520px]">
               <div className="hidden lg:block" />
               <div className="hidden lg:block border-x border-white/[0.08]" />
-              <div className="flex flex-col justify-end px-5 sm:px-6 md:px-10 pb-16 lg:pb-14 pt-52 lg:pt-48">
-                <span className="font-label text-[11px] font-medium uppercase tracking-[0.06em] text-[#ff7114] block mb-2">
+              <div className="flex flex-col justify-end px-5 sm:px-6 md:px-10 2xl:px-14 pb-16 lg:pb-14 2xl:pb-16 pt-52 lg:pt-48 2xl:pt-56">
+                <span className="font-label text-[11px] 2xl:text-[13px] font-medium uppercase tracking-[0.06em] text-[#ff7114] block mb-2 2xl:mb-3">
                   Blog &amp; Research
                 </span>
-                <h1 className="font-heading text-[38px] sm:text-[62px] md:text-[72px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[680px]">
+                <h1 className="font-heading text-[38px] sm:text-[62px] md:text-[72px] 2xl:text-[98px] leading-[1.01] tracking-[-0.025em] text-white font-normal max-w-[680px] 2xl:max-w-[920px]">
                   The field guide to modern AI security.
                 </h1>
               </div>
@@ -50,13 +50,15 @@ export default function ResourcesPage() {
 
             <div className="hidden lg:block w-full h-[16px] border-y border-white/[0.08]" />
 
-            <div className="hidden lg:grid w-full grid-cols-[28.8%_16px_1fr] h-[230px]">
+            <div className="hidden lg:grid w-full grid-cols-[28.8%_16px_1fr] h-[230px] 2xl:h-[235px]">
               <div />
               <div className="border-x border-white/[0.08]" />
               <div />
             </div>
 
             <div className="hidden lg:block w-full h-px bg-white/[0.08]" />
+
+            <div className="hidden 2xl:block w-full h-[250px]" />
           </div>
         </section>
       </div>

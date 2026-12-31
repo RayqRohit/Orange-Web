@@ -96,19 +96,19 @@ export default function ResourceArticlePage({
       <Navbar />
 
       {/* ===== CLEAN EDITORIAL HEADER (Exact folder blog reference) ===== */}
-      <section className="relative z-10 w-full pt-28 sm:pt-36 md:pt-44 pb-8 sm:pb-10 md:pb-12 px-3.5 sm:px-5 md:px-10">
-        <div className="max-w-[1060px] mx-auto space-y-3">
+      <section className="relative z-10 w-full pt-28 sm:pt-36 md:pt-44 2xl:pt-52 pb-8 sm:pb-10 md:pb-12 2xl:pb-14 px-3.5 sm:px-5 md:px-10 2xl:px-14">
+        <div className="max-w-[1060px] 2xl:max-w-[1280px] mx-auto space-y-3 2xl:space-y-4">
           <Link
             href="/blog"
             className="inline-block font-label text-[11px] font-medium uppercase tracking-[0.06em] text-[#ff7114] hover:text-[#ff8e42] transition-colors"
           >
             Blog
           </Link>
-          <h1 className="font-heading text-[32px] sm:text-[58px] md:text-[68px] leading-[1.06] sm:leading-[1.03] tracking-[-0.025em] text-white font-normal max-w-[920px]">
+          <h1 className="font-heading text-[32px] sm:text-[58px] md:text-[68px] 2xl:text-[84px] leading-[1.06] sm:leading-[1.03] tracking-[-0.025em] text-white font-normal max-w-[920px] 2xl:max-w-[1140px]">
             {article.title}
           </h1>
           {article.description && (
-            <p className="text-[15.5px] sm:text-[17.5px] leading-[1.6] text-white/65 max-w-[820px] pt-2">
+            <p className="text-[15.5px] sm:text-[17.5px] 2xl:text-[21px] leading-[1.6] text-white/65 max-w-[820px] 2xl:max-w-[980px] pt-2">
               {article.description}
             </p>
           )}
@@ -117,8 +117,8 @@ export default function ResourceArticlePage({
 
       {/* ===== COVER IMAGE (Full-ratio inside centered editorial container) ===== */}
       {article.coverImage && (
-        <section className="relative z-10 w-full px-5 md:px-10 pb-14 md:pb-20">
-          <div className="max-w-[1060px] mx-auto">
+        <section className="relative z-10 w-full px-5 md:px-10 2xl:px-14 pb-14 md:pb-20 2xl:pb-24">
+          <div className="max-w-[1060px] 2xl:max-w-[1280px] mx-auto">
             <div className="rounded-[14px] overflow-hidden border border-white/[0.08] bg-[#1a1a1a] shadow-2xl">
               <img
                 src={article.coverImage}
@@ -131,8 +131,8 @@ export default function ResourceArticlePage({
       )}
 
       {/* ===== ARTICLE BODY (Clean centered single-column editorial prose + all media) ===== */}
-      <section className="relative z-10 w-full text-white pb-20 md:pb-28 px-5 md:px-10">
-        <div className="max-w-[820px] mx-auto space-y-10">
+      <section className="relative z-10 w-full text-white pb-20 md:pb-28 2xl:pb-32 px-5 md:px-10 2xl:px-14">
+        <div className="max-w-[820px] 2xl:max-w-[980px] mx-auto space-y-10 2xl:space-y-12">
           <article className="w-full space-y-5">
             {article.blocks.map((block, idx) => {
               if (block.tag === "quote" && (block.label || block.text)) {
@@ -250,7 +250,7 @@ export default function ResourceArticlePage({
                 return (
                   <h2
                     key={idx}
-                    className="font-heading text-[24px] sm:text-[34px] leading-[1.2] text-white font-semibold pt-6"
+                    className="font-heading text-[24px] sm:text-[34px] 2xl:text-[42px] leading-[1.2] text-white font-semibold pt-6"
                   >
                     {block.text}
                   </h2>
@@ -260,7 +260,7 @@ export default function ResourceArticlePage({
                 return (
                   <h3
                     key={idx}
-                    className="font-heading text-[20px] sm:text-[26px] leading-[1.25] text-white/95 font-medium pt-3"
+                    className="font-heading text-[20px] sm:text-[26px] 2xl:text-[31px] leading-[1.25] text-white/95 font-medium pt-3"
                   >
                     {block.text}
                   </h3>
@@ -270,7 +270,7 @@ export default function ResourceArticlePage({
                 return (
                   <div
                     key={idx}
-                    className="flex items-start gap-3 pl-2 text-[16px] sm:text-[18.5px] leading-[1.72] text-white/80"
+                    className="flex items-start gap-3 pl-2 text-[16px] sm:text-[18.5px] 2xl:text-[21px] leading-[1.72] text-white/80"
                   >
                     <span className="text-[#f3b23a] mt-[2px] shrink-0">•</span>
                     <span>
@@ -291,7 +291,7 @@ export default function ResourceArticlePage({
               return (
                 <p
                   key={idx}
-                  className="text-[16px] sm:text-[18.5px] leading-[1.75] text-white/80"
+                  className="text-[16px] sm:text-[18.5px] 2xl:text-[21px] leading-[1.75] text-white/80"
                 >
                   {block.lead ? (
                     <>
