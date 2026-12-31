@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import ScrollIndicator from "@/components/ScrollIndicator";
 import GlobalAnimations from "@/components/GlobalAnimations";
+import SmoothScroll from "@/components/SmoothScroll";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://ironwall.ai";
 
@@ -145,6 +146,7 @@ export default function RootLayout({
         />
       </head>
       <body className="antialiased selection:bg-[#ff7114] selection:text-black">
+        <SmoothScroll />
         {children}
         <GlobalAnimations />
         <ScrollIndicator />

@@ -1,14 +1,21 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef } from "react";
 
 export default function ScrollIndicator() {
   const thumbRef = useRef<HTMLDivElement>(null);
   const hideTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const rafRef = useRef<number>(0);
-  const [visible, setVisible] = useState(false);
+  const visibleRef = useRef(false);
 
   useEffect(() => {
+    const setThumbVisible = (next: boolean) => {
+      if (visibleRef.current === next) return;
+      visibleRef.current = next;
+      const thumb = thumbRef.current;
+      if (thumb) thumb.style.opacity = next ? "1" : "0";
+    };
+
     const updateThumb = () => {
       const thumb = thumbRef.current;
       if (!thumb) return;
@@ -21,7 +28,7 @@ export default function ScrollIndicator() {
 
       if (maxScroll <= 1) {
         thumb.style.height = "0px";
-        setVisible(false);
+        setThumbVisible(false);
         return;
       }
 
@@ -39,12 +46,12 @@ export default function ScrollIndicator() {
     const handleScroll = () => {
       cancelAnimationFrame(rafRef.current);
       rafRef.current = requestAnimationFrame(updateThumb);
-      setVisible(true);
+      setThumbVisible(true);
 
       if (hideTimerRef.current) clearTimeout(hideTimerRef.current);
       hideTimerRef.current = setTimeout(() => {
-        setVisible(false);
-      }, 1000);
+        setThumbVisible(false);
+      }, 900);
     };
 
     const handleResize = () => {
@@ -71,10 +78,8 @@ export default function ScrollIndicator() {
     >
       <div
         ref={thumbRef}
-        className={`w-[4px] rounded-full bg-white/45 transition-opacity duration-300 ease-out will-change-[transform,opacity] ${
-          visible ? "opacity-100" : "opacity-0"
-        }`}
-        style={{ height: "0px" }}
+        className="w-[4px] rounded-full bg-white/45 transition-opacity duration-300 ease-out"
+        style={{ height: "0px", opacity: 0 }}
       />
     </div>
   );

@@ -192,9 +192,8 @@ function setupSlotButton(
         orig.className = "ab-char-face is-original";
         orig.textContent = ch === " " ? "\u00a0" : ch;
         orig.style.display = "block";
-        orig.style.willChange = "transform";
         orig.style.transform = "translateY(0%)";
-        orig.style.transition = `transform 0.38s cubic-bezier(0.65, 0, 0.35, 1) ${idx * 22}ms`;
+        orig.style.transition = `transform 0.36s cubic-bezier(0.65, 0, 0.35, 1) ${idx * 18}ms`;
 
         const clone = document.createElement("span");
         clone.className = "ab-char-face is-clone";
@@ -203,9 +202,8 @@ function setupSlotButton(
         clone.style.position = "absolute";
         clone.style.left = "0";
         clone.style.top = "0";
-        clone.style.willChange = "transform";
         clone.style.transform = "translateY(100%)";
-        clone.style.transition = `transform 0.38s cubic-bezier(0.65, 0, 0.35, 1) ${idx * 22}ms`;
+        clone.style.transition = `transform 0.36s cubic-bezier(0.65, 0, 0.35, 1) ${idx * 18}ms`;
 
         box.appendChild(orig);
         box.appendChild(clone);
@@ -260,12 +258,17 @@ export default function GlobalAnimations() {
   const pathname = usePathname();
 
   useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.documentElement.classList.add("gsap-loaded");
+      return;
+    }
+
     let mounted = true;
     const cleanups: Array<() => void> = [];
 
     const ctx = gsap.context(() => {
       // Wait for React streaming/selective hydration of {children} to finish before mutating DOM
-      let btnRaf = 0;
+      let btnDebounce = 0;
       let observer: MutationObserver | null = null;
       const startTimer = window.setTimeout(() => {
         if (!mounted) return;
@@ -274,43 +277,45 @@ export default function GlobalAnimations() {
         const initButtons = () => {
           const buttonSet = new Set<HTMLElement>();
           document.querySelectorAll<HTMLElement>("main [data-ab-button], footer [data-ab-button]").forEach((el) => {
-            buttonSet.add(el);
+            if (el.dataset.abBtnInit !== "1") buttonSet.add(el);
           });
           document
             .querySelectorAll<HTMLElement>("main a, main button, footer a, footer button")
             .forEach((el) => {
-              if (isCtaButton(el)) buttonSet.add(el);
+              if (el.dataset.abBtnInit !== "1" && isCtaButton(el)) buttonSet.add(el);
             });
           buttonSet.forEach((btn) => setupSlotButton(btn, cleanups));
         };
 
         initButtons();
 
-        // Re-scan when tabs/accordions/modals dynamically mount new buttons
-        observer = new MutationObserver(() => {
-          cancelAnimationFrame(btnRaf);
-          btnRaf = requestAnimationFrame(() => {
+        // Re-scan only when new DOM nodes are actually added inside <main>
+        const observeRoot = document.querySelector("main") || document.body;
+        observer = new MutationObserver((records) => {
+          if (!records.some((r) => r.addedNodes.length > 0)) return;
+          window.clearTimeout(btnDebounce);
+          btnDebounce = window.setTimeout(() => {
             if (mounted) initButtons();
-          });
+          }, 150);
         });
-        observer.observe(document.body, { childList: true, subtree: true });
+        observer.observe(observeRoot, { childList: true, subtree: true });
 
         if (document.fonts && document.fonts.ready) {
           document.fonts.ready.then(initSplits);
         } else {
           initSplits();
         }
-      }, 450);
+      }, 120);
 
       // Safety fallback: never leave FOUC elements hidden if fonts stall
       const safetyTimer = window.setTimeout(() => {
         document.documentElement.classList.add("gsap-loaded");
-      }, 1500);
+      }, 1200);
 
       cleanups.push(() => {
         window.clearTimeout(startTimer);
         window.clearTimeout(safetyTimer);
-        cancelAnimationFrame(btnRaf);
+        window.clearTimeout(btnDebounce);
         observer?.disconnect();
       });
     });
