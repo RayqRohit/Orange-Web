@@ -361,7 +361,7 @@ export default function SentinelContent() {
                         key={b.alt}
                         className="w-11 h-11 2xl:w-[52px] 2xl:h-[52px] rounded-[4px] bg-[#1c1c1c] border border-white/[0.08] flex items-center justify-center"
                       >
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={b.src}
                           alt={b.alt}
                           className="w-6 h-6 2xl:w-7 2xl:h-7 object-contain opacity-85"

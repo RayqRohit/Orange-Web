@@ -732,7 +732,7 @@ export default function AiAgentsCopilotsContent() {
                     }`}
                   >
                     <div className="px-6 2xl:px-7 py-4 2xl:py-5 bg-[#222222] group-hover:bg-[#262626] border-b border-[#343434] flex items-center gap-2.5 2xl:gap-3 transition-colors">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src="/images/ironwall-mark.png"
                         alt=""
                         className="w-[15px] h-[15px] 2xl:w-[18px] 2xl:h-[18px] object-contain shrink-0"
@@ -769,7 +769,7 @@ export default function AiAgentsCopilotsContent() {
                       key={src}
                       className="w-[48px] h-[48px] 2xl:w-[56px] 2xl:h-[56px] rounded-[6px] border border-white/[0.08] bg-[#1b1b1b]/90 flex items-center justify-center p-2 2xl:p-2.5"
                     >
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={src}
                         alt=""
                         className="w-full h-full object-contain opacity-90"

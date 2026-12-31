@@ -481,7 +481,7 @@ export default function SolutionsContent() {
                         </div>
                         <div className="px-5 2xl:px-6 py-7 md:py-8 2xl:py-10 flex items-center gap-3.5 2xl:gap-4 flex-1">
                           <div className="w-[30px] h-[30px] 2xl:w-[36px] 2xl:h-[36px] rounded-[4px] border border-[#f3b23a]/20 bg-[#f3b23a]/[0.08] flex items-center justify-center flex-none">
-                            <img
+                            <img loading="lazy" decoding="async"
                               src={s.icon}
                               alt={s.label}
                               className="w-[17px] h-[17px] 2xl:w-[20px] 2xl:h-[20px] object-contain"

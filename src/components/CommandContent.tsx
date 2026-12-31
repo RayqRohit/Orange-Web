@@ -253,7 +253,7 @@ export default function CommandContent() {
                       <div
                         className={`row-span-2 px-2.5 py-3 flex items-center gap-1.5 text-[11px] font-medium ${row.color}`}
                       >
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={row.icon}
                           alt=""
                           aria-hidden="true"
@@ -304,7 +304,7 @@ export default function CommandContent() {
                             <span
                               className={`inline-flex items-center gap-2 font-medium ${row.color}`}
                             >
-                              <img
+                              <img loading="lazy" decoding="async"
                                 src={row.icon}
                                 alt=""
                                 aria-hidden="true"

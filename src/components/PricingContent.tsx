@@ -234,7 +234,7 @@ export default function PricingContent() {
                       (idx + 1) % 4 !== 0 ? "md:border-r" : "md:border-r-0"
                     } ${(idx + 1) % 7 !== 0 ? "lg:border-r" : "lg:border-r-0"}`}
                   >
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={s.icon}
                       alt={s.name}
                       className="w-[30px] h-[30px] sm:w-[34px] sm:h-[34px] 2xl:w-[42px] 2xl:h-[42px] object-contain"

@@ -152,10 +152,10 @@ export default function RegulatoryAreaPage({
         <section className="relative w-full min-h-[calc(100vh-16px)] rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] flex flex-col">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="/images/hero-bg.webp"
+              src="/images/hero-bg-opt.webp"
               alt=""
               className="w-full h-full object-cover object-left-bottom opacity-95"
-            />
+             fetchPriority="high" decoding="async"/>
             <div
               className="absolute inset-0"
               style={{
@@ -329,7 +329,7 @@ export default function RegulatoryAreaPage({
                 <div className="w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col">
                   <div className="grid grid-cols-[auto_1fr] items-stretch">
                     <div className="px-6 2xl:px-8 py-4 2xl:py-5 flex items-center gap-3 border-r border-[#2e2e2e]">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src="/images/ironwall-mark.png"
                         alt=""
                         className="w-[16px] h-[16px] 2xl:w-[20px] 2xl:h-[20px] object-contain shrink-0"
@@ -483,7 +483,7 @@ export default function RegulatoryAreaPage({
                           <span className="w-[10px] h-[10px] 2xl:w-[11px] 2xl:h-[11px] rounded-full border border-white/[0.16]" />
                         </div>
                         <div className="px-4 2xl:px-5 py-2.5 2xl:py-3 border-b border-[#2e2e2e] flex items-center gap-2 font-label text-[11px] 2xl:text-[12.5px] font-medium uppercase tracking-[0.06em] text-white/85">
-                          <img
+                          <img loading="lazy" decoding="async"
                             src="/images/ironwall-mark.png"
                             alt=""
                             className="w-[13px] h-[13px] 2xl:w-[16px] 2xl:h-[16px] object-contain brightness-0 invert shrink-0"

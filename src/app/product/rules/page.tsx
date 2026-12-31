@@ -79,10 +79,10 @@ export default function PolicyPage() {
             className="pointer-events-none absolute inset-0 z-0"
           >
             <img
-              src="/images/hero-bg.webp"
+              src="/images/hero-bg-opt.webp"
               alt=""
               className="w-full h-full object-cover object-left-top opacity-100"
-            />
+             fetchPriority="high" decoding="async"/>
             <div
               className="absolute inset-0"
               style={{
@@ -173,7 +173,7 @@ export default function PolicyPage() {
                           className="px-4 2xl:px-5 py-4 2xl:py-5 flex items-start gap-2.5 2xl:gap-3 font-label text-[13.5px] 2xl:text-[15.5px] leading-[1.35] text-white/85"
                         >
                           {"icon" in item && item.icon ? (
-                            <img
+                            <img loading="lazy" decoding="async"
                               src={item.icon}
                               alt=""
                               className="w-4 h-4 2xl:w-[18px] 2xl:h-[18px] object-contain shrink-0 mt-[2px]"

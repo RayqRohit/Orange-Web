@@ -32,10 +32,10 @@ export default function DemoPage() {
             }}
           >
             <img
-              src="/images/hero-bg.webp"
+              src="/images/hero-bg-opt.webp"
               alt=""
               className="w-full h-full object-cover object-left-center opacity-100"
-            />
+             fetchPriority="high" decoding="async"/>
             <div
               className="absolute inset-0"
               style={{

@@ -45,10 +45,10 @@ export default function PressPage() {
         <section className="relative w-full rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06]">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="/images/hero-bg.webp"
+              src="/images/hero-bg-opt.webp"
               alt=""
               className="w-full h-full object-cover object-left-top opacity-100"
-            />
+             fetchPriority="high" decoding="async"/>
             <div
               className="absolute inset-0"
               style={{
@@ -117,7 +117,7 @@ export default function PressPage() {
 
                     {/* Logo row */}
                     <div className="px-4 2xl:px-5 py-4 2xl:py-5 border-b border-[#2e2e2e] flex items-center">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={item.logo}
                         alt={item.source}
                         className="h-[72px] sm:h-[80px] 2xl:h-[92px] w-auto max-w-[164px] 2xl:max-w-[196px] rounded-[6px] object-contain"

@@ -30,7 +30,7 @@ export function IronwallMark({ className = "w-6 h-6" }: { className?: string }) 
 
 export function IronwallLogo({ className = "" }: { className?: string }) {
   return (
-    <img
+    <img loading="lazy" decoding="async"
       src="/images/ironwall-logo.webp"
       alt="Ironwall AI"
       className={`h-6 w-auto object-contain select-none ${className}`}

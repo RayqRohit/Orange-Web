@@ -50,10 +50,10 @@ export default function ContactPage() {
         <section className="relative w-full rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06]">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="/images/hero-bg.webp"
+              src="/images/hero-bg-opt.webp"
               alt=""
               className="w-full h-full object-cover object-left-top opacity-100"
-            />
+             fetchPriority="high" decoding="async"/>
             <div
               className="absolute inset-0"
               style={{
@@ -226,7 +226,7 @@ export default function ContactPage() {
               {/* Right: Office photo */}
               <div className="relative min-h-[280px] sm:min-h-[360px] lg:min-h-[420px] bg-[#141414] overflow-hidden">
                 <img loading="lazy" decoding="async"
-                  src="/images/office.png"
+                  src="/images/office.webp"
                   alt="Ironwall AI Headquarters at 548 Market Street, San Francisco"
                   className="w-full h-full object-cover"
                 />

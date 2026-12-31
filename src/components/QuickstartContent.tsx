@@ -529,7 +529,7 @@ export default function QuickstartContent() {
                     <div className="px-5 2xl:px-6 py-4 2xl:py-5 border-b border-[#2c2c2c] flex items-center justify-between gap-3">
                       <div className="flex items-center gap-3 2xl:gap-3.5 min-w-0">
                         <span className="w-[40px] h-[40px] 2xl:w-[46px] 2xl:h-[46px] rounded-[8px] border border-white/[0.09] bg-[#202020]/90 flex items-center justify-center shrink-0">
-                          <img
+                          <img loading="lazy" decoding="async"
                             src={v.icon}
                             alt=""
                             className="w-[20px] h-[20px] 2xl:w-[24px] 2xl:h-[24px] object-contain"

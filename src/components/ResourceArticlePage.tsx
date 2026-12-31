@@ -120,7 +120,7 @@ export default function ResourceArticlePage({
         <section className="relative z-10 w-full px-5 md:px-10 2xl:px-14 pb-14 md:pb-20 2xl:pb-24">
           <div className="max-w-[1060px] 2xl:max-w-[1280px] mx-auto">
             <div className="rounded-[14px] overflow-hidden border border-white/[0.08] bg-[#1a1a1a] shadow-2xl">
-              <img
+              <img loading="lazy" decoding="async"
                 src={article.coverImage}
                 alt={article.title}
                 className="w-full h-auto block"
@@ -190,7 +190,7 @@ export default function ResourceArticlePage({
                 return (
                   <figure key={idx} className="my-8 space-y-3">
                     <div className="overflow-hidden rounded-[6px] border border-white/[0.08] bg-[#161616]">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={block.src}
                         alt={block.caption || article.title}
                         className="w-full h-auto block"

@@ -164,7 +164,7 @@ function TermCard({ item }: { item: Term }) {
       {/* Top row: icon+title | empty #242424 fill cell */}
       <div className="grid grid-cols-[auto_1fr] items-stretch">
         <div className="px-5 2xl:px-6 py-3.5 2xl:py-4 flex items-center gap-2.5 2xl:gap-3 border-r border-[#2e2e2e]">
-          <img
+          <img loading="lazy" decoding="async"
             src="/images/ironwall-mark.png"
             alt=""
             className="w-[14px] h-[14px] 2xl:w-[18px] 2xl:h-[18px] object-contain shrink-0"
@@ -290,7 +290,7 @@ export default function GlossaryContent() {
                 {/* Top row: icon+title | empty #242424 cell */}
                 <div className="grid grid-cols-[auto_1fr] items-stretch">
                   <div className="px-4 sm:px-6 2xl:px-7 py-4 2xl:py-5 flex items-center gap-2.5 sm:gap-3 border-r border-[#2e2e2e]">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src="/images/ironwall-mark.png"
                       alt=""
                       className="w-[16px] h-[16px] sm:w-[18px] sm:h-[18px] 2xl:w-[22px] 2xl:h-[22px] object-contain shrink-0"

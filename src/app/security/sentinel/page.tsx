@@ -60,10 +60,10 @@ export default function AnchorPage() {
             className="pointer-events-none absolute inset-0 z-0"
           >
             <img
-              src="/images/hero-bg.webp"
+              src="/images/hero-bg-opt.webp"
               alt=""
               className="w-full h-full object-cover object-left-top opacity-100"
-            />
+             fetchPriority="high" decoding="async"/>
             <div
               className="absolute inset-0"
               style={{
@@ -281,7 +281,7 @@ export default function AnchorPage() {
                       key={v.alt}
                       className="w-[64px] h-[64px] 2xl:w-[78px] 2xl:h-[78px] rounded-[6px] bg-[#1f1f1f] border border-white/[0.08] flex items-center justify-center"
                     >
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={v.src}
                         alt={v.alt}
                         className="w-5 h-5 2xl:w-6 2xl:h-6 object-contain"

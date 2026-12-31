@@ -90,7 +90,7 @@ export default function EngineeringHeroVisual() {
           >
             <div className="w-full max-w-[320px] 2xl:max-w-[380px] rounded-[10px] border border-white/[0.09] bg-[#1d1d1d]/95 p-4 sm:p-7 2xl:p-8 flex flex-col items-center text-center shadow-[0_12px_40px_rgba(0,0,0,0.45)]">
               <div className="flex items-center justify-center gap-2.5 mb-5">
-                <img
+                <img loading="lazy" decoding="async"
                   src="/images/ironwall-mark.png"
                   alt=""
                   className="w-[22px] h-[22px] 2xl:w-[26px] 2xl:h-[26px] object-contain shrink-0"
@@ -214,7 +214,7 @@ export default function EngineeringHeroVisual() {
                 process.env.IRONWALL_API_KEY,
                 {"\n});"}
               </pre>
-              <img
+              <img loading="lazy" decoding="async"
                 src="/images/ironwall-mark.png"
                 alt=""
                 className="pointer-events-none absolute right-4 bottom-4 w-[18px] h-[18px] 2xl:w-[22px] 2xl:h-[22px] object-contain opacity-65"

@@ -175,7 +175,7 @@ export default function ResourcesContent() {
             className="group p-[6px] 2xl:p-[8px] rounded-[16px] 2xl:rounded-[18px] border border-white/[0.08] bg-white/[0.02] block"
           >
             <div className="aspect-[16/10.5] w-full rounded-[11px] overflow-hidden border border-white/[0.08] bg-[#141414]">
-              <img
+              <img loading="lazy" decoding="async"
                 src={featured.thumbnail}
                 alt={featured.title}
                 className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
@@ -237,7 +237,7 @@ export default function ResourcesContent() {
                 {/* Top row: icon+title | empty cell */}
                 <div className="grid grid-cols-[auto_1fr] items-stretch">
                   <div className="px-5 2xl:px-6 py-4 2xl:py-5 flex items-center gap-2.5 2xl:gap-3 border-r border-[#2e2e2e]">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src="/images/ironwall-mark.png"
                       alt=""
                       className="w-[15px] h-[15px] 2xl:w-[19px] 2xl:h-[19px] object-contain shrink-0"
@@ -322,7 +322,7 @@ export default function ResourcesContent() {
               >
                 <article className="w-full rounded-[8px] border border-[#343434] bg-[#1a1a1a] group-hover:border-[#f3b23a]/40 transition-colors overflow-hidden flex flex-col">
                   <div className="aspect-[16/9.5] w-full bg-[#141414] overflow-hidden border-b border-[#2e2e2e]">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={art.thumbnail}
                       alt={art.title}
                       className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"

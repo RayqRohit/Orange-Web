@@ -244,7 +244,7 @@ function GlossaryCallout({ text, href }: { text: string; href: string }) {
           className="group grid grid-cols-1 sm:grid-cols-[1fr_8px_auto] items-stretch"
         >
           <div className="flex items-start gap-2.5 2xl:gap-3 px-6 sm:pl-7 sm:pr-5 2xl:pl-8 2xl:pr-6 py-5 2xl:py-6 sm:border-r border-[#343434] transition-colors group-hover:bg-white/[0.02]">
-            <img
+            <img loading="lazy" decoding="async"
               src="/images/ironwall-mark.png"
               alt=""
               aria-hidden="true"
@@ -740,7 +740,7 @@ export default function GuardContent() {
                       >
                         <div className="w-full rounded-[6px] border border-[#343434] bg-[#212121] flex flex-col overflow-hidden">
                           <div className="h-[118px] 2xl:h-[144px] flex items-center justify-center border-b border-[#343434]">
-                            <img
+                            <img loading="lazy" decoding="async"
                               src={prov.icon}
                               alt={prov.title}
                               className="w-10 h-10 2xl:w-12 2xl:h-12 object-contain opacity-90"

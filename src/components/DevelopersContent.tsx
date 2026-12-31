@@ -888,7 +888,7 @@ export default function DevelopersContent() {
                     >
                       <div className="flex items-center gap-2.5 2xl:gap-3">
                         <span className="w-[22px] h-[22px] 2xl:w-[26px] 2xl:h-[26px] rounded-[4px] border border-white/[0.08] bg-[#242424] flex items-center justify-center shrink-0">
-                          <img
+                          <img loading="lazy" decoding="async"
                             src={s.icon}
                             alt=""
                             className="w-[14px] h-[14px] 2xl:w-[16px] 2xl:h-[16px] object-contain opacity-90"
@@ -929,7 +929,7 @@ export default function DevelopersContent() {
                       className="px-6 2xl:px-7 py-5 2xl:py-6 flex items-center gap-5 2xl:gap-6"
                     >
                       <div className="flex items-center gap-3 2xl:gap-3.5 w-[132px] 2xl:w-[156px] shrink-0">
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={v.icon}
                           alt=""
                           className="w-[20px] h-[20px] 2xl:w-[24px] 2xl:h-[24px] object-contain shrink-0"
@@ -972,7 +972,7 @@ export default function DevelopersContent() {
                         key={src}
                         className="w-full max-w-[48px] aspect-square sm:w-[48px] sm:h-[48px] 2xl:w-[58px] 2xl:h-[58px] 2xl:max-w-[58px] mx-auto rounded-[6px] border border-white/[0.09] bg-[#1e1e1e]/95 flex items-center justify-center p-2 2xl:p-2.5"
                       >
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={src}
                           alt=""
                           className="w-full h-full object-contain opacity-90"
@@ -1104,7 +1104,7 @@ export default function DevelopersContent() {
                         key={src}
                         className="w-[62px] h-[62px] 2xl:w-[74px] 2xl:h-[74px] rounded-[6px] border border-white/[0.08] bg-[#222222]/90 flex items-center justify-center"
                       >
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={src}
                           alt=""
                           className="w-[22px] h-[22px] 2xl:w-[26px] 2xl:h-[26px] object-contain"

@@ -89,10 +89,10 @@ export default function GlossaryArticlePage({
         <section className="relative w-full min-h-[calc(100vh-16px)] rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] flex flex-col">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="/images/hero-bg.webp"
+              src="/images/hero-bg-opt.webp"
               alt=""
               className="w-full h-full object-cover object-left-bottom opacity-95"
-            />
+             fetchPriority="high" decoding="async"/>
             <div
               className="absolute inset-0"
               style={{
@@ -243,7 +243,7 @@ export default function GlossaryArticlePage({
                 >
                   <div className="grid grid-cols-[auto_1fr] items-stretch">
                     <div className="px-6 2xl:px-7 py-4 2xl:py-5 flex items-center gap-3 border-r border-[#2e2e2e]">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src="/images/ironwall-mark.png"
                         alt=""
                         className="w-[18px] h-[18px] 2xl:w-[22px] 2xl:h-[22px] object-contain shrink-0"
@@ -381,7 +381,7 @@ export default function GlossaryArticlePage({
                         {/* Top row: icon+title | empty #242424 fill cell */}
                         <div className="grid grid-cols-[auto_1fr] items-stretch">
                           <div className="px-5 2xl:px-6 py-3.5 2xl:py-4 flex items-center gap-2.5 2xl:gap-3 border-r border-[#2e2e2e]">
-                            <img
+                            <img loading="lazy" decoding="async"
                               src="/images/ironwall-mark.png"
                               alt=""
                               className="w-[14px] h-[14px] 2xl:w-[18px] 2xl:h-[18px] object-contain shrink-0"
@@ -438,7 +438,7 @@ export default function GlossaryArticlePage({
                         {/* Top row: icon+title | empty #242424 fill cell */}
                         <div className="grid grid-cols-[auto_1fr] items-stretch">
                           <div className="px-5 2xl:px-6 py-3.5 2xl:py-4 flex items-center gap-2.5 2xl:gap-3 border-r border-[#2e2e2e]">
-                            <img
+                            <img loading="lazy" decoding="async"
                               src="/images/ironwall-mark.png"
                               alt=""
                               className="w-[14px] h-[14px] 2xl:w-[18px] 2xl:h-[18px] object-contain shrink-0"
@@ -490,7 +490,7 @@ export default function GlossaryArticlePage({
                           {/* Top row: icon+stat value | empty #242424 fill cell */}
                           <div className="grid grid-cols-[auto_1fr] items-stretch">
                             <div className="px-5 2xl:px-6 py-3.5 2xl:py-4 flex items-center gap-2.5 2xl:gap-3 border-r border-[#2e2e2e]">
-                              <img
+                              <img loading="lazy" decoding="async"
                                 src="/images/ironwall-mark.png"
                                 alt=""
                                 className="w-[14px] h-[14px] 2xl:w-[18px] 2xl:h-[18px] object-contain shrink-0"

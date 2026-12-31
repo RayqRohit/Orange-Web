@@ -265,7 +265,7 @@ export default function SentinelAndIndustries() {
 
                 {/* Spec Header */}
                 <div className="px-5 2xl:px-6 py-4 2xl:py-5 border-b border-white/[0.08] flex items-center gap-2.5 bg-[#1a1a1a]">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="/images/ironwall-mark.png"
                     alt=""
                     aria-hidden="true"

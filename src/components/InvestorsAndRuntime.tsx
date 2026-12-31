@@ -299,7 +299,7 @@ export default function InvestorsAndRuntime() {
                     key={`${card.name}-${i}`}
                     className="h-[88px] sm:h-[136px] 2xl:h-[168px] rounded-[4px] bg-[#262626] border border-white/[0.08] flex items-center justify-center px-2.5 sm:px-6 hover:bg-[#2d2d2d] transition-all duration-500"
                   >
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={card.src}
                       alt={card.name}
                       className="max-w-[85%] sm:max-w-[78%] 2xl:max-w-[82%] max-h-[48%] sm:max-h-[42%] 2xl:max-h-[46%] object-contain opacity-95 transition-opacity duration-500"

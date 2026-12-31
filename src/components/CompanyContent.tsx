@@ -299,7 +299,7 @@ export default function CompanyContent() {
                     key={src}
                     className="h-[68px] sm:h-[78px] 2xl:h-[92px] rounded-[6px] border border-white/[0.07] bg-[#1f1f1f]/95 hover:border-white/[0.14] transition-colors flex items-center justify-center px-3.5 sm:px-6"
                   >
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={src}
                       alt=""
                       className="max-h-[26px] sm:max-h-[28px] 2xl:max-h-[34px] max-w-[105px] sm:max-w-[126px] 2xl:max-w-[150px] object-contain opacity-65 hover:opacity-95 transition-opacity brightness-0 invert"
@@ -334,7 +334,7 @@ export default function CompanyContent() {
                       Ironwall AI Team
                     </div>
                     <div className="aspect-square w-full bg-[#151515] overflow-hidden border-b border-[#2e2e2e]">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={member.photo}
                         alt={member.name}
                         className="w-full h-full object-cover object-top"
@@ -418,7 +418,7 @@ export default function CompanyContent() {
                     key={src}
                     className="h-[68px] sm:h-[78px] 2xl:h-[92px] rounded-[6px] border border-white/[0.07] bg-[#1f1f1f]/95 hover:border-white/[0.14] transition-colors flex items-center justify-center px-3.5 sm:px-6"
                   >
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={src}
                       alt=""
                       className="max-h-[30px] 2xl:max-h-[36px] max-w-[132px] 2xl:max-w-[158px] object-contain opacity-75 hover:opacity-100 transition-opacity"
@@ -442,7 +442,7 @@ export default function CompanyContent() {
               <div className="rounded-[9px] border border-[#343434] bg-[#1a1a1a] overflow-hidden">
                 {/* Table Header */}
                 <div className="px-6 2xl:px-7 py-4 2xl:py-5 bg-[#1f1f1f] border-b border-[#2e2e2e] flex items-center gap-2.5">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="/images/ironwall-mark.png"
                     alt=""
                     className="w-[16px] h-[16px] 2xl:w-[20px] 2xl:h-[20px] object-contain shrink-0"

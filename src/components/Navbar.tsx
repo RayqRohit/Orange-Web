@@ -190,6 +190,26 @@ const NAV_ITEMS = [
   { label: "About", hasDropdown: true },
 ];
 
+function DropdownCodeBadge({ code }: { code: string }) {
+  const num = code.replace(/^\/\//, "");
+  return (
+    <span className="font-mono-zd text-[9px] 2xl:text-[11px] leading-none text-[#f3b23a] pt-[2px] shrink-0 inline-flex items-center">
+      <span>//</span>
+      <span className="relative inline-flex overflow-hidden leading-[1.15] h-[1.15em]">
+        <span className="inline-block transition-transform duration-300 ease-[cubic-bezier(0.65,0,0.35,1)] group-hover/dd:-translate-y-full">
+          {num}
+        </span>
+        <span
+          aria-hidden="true"
+          className="inline-block absolute left-0 top-0 translate-y-full transition-transform duration-300 ease-[cubic-bezier(0.65,0,0.35,1)] group-hover/dd:translate-y-0"
+        >
+          {num}
+        </span>
+      </span>
+    </span>
+  );
+}
+
 export default function Navbar() {
   const pathname = usePathname();
   const showBanner = pathname === "/";
@@ -526,12 +546,10 @@ export default function Navbar() {
                               data-nav-dd-link=""
                               href="/teams"
                               onClick={() => setOpenDropdown(null)}
-                              className="flex flex-col gap-[2px] px-[16px] 2xl:px-[20px] py-[16px] 2xl:py-[20px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
+                              className="group/dd flex flex-col gap-[2px] px-[16px] 2xl:px-[20px] py-[16px] 2xl:py-[20px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
                             >
                               <div className="flex items-start gap-2">
-                                <span className="font-mono-zd text-[9px] 2xl:text-[11px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
-                                  {DROPDOWNS.Teams[0].code}
-                                </span>
+                                <DropdownCodeBadge code={DROPDOWNS.Teams[0].code} />
                                 <span className="font-label text-[13px] 2xl:text-[15.5px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
                                   {DROPDOWNS.Teams[0].label}
                                 </span>
@@ -552,12 +570,10 @@ export default function Navbar() {
                                   key={sub.label}
                                   href={sub.href}
                                   onClick={() => setOpenDropdown(null)}
-                                  className="flex flex-col gap-[2px] px-[16px] 2xl:px-[20px] py-[14px] 2xl:py-[18px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
+                                  className="group/dd flex flex-col gap-[2px] px-[16px] 2xl:px-[20px] py-[14px] 2xl:py-[18px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
                                 >
                                   <div className="flex items-start gap-2">
-                                    <span className="font-mono-zd text-[9px] 2xl:text-[11px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
-                                      {sub.code}
-                                    </span>
+                                    <DropdownCodeBadge code={sub.code} />
                                     <span className="font-label text-[13px] 2xl:text-[15.5px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
                                       {sub.label}
                                     </span>
@@ -580,12 +596,10 @@ export default function Navbar() {
                                   key={sub.label}
                                   href={sub.href}
                                   onClick={() => setOpenDropdown(null)}
-                                  className="flex flex-col gap-[2px] px-[16px] 2xl:px-[20px] py-[14px] 2xl:py-[18px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
+                                  className="group/dd flex flex-col gap-[2px] px-[16px] 2xl:px-[20px] py-[14px] 2xl:py-[18px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
                                 >
                                   <div className="flex items-start gap-2">
-                                    <span className="font-mono-zd text-[9px] 2xl:text-[11px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
-                                      {sub.code}
-                                    </span>
+                                    <DropdownCodeBadge code={sub.code} />
                                     <span className="font-label text-[13px] 2xl:text-[15.5px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
                                       {sub.label}
                                     </span>
@@ -608,12 +622,10 @@ export default function Navbar() {
                                   key={sub.label}
                                   href={sub.href}
                                   onClick={() => setOpenDropdown(null)}
-                                  className="flex flex-col gap-[2px] px-[16px] 2xl:px-[20px] py-[14px] 2xl:py-[18px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
+                                  className="group/dd flex flex-col gap-[2px] px-[16px] 2xl:px-[20px] py-[14px] 2xl:py-[18px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
                                 >
                                   <div className="flex items-start gap-2">
-                                    <span className="font-mono-zd text-[9px] 2xl:text-[11px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
-                                      {sub.code}
-                                    </span>
+                                    <DropdownCodeBadge code={sub.code} />
                                     <span className="font-label text-[13px] 2xl:text-[15.5px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
                                       {sub.label}
                                     </span>
@@ -638,12 +650,10 @@ export default function Navbar() {
                                 key={sub.label}
                                 href={sub.href}
                                 onClick={() => setOpenDropdown(null)}
-                                className="flex flex-col gap-[2px] px-[13px] 2xl:px-[18px] py-[16px] 2xl:py-[20px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors group/item"
+                                className="group/dd flex flex-col gap-[2px] px-[13px] 2xl:px-[18px] py-[16px] 2xl:py-[20px] border-r border-b border-[#2c2c2c] bg-[#222222] hover:bg-[#2a2a2a] transition-colors"
                               >
                                 <div className="flex items-start gap-2">
-                                  <span className="font-mono-zd text-[9px] 2xl:text-[11px] leading-none text-[#f3b23a] pt-[2px] shrink-0">
-                                    {sub.code}
-                                  </span>
+                                  <DropdownCodeBadge code={sub.code} />
                                   <span className="font-label text-[13.5px] 2xl:text-[15.5px] font-medium uppercase tracking-[0.02em] leading-[1.2] text-white">
                                     {sub.label}
                                   </span>

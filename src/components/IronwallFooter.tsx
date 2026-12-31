@@ -282,7 +282,7 @@ export default function IronwallFooter() {
                     {/* Logo Row */}
                     <div className="px-5 2xl:px-6 py-4 2xl:py-5 border-b border-[#353535] flex items-center">
                       <div className="p-1.5 rounded-[8px] bg-white/[0.02] border border-white/[0.05]">
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={item.logo}
                           alt={item.name}
                           className="w-[168px] 2xl:w-[204px] aspect-[16/9] object-cover rounded-[4px] bg-white block"
@@ -502,7 +502,7 @@ export function FooterSection() {
       <div className="relative z-10 w-full rounded-[16px] overflow-hidden bg-[#1a1a1a]">
         {/* Exact Footer Background Image (warm golden-amber glow bottom-left) */}
         <div className="absolute inset-0 pointer-events-none select-none">
-          <img
+          <img loading="lazy" decoding="async"
             src="/assets/footer-bg.jpg"
             alt=""
             className="w-full h-full object-cover object-left-bottom opacity-95"
@@ -522,7 +522,7 @@ export function FooterSection() {
               </span>
               <div className="flex items-center gap-3 2xl:gap-4">
                 {FOOTER_BADGES.map((badge) => (
-                  <img
+                  <img loading="lazy" decoding="async"
                     key={badge.alt}
                     src={badge.src}
                     alt={badge.alt}
@@ -790,7 +790,7 @@ export function FooterSection() {
 
           {/* Giant Outlined Footer Wordmark */}
           <div className="relative pt-6 sm:pt-14 pb-2 sm:pb-4 flex items-end justify-between">
-            <img
+            <img loading="lazy" decoding="async"
               src="/images/ironwall-footer.webp"
               alt="IRONWALL"
               className="w-full h-auto opacity-100 brightness-150 contrast-125 lg:opacity-85 lg:brightness-125 lg:contrast-100 select-none pointer-events-none"

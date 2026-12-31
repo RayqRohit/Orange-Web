@@ -240,7 +240,7 @@ export default function OverviewContent() {
                 >
                   <div>
                     <div className="px-6 2xl:px-8 py-4 2xl:py-5 border-b border-white/[0.07] bg-[#242424] flex items-center gap-2.5">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src="/images/ironwall-mark.png"
                         alt=""
                         aria-hidden="true"
@@ -270,7 +270,7 @@ export default function OverviewContent() {
               <div className="bg-[#1f1f1f] border border-t-0 border-white/[0.08] rounded-b-[8px] md:rounded-br-none md:rounded-bl-[8px] flex flex-col justify-between">
                 <div>
                   <div className="px-6 2xl:px-8 py-4 2xl:py-5 border-b border-white/[0.07] bg-[#242424] flex items-center gap-2.5">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src="/images/ironwall-mark.png"
                       alt=""
                       aria-hidden="true"
@@ -323,7 +323,7 @@ export default function OverviewContent() {
                       key={b.alt}
                       className="w-11 h-11 rounded-[4px] bg-[#1b1b1b] border border-white/[0.08] flex items-center justify-center"
                     >
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={b.src}
                         alt={b.alt}
                         className="w-6 h-6 object-contain opacity-85"
@@ -411,7 +411,7 @@ export default function OverviewContent() {
                   className="group grid grid-cols-1 sm:grid-cols-[1fr_8px_auto] items-stretch"
                 >
                   <div className="flex items-start gap-2.5 px-6 sm:pl-7 sm:pr-5 py-5 sm:border-r border-[#343434] transition-colors group-hover:bg-white/[0.02]">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src="/images/ironwall-mark.png"
                       alt=""
                       aria-hidden="true"
@@ -455,7 +455,7 @@ export default function OverviewContent() {
                   className="group grid grid-cols-1 sm:grid-cols-[1fr_8px_auto] items-stretch"
                 >
                   <div className="flex items-start gap-2.5 px-6 sm:pl-7 sm:pr-5 py-5 sm:border-r border-[#343434] transition-colors group-hover:bg-white/[0.02]">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src="/images/ironwall-mark.png"
                       alt=""
                       aria-hidden="true"
@@ -515,7 +515,7 @@ export default function OverviewContent() {
                 >
                   <div className="flex items-center gap-2 pt-6 px-6 pb-2">
                     <span className="p-[3px] rounded-[2px] border border-[#f3b23a]/10 bg-[#f3b23a]/[0.08] flex items-center justify-center shrink-0">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={COVERAGE_CARDS[0].icon}
                         alt=""
                         aria-hidden="true"
@@ -548,7 +548,7 @@ export default function OverviewContent() {
                 <div className="bg-[#222222] border-b border-[#2b2b2b] md:border-r flex flex-col">
                   <div className="flex items-center gap-2 pt-6 px-6 pb-2">
                     <span className="p-[3px] rounded-[2px] border border-[#f3b23a]/10 bg-[#f3b23a]/[0.08] flex items-center justify-center shrink-0">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={COVERAGE_CARDS[1].icon}
                         alt=""
                         aria-hidden="true"
@@ -573,7 +573,7 @@ export default function OverviewContent() {
                 <div className="bg-[#222222] border-b border-[#2b2b2b] md:border-r flex flex-col">
                   <div className="flex items-center gap-2 pt-6 px-6 pb-2">
                     <span className="p-[3px] rounded-[2px] border border-[#f3b23a]/10 bg-[#f3b23a]/[0.08] flex items-center justify-center shrink-0">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={COVERAGE_CARDS[2].icon}
                         alt=""
                         aria-hidden="true"
@@ -595,7 +595,7 @@ export default function OverviewContent() {
                 <div className="bg-[#222222] border-b border-[#2b2b2b] md:border-r flex flex-col">
                   <div className="flex items-center gap-2 pt-6 px-6 pb-2">
                     <span className="p-[3px] rounded-[2px] border border-[#f3b23a]/10 bg-[#f3b23a]/[0.08] flex items-center justify-center shrink-0">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={COVERAGE_CARDS[3].icon}
                         alt=""
                         aria-hidden="true"
@@ -617,7 +617,7 @@ export default function OverviewContent() {
                 <div className="bg-[#222222] border-b md:border-b-0 border-[#2b2b2b] md:border-r flex flex-col">
                   <div className="flex items-center gap-2 pt-6 px-6 pb-2">
                     <span className="p-[3px] rounded-[2px] border border-[#f3b23a]/10 bg-[#f3b23a]/[0.08] flex items-center justify-center shrink-0">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={COVERAGE_CARDS[4].icon}
                         alt=""
                         aria-hidden="true"
@@ -639,7 +639,7 @@ export default function OverviewContent() {
                 <div className="bg-[#222222] border-b md:border-b-0 border-[#2b2b2b] md:border-r flex flex-col">
                   <div className="flex items-center gap-2 pt-6 px-6 pb-2">
                     <span className="p-[3px] rounded-[2px] border border-[#f3b23a]/10 bg-[#f3b23a]/[0.08] flex items-center justify-center shrink-0">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={COVERAGE_CARDS[5].icon}
                         alt=""
                         aria-hidden="true"

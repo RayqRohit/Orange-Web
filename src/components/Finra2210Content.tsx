@@ -45,10 +45,10 @@ export default function Finra2210Content() {
         <section className="relative w-full min-h-[calc(100vh-16px)] rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] flex flex-col">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="/images/hero-bg.webp"
+              src="/images/hero-bg-opt.webp"
               alt=""
               className="w-full h-full object-cover object-left-bottom opacity-95"
-            />
+             fetchPriority="high" decoding="async"/>
             <div
               className="absolute inset-0"
               style={{
@@ -157,7 +157,7 @@ export default function Finra2210Content() {
               <div className="w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col">
                 <div className="grid grid-cols-[auto_1fr] items-stretch">
                   <div className="px-6 py-4 flex items-center gap-3 border-r border-[#2e2e2e]">
-                    <img src="/images/ironwall-mark.png" alt="" className="w-[16px] h-[16px] object-contain shrink-0" />
+                    <img loading="lazy" decoding="async" src="/images/ironwall-mark.png" alt="" className="w-[16px] h-[16px] object-contain shrink-0" />
                     <h2 className="font-heading text-[26px] sm:text-[29px] leading-tight text-white/95 font-normal">
                       How RAG poisoning works
                     </h2>
@@ -214,7 +214,7 @@ export default function Finra2210Content() {
                   <div className="w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col">
                     <div className="grid grid-cols-[auto_1fr] items-stretch">
                       <div className="px-5 py-3.5 flex items-center gap-2.5 border-r border-[#2e2e2e]">
-                        <img src="/images/ironwall-mark.png" alt="" className="w-[14px] h-[14px] object-contain shrink-0" />
+                        <img loading="lazy" decoding="async" src="/images/ironwall-mark.png" alt="" className="w-[14px] h-[14px] object-contain shrink-0" />
                         <h3 className="font-heading text-[20px] leading-snug text-white/95 font-normal">
                           {item.title}
                         </h3>
@@ -248,7 +248,7 @@ export default function Finra2210Content() {
                   </div>
 
                   <div className="px-5 py-4 border-b border-[#2e2e2e]">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src="/images/ironwall-logo.webp"
                       alt="Ironwall AI"
                       className="h-[22px] w-auto opacity-75"
@@ -316,7 +316,7 @@ export default function Finra2210Content() {
                 <div className="w-full rounded-[9px] border border-[#343434] bg-[#1c1c1c] overflow-hidden flex flex-col">
                   <div className="grid grid-cols-[auto_1fr] items-stretch">
                     <div className="px-5 py-3.5 flex items-center gap-2.5 border-r border-[#2e2e2e]">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src="/images/ironwall-mark.png"
                         alt=""
                         className="w-[14px] h-[14px] object-contain shrink-0"

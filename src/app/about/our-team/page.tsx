@@ -21,10 +21,10 @@ export default function CompanyPage() {
         <section className="relative w-full min-h-[calc(100vh-16px)] rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06] flex flex-col">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="/images/hero-bg.webp"
+              src="/images/hero-bg-opt.webp"
               alt=""
               className="w-full h-full object-cover object-left-bottom opacity-95"
-            />
+             fetchPriority="high" decoding="async"/>
             <div
               className="absolute inset-0"
               style={{
@@ -176,7 +176,7 @@ export default function CompanyPage() {
             <div className="p-[6px] 2xl:p-[8px] rounded-[12px] 2xl:rounded-[14px] border border-white/[0.06] bg-white/[0.02] flex">
               <div className="w-full rounded-[8px] border border-[#343434] bg-[#191919] overflow-hidden flex flex-col">
                 <div className="px-5 2xl:px-6 py-4 2xl:py-5 border-b border-[#2e2e2e] flex items-center gap-2.5 bg-[#1e1e1e]">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="/images/ironwall-mark.png"
                     alt=""
                     className="w-[16px] h-[16px] 2xl:w-[20px] 2xl:h-[20px] object-contain shrink-0"

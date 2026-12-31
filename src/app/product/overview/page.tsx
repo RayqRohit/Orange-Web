@@ -45,10 +45,10 @@ export default function PlatformOverviewPage() {
           {/* Exact Inner-Page Hero Glow Image */}
           <div className="absolute inset-0 pointer-events-none select-none">
             <img
-              src="/images/hero-bg.webp"
+              src="/images/hero-bg-opt.webp"
               alt=""
               className="w-full h-full object-cover object-left-top"
-            />
+             fetchPriority="high" decoding="async"/>
             <div
               className="absolute inset-0"
               style={{
@@ -205,7 +205,7 @@ export default function PlatformOverviewPage() {
                             key={item.label}
                             className="px-3 sm:px-4 2xl:px-5 py-4 sm:py-6 2xl:py-7 flex items-center gap-2 sm:gap-3"
                           >
-                            <img
+                            <img loading="lazy" decoding="async"
                               src={item.icon}
                               alt=""
                               className="w-4 h-4 2xl:w-5 2xl:h-5 object-contain shrink-0"

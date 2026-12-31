@@ -153,10 +153,10 @@ export default function FinancialServicesSubpage({
         <section className="relative w-full rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06]">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="/images/hero-bg.webp"
+              src="/images/hero-bg-opt.webp"
               alt=""
               className="w-full h-full object-cover object-left-top opacity-100"
-            />
+             fetchPriority="high" decoding="async"/>
             <div
               className="absolute inset-0"
               style={{
@@ -320,7 +320,7 @@ export default function FinancialServicesSubpage({
                 <div className="p-6 md:p-7 2xl:p-9 flex flex-col justify-center">
                   <div className="rounded-[6px] border border-[#343434] bg-[#181818] overflow-hidden">
                     <div className="h-[34px] 2xl:h-[40px] px-3.5 2xl:px-4 border-b border-[#2e2e2e] flex items-center gap-2">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src="/images/ironwall-mark.png"
                         alt=""
                         className="w-[14px] h-[14px] 2xl:w-4 2xl:h-4 object-contain shrink-0"

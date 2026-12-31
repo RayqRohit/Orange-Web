@@ -71,10 +71,10 @@ export default function CompliancePage() {
         <section className="relative w-full rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06]">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="/images/hero-bg.webp"
+              src="/images/hero-bg-opt.webp"
               alt=""
               className="w-full h-full object-cover object-left-top opacity-100"
-            />
+             fetchPriority="high" decoding="async"/>
             <div
               className="absolute inset-0"
               style={{
@@ -146,7 +146,7 @@ export default function CompliancePage() {
                         key={s.text}
                         className="px-4 2xl:px-5 py-4 2xl:py-5 flex items-center gap-3 font-label text-[12px] 2xl:text-[14px] tracking-[0.02em] text-white/90"
                       >
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={s.icon}
                           alt=""
                           className="w-[20px] h-[20px] 2xl:w-[24px] 2xl:h-[24px] object-contain shrink-0"
@@ -199,7 +199,7 @@ export default function CompliancePage() {
                             </td>
                             <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 text-white/85 whitespace-nowrap">
                               <span className="inline-flex items-center gap-2.5">
-                                <img
+                                <img loading="lazy" decoding="async"
                                   src={row.icon}
                                   alt=""
                                   className="w-[18px] h-[18px] 2xl:w-[21px] 2xl:h-[21px] object-contain shrink-0"

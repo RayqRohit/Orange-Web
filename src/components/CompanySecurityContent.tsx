@@ -202,7 +202,7 @@ export default function CompanySecurityContent() {
                     Security
                   </div>
                   <div className="px-6 2xl:px-7 py-4 2xl:py-5 border-b border-[#2e2e2e] bg-[#222222] flex items-center gap-2.5">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src="/images/ironwall-mark.png"
                       alt=""
                       className="w-[16px] h-[16px] 2xl:w-[20px] 2xl:h-[20px] object-contain shrink-0"
@@ -255,7 +255,7 @@ export default function CompanySecurityContent() {
                         key={src}
                         className="w-[62px] h-[62px] 2xl:w-[74px] 2xl:h-[74px] rounded-[8px] border border-white/[0.09] bg-[#1e1e1e]/95 flex items-center justify-center p-2.5 2xl:p-3"
                       >
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={src}
                           alt=""
                           className="w-full h-full object-contain opacity-90"

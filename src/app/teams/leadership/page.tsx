@@ -30,10 +30,10 @@ export default function AiLeadershipPage() {
         <section className="relative w-full rounded-[16px] overflow-hidden bg-[#1a1a1a] border border-white/[0.06]">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
             <img
-              src="/images/hero-bg.webp"
+              src="/images/hero-bg-opt.webp"
               alt=""
               className="w-full h-full object-cover object-left-top opacity-100"
-            />
+             fetchPriority="high" decoding="async"/>
             <div
               className="absolute inset-0"
               style={{
@@ -171,7 +171,7 @@ export default function AiLeadershipPage() {
                                   {sys.env}
                                 </div>
                                 <div className="py-1 flex flex-col items-center justify-center gap-1.5 text-white/60">
-                                  <img
+                                  <img loading="lazy" decoding="async"
                                     src={
                                       isDrift
                                         ? "/images/assets/escalated.svg"
@@ -206,7 +206,7 @@ export default function AiLeadershipPage() {
                                 </td>
                                 <td className="px-4 2xl:px-5 py-3.5 2xl:py-4 w-[32%]">
                                   <span className="inline-flex items-center gap-2.5 text-white/55 whitespace-nowrap">
-                                    <img
+                                    <img loading="lazy" decoding="async"
                                       src={
                                         isDrift
                                           ? "/images/assets/escalated.svg"
